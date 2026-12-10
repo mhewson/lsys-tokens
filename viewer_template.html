@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>lsys-tokens v0.1 viewer</title>
+<style>
+body{margin:0;font:14px system-ui,sans-serif;background:#f6f4ef;color:#222;display:grid;grid-template-columns:320px 1fr;height:100vh}
+aside{padding:16px;overflow:auto;border-right:1px solid #ddd;background:#fff}
+h1{font-size:16px;margin:0 0 4px}small{color:#666}
+label{display:block;margin:12px 0 4px;font-weight:600}
+select,input{width:100%}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+td{border-top:1px solid #eee;padding:4px 2px;vertical-align:top}
+.tag{font-size:11px;padding:1px 5px;border-radius:3px;background:#eee}
+.unverified{background:#fde7c4}.active{background:#d8efd8}
+code{font-size:12px}canvas{width:100%;height:100%}
+</style></head><body>
+<aside>
+<h1>lsys-tokens v0.1</h1><small>Plants grown from DTCG tokens. Structure terms come from the Plant Ontology; grammar values are hand estimates (unverified).</small>
+<label>Species</label><select id="sp"></select>
+<div id="taxon" style="font-size:12px;margin-top:6px"></div>
+<label>Branch angle: <span id="av"></span>°</label><input id="angle" type="range" min="5" max="90">
+<label>Iterations: <span id="iv"></span></label><input id="iter" type="range" min="1" max="20">
+<label>Rules</label><div id="rules" style="font-size:12px"></div>
+<label>Symbol → Plant Ontology token</label><table id="legend"></table>
+</aside>
+<canvas id="c"></canvas>
+<script>
+const T = /*TOKENS*/null;
+const $ = id => document.getElementById(id);
+const ext = t => t.$extensions["org.lsys"];
+const species = Object.keys(T.lsystem);
+species.forEach(s => $("sp").add(new Option(s.replace("-", " "), s)));
+const symbols = {};
+for (const [k, t] of Object.entries(T.structure)) symbols[ext(t).context.lsystemSymbol] = [k, t];
+$("legend").innerHTML = Object.entries(symbols).map(([s, [k, t]]) =>
+  `<tr><td><code>${s}</code></td><td>${k.replace(/-/g," ")}<br><a href="${ext(t).sources[0].iri}" target="_blank">${t.$value}</a></td><td><span class="tag ${ext(t).status}">${ext(t).status}</span></td></tr>`).join("");
+
+function expand(axiom, rules, n) {
+  let s = axiom;
+  for (let i = 0; i < n && s.length < 400000; i++) s = [...s].map(c => rules[c] ?? c).join("");
+  return s;
+}
+function draw() {
+  const sp = $("sp").value, P = T.lsystem[sp];
+  const angle = +$("angle").value, n = +$("iter").value, shrink = P.shrink.$value;
+  $("av").textContent = angle + (angle != P.angle.$value ? " (token: " + P.angle.$value + ")" : "");
+  $("iv").textContent = n + (n != P.iterations.$value ? " (token: " + P.iterations.$value + ")" : "");
+  $("rules").innerHTML = `axiom <code>${P.axiom.$value}</code><br>` + Object.entries(P.rules.$value)
+    .map(([a, b]) => `<code>${a} → ${b}</code>`).join("<br>") +
+    `<br><span class="tag unverified">${ext(P.angle).status}</span> <small>${ext(P.angle).provenance.iss}</small>`;
+  const tk = T.taxon[sp];
+  $("taxon").innerHTML = tk ? `GBIF <a href="${ext(tk).sources[0].iri}" target="_blank">${tk.$value}</a> · ${ext(tk).context.family} · ${ext(tk).context.occurrencesInWashington.toLocaleString()} WA records` : "";
+  const s = expand(P.axiom.$value, P.rules.$value, n);
+  const segs = [], leaves = [];
+  let x = 0, y = 0, a = -90, len = 1, w = 1; const st = [];
+  for (const c of s) {
+    if (c === "F") { const nx = x + len*Math.cos(a*Math.PI/180), ny = y + len*Math.sin(a*Math.PI/180); segs.push([x,y,nx,ny,w]); x = nx; y = ny; }
+    else if (c === "+") a += angle; else if (c === "-") a -= angle;
+    else if (c === "[") { st.push([x,y,a,len,w]); w *= 0.7; }
+    else if (c === "]") [x,y,a,len,w] = st.pop();
+    else if (c === "'") len *= shrink;
+    else if (c === "L") leaves.push([x,y,a,len]);
+  }
+  const cv = $("c"), dpr = devicePixelRatio || 1; cv.width = cv.clientWidth*dpr; cv.height = cv.clientHeight*dpr;
+  const g = cv.getContext("2d"); g.clearRect(0,0,cv.width,cv.height);
+  let [x0,y0,x1,y1] = [Infinity,Infinity,-Infinity,-Infinity];
+  for (const [a,b,c,d] of segs) { x0=Math.min(x0,a,c); y0=Math.min(y0,b,d); x1=Math.max(x1,a,c); y1=Math.max(y1,b,d); }
+  const k = 0.9*Math.min(cv.width/(x1-x0||1), cv.height/(y1-y0||1));
+  const ox = cv.width/2 - k*(x0+x1)/2, oy = cv.height/2 - k*(y0+y1)/2;
+  g.lineCap = "round"; g.strokeStyle = "#3d5a2a";
+  for (const [a,b,c,d,ww] of segs) { g.lineWidth = Math.max(0.5, ww*2*dpr); g.beginPath(); g.moveTo(ox+k*a,oy+k*b); g.lineTo(ox+k*c,oy+k*d); g.stroke(); }
+  g.fillStyle = "#6b9a3f";
+  for (const [lx,ly,la,ll] of leaves) { g.save(); g.translate(ox+k*lx, oy+k*ly); g.rotate(la*Math.PI/180); g.beginPath(); g.ellipse(k*ll*0.6,0,k*ll*0.6,k*ll*0.2,0,0,7); g.fill(); g.restore(); }
+}
+function reset() { const P = T.lsystem[$("sp").value]; $("angle").value = P.angle.$value; $("iter").value = P.iterations.$value; draw(); }
+$("sp").onchange = reset; $("angle").oninput = draw; $("iter").oninput = draw; onresize = draw; reset();
+</script></body></html>

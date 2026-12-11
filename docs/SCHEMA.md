@@ -1,4 +1,4 @@
-# Canonical schema (v0.5)
+# Canonical schema (v0.6)
 
 Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
 
@@ -35,6 +35,8 @@ Per species: `axiom`, `rules`, `iterations`, `shrink`, one `angle.<structure>` p
 "<": {"angle": "{lsystem.polystichum-munitum.angle.frond-spread}", "sign": 1}
 ```
 The validator rejects a grammar that uses a turn symbol with no binding.
+
+Since v0.6 (#28) rules can be **parametric**: a rule is either a plain successor string (no parameters, as before) or `{"params": [...], "cases": [{"condition"?, "successor"}]}`, and expressions in conditions and arguments use a small language whose numbers are tokens (`{lsystem.….iterations}`), not literals. Shape, language, validator rules and the conformance grammar every evaluator must reproduce: [GRAMMAR.md](GRAMMAR.md).
 
 ## Measured parameters
 A parameter is `active` only when measurement records exist for it: its value is the median of their values (one decimal), `context.measurements` lists them by reference, and each points back with `context.parameter`. The validator checks all of that, and that every measured image is CC0 or CC BY 4.0. Hand values stay `unverified`; the hand estimate a measurement replaced is kept as `context.handEstimate`.

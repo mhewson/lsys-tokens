@@ -1,6 +1,6 @@
 # lsys-tokens glossary
 
-Generated from `canonical/` (schema 0.5) by the `glossary` target. Do not edit; change the sources and rebuild.
+Generated from `canonical/` (schema 0.6) by the `glossary` target. Do not edit; change the sources and rebuild.
 
 30 terms and 5 aliases. Status `unverified` means a hand estimate or judgement call; `active` means taken from a public source or measured. Quoted source definitions keep their ontology's wording and licence.
 
@@ -34,7 +34,7 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 | [shoot axis](#structure-shoot-axis) ⚠️ | structure | active | `A` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 0 | used, measured nowhere |
 | [simple](#state-dissection-simple) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
 | [spiral](#state-lateral-arrangement-spiral) ⚠️ | state | unverified |  | *Pseudotsuga menziesii (Mirb.) Franco* | 1 | used, measured nowhere |
-| [stem internode](#structure-stem-internode) ⚠️ | structure | active | `F` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 0 | used, measured nowhere |
+| [stem internode](#structure-stem-internode) ⚠️ | structure | active | `F` | *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 0 | used, measured nowhere |
 | [stem node](#structure-stem-node) ⚠️ | structure | active | `N` |  | 0 | defined, used nowhere |
 | [strobilus](#structure-strobilus) ⚠️ | structure | active | `S` |  | 0 | defined, used nowhere |
 | [sympodial](#state-branching-mode-sympodial) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
@@ -264,7 +264,7 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `L`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
+**Used by:** grammar symbol `L`, drawn by *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
 
 ### leaf dissection
 <a id="quality-dissection"></a>
@@ -339,7 +339,7 @@ Our name for [leaf](#structure-leaf) (`skos:broadMatch`).
 
 **Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `L`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
+**Used by:** grammar symbol `L`, drawn by *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
 
 ### opposite
 <a id="state-lateral-arrangement-opposite"></a>
@@ -487,7 +487,7 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `F`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* · ⚠️ **used, measured nowhere**
+**Used by:** grammar symbol `F`, drawn by *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* · ⚠️ **used, measured nowhere**
 
 ### stem node
 <a id="structure-stem-node"></a>

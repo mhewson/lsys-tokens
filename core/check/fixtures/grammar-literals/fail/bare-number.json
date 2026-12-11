@@ -1,0 +1,12 @@
+{
+  "about": "A bare number in place of a token.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.A.cases.0.condition",
+      "value": "i < 14"
+    }
+  ],
+  "error": "use a token for 14"
+}

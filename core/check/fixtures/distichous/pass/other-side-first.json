@@ -4,8 +4,8 @@
     {
       "op": "set",
       "id": "lsystem.polystichum-munitum.rules",
-      "path": "value.A",
-      "value": "F[-P]F[+P]'A"
+      "path": "value.A.cases.0.successor",
+      "value": "F[-P(0)]F[+P(0)]'A(i + 1)"
     }
   ]
 }

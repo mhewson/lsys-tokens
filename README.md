@@ -62,4 +62,4 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
-See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.15** (2026-12), CI enforces the core contract.
+See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.16** (2026-12), parametric L-systems with a shared expression language.

@@ -7,8 +7,9 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Slider } from '@/components/ui/slider';
 import { Table, TableBody, TableCell, TableRow } from '@/components/ui/table';
 import { expand, interpret, render } from '@/lib/lsystem';
+import { ruleLines } from '@/lib/grammar';
 import {
-  BUILT_FOR_SCHEMA, T, isToken, meta, resolveRef, resolveValue, schemaMatches, schemaVersion, turnBindings,
+  BUILT_FOR_SCHEMA, T, isToken, meta, resolveRef, resolveValue, schemaMatches, schemaVersion, tokenNumber, turnBindings,
   type Status, type Token,
 } from '@/lib/tokens';
 
@@ -82,7 +83,7 @@ function Viewer() {
   useEffect(() => { setAngles(tokenAngles()); setN(P.iterations.$value); }, [sp]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const turns = useMemo(() => turnBindings(sp), [sp]);
-  const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n), [sp, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n, tokenNumber), [sp, n]); // eslint-disable-line react-hooks/exhaustive-deps
   const shape = useMemo(
     () => (angleNames.every(a => a in angles) ? interpret(expanded, turns, angles, P.shrink.$value) : null),
     [expanded, turns, angles], // eslint-disable-line react-hooks/exhaustive-deps
@@ -156,7 +157,7 @@ function Viewer() {
         <Section title="Rules">
           <div className="space-y-1 text-xs">
             <div>axiom <code>{P.axiom.$value}</code></div>
-            {Object.entries(P.rules.$value).map(([a, b]) => <div key={a}><code>{a} → {b}</code></div>)}
+            {Object.entries(P.rules.$value).flatMap(([a, b]) => ruleLines(a, b)).map(l => <div key={l}><code>{l}</code></div>)}
             <div className="flex items-center gap-2 pt-1"><Provenance token={P.rules} /><span className="text-muted-foreground">{meta(P.axiom).provenance.iss}</span></div>
           </div>
         </Section>

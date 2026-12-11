@@ -14,9 +14,10 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 | Record shape or a new kind | `docs/SCHEMA.md`, `core/canonical/README.md`, `core/canonical/schema.json` |
 | New or changed source | `docs/ARCHITECTURE.md`, `core/intake/README.md`, `core/intake/<name>.py` |
 | New or changed output target | `docs/TARGETS.md`, `docs/SCHEMA.md` (where a record keeps its unit, status, provenance), `core/build/README.md` (lists the `lib.mjs` helpers), `core/build/build.mjs`, `core/build/targets/<name>.mjs` (one, as a model) |
-| Validator rule or its fixtures | `core/check/README.md`, `core/intake/validate.py`, `docs/SCHEMA.md` |
-| L-system values or aliases | `core/sources/README.md`, `core/sources/hand/*.json` (data, not code) |
+| Validator rule or its fixtures | `core/check/README.md`, `core/intake/validate.py`, `docs/SCHEMA.md` (grammar rules: also `docs/GRAMMAR.md`) |
+| L-system values or aliases | `core/sources/README.md`, `core/sources/hand/*.json` (data, not code), `docs/GRAMMAR.md` (rule shape and expressions) |
 | The viewer app | `apps/viewer/README.md`, `docs/ARCHITECTURE.md` (the contract) |
+| Grammar language or an evaluator | `docs/GRAMMAR.md`, `core/intake/grammar.py`, `core/check/README.md` |
 | Why something is the way it is | `docs/README.md`, then only the relevant entries of `docs/DECISIONS.md` |
 | Repo conventions, routing, this file | `docs/README.md`, `core/check/context_check.py` |
 

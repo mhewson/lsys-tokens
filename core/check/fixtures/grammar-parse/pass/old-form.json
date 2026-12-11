@@ -1,0 +1,20 @@
+{
+  "about": "The whole fern grammar in the old non-parametric form (plain strings) still validates.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value",
+      "value": {
+        "A": "F[+P]F[-P]'A",
+        "P": "FFL"
+      }
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.axiom",
+      "path": "value",
+      "value": "[<<<<A][<<A][A][>>A][>>>>A]"
+    }
+  ]
+}

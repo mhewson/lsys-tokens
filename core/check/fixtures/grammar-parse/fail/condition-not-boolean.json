@@ -1,0 +1,12 @@
+{
+  "about": "A condition that is a number, not a comparison.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.A.cases.0.condition",
+      "value": "i + 1"
+    }
+  ],
+  "error": "is a number, expected a condition"
+}

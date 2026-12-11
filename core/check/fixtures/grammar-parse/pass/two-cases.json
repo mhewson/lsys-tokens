@@ -1,0 +1,24 @@
+{
+  "about": "A rule with a conditional case and a fallback case.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "condition": "t >= 1 / 2 and not (t == 1)",
+            "successor": "FFL"
+          },
+          {
+            "successor": "FL"
+          }
+        ]
+      }
+    }
+  ]
+}

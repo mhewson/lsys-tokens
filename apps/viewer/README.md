@@ -3,8 +3,9 @@
 First-party GUI for lsys-tokens: pick a species, adjust its angle tokens, and watch the plant regrow. A **consumer** of the core contract, not an output (docs/DECISIONS.md 0012).
 
 - Stack: React, TypeScript, Tailwind CSS v4, [shadcn/ui](https://ui.shadcn.com) (components in `src/components/ui/`, on Radix), Vite.
-- Data: `@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json` and `@lsys-tokens/core/manifest.json`, via package exports only. `src/lib/tokens.ts` resolves `{references}` and checks `schemaVersion` (built for `0.5`).
+- Data: `@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json` and `@lsys-tokens/core/manifest.json`, via package exports only. `src/lib/tokens.ts` resolves `{references}` and checks `schemaVersion` (built for `0.6`).
 - Renderer: `src/lib/lsystem.ts`, ported unchanged in behaviour from the old `examples/web-viewer`.
+- Grammar: `src/lib/grammar.ts` expands parametric grammars (docs/GRAMMAR.md). `npm run test -w apps/viewer` (also in the root `npm run all`) holds it to the shared conformance grammar, `@lsys-tokens/core/grammar-conformance.json`. A grammar whose rules stop by condition (sword fern) stops growing past its `iterations`, whatever the slider says.
 
 From the repo root:
 

@@ -49,9 +49,12 @@ def normalize(hand):
         q = lambda rid: {"quality": quality_of[rid]} if rid in quality_of else {}
         for k in ("axiom", "rules", "iterations", "shrink"):
             rid = f"lsystem.{sp}.{k}"
+            grammar = k in ("axiom", "rules")
+            note = {"note": p["grammarNote"]} if grammar and "grammarNote" in p else {}
+            m = meta | ({"iat": p["grammarAuthored"]} if grammar and "grammarAuthored" in p else {})
             out.append(record(rid, k, "parameter", value=p[k],
-                vtype="number" if k in ("iterations", "shrink") else "grammar",
-                definition=p["note"], context=tx | q(rid), **meta))
+                vtype="grammar" if grammar else "number",
+                definition=p["note"], context=tx | q(rid) | note, **m))
         for name, deg in p["angles"].items():
             desc, structure = L["angleDefs"][name]
             rid = f"lsystem.{sp}.angle.{name}"

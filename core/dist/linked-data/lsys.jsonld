@@ -16,13 +16,117 @@
    "lsys:schemaVersion": "0.4"
   },
   {
+   "@id": "lsys:alias.frond",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "frond",
+   "skos:definition": "Fern leaf. PO lists 'frond' only as a NARROW synonym of vascular leaf (PO:0009025), with no EXACT match. Every frond we model (sword fern once-pinnate, bracken 2-3-pinnate) is a compound leaf, so in lsys-tokens a frond is a narrower kind of compound leaf (PO:0020043). It would be wrong for ferns with simple fronds, which we don't model.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0020043"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0020043",
+     "owl:versionInfo": "releases/2026-01-09"
+    }
+   ],
+   "lsys:aliasOf": {
+    "@id": "lsys:structure.compound-leaf"
+   },
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:alias.needle",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "needle",
+   "skos:definition": "Conifer leaf. PO has no 'needle'; it lists 'needle-like leaf' as a NARROW synonym of vascular leaf (PO:0009025). Our L-system maps L to leaf (PO:0025034), and a Douglas-fir needle is a narrower kind of leaf.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0025034"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0025034",
+     "owl:versionInfo": "releases/2026-01-09"
+    }
+   ],
+   "lsys:aliasOf": {
+    "@id": "lsys:structure.leaf"
+   },
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:alias.pinna",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "pinna",
+   "skos:definition": "Primary division of a fern frond. PO lists 'pinna' as a NARROW synonym of leaflet (PO:0020049, 'one of the ultimate segments of a compound leaf'). That holds for once-pinnate sword fern, where pinnae are the ultimate segments. In bracken the pinnae are themselves divided into pinnules, so they are not ultimate segments and not leaflets; PO has no term for a non-ultimate division. Hence closeMatch, not broadMatch.",
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0020049"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0020049",
+     "owl:versionInfo": "releases/2026-01-09"
+    }
+   ],
+   "lsys:aliasOf": {
+    "@id": "lsys:structure.leaflet"
+   },
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:alias.pinnule",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "pinnule",
+   "skos:definition": "Ultimate segment of a 2-or-more-pinnate frond. PO lists 'pinnule' as a NARROW synonym of leaflet (PO:0020049); a pinnule is always an ultimate segment of a compound leaf, so it is a narrower kind of leaflet.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0020049"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PO_0020049",
+     "owl:versionInfo": "releases/2026-01-09"
+    }
+   ],
+   "lsys:aliasOf": {
+    "@id": "lsys:structure.leaflet"
+   },
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
    "@id": "lsys:alias.rachis",
    "@type": "skos:Concept",
    "skos:inScheme": {
     "@id": "lsys:scheme"
    },
    "skos:prefLabel": "rachis",
-   "skos:definition": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context.",
+   "skos:definition": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context. Re-checked 2026-12-11 (#8): still closeMatch. Every grammar uses rachis for the axis of a compound frond, which is exactly PO's definition, but the bare word is broader in botany.",
    "skos:closeMatch": [
     {
      "@id": "http://purl.obolibrary.org/obo/PO_0020055"

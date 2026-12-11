@@ -1,6 +1,6 @@
 # Canonical schema (v0.3)
 
-Formal contract: [`canonical/schema.json`](../canonical/schema.json). Every record, whatever its kind, has the same fields:
+Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
 
 | Field | Meaning |
 |---|---|

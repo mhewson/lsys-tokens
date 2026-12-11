@@ -11,10 +11,10 @@ The aim is that each kind of consumer gets the format their own tools already re
 | `plant-modelling` | L-system tools (e.g. L-Py) | Grammar files | idea |
 | `cidoc-crm` | Museum / collections systems | CIDOC-CRM RDF | idea |
 
-`dist/README.md` is generated from the target modules, so it always matches what was built.
+`core/dist/README.md` is generated from the target modules, so it always matches what was built.
 
 ## Adding a target
-1. Create `build/targets/<id>.mjs`:
+1. Create `core/build/targets/<id>.mjs`:
    ```js
    export default {
      id: 'my-target',
@@ -23,9 +23,9 @@ The aim is that each kind of consumer gets the format their own tools already re
      run({ records, byId, ofKind, manifest, out }) { /* write files into out */ return ['file.ext']; },
    };
    ```
-2. Add it to `TARGETS` in `build/build.mjs`.
+2. Add it to `TARGETS` in `core/build/build.mjs`.
 3. Keep `status` and provenance in the output in whatever form the format allows, so an `unverified` value never looks like a measured one.
 4. Write no timestamps or other run-dependent data: outputs must be identical when canonical is unchanged.
 
 ## Design tokens and other platforms
-DTCG is itself platform-neutral. If a consumer needs a platform format (Android resources, Swift, Compose, CSS…), add a platform to the Style Dictionary config in `build/targets/design-tokens.mjs`; nothing upstream changes.
+DTCG is itself platform-neutral. If a consumer needs a platform format (Android resources, Swift, Compose, CSS…), add a platform to the Style Dictionary config in `core/build/targets/design-tokens.mjs`; nothing upstream changes.

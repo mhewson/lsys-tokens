@@ -6,14 +6,14 @@ This file is the router: rules, budget, and what to read for each task. What a f
 The owner is on a small plan: read only the files your task's row names (plus the issue), avoid big data pulls, no subagents, ask before anything expensive. Each row's must-read set stays under 40 KB; `npm run context-check` enforces it.
 
 ## Read first
-The backlog is GitHub issues labelled `for-claude`; read the one you were given and the files its "Read first" names. GitHub GraphQL is blocked in Claude sessions, so use `gh api repos/mhewson/lsys-tokens/...` (REST).
+The backlog is GitHub issues labelled `for-claude`; read the one you were given and the files its "Read first" names. GitHub GraphQL is blocked in Claude sessions, and `gh pr create`, `gh issue view` and most other `gh` subcommands use it, so they fail. Use REST through `gh api repos/mhewson/lsys-tokens/...`; open a PR with `gh api repos/mhewson/lsys-tokens/pulls -f title=... -f head=<branch> -f base=main -f body=...`.
 
 | Task | Read |
 |---|---|
 | Any task | `README.md` |
 | Record shape or a new kind | `docs/SCHEMA.md`, `core/canonical/README.md`, `core/canonical/schema.json` |
 | New or changed source | `docs/ARCHITECTURE.md`, `core/intake/README.md`, `core/intake/<name>.py` |
-| New or changed output target | `docs/TARGETS.md`, `core/build/README.md`, `core/build/build.mjs`, `core/build/targets/<name>.mjs` (one, as a model) |
+| New or changed output target | `docs/TARGETS.md`, `docs/SCHEMA.md` (where a record keeps its unit, status, provenance), `core/build/README.md` (lists the `lib.mjs` helpers), `core/build/build.mjs`, `core/build/targets/<name>.mjs` (one, as a model) |
 | Validator rule or its fixtures | `core/check/README.md`, `core/intake/validate.py`, `docs/SCHEMA.md` |
 | L-system values or aliases | `core/sources/README.md`, `core/sources/hand/*.json` (data, not code) |
 | The viewer app | `apps/viewer/README.md`, `docs/ARCHITECTURE.md` (the contract) |
@@ -31,7 +31,7 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 - Outputs must be deterministic: no timestamps in canonical or dist.
 - No platform is the default (see docs/DECISIONS.md 0005).
 - A new folder under `core/`, `apps/` or `examples/` gets a `README.md` context file; a new doc gets a line in `docs/README.md`; a new validator rule gets fixtures in `core/check/fixtures/`.
-- After changes: `npm run all` (runs context-check and conformance too), add a `docs/CHANGELOG.md` entry, close or comment on the issue, add a decision to `docs/DECISIONS.md` if a choice would surprise a reader (append only; mark superseded ones, don't edit them).
+- After changes: `npm run all` (runs context-check and conformance too), add a `docs/CHANGELOG.md` entry at the top (read only its first 3 lines, `head -3`, which give the format; entries are very long lines), close or comment on the issue, add a decision to `docs/DECISIONS.md` if a choice would surprise a reader (append only; mark superseded ones, don't edit them).
 - Don't run `npm run fetch -- po` or `dwc` (1.3 MB each) without asking.
 
 ## Network

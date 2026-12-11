@@ -8,8 +8,9 @@ import darwinCore from './targets/darwin-core.mjs';
 import linkedData from './targets/linked-data.mjs';
 import tables from './targets/tables.mjs';
 import plantModelling from './targets/plant-modelling.mjs';
+import glossary from './targets/glossary.mjs';
 
-export const TARGETS = [designTokens, darwinCore, linkedData, tables, plantModelling];
+export const TARGETS = [designTokens, darwinCore, linkedData, tables, plantModelling, glossary];
 
 const canon = loadCanonical();
 const dist = join(ROOT, 'dist');

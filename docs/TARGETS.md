@@ -6,7 +6,8 @@ The aim is that each kind of consumer gets the format their own tools already re
 |---|---|---|---|
 | `design-tokens` | Design-system and token tooling | DTCG JSON, via Style Dictionary (references kept) | built |
 | `darwin-core` | Biodiversity tools (GBIF IPT, R, OpenRefine) | Darwin Core archive: `occurrence.csv` + `meta.xml` + `eml.xml`, and the same three as `archive.zip` (stored, fixed timestamps) | built; round trip checked against an outside archive |
-| `linked-data` | Ontology / semantic-web tools | JSON-LD with SKOS, Darwin Core, PROV | built |
+| `linked-data` | Ontology / semantic-web tools | JSON-LD: the vocabulary as a SKOS concept scheme (prefLabel, altLabel, definition, exact/close/broad matches, `dct:source` with version), plus Darwin Core and PROV | built |
+| `glossary` | People reading the vocabulary; tools wanting terms as data | `glossary.md` (GitHub renders it) and `glossary.json`: every structure and alias (and quality, once that kind exists) with definitions, source definitions quoted with licence, SKOS match per alias, sources, status, provenance, and where each term is used, with a gap map | built |
 | `tables` | Data analysis (R, pandas, spreadsheets) | One CSV per record kind | built |
 | `plant-modelling` | L-system tools (L-Py / OpenAlea) | One `.lpy` grammar per species; turns resolved to angle constants, length as a module parameter | built (syntax checked against the L-Py docs; not yet run in L-Py) |
 | `cidoc-crm` | Museum / collections systems | CIDOC-CRM RDF | idea |

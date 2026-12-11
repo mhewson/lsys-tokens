@@ -3,6 +3,7 @@ import json
 from .common import SOURCES, record, ref
 
 NAME = "hand"
+OBO = "http://purl.obolibrary.org/obo/"
 
 
 def load():
@@ -10,24 +11,70 @@ def load():
     return {f.stem: json.load(open(f, encoding="utf-8")) for f in sorted(d.glob("*.json")) if f.stem != "source"}
 
 
+def term_sources(terms):
+    """Ontology terms -> canonical sources; each keeps its own SKOS match."""
+    return [{"system": t["id"].split(":")[0], "id": t["id"], "iri": OBO + t["id"].replace(":", "_"),
+             "label": t["label"], "match": t["match"]} for t in terms]
+
+
+def semantic(Q):
+    """qualities.json -> quality records and state records (the shared values)."""
+    meta = dict(iss=Q["iss"], iat=Q["authored"], status="unverified")
+    out = []
+    for qid, q in Q["qualities"].items():
+        terms = q["terms"]
+        out.append(record(f"quality.{qid}", q["label"], "quality", value=terms[0]["id"] if terms else None,
+            vtype="ontology-term" if terms else None, definition=q["definition"], sources=term_sources(terms),
+            context={"unit": q["unit"], "scale": q["scale"]} | ({"note": q["note"]} if q.get("note") else {}), **meta))
+    for qid, scale in Q["states"].items():
+        if qid == "about": continue
+        if qid not in Q["qualities"]: raise SystemExit(f"hand: states for unknown quality {qid}")
+        for sid, s in scale["states"].items():
+            ctx = {"quality": ref(f"quality.{qid}"), "scale": scale["scale"]}
+            if s.get("minimum"): ctx["minimum"] = True
+            if scale.get("note"): ctx["note"] = scale["note"]
+            if s.get("cite"): ctx["citation"] = s["cite"]  # literature, not a SKOS match
+            out.append(record(f"state.{qid}.{sid}", s["label"], "state", value=s["value"],
+                vtype="number" if isinstance(s["value"], (int, float)) and not isinstance(s["value"], bool) else "boolean",
+                definition=s["definition"], sources=term_sources(s["terms"]), context=ctx, **meta))
+    return out
+
+
 def normalize(hand):
-    L, out = hand["lsystem"], []
+    L, Q, out = hand["lsystem"], hand["qualities"], []
     meta = dict(iss=L["iss"], iat=L["authored"], status="unverified")
+    quality_of = {pid: ref(f"quality.{qid}") for qid, q in Q["qualities"].items() for pid in q.get("usedBy", [])}
     for sp, p in L["species"].items():
         tx = {"taxon": ref("taxon." + sp)}
+        q = lambda rid: {"quality": quality_of[rid]} if rid in quality_of else {}
         for k in ("axiom", "rules", "iterations", "shrink"):
-            out.append(record(f"lsystem.{sp}.{k}", k, "parameter", value=p[k],
+            rid = f"lsystem.{sp}.{k}"
+            out.append(record(rid, k, "parameter", value=p[k],
                 vtype="number" if k in ("iterations", "shrink") else "grammar",
-                definition=p["note"], context=tx, **meta))
+                definition=p["note"], context=tx | q(rid), **meta))
         for name, deg in p["angles"].items():
             desc, structure = L["angleDefs"][name]
-            out.append(record(f"lsystem.{sp}.angle.{name}", f"angle.{name}", "parameter", value=deg,
+            rid = f"lsystem.{sp}.angle.{name}"
+            out.append(record(rid, f"angle.{name}", "parameter", value=deg,
                 vtype="number", definition=desc,
-                context=tx | {"unit": "deg", "structure": ref(structure)}, **meta))
+                context=tx | q(rid) | {"unit": "deg", "structure": ref(structure)}, **meta))
         turns = {}
         for left, name in p["turns"].items():
             a = ref(f"lsystem.{sp}.angle.{name}")
             turns[left], turns[L["turnPairs"][left]] = {"angle": a, "sign": 1}, {"angle": a, "sign": -1}
         out.append(record(f"lsystem.{sp}.turns", "turns", "parameter", value=turns, vtype="grammar",
             definition="Turn symbol -> angle token it rotates by (sign +1 left, -1 right)", context=tx, **meta))
-    return out
+        for name, d in p.get("descriptors", {}).items():
+            qid = d["state"].split(".")[0]
+            ctx = tx | {"quality": ref(f"quality.{qid}")}
+            ctx |= {k: d[k] for k in ("rule", "rules", "lateral", "note") if k in d}
+            if "structure" in d: ctx["structure"] = ref(d["structure"])
+            if "drawnAs" in d: ctx["drawnAs"] = ref("state." + d["drawnAs"])
+            if "divergence" in d: ctx["divergence"] = ref("state.divergence-angle." + d["divergence"])
+            out.append(record(f"lsystem.{sp}.descriptor.{name}", f"descriptor.{name}", "parameter",
+                value=ref("state." + d["state"]), vtype="state",
+                definition=f"{Q['qualities'][qid]['label']} claimed for this plant, as a named state",
+                context=ctx, iss=L["iss"], iat="2026-12-11", status="unverified"))
+    missing = set(quality_of) - {r["id"] for r in out}
+    if missing: raise SystemExit(f"hand: qualities.json usedBy names unknown parameters {sorted(missing)}")
+    return out + semantic(Q)

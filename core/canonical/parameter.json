@@ -17,6 +17,7 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.crown-azimuth}",
     "unit": "deg",
     "structure": "{structure.leaf}",
     "measurements": [
@@ -29,8 +30,8 @@
    }
   },
   {
-   "id": "lsystem.polystichum-munitum.angle.pinna-divergence",
-   "label": "angle.pinna-divergence",
+   "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "label": "angle.pinna-insertion",
    "kind": "parameter",
    "value": 80.9,
    "type": "number",
@@ -44,11 +45,12 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.insertion-angle}",
     "unit": "deg",
     "structure": "{structure.leaf-rachis}",
     "measurements": [
-     "{measurement.polystichum-munitum.pinna-divergence.inat-608780971}",
-     "{measurement.polystichum-munitum.pinna-divergence.vt-285972}"
+     "{measurement.polystichum-munitum.pinna-insertion.inat-608780971}",
+     "{measurement.polystichum-munitum.pinna-insertion.vt-285972}"
     ],
     "aggregate": "median",
     "n": 2,
@@ -74,6 +76,71 @@
    }
   },
   {
+   "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "label": "descriptor.branching-mode",
+   "kind": "parameter",
+   "value": "{state.branching-mode.monopodial}",
+   "type": "state",
+   "definition": "branching mode claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.branching-mode}",
+    "rules": [
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.descriptor.dissection",
+   "label": "descriptor.dissection",
+   "kind": "parameter",
+   "value": "{state.dissection.pinnate}",
+   "type": "state",
+   "definition": "leaf dissection claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.dissection}",
+    "rule": "A"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "label": "descriptor.pinna-arrangement",
+   "kind": "parameter",
+   "value": "{state.lateral-arrangement.alternate}",
+   "type": "state",
+   "definition": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.lateral-arrangement}",
+    "rule": "A",
+    "lateral": "P",
+    "structure": "{structure.leaflet}",
+    "divergence": "{state.divergence-angle.distichous}"
+   }
+  },
+  {
    "id": "lsystem.polystichum-munitum.iterations",
    "label": "iterations",
    "kind": "parameter",
@@ -88,7 +155,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.polystichum-munitum}"
+    "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.derivation-depth}"
    }
   },
   {
@@ -127,7 +195,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.polystichum-munitum}"
+    "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.segment-length-ratio}"
    }
   },
   {
@@ -144,11 +213,11 @@
      "sign": -1
     },
     "+": {
-     "angle": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+     "angle": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
      "sign": 1
     },
     "-": {
-     "angle": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+     "angle": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
      "sign": -1
     }
    },
@@ -166,8 +235,8 @@
    }
   },
   {
-   "id": "lsystem.pseudotsuga-menziesii.angle.branch-divergence",
-   "label": "angle.branch-divergence",
+   "id": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "label": "angle.branch-insertion",
    "kind": "parameter",
    "value": 72,
    "type": "number",
@@ -181,13 +250,14 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.insertion-angle}",
     "unit": "deg",
     "structure": "{structure.branch}"
    }
   },
   {
-   "id": "lsystem.pseudotsuga-menziesii.angle.needle-divergence",
-   "label": "angle.needle-divergence",
+   "id": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "label": "angle.needle-insertion",
    "kind": "parameter",
    "value": 72,
    "type": "number",
@@ -201,6 +271,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.insertion-angle}",
     "unit": "deg",
     "structure": "{structure.leaf}"
    }
@@ -224,6 +295,77 @@
    }
   },
   {
+   "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "label": "descriptor.branch-arrangement",
+   "kind": "parameter",
+   "value": "{state.lateral-arrangement.whorled}",
+   "type": "state",
+   "definition": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.lateral-arrangement}",
+    "rule": "A",
+    "lateral": "B",
+    "note": "Branches are whorled; a 2D side view can only show two per node.",
+    "structure": "{structure.branch}",
+    "drawnAs": "{state.lateral-arrangement.opposite}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+   "label": "descriptor.branching-mode",
+   "kind": "parameter",
+   "value": "{state.branching-mode.monopodial}",
+   "type": "state",
+   "definition": "branching mode claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.branching-mode}",
+    "rules": [
+     "A",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "label": "descriptor.needle-arrangement",
+   "kind": "parameter",
+   "value": "{state.lateral-arrangement.spiral}",
+   "type": "state",
+   "definition": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.lateral-arrangement}",
+    "rule": "B",
+    "lateral": "L",
+    "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Their divergence angle has not been checked, so no constant is claimed.",
+    "structure": "{structure.leaf}",
+    "drawnAs": "{state.lateral-arrangement.opposite}"
+   }
+  },
+  {
    "id": "lsystem.pseudotsuga-menziesii.iterations",
    "label": "iterations",
    "kind": "parameter",
@@ -238,7 +380,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.pseudotsuga-menziesii}"
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.derivation-depth}"
    }
   },
   {
@@ -277,7 +420,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.pseudotsuga-menziesii}"
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.segment-length-ratio}"
    }
   },
   {
@@ -286,19 +430,19 @@
    "kind": "parameter",
    "value": {
     "+": {
-     "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}",
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}",
      "sign": 1
     },
     "-": {
-     "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}",
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}",
      "sign": -1
     },
     "<": {
-     "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}",
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}",
      "sign": 1
     },
     ">": {
-     "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}",
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}",
      "sign": -1
     }
    },
@@ -316,8 +460,8 @@
    }
   },
   {
-   "id": "lsystem.pteridium-aquilinum.angle.pinna-divergence",
-   "label": "angle.pinna-divergence",
+   "id": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "label": "angle.pinna-insertion",
    "kind": "parameter",
    "value": 55,
    "type": "number",
@@ -331,13 +475,14 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.insertion-angle}",
     "unit": "deg",
     "structure": "{structure.leaf-rachis}"
    }
   },
   {
-   "id": "lsystem.pteridium-aquilinum.angle.pinnule-divergence",
-   "label": "angle.pinnule-divergence",
+   "id": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "label": "angle.pinnule-insertion",
    "kind": "parameter",
    "value": 55,
    "type": "number",
@@ -351,6 +496,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.insertion-angle}",
     "unit": "deg",
     "structure": "{structure.leaflet}"
    }
@@ -374,6 +520,94 @@
    }
   },
   {
+   "id": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "label": "descriptor.branching-mode",
+   "kind": "parameter",
+   "value": "{state.branching-mode.monopodial}",
+   "type": "state",
+   "definition": "branching mode claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.branching-mode}",
+    "rules": [
+     "A",
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "label": "descriptor.dissection",
+   "kind": "parameter",
+   "value": "{state.dissection.bipinnate}",
+   "type": "state",
+   "definition": "leaf dissection claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.dissection}",
+    "rule": "A",
+    "note": "Bracken fronds are described as 2-3-pinnate (tripinnate near the base of large fronds); the grammar draws two levels, which is the bipinnate claim."
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "label": "descriptor.pinna-arrangement",
+   "kind": "parameter",
+   "value": "{state.lateral-arrangement.alternate}",
+   "type": "state",
+   "definition": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.lateral-arrangement}",
+    "rule": "A",
+    "lateral": "B",
+    "divergence": "{state.divergence-angle.distichous}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "label": "descriptor.pinnule-arrangement",
+   "kind": "parameter",
+   "value": "{state.lateral-arrangement.opposite}",
+   "type": "state",
+   "definition": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.lateral-arrangement}",
+    "rule": "B",
+    "lateral": "P",
+    "structure": "{structure.leaflet}"
+   }
+  },
+  {
    "id": "lsystem.pteridium-aquilinum.iterations",
    "label": "iterations",
    "kind": "parameter",
@@ -388,7 +622,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.pteridium-aquilinum}"
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.derivation-depth}"
    }
   },
   {
@@ -428,7 +663,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.pteridium-aquilinum}"
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.segment-length-ratio}"
    }
   },
   {
@@ -437,19 +673,19 @@
    "kind": "parameter",
    "value": {
     "+": {
-     "angle": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}",
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}",
      "sign": 1
     },
     "-": {
-     "angle": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}",
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}",
      "sign": -1
     },
     "<": {
-     "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}",
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}",
      "sign": 1
     },
     ">": {
-     "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}",
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}",
      "sign": -1
     }
    },

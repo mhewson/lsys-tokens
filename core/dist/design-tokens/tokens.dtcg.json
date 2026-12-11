@@ -742,7 +742,7 @@
      "key": "{measurement.polystichum-munitum.frond-spread.inat-607874746}"
     }
    },
-   "pinna-divergence": {
+   "pinna-insertion": {
     "inat-608780971": {
      "$value": 68.2,
      "$description": "Rachis polyline and, for each clearly separated pinna, its base and a point about a third of the way along it, placed by eye on a gridded copy. Angle between the pinna and the rachis direction toward the frond apex at that point; value = median over the pinnae.",
@@ -770,7 +770,7 @@
        },
        "status": "active",
        "context": {
-        "parameter": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+        "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
         "taxon": "{taxon.polystichum-munitum}",
         "unit": "deg",
         "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
@@ -863,7 +863,7 @@
        }
       }
      },
-     "key": "{measurement.polystichum-munitum.pinna-divergence.inat-608780971}"
+     "key": "{measurement.polystichum-munitum.pinna-insertion.inat-608780971}"
     },
     "vt-285972": {
      "$value": 93.6,
@@ -892,7 +892,7 @@
        },
        "status": "active",
        "context": {
-        "parameter": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+        "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
         "taxon": "{taxon.polystichum-munitum}",
         "unit": "deg",
         "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
@@ -983,7 +983,7 @@
        }
       }
      },
-     "key": "{measurement.polystichum-munitum.pinna-divergence.vt-285972}"
+     "key": "{measurement.polystichum-munitum.pinna-insertion.vt-285972}"
     }
    }
   }
@@ -1008,6 +1008,7 @@
        "status": "active",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.crown-azimuth}",
         "unit": "deg",
         "structure": "{structure.leaf}",
         "measurements": [
@@ -1022,7 +1023,7 @@
      },
      "key": "{lsystem.polystichum-munitum.angle.frond-spread}"
     },
-    "pinna-divergence": {
+    "pinna-insertion": {
      "$value": 80.9,
      "$description": "Angle between a pinna and the rachis it grows from",
      "$type": "number",
@@ -1039,11 +1040,12 @@
        "status": "active",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.insertion-angle}",
         "unit": "deg",
         "structure": "{structure.leaf-rachis}",
         "measurements": [
-         "{measurement.polystichum-munitum.pinna-divergence.inat-608780971}",
-         "{measurement.polystichum-munitum.pinna-divergence.vt-285972}"
+         "{measurement.polystichum-munitum.pinna-insertion.inat-608780971}",
+         "{measurement.polystichum-munitum.pinna-insertion.vt-285972}"
         ],
         "aggregate": "median",
         "n": 2,
@@ -1051,7 +1053,7 @@
        }
       }
      },
-     "key": "{lsystem.polystichum-munitum.angle.pinna-divergence}"
+     "key": "{lsystem.polystichum-munitum.angle.pinna-insertion}"
     }
    },
    "axiom": {
@@ -1075,6 +1077,82 @@
     },
     "key": "{lsystem.polystichum-munitum.axiom}"
    },
+   "descriptor": {
+    "branching-mode": {
+     "$value": "{state.branching-mode.monopodial}",
+     "$description": "branching mode claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.branching-mode}",
+        "rules": [
+         "A"
+        ]
+       }
+      }
+     },
+     "key": "{lsystem.polystichum-munitum.descriptor.branching-mode}"
+    },
+    "dissection": {
+     "$value": "{state.dissection.pinnate}",
+     "$description": "leaf dissection claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.dissection}",
+        "rule": "A"
+       }
+      }
+     },
+     "key": "{lsystem.polystichum-munitum.descriptor.dissection}"
+    },
+    "pinna-arrangement": {
+     "$value": "{state.lateral-arrangement.alternate}",
+     "$description": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.lateral-arrangement}",
+        "rule": "A",
+        "lateral": "P",
+        "structure": "{structure.leaflet}",
+        "divergence": "{state.divergence-angle.distichous}"
+       }
+      }
+     },
+     "key": "{lsystem.polystichum-munitum.descriptor.pinna-arrangement}"
+    }
+   },
    "iterations": {
     "$value": 14,
     "$description": "Sword fern: clump of once-pinnate fronds",
@@ -1091,7 +1169,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.polystichum-munitum}"
+       "taxon": "{taxon.polystichum-munitum}",
+       "quality": "{quality.derivation-depth}"
       }
      }
     },
@@ -1137,7 +1216,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.polystichum-munitum}"
+       "taxon": "{taxon.polystichum-munitum}",
+       "quality": "{quality.segment-length-ratio}"
       }
      }
     },
@@ -1154,11 +1234,11 @@
       "sign": -1
      },
      "+": {
-      "angle": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+      "angle": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
       "sign": 1
      },
      "-": {
-      "angle": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+      "angle": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
       "sign": -1
      }
     },
@@ -1184,7 +1264,7 @@
   },
   "pseudotsuga-menziesii": {
    "angle": {
-    "branch-divergence": {
+    "branch-insertion": {
      "$value": 72,
      "$description": "Angle between a lateral branch and the main stem",
      "$type": "number",
@@ -1201,14 +1281,15 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.pseudotsuga-menziesii}",
+        "quality": "{quality.insertion-angle}",
         "unit": "deg",
         "structure": "{structure.branch}"
        }
       }
      },
-     "key": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}"
+     "key": "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}"
     },
-    "needle-divergence": {
+    "needle-insertion": {
      "$value": 72,
      "$description": "Angle between a needle and the branch it grows from",
      "$type": "number",
@@ -1225,12 +1306,13 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.pseudotsuga-menziesii}",
+        "quality": "{quality.insertion-angle}",
         "unit": "deg",
         "structure": "{structure.leaf}"
        }
       }
      },
-     "key": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}"
+     "key": "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}"
     }
    },
    "axiom": {
@@ -1254,6 +1336,88 @@
     },
     "key": "{lsystem.pseudotsuga-menziesii.axiom}"
    },
+   "descriptor": {
+    "branch-arrangement": {
+     "$value": "{state.lateral-arrangement.whorled}",
+     "$description": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pseudotsuga-menziesii}",
+        "quality": "{quality.lateral-arrangement}",
+        "rule": "A",
+        "lateral": "B",
+        "note": "Branches are whorled; a 2D side view can only show two per node.",
+        "structure": "{structure.branch}",
+        "drawnAs": "{state.lateral-arrangement.opposite}"
+       }
+      }
+     },
+     "key": "{lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement}"
+    },
+    "branching-mode": {
+     "$value": "{state.branching-mode.monopodial}",
+     "$description": "branching mode claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pseudotsuga-menziesii}",
+        "quality": "{quality.branching-mode}",
+        "rules": [
+         "A",
+         "B"
+        ]
+       }
+      }
+     },
+     "key": "{lsystem.pseudotsuga-menziesii.descriptor.branching-mode}"
+    },
+    "needle-arrangement": {
+     "$value": "{state.lateral-arrangement.spiral}",
+     "$description": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pseudotsuga-menziesii}",
+        "quality": "{quality.lateral-arrangement}",
+        "rule": "B",
+        "lateral": "L",
+        "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Their divergence angle has not been checked, so no constant is claimed.",
+        "structure": "{structure.leaf}",
+        "drawnAs": "{state.lateral-arrangement.opposite}"
+       }
+      }
+     },
+     "key": "{lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement}"
+    }
+   },
    "iterations": {
     "$value": 16,
     "$description": "Douglas fir: central leader, near-horizontal whorled branches",
@@ -1270,7 +1434,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.pseudotsuga-menziesii}"
+       "taxon": "{taxon.pseudotsuga-menziesii}",
+       "quality": "{quality.derivation-depth}"
       }
      }
     },
@@ -1316,7 +1481,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.pseudotsuga-menziesii}"
+       "taxon": "{taxon.pseudotsuga-menziesii}",
+       "quality": "{quality.segment-length-ratio}"
       }
      }
     },
@@ -1325,19 +1491,19 @@
    "turns": {
     "$value": {
      "+": {
-      "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}",
+      "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}",
       "sign": 1
      },
      "-": {
-      "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}",
+      "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}",
       "sign": -1
      },
      "<": {
-      "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}",
+      "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}",
       "sign": 1
      },
      ">": {
-      "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}",
+      "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}",
       "sign": -1
      }
     },
@@ -1363,7 +1529,7 @@
   },
   "pteridium-aquilinum": {
    "angle": {
-    "pinna-divergence": {
+    "pinna-insertion": {
      "$value": 55,
      "$description": "Angle between a pinna and the rachis it grows from",
      "$type": "number",
@@ -1380,14 +1546,15 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.pteridium-aquilinum}",
+        "quality": "{quality.insertion-angle}",
         "unit": "deg",
         "structure": "{structure.leaf-rachis}"
        }
       }
      },
-     "key": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}"
+     "key": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}"
     },
-    "pinnule-divergence": {
+    "pinnule-insertion": {
      "$value": 55,
      "$description": "Angle between a pinnule and the pinna axis it grows from",
      "$type": "number",
@@ -1404,12 +1571,13 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.pteridium-aquilinum}",
+        "quality": "{quality.insertion-angle}",
         "unit": "deg",
         "structure": "{structure.leaflet}"
        }
       }
      },
-     "key": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}"
+     "key": "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}"
     }
    },
    "axiom": {
@@ -1433,6 +1601,108 @@
     },
     "key": "{lsystem.pteridium-aquilinum.axiom}"
    },
+   "descriptor": {
+    "branching-mode": {
+     "$value": "{state.branching-mode.monopodial}",
+     "$description": "branching mode claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pteridium-aquilinum}",
+        "quality": "{quality.branching-mode}",
+        "rules": [
+         "A",
+         "B"
+        ]
+       }
+      }
+     },
+     "key": "{lsystem.pteridium-aquilinum.descriptor.branching-mode}"
+    },
+    "dissection": {
+     "$value": "{state.dissection.bipinnate}",
+     "$description": "leaf dissection claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pteridium-aquilinum}",
+        "quality": "{quality.dissection}",
+        "rule": "A",
+        "note": "Bracken fronds are described as 2-3-pinnate (tripinnate near the base of large fronds); the grammar draws two levels, which is the bipinnate claim."
+       }
+      }
+     },
+     "key": "{lsystem.pteridium-aquilinum.descriptor.dissection}"
+    },
+    "pinna-arrangement": {
+     "$value": "{state.lateral-arrangement.alternate}",
+     "$description": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pteridium-aquilinum}",
+        "quality": "{quality.lateral-arrangement}",
+        "rule": "A",
+        "lateral": "B",
+        "divergence": "{state.divergence-angle.distichous}"
+       }
+      }
+     },
+     "key": "{lsystem.pteridium-aquilinum.descriptor.pinna-arrangement}"
+    },
+    "pinnule-arrangement": {
+     "$value": "{state.lateral-arrangement.opposite}",
+     "$description": "arrangement of lateral organs along an axis claimed for this plant, as a named state",
+     "$extensions": {
+      "org.lsys": {
+       "type": "state",
+       "kind": "parameter",
+       "sources": [],
+       "provenance": {
+        "iss": "hand-estimate",
+        "iat": "2026-12-11",
+        "retrieved": null
+       },
+       "status": "unverified",
+       "context": {
+        "taxon": "{taxon.pteridium-aquilinum}",
+        "quality": "{quality.lateral-arrangement}",
+        "rule": "B",
+        "lateral": "P",
+        "structure": "{structure.leaflet}"
+       }
+      }
+     },
+     "key": "{lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement}"
+    }
+   },
    "iterations": {
     "$value": 9,
     "$description": "Bracken: single tall, repeatedly divided frond",
@@ -1449,7 +1719,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.pteridium-aquilinum}"
+       "taxon": "{taxon.pteridium-aquilinum}",
+       "quality": "{quality.derivation-depth}"
       }
      }
     },
@@ -1496,7 +1767,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.pteridium-aquilinum}"
+       "taxon": "{taxon.pteridium-aquilinum}",
+       "quality": "{quality.segment-length-ratio}"
       }
      }
     },
@@ -1505,19 +1777,19 @@
    "turns": {
     "$value": {
      "+": {
-      "angle": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}",
+      "angle": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}",
       "sign": 1
      },
      "-": {
-      "angle": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}",
+      "angle": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}",
       "sign": -1
      },
      "<": {
-      "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}",
+      "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}",
       "sign": 1
      },
      ">": {
-      "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}",
+      "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}",
       "sign": -1
      }
     },
@@ -1539,6 +1811,706 @@
      }
     },
     "key": "{lsystem.pteridium-aquilinum.turns}"
+   }
+  }
+ },
+ "quality": {
+  "branching-mode": {
+   "$value": null,
+   "$description": "Whether the main axis keeps growing from its own apex (monopodial) or is continued by laterals (sympodial).",
+   "$extensions": {
+    "org.lsys": {
+     "type": null,
+     "kind": "quality",
+     "sources": [],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": null,
+      "scale": "nominal character state",
+      "note": "All three grammars are monopodial (each axis rule ends by re-writing its own apex). Was implicit in rule structure; since v0.12 each plant states it as a descriptor and the validator checks the grammar against it."
+     }
+    }
+   },
+   "key": "{quality.branching-mode}"
+  },
+  "crown-azimuth": {
+   "$value": "PATO:0002326",
+   "$description": "Angle, seen from above, between neighbouring organs arising from the same point (fronds around a fern crown).",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "PATO",
+       "id": "PATO:0002326",
+       "iri": "http://purl.obolibrary.org/obo/PATO_0002326",
+       "label": "angle",
+       "match": "skos:broadMatch"
+      },
+      {
+       "system": "TO",
+       "id": "TO:0006014",
+       "iri": "http://purl.obolibrary.org/obo/TO_0006014",
+       "label": "phyllotaxy",
+       "match": "skos:relatedMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "deg",
+      "scale": "continuous",
+      "note": "This is the quantity the frond-spread measurements (v0.6) recorded. The grammar uses the same value as a side-view elevation fan, which is a different quantity; #21 splits it into frond-azimuth (this quality) and frond-elevation (an insertion-type angle against the vertical, unmeasured). Closest botanical idea is the phyllotactic divergence angle (quality divergence-angle), but between neighbours rather than successive fronds."
+     }
+    }
+   },
+   "key": "{quality.crown-azimuth}"
+  },
+  "derivation-depth": {
+   "$value": null,
+   "$description": "Number of rewriting steps the L-system runs.",
+   "$extensions": {
+    "org.lsys": {
+     "type": null,
+     "kind": "quality",
+     "sources": [],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "count",
+      "scale": "model parameter",
+      "note": "Not a botanical quality, and no ontology term should be forced onto it. It stands in for developmental age or the number of metamers (e.g. pinna pairs per frond), which are measurable; a future version could derive it from a counted quality instead of hand-setting it."
+     }
+    }
+   },
+   "key": "{quality.derivation-depth}"
+  },
+  "dissection": {
+   "$value": "PATO:0000410",
+   "$description": "How many times a compound leaf is divided: once-pinnate, bipinnate, tripinnate.",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "PATO",
+       "id": "PATO:0000410",
+       "iri": "http://purl.obolibrary.org/obo/PATO_0000410",
+       "label": "pinnate",
+       "match": "skos:broadMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": null,
+      "scale": "ordinal character state",
+      "note": "Not a number: since v0.12 each fern states it as a descriptor, and the validator checks that the grammar's nesting depth (axes bearing laterals, from the frond axis down) equals the state's degree."
+     }
+    }
+   },
+   "key": "{quality.dissection}"
+  },
+  "divergence-angle": {
+   "$value": "PATO:0002326",
+   "$description": "Angle around the stem, seen from above, between successive lateral organs along an axis. Distichous arrangement gives 180 deg, decussate pairs 90 deg, Fibonacci spirals approach the golden angle (about 137.5 deg).",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "PATO",
+       "id": "PATO:0002326",
+       "iri": "http://purl.obolibrary.org/obo/PATO_0002326",
+       "label": "angle",
+       "match": "skos:broadMatch"
+      },
+      {
+       "system": "TO",
+       "id": "TO:0006014",
+       "iri": "http://purl.obolibrary.org/obo/TO_0006014",
+       "label": "phyllotaxy",
+       "match": "skos:relatedMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "deg",
+      "scale": "constants",
+      "note": "Not the same as an insertion angle (angle between organ and axis), which our parameters used to call 'divergence'. Values here are shared constants, not measurements: a plant claims one by reference, never by copying the number. A 2D grammar can only draw 180 deg (laterals on alternating sides); the others wait for 3D (#26)."
+     }
+    }
+   },
+   "key": "{quality.divergence-angle}"
+  },
+  "insertion-angle": {
+   "$value": "PATO:0002326",
+   "$description": "Angle between a lateral organ and the axis that bears it, measured at the point of attachment.",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "PATO",
+       "id": "PATO:0002326",
+       "iri": "http://purl.obolibrary.org/obo/PATO_0002326",
+       "label": "angle",
+       "match": "skos:broadMatch"
+      },
+      {
+       "system": "TO",
+       "id": "TO:1000009",
+       "iri": "http://purl.obolibrary.org/obo/TO_1000009",
+       "label": "branch angle",
+       "match": "skos:narrowMatch"
+      },
+      {
+       "system": "TO",
+       "id": "TO:0000206",
+       "iri": "http://purl.obolibrary.org/obo/TO_0000206",
+       "label": "leaf angle",
+       "match": "skos:narrowMatch"
+      },
+      {
+       "system": "FLOPO",
+       "id": "FLOPO:0020839",
+       "iri": "http://purl.obolibrary.org/obo/FLOPO_0020839",
+       "label": "leaflet angle",
+       "match": "skos:narrowMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "deg",
+      "scale": "continuous",
+      "note": "Renamed in v0.12 (#55): these parameters were called '-divergence'. In botany 'divergence angle' is the phyllotactic angle between successive organs around the stem (quality divergence-angle), a different quantity. Each insertion angle involves two structures, the lateral organ and the bearing axis (see `parameters`); a parameter still points at one."
+     }
+    }
+   },
+   "key": "{quality.insertion-angle}"
+  },
+  "lateral-arrangement": {
+   "$value": "TO:0006014",
+   "$description": "How lateral organs are placed along their axis: alternate, opposite, whorled, spiral.",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "TO",
+       "id": "TO:0006014",
+       "iri": "http://purl.obolibrary.org/obo/TO_0006014",
+       "label": "phyllotaxy",
+       "match": "skos:broadMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": null,
+      "scale": "nominal character state",
+      "note": "Was implicit in rule structure; since v0.12 each plant states it as a descriptor and the validator checks the grammar against it. Two arrangements are 2D stand-ins, not botanical claims: Douglas-fir branches are drawn as an opposite pair but are whorled, and its needles are drawn as opposite pairs but are spirally inserted on the twig. 3D (#26) can draw them truly."
+     }
+    }
+   },
+   "key": "{quality.lateral-arrangement}"
+  },
+  "segment-length-ratio": {
+   "$value": "PATO:0001470",
+   "$description": "Length of a segment relative to the segment before it along the same axis (how quickly an axis tapers).",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "PATO",
+       "id": "PATO:0001470",
+       "iri": "http://purl.obolibrary.org/obo/PATO_0001470",
+       "label": "ratio",
+       "match": "skos:broadMatch"
+      },
+      {
+       "system": "FLOPO",
+       "id": "FLOPO:0993401",
+       "iri": "http://purl.obolibrary.org/obo/FLOPO_0993401",
+       "label": "stem internode decreased length",
+       "match": "skos:relatedMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "ratio",
+      "scale": "continuous",
+      "note": "No ontology term found for a length ratio between successive internodes or segments. It could be measured from the same images as the angles (segment lengths along a rachis). One value per species today, applied to every axis; real ratios likely differ between rachis, pinna and branch."
+     }
+    }
+   },
+   "key": "{quality.segment-length-ratio}"
+  }
+ },
+ "state": {
+  "branching-mode": {
+   "monopodial": {
+    "$value": true,
+    "$description": "The main axis keeps growing from its own apex; laterals stay subordinate.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "boolean",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "FLOPO",
+        "id": "FLOPO:0991355",
+        "iri": "http://purl.obolibrary.org/obo/FLOPO_0991355",
+        "label": "monopodial",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.branching-mode}",
+       "scale": "nominal"
+      }
+     }
+    },
+    "key": "{state.branching-mode.monopodial}"
+   },
+   "sympodial": {
+    "$value": false,
+    "$description": "The axis is continued by a series of laterals, each apex ending its growth.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "boolean",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "FLOPO",
+        "id": "FLOPO:0991347",
+        "iri": "http://purl.obolibrary.org/obo/FLOPO_0991347",
+        "label": "sympodial",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.branching-mode}",
+       "scale": "nominal"
+      }
+     }
+    },
+    "key": "{state.branching-mode.sympodial}"
+   }
+  },
+  "dissection": {
+   "bipinnate": {
+    "$value": 2,
+    "$description": "Pinnate, with each pinna itself pinnate (divided into pinnules).",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "FLOPO",
+        "id": "FLOPO:0991014",
+        "iri": "http://purl.obolibrary.org/obo/FLOPO_0991014",
+        "label": "bipinnate",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.dissection}",
+       "scale": "ordinal",
+       "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+      }
+     }
+    },
+    "key": "{state.dissection.bipinnate}"
+   },
+   "pinnate": {
+    "$value": 1,
+    "$description": "Leaflets (pinnae) on each side of a common axis, the leaflets themselves undivided.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0000410",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0000410",
+        "label": "pinnate",
+        "match": "skos:closeMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.dissection}",
+       "scale": "ordinal",
+       "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+      }
+     }
+    },
+    "key": "{state.dissection.pinnate}"
+   },
+   "simple": {
+    "$value": 0,
+    "$description": "Undivided: no leaflets.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0001503",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0001503",
+        "label": "simple",
+        "match": "skos:broadMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.dissection}",
+       "scale": "ordinal",
+       "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+      }
+     }
+    },
+    "key": "{state.dissection.simple}"
+   },
+   "tripinnate": {
+    "$value": 3,
+    "$description": "Bipinnate, with each pinnule itself pinnate.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "FLOPO",
+        "id": "FLOPO:0991159",
+        "iri": "http://purl.obolibrary.org/obo/FLOPO_0991159",
+        "label": "tripinnate",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.dissection}",
+       "scale": "ordinal",
+       "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+      }
+     }
+    },
+    "key": "{state.dissection.tripinnate}"
+   }
+  },
+  "divergence-angle": {
+   "decussate": {
+    "$value": 90,
+    "$description": "Opposite pairs, each pair at right angles to the pair before: a quarter turn between successive pairs.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0001953",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0001953",
+        "label": "decussate",
+        "match": "skos:closeMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.divergence-angle}",
+       "scale": "constants",
+       "note": "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+      }
+     }
+    },
+    "key": "{state.divergence-angle.decussate}"
+   },
+   "distichous": {
+    "$value": 180,
+    "$description": "Successive organs in two opposite rows, so each is half a turn from the one before.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0001952",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0001952",
+        "label": "distichous",
+        "match": "skos:closeMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.divergence-angle}",
+       "scale": "constants",
+       "note": "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+      }
+     }
+    },
+    "key": "{state.divergence-angle.distichous}"
+   },
+   "golden": {
+    "$value": 137.5,
+    "$description": "The angle Fibonacci spiral phyllotaxis approaches: 360 deg x (2 - phi), 137.5077... deg, one decimal here (Prusinkiewicz & Lindenmayer 1990, ch. 4).",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "FLOPO",
+        "id": "FLOPO:0991114",
+        "iri": "http://purl.obolibrary.org/obo/FLOPO_0991114",
+        "label": "spirally arranged",
+        "match": "skos:broadMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.divergence-angle}",
+       "scale": "constants",
+       "note": "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values).",
+       "citation": {
+        "system": "ABOP",
+        "id": "Prusinkiewicz & Lindenmayer 1990, The Algorithmic Beauty of Plants, ch. 4 (Phyllotaxis)",
+        "iri": "http://algorithmicbotany.org/papers/abop/abop.pdf"
+       }
+      }
+     }
+    },
+    "key": "{state.divergence-angle.golden}"
+   }
+  },
+  "lateral-arrangement": {
+   "alternate": {
+    "$value": 1,
+    "$description": "One lateral organ per node, successive ones placed one above the other.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0001932",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0001932",
+        "label": "alternate placement",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.lateral-arrangement}",
+       "scale": "nominal"
+      }
+     }
+    },
+    "key": "{state.lateral-arrangement.alternate}"
+   },
+   "opposite": {
+    "$value": 2,
+    "$description": "Two lateral organs per node, on opposite sides of the axis.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0001933",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0001933",
+        "label": "opposite",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.lateral-arrangement}",
+       "scale": "nominal"
+      }
+     }
+    },
+    "key": "{state.lateral-arrangement.opposite}"
+   },
+   "spiral": {
+    "$value": 1,
+    "$description": "One lateral organ per node, inserted along a spiral round the axis. A kind of alternate arrangement; a 2D grammar can only draw it as alternate.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "FLOPO",
+        "id": "FLOPO:0991114",
+        "iri": "http://purl.obolibrary.org/obo/FLOPO_0991114",
+        "label": "spirally arranged",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.lateral-arrangement}",
+       "scale": "nominal"
+      }
+     }
+    },
+    "key": "{state.lateral-arrangement.spiral}"
+   },
+   "whorled": {
+    "$value": 3,
+    "$description": "Three or more lateral organs per node, around the axis.",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "state",
+      "sources": [
+       {
+        "system": "PATO",
+        "id": "PATO:0001951",
+        "iri": "http://purl.obolibrary.org/obo/PATO_0001951",
+        "label": "whorled",
+        "match": "skos:exactMatch"
+       }
+      ],
+      "provenance": {
+       "iss": "hand-mapping",
+       "iat": "2026-12-11",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "quality": "{quality.lateral-arrangement}",
+       "scale": "nominal",
+       "minimum": true
+      }
+     }
+    },
+    "key": "{state.lateral-arrangement.whorled}"
    }
   }
  },

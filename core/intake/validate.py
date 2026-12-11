@@ -51,8 +51,94 @@ def run():
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
+    errs += descriptors(records, ids)
     by_kind = {}
     for r in records: by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
     print(f"validate: {len(records)} records {by_kind}; {len(errs)} errors")
     for e in errs: print("  " + e)
     if errs: sys.exit(1)
+
+
+# --- named states (#55): a descriptor names a state; the grammar must draw what it claims ---
+
+def nodes(body):
+    """Top-level lateral groups of a rule body, split into nodes at each F: [[(turn symbol, laterals)], ...]."""
+    out, cur, depth, group = [], [], 0, ""
+    for c in body:
+        if c == "[":
+            depth += 1
+            if depth == 1: group = ""; continue
+        if c == "]":
+            depth -= 1
+            if depth == 0:
+                cur.append((group[:1], {x for x in group if x.isalpha() and x != "F"})); continue
+        if depth: group += c
+        elif c == "F":
+            if cur: out.append(cur)
+            cur = []
+    if cur: out.append(cur)
+    return out
+
+
+def degree(sym, rules, seen=()):
+    """Pinnation degree: how many levels of lateral-bearing axes hang below this rule."""
+    if sym not in rules or sym in seen: return 0
+    lats = {x for node in nodes(rules[sym]) for _, ls in node for x in ls}
+    return 1 + max((degree(x, rules, seen + (sym,)) for x in lats), default=-1) if lats else 0
+
+
+def descriptors(records, ids):
+    errs = []
+    deref = lambda v: ids.get(v[1:-1]) if isinstance(v, str) and v.startswith("{") else None
+    for r in records:
+        if r["kind"] == "state" and (deref(r["context"].get("quality")) or {}).get("kind") != "quality":
+            errs.append(f"{r['id']}: state must belong to a quality record")
+        if r["kind"] != "parameter" or r["type"] != "state": continue
+        rid, c = r["id"], r["context"]
+        claim = deref(r["value"])
+        if not claim or claim["kind"] != "state": errs.append(f"{rid}: value must reference a state"); continue
+        if claim["context"]["quality"] != c.get("quality"):
+            errs.append(f"{rid}: state {claim['id']} belongs to another quality"); continue
+        drawn = deref(c["drawnAs"]) if "drawnAs" in c else claim
+        if drawn is not claim and (drawn is None or drawn["context"]["quality"] != c["quality"]):
+            errs.append(f"{rid}: drawnAs must be a state of the same quality"); continue
+        if drawn is not claim and not c.get("note"):
+            errs.append(f"{rid}: drawing something other than the claim needs context.note")
+        sp = rid.split(".descriptor.")[0]
+        rules = (ids.get(sp + ".rules") or {}).get("value") or {}
+        turns = (ids.get(sp + ".turns") or {}).get("value") or {}
+        q = c["quality"][1:-1].split(".", 1)[1]
+        for sym in [c["rule"]] if "rule" in c else c.get("rules", []):
+            if sym not in rules: errs.append(f"{rid}: rule {sym!r} not in {sp}.rules")
+        if errs and errs[-1].startswith(rid + ": rule"): continue
+        if q == "dissection":
+            got = degree(c["rule"], rules)
+            if got != drawn["value"]:
+                errs.append(f"{rid}: grammar nests {got} level(s) below {c['rule']}, {drawn['id']} needs {drawn['value']}")
+        elif q == "branching-mode":
+            for sym in c["rules"]:
+                cont = rules[sym].rstrip("'").endswith(sym)
+                if cont != drawn["value"]:
+                    errs.append(f"{rid}: rule {sym} {'ends' if cont else 'does not end'} with its own apex, so it is not {drawn['label']}")
+        elif q == "lateral-arrangement":
+            lat = c["lateral"]
+            per = [[t for t, ls in node if lat in ls] for node in nodes(rules[c["rule"]])]
+            per = [n for n in per if n]
+            want = drawn["value"]
+            if not per: errs.append(f"{rid}: rule {c['rule']} bears no {lat}"); continue
+            if any((len(n) < want) if drawn["context"].get("minimum") else (len(n) != want) for n in per):
+                errs.append(f"{rid}: rule {c['rule']} has {[len(n) for n in per]} {lat} per node, {drawn['id']} needs {want}")
+            sign = lambda t: (turns.get(t) or {}).get("sign")
+            if want == 2 and any(sorted(sign(t) for t in n) != [-1, 1] for n in per):
+                errs.append(f"{rid}: an opposite pair must turn to both sides")
+            div = deref(c.get("divergence"))
+            if "divergence" in c:
+                if not div or div["context"]["quality"] != "{quality.divergence-angle}":
+                    errs.append(f"{rid}: divergence must be a divergence-angle state"); continue
+                if want == 1 and div["value"] == 180:  # distichous drawn in 2D: successive laterals on alternating sides
+                    signs = [sign(n[0]) for n in per]
+                    if any(a == b for a, b in zip(signs, signs[1:])):
+                        errs.append(f"{rid}: {div['id']} needs successive {lat} on alternating sides, grammar turns {signs}")
+                elif not c.get("note"):
+                    errs.append(f"{rid}: {div['id']} cannot be drawn in 2D; say so in context.note")
+    return errs

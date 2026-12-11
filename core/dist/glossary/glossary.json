@@ -1,6 +1,212 @@
 {
- "schemaVersion": "0.4",
+ "schemaVersion": "0.5",
  "entries": [
+  {
+   "id": "state.lateral-arrangement.alternate",
+   "label": "alternate",
+   "kind": "state",
+   "definition": "One lateral organ per node, successive ones placed one above the other.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001932",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001932",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": []
+  },
+  {
+   "id": "quality.lateral-arrangement",
+   "label": "arrangement of lateral organs along an axis",
+   "kind": "quality",
+   "definition": "How lateral organs are placed along their axis: alternate, opposite, whorled, spiral.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "TO",
+     "id": "TO:0006014",
+     "iri": "http://purl.obolibrary.org/obo/TO_0006014",
+     "match": "skos:broadMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "Was implicit in rule structure; since v0.12 each plant states it as a descriptor and the validator checks the grammar against it. Two arrangements are 2D stand-ins, not botanical claims: Douglas-fir branches are drawn as an opposite pair but are whorled, and its needles are drawn as opposite pairs but are spirally inserted on the twig. 3D (#26) can draw them truly."
+   ]
+  },
+  {
+   "id": "quality.crown-azimuth",
+   "label": "azimuth between neighbouring organs around a crown",
+   "kind": "quality",
+   "definition": "Angle, seen from above, between neighbouring organs arising from the same point (fronds around a fern crown).",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0002326",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0002326",
+     "match": "skos:broadMatch",
+     "version": null
+    },
+    {
+     "system": "TO",
+     "id": "TO:0006014",
+     "iri": "http://purl.obolibrary.org/obo/TO_0006014",
+     "match": "skos:relatedMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "status": "active",
+      "measured": true,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl"
+    ],
+    "measured": true
+   },
+   "notes": [
+    "This is the quantity the frond-spread measurements (v0.6) recorded. The grammar uses the same value as a side-view elevation fan, which is a different quantity; #21 splits it into frond-azimuth (this quality) and frond-elevation (an insertion-type angle against the vertical, unmeasured). Closest botanical idea is the phyllotactic divergence angle (quality divergence-angle), but between neighbours rather than successive fronds."
+   ]
+  },
+  {
+   "id": "state.dissection.bipinnate",
+   "label": "bipinnate",
+   "kind": "state",
+   "definition": "Pinnate, with each pinna itself pinnate (divided into pinnules).",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991014",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991014",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.dissection",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   ]
+  },
   {
    "id": "structure.branch",
    "label": "branch",
@@ -39,7 +245,13 @@
     ],
     "parameters": [
      {
-      "id": "lsystem.pseudotsuga-menziesii.angle.branch-divergence",
+      "id": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
       "status": "unverified",
       "measured": false,
       "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
@@ -53,6 +265,54 @@
     "measured": false
    },
    "notes": []
+  },
+  {
+   "id": "quality.branching-mode",
+   "label": "branching mode",
+   "kind": "quality",
+   "definition": "Whether the main axis keeps growing from its own apex (monopodial) or is continued by laterals (sympodial).",
+   "sourceDefinition": null,
+   "sources": [],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "All three grammars are monopodial (each axis rule ends by re-writing its own apex). Was implicit in rule structure; since v0.12 each plant states it as a descriptor and the validator checks the grammar against it."
+   ]
   },
   {
    "id": "structure.compound-leaf",
@@ -100,6 +360,176 @@
    "notes": []
   },
   {
+   "id": "state.divergence-angle.decussate",
+   "label": "decussate (90 deg)",
+   "kind": "state",
+   "definition": "Opposite pairs, each pair at right angles to the pair before: a quarter turn between successive pairs.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001953",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001953",
+     "match": "skos:closeMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [],
+    "plants": [],
+    "measured": false
+   },
+   "notes": [
+    "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+   ]
+  },
+  {
+   "id": "quality.derivation-depth",
+   "label": "derivation depth",
+   "kind": "quality",
+   "definition": "Number of rewriting steps the L-system runs.",
+   "sourceDefinition": null,
+   "sources": [],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.iterations",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.iterations",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.iterations",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "Not a botanical quality, and no ontology term should be forced onto it. It stands in for developmental age or the number of metamers (e.g. pinna pairs per frond), which are measurable; a future version could derive it from a counted quality instead of hand-setting it."
+   ]
+  },
+  {
+   "id": "state.divergence-angle.distichous",
+   "label": "distichous (180 deg)",
+   "kind": "state",
+   "definition": "Successive organs in two opposite rows, so each is half a turn from the one before.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001952",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001952",
+     "match": "skos:closeMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+   ]
+  },
+  {
+   "id": "quality.divergence-angle",
+   "label": "divergence angle (phyllotactic)",
+   "kind": "quality",
+   "definition": "Angle around the stem, seen from above, between successive lateral organs along an axis. Distichous arrangement gives 180 deg, decussate pairs 90 deg, Fibonacci spirals approach the golden angle (about 137.5 deg).",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0002326",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0002326",
+     "match": "skos:broadMatch",
+     "version": null
+    },
+    {
+     "system": "TO",
+     "id": "TO:0006014",
+     "iri": "http://purl.obolibrary.org/obo/TO_0006014",
+     "match": "skos:relatedMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [],
+    "plants": [],
+    "measured": false
+   },
+   "notes": [
+    "Not the same as an insertion angle (angle between organ and axis), which our parameters used to call 'divergence'. Values here are shared constants, not measurements: a plant claims one by reference, never by copying the number. A 2D grammar can only draw 180 deg (laterals on alternating sides); the others wait for 3D (#26)."
+   ]
+  },
+  {
    "id": "alias.frond",
    "label": "frond",
    "kind": "alias",
@@ -140,6 +570,128 @@
     "measured": false
    },
    "notes": []
+  },
+  {
+   "id": "state.divergence-angle.golden",
+   "label": "golden angle (about 137.5 deg)",
+   "kind": "state",
+   "definition": "The angle Fibonacci spiral phyllotaxis approaches: 360 deg x (2 - phi), 137.5077... deg, one decimal here (Prusinkiewicz & Lindenmayer 1990, ch. 4).",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991114",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991114",
+     "match": "skos:broadMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [],
+    "plants": [],
+    "measured": false
+   },
+   "notes": [
+    "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+   ]
+  },
+  {
+   "id": "quality.insertion-angle",
+   "label": "insertion angle",
+   "kind": "quality",
+   "definition": "Angle between a lateral organ and the axis that bears it, measured at the point of attachment.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0002326",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0002326",
+     "match": "skos:broadMatch",
+     "version": null
+    },
+    {
+     "system": "TO",
+     "id": "TO:1000009",
+     "iri": "http://purl.obolibrary.org/obo/TO_1000009",
+     "match": "skos:narrowMatch",
+     "version": null
+    },
+    {
+     "system": "TO",
+     "id": "TO:0000206",
+     "iri": "http://purl.obolibrary.org/obo/TO_0000206",
+     "match": "skos:narrowMatch",
+     "version": null
+    },
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0020839",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0020839",
+     "match": "skos:narrowMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "status": "active",
+      "measured": true,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": true
+   },
+   "notes": [
+    "Renamed in v0.12 (#55): these parameters were called '-divergence'. In botany 'divergence angle' is the phyllotactic angle between successive organs around the stem (quality divergence-angle), a different quantity. Each insertion angle involves two structures, the lateral organ and the bearing axis (see `parameters`); a parameter still points at one."
+   ]
   },
   {
    "id": "structure.leaf",
@@ -192,7 +744,13 @@
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
      {
-      "id": "lsystem.pseudotsuga-menziesii.angle.needle-divergence",
+      "id": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
       "status": "unverified",
       "measured": false,
       "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
@@ -206,6 +764,55 @@
     "measured": true
    },
    "notes": []
+  },
+  {
+   "id": "quality.dissection",
+   "label": "leaf dissection",
+   "kind": "quality",
+   "definition": "How many times a compound leaf is divided: once-pinnate, bipinnate, tripinnate.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0000410",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0000410",
+     "match": "skos:broadMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.dissection",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.dissection",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "Not a number: since v0.12 each fern states it as a descriptor, and the validator checks that the grammar's nesting depth (axes bearing laterals, from the frond axis down) equals the state's degree."
+   ]
   },
   {
    "id": "structure.leaf-rachis",
@@ -248,13 +855,13 @@
     "drawnBy": [],
     "parameters": [
      {
-      "id": "lsystem.polystichum-munitum.angle.pinna-divergence",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
       "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
      {
-      "id": "lsystem.pteridium-aquilinum.angle.pinna-divergence",
+      "id": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
       "status": "unverified",
       "measured": false,
       "taxon": "Pteridium aquilinum (L.) Kuhn"
@@ -318,7 +925,19 @@
     ],
     "parameters": [
      {
-      "id": "lsystem.pteridium-aquilinum.angle.pinnule-divergence",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
       "status": "unverified",
       "measured": false,
       "taxon": "Pteridium aquilinum (L.) Kuhn"
@@ -326,6 +945,60 @@
     ],
     "plants": [
      "Polystichum munitum (Kaulf.) C.Presl",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": []
+  },
+  {
+   "id": "state.branching-mode.monopodial",
+   "label": "monopodial",
+   "kind": "state",
+   "definition": "The main axis keeps growing from its own apex; laterals stay subordinate.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991355",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991355",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
      "Pteridium aquilinum (L.) Kuhn"
     ],
     "measured": false
@@ -380,7 +1053,13 @@
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
      {
-      "id": "lsystem.pseudotsuga-menziesii.angle.needle-divergence",
+      "id": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
       "status": "unverified",
       "measured": false,
       "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
@@ -392,6 +1071,59 @@
      "Pteridium aquilinum (L.) Kuhn"
     ],
     "measured": true
+   },
+   "notes": []
+  },
+  {
+   "id": "state.lateral-arrangement.opposite",
+   "label": "opposite",
+   "kind": "state",
+   "definition": "Two lateral organs per node, on opposite sides of the axis.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001933",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001933",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
    },
    "notes": []
   },
@@ -436,7 +1168,19 @@
     ],
     "parameters": [
      {
-      "id": "lsystem.pteridium-aquilinum.angle.pinnule-divergence",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
       "status": "unverified",
       "measured": false,
       "taxon": "Pteridium aquilinum (L.) Kuhn"
@@ -449,6 +1193,48 @@
     "measured": false
    },
    "notes": []
+  },
+  {
+   "id": "state.dissection.pinnate",
+   "label": "pinnate (once-pinnate)",
+   "kind": "state",
+   "definition": "Leaflets (pinnae) on each side of a common axis, the leaflets themselves undivided.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0000410",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0000410",
+     "match": "skos:closeMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.descriptor.dissection",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   ]
   },
   {
    "id": "alias.pinnule",
@@ -491,7 +1277,19 @@
     ],
     "parameters": [
      {
-      "id": "lsystem.pteridium-aquilinum.angle.pinnule-divergence",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
       "status": "unverified",
       "measured": false,
       "taxon": "Pteridium aquilinum (L.) Kuhn"
@@ -543,13 +1341,13 @@
     "drawnBy": [],
     "parameters": [
      {
-      "id": "lsystem.polystichum-munitum.angle.pinna-divergence",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
       "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
      {
-      "id": "lsystem.pteridium-aquilinum.angle.pinna-divergence",
+      "id": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
       "status": "unverified",
       "measured": false,
       "taxon": "Pteridium aquilinum (L.) Kuhn"
@@ -562,6 +1360,69 @@
     "measured": true
    },
    "notes": []
+  },
+  {
+   "id": "quality.segment-length-ratio",
+   "label": "segment length ratio",
+   "kind": "quality",
+   "definition": "Length of a segment relative to the segment before it along the same axis (how quickly an axis tapers).",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001470",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001470",
+     "match": "skos:broadMatch",
+     "version": null
+    },
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0993401",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0993401",
+     "match": "skos:relatedMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.shrink",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.shrink",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.shrink",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "No ontology term found for a length ratio between successive internodes or segments. It could be measured from the same images as the angles (segment lengths along a rachis). One value per species today, applied to every axis; real ratios likely differ between rachis, pinna and branch."
+   ]
   },
   {
    "id": "structure.shoot-axis",
@@ -604,6 +1465,79 @@
      "Polystichum munitum (Kaulf.) C.Presl",
      "Pseudotsuga menziesii (Mirb.) Franco",
      "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": []
+  },
+  {
+   "id": "state.dissection.simple",
+   "label": "simple",
+   "kind": "state",
+   "definition": "Undivided: no leaflets.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001503",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001503",
+     "match": "skos:broadMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [],
+    "plants": [],
+    "measured": false
+   },
+   "notes": [
+    "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   ]
+  },
+  {
+   "id": "state.lateral-arrangement.spiral",
+   "label": "spiral",
+   "kind": "state",
+   "definition": "One lateral organ per node, inserted along a spiral round the axis. A kind of alternate arrangement; a 2D grammar can only draw it as alternate.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991114",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991114",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     }
+    ],
+    "plants": [
+     "Pseudotsuga menziesii (Mirb.) Franco"
     ],
     "measured": false
    },
@@ -727,6 +1661,110 @@
     "drawnBy": [],
     "parameters": [],
     "plants": [],
+    "measured": false
+   },
+   "notes": []
+  },
+  {
+   "id": "state.branching-mode.sympodial",
+   "label": "sympodial",
+   "kind": "state",
+   "definition": "The axis is continued by a series of laterals, each apex ending its growth.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991347",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991347",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [],
+    "plants": [],
+    "measured": false
+   },
+   "notes": []
+  },
+  {
+   "id": "state.dissection.tripinnate",
+   "label": "tripinnate",
+   "kind": "state",
+   "definition": "Bipinnate, with each pinnule itself pinnate.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991159",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991159",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [],
+    "plants": [],
+    "measured": false
+   },
+   "notes": [
+    "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   ]
+  },
+  {
+   "id": "state.lateral-arrangement.whorled",
+   "label": "whorled",
+   "kind": "state",
+   "definition": "Three or more lateral organs per node, around the axis.",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001951",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001951",
+     "match": "skos:exactMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     }
+    ],
+    "plants": [
+     "Pseudotsuga menziesii (Mirb.) Franco"
+    ],
     "measured": false
    },
    "notes": []

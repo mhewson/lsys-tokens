@@ -1,5 +1,5 @@
 {
- "about": "One entry per measurement of one openly licensed GBIF image. Edited by people. id: short unique slug; angle: the angle token name (frond-spread, pinna-divergence); occurrence: GBIF occurrence key (must be in candidates_*.json); image: the media identifier IRI from that occurrence; value: degrees; points: the image pixel coordinates the angle was computed from; method: how.",
+ "about": "One entry per measurement of one openly licensed GBIF image. Edited by people. id: short unique slug; angle: the angle token name (frond-spread, pinna-insertion); occurrence: GBIF occurrence key (must be in candidates_*.json); image: the media identifier IRI from that occurrence; value: degrees; points: the image pixel coordinates the angle was computed from; method: how.",
  "measurements": [
   {
    "id": "inat-604891196",
@@ -151,7 +151,7 @@
   },
   {
    "id": "inat-608780971",
-   "angle": "pinna-divergence",
+   "angle": "pinna-insertion",
    "occurrence": 6130758607,
    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780971/original.jpg",
    "value": 68.2,
@@ -245,7 +245,7 @@
   },
   {
    "id": "vt-285972",
-   "angle": "pinna-divergence",
+   "angle": "pinna-insertion",
    "occurrence": 2573043383,
    "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_lg.jpg",
    "value": 93.6,

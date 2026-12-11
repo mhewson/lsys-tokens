@@ -13,7 +13,7 @@
    "@id": "lsys:scheme",
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": "lsys-tokens vocabulary",
-   "lsys:schemaVersion": "0.4"
+   "lsys:schemaVersion": "0.5"
   },
   {
    "@id": "lsys:alias.frond",
@@ -696,6 +696,494 @@
    "lsys:status": "active",
    "prov:wasAttributedTo": "WS",
    "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:quality.branching-mode",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "branching mode",
+   "skos:definition": "Whether the main axis keeps growing from its own apex (monopodial) or is continued by laterals (sympodial).",
+   "dct:source": [],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.crown-azimuth",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "azimuth between neighbouring organs around a crown",
+   "skos:definition": "Angle, seen from above, between neighbouring organs arising from the same point (fronds around a fern crown).",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0002326"
+    }
+   ],
+   "skos:relatedMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0006014"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0002326"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0006014"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.derivation-depth",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "derivation depth",
+   "skos:definition": "Number of rewriting steps the L-system runs.",
+   "dct:source": [],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.dissection",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "leaf dissection",
+   "skos:definition": "How many times a compound leaf is divided: once-pinnate, bipinnate, tripinnate.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0000410"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0000410"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.divergence-angle",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "divergence angle (phyllotactic)",
+   "skos:definition": "Angle around the stem, seen from above, between successive lateral organs along an axis. Distichous arrangement gives 180 deg, decussate pairs 90 deg, Fibonacci spirals approach the golden angle (about 137.5 deg).",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0002326"
+    }
+   ],
+   "skos:relatedMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0006014"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0002326"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0006014"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.insertion-angle",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "insertion angle",
+   "skos:definition": "Angle between a lateral organ and the axis that bears it, measured at the point of attachment.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0002326"
+    }
+   ],
+   "skos:narrowMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_1000009"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0000206"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0020839"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0002326"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_1000009"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0000206"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0020839"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.lateral-arrangement",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "arrangement of lateral organs along an axis",
+   "skos:definition": "How lateral organs are placed along their axis: alternate, opposite, whorled, spiral.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0006014"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/TO_0006014"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.segment-length-ratio",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "segment length ratio",
+   "skos:definition": "Length of a segment relative to the segment before it along the same axis (how quickly an axis tapers).",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001470"
+    }
+   ],
+   "skos:relatedMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0993401"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001470"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0993401"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.branching-mode.monopodial",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "monopodial",
+   "skos:definition": "The main axis keeps growing from its own apex; laterals stay subordinate.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991355"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991355"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.branching-mode.sympodial",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "sympodial",
+   "skos:definition": "The axis is continued by a series of laterals, each apex ending its growth.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991347"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991347"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.dissection.bipinnate",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "bipinnate",
+   "skos:definition": "Pinnate, with each pinna itself pinnate (divided into pinnules).",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991014"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991014"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.dissection.pinnate",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "pinnate (once-pinnate)",
+   "skos:definition": "Leaflets (pinnae) on each side of a common axis, the leaflets themselves undivided.",
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0000410"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0000410"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.dissection.simple",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "simple",
+   "skos:definition": "Undivided: no leaflets.",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001503"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001503"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.dissection.tripinnate",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "tripinnate",
+   "skos:definition": "Bipinnate, with each pinnule itself pinnate.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991159"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991159"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.divergence-angle.decussate",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "decussate (90 deg)",
+   "skos:definition": "Opposite pairs, each pair at right angles to the pair before: a quarter turn between successive pairs.",
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001953"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001953"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.divergence-angle.distichous",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "distichous (180 deg)",
+   "skos:definition": "Successive organs in two opposite rows, so each is half a turn from the one before.",
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001952"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001952"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.divergence-angle.golden",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "golden angle (about 137.5 deg)",
+   "skos:definition": "The angle Fibonacci spiral phyllotaxis approaches: 360 deg x (2 - phi), 137.5077... deg, one decimal here (Prusinkiewicz & Lindenmayer 1990, ch. 4).",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991114"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991114"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.lateral-arrangement.alternate",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "alternate",
+   "skos:definition": "One lateral organ per node, successive ones placed one above the other.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001932"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001932"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.lateral-arrangement.opposite",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "opposite",
+   "skos:definition": "Two lateral organs per node, on opposite sides of the axis.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001933"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001933"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.lateral-arrangement.spiral",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "spiral",
+   "skos:definition": "One lateral organ per node, inserted along a spiral round the axis. A kind of alternate arrangement; a 2D grammar can only draw it as alternate.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991114"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/FLOPO_0991114"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:state.lateral-arrangement.whorled",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "whorled",
+   "skos:definition": "Three or more lateral organs per node, around the axis.",
+   "skos:exactMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001951"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001951"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
   },
   {
    "@id": "lsys:structure.branch",

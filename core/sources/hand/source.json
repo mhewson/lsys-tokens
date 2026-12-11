@@ -7,7 +7,8 @@
  "files": [
   "structures.json",
   "aliases.json",
-  "lsystem.json"
+  "lsystem.json",
+  "qualities.json"
  ],
  "note": "Values we set ourselves. Never fetched; every record from here is status=unverified."
 }

@@ -31,7 +31,8 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 - Outputs must be deterministic: no timestamps in canonical or dist.
 - No platform is the default (see docs/DECISIONS.md 0005).
 - A new folder under `core/`, `apps/` or `examples/` gets a `README.md` context file; a new doc gets a line in `docs/README.md`; a new validator rule gets fixtures in `core/check/fixtures/`.
-- After changes: `npm run all` (runs context-check and conformance too), add a `docs/CHANGELOG.md` entry at the top (read only its first 3 lines, `head -3`, which give the format; entries are very long lines), close or comment on the issue, add a decision to `docs/DECISIONS.md` if a choice would surprise a reader (append only; mark superseded ones, don't edit them).
+- After changes: `npm run all` (runs context-check and conformance too), add a `docs/CHANGELOG.md` entry at the top (read only its first 3 lines, `head -3`, which give the format; entries are very long lines), close or comment on the issue, file follow-up issues (see below), add a decision to `docs/DECISIONS.md` if a choice would surprise a reader (append only; mark superseded ones, don't edit them).
+- Follow-ups: before finishing, open a `for-claude` issue (from `.github/ISSUE_TEMPLATE/for-claude.md`, via `gh api repos/mhewson/lsys-tokens/issues`) for each piece of work the task surfaced but didn't do: a gap, a limitation you noted, a deferred part. If an open issue already covers it, comment there instead. List them under "Follow-ups" in the PR body and the closing comment; say "none" if there are none. Don't file wishes or restate the issue's own non-goals.
 - Don't run `npm run fetch -- po` or `dwc` (1.3 MB each) without asking.
 
 ## Network

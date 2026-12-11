@@ -21,3 +21,10 @@ The owner is on a small plan: read only the files a task needs, avoid big data p
 - No platform is the default (see docs/DECISIONS.md 0005).
 - After changes: `npm run all`, update README changelog, close or comment on the issue, add a decision to `docs/DECISIONS.md` if a choice would surprise a reader.
 - Don't run `npm run fetch -- po` or `dwc` (1.3 MB each) without asking.
+
+## Network
+A session's shell reaches only hosts on the owner's claude.ai allowed-domains list. If a host is refused, ask the owner to add it (the setting wants the bare host name, e.g. `ipt.pnwherbaria.org`, no `https://` or path); don't hunt for another host serving the same thing.
+- Used by adapters: `api.gbif.org` (gbif, measurements metadata), `ipt.pnwherbaria.org` (dwca archive), `purl.obolibrary.org` (po, ask first), `raw.githubusercontent.com` (dwc terms, ask first).
+- Lookups: `www.ebi.ac.uk` (OLS ontology search, `/ols4/api/search`; worked 2026-12-11, can return 403 on bursts, so pause between calls).
+- Measurement images: `inaturalist-open-data.s3.amazonaws.com` (iNaturalist), `media01.symbiota.org` (VT and other SEINet herbaria). Use smaller renditions (iNat `medium`, herbarium `_lg`).
+- Known to refuse direct downloads with HTTP 403 (2026-12): `biorepo.neonscience.org` (NEON), UCHT images under symbiota's sernec path. Skip these when selecting images rather than retrying.

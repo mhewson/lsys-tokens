@@ -1,0 +1,12 @@
+{
+  "about": "A status the schema doesn't list.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196",
+      "path": "status",
+      "value": "draft"
+    }
+  ],
+  "error": "unknown status 'draft'"
+}

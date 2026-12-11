@@ -1,0 +1,11 @@
+{
+  "about": "An empty context is still present.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "taxon.pteridium-aquilinum",
+      "path": "context",
+      "value": {}
+    }
+  ]
+}

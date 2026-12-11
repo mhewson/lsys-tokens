@@ -1,0 +1,17 @@
+{
+  "about": "Sword fern grows pinnules and claims bipinnate.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": "F[<L]F[>L]L"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.dissection",
+      "path": "value",
+      "value": "{state.dissection.bipinnate}"
+    }
+  ]
+}

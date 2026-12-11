@@ -1,0 +1,11 @@
+{
+  "about": "CC0 is open.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196",
+      "path": "context.licence",
+      "value": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}

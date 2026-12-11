@@ -1,0 +1,14 @@
+{
+  "about": "Measurements that are not measurement records.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.measurements",
+      "value": [
+        "{structure.leaf}"
+      ]
+    }
+  ],
+  "error": "context.measurements must be measurement records of this parameter"
+}

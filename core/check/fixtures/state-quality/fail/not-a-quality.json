@@ -1,0 +1,12 @@
+{
+  "about": "A state hung on a structure.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "state.dissection.tripinnate",
+      "path": "context.quality",
+      "value": "{structure.leaf}"
+    }
+  ],
+  "error": "state must belong to a quality record"
+}

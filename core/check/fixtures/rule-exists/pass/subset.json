@@ -1,0 +1,13 @@
+{
+  "about": "Branching mode checked on fewer rules.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+      "path": "context.rules",
+      "value": [
+        "A"
+      ]
+    }
+  ]
+}

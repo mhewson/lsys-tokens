@@ -1,0 +1,11 @@
+{
+  "about": "The note can say anything, as long as it is there.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "context.note",
+      "value": "Whorled in life; two per node in 2D."
+    }
+  ]
+}

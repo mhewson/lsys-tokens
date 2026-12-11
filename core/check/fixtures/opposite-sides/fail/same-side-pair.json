@@ -1,0 +1,12 @@
+{
+  "about": "An opposite pair that turns one way.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.rules",
+      "path": "value.B",
+      "value": "F[<P][<P]'B"
+    }
+  ],
+  "error": "an opposite pair must turn to both sides"
+}

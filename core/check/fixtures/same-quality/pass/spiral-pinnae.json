@@ -1,0 +1,11 @@
+{
+  "about": "Any state of the same quality the grammar can draw.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "value",
+      "value": "{state.lateral-arrangement.spiral}"
+    }
+  ]
+}

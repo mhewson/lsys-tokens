@@ -1,0 +1,12 @@
+{
+  "about": "#55: fern claims bipinnate.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.dissection",
+      "path": "value",
+      "value": "{state.dissection.bipinnate}"
+    }
+  ],
+  "error": "grammar nests 1 level(s) below A, state.dissection.bipinnate needs 2"
+}

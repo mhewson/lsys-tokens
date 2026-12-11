@@ -1,0 +1,17 @@
+{
+  "about": "A rule that stops at its apex may claim sympodial.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.A",
+      "value": "F[+P]F[-P]"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+      "path": "value",
+      "value": "{state.branching-mode.sympodial}"
+    }
+  ]
+}

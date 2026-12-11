@@ -1,0 +1,12 @@
+{
+  "about": "Two records share an id.",
+  "patch": [
+    {
+      "op": "copy",
+      "id": "state.dissection.pinnate",
+      "as": "state.dissection.bipinnate",
+      "set": {}
+    }
+  ],
+  "error": "state.dissection.bipinnate: duplicate id"
+}

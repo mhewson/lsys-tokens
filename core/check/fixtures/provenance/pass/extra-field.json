@@ -1,0 +1,11 @@
+{
+  "about": "Extra provenance fields are allowed.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "structure.leaf",
+      "path": "provenance.note",
+      "value": "checked"
+    }
+  ]
+}

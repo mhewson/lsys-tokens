@@ -1,0 +1,11 @@
+{
+  "about": "An opposite pair in either order.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.rules",
+      "path": "value.B",
+      "value": "F[>P][<P]'B"
+    }
+  ]
+}

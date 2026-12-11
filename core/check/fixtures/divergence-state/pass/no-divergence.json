@@ -1,0 +1,10 @@
+{
+  "about": "Divergence is optional.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "context.divergence"
+    }
+  ]
+}

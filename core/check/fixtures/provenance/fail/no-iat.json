@@ -1,0 +1,11 @@
+{
+  "about": "Provenance without an issue time.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "structure.leaf",
+      "path": "provenance.iat"
+    }
+  ],
+  "error": "provenance needs iss and iat"
+}

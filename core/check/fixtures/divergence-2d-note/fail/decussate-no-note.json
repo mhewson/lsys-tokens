@@ -1,0 +1,12 @@
+{
+  "about": "#55: decussate claimed without a note.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "context.divergence",
+      "value": "{state.divergence-angle.decussate}"
+    }
+  ],
+  "error": "state.divergence-angle.decussate cannot be drawn in 2D"
+}

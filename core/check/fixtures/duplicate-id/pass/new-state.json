@@ -1,0 +1,14 @@
+{
+  "about": "A new state with a fresh id.",
+  "patch": [
+    {
+      "op": "copy",
+      "id": "state.dissection.tripinnate",
+      "as": "state.dissection.quadripinnate",
+      "set": {
+        "value": 4,
+        "label": "quadripinnate"
+      }
+    }
+  ]
+}

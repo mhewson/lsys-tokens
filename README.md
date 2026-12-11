@@ -10,6 +10,7 @@ flowchart LR
     PO[Plant Ontology] --> S
     DWC[Darwin Core terms] --> S
     GBIF[GBIF REST API] --> S
+    DWCA[outside DwC-A] --> S
     S["core/sources/ snapshots"] --> N[normalize]
     H["core/sources/hand/ (people edit)"] --> N
   end
@@ -17,7 +18,7 @@ flowchart LR
   C --> V{validate}
   V --> B["core/build/ (Node)"]
   B --> T1["dist/design-tokens (DTCG via Style Dictionary)"]
-  B --> T2["dist/darwin-core (DwC-A)"]
+  B --> T2["dist/darwin-core (DwC-A + archive.zip)"]
   B --> T3["dist/linked-data (JSON-LD, SKOS)"]
   B --> T4["dist/tables (CSV)"]
   T1 -.-> E["apps/viewer (React + shadcn/ui)"]
@@ -27,8 +28,9 @@ flowchart LR
 | I want to… | Run |
 |---|---|
 | rebuild everything from the committed snapshots (offline) | `npm run all` |
-| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`, `measurements`), then `npm run all` |
+| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`, `measurements`, `dwca`), then `npm run all` |
 | only check canonical | `npm run validate` |
+| only re-run the outside-archive round-trip check | `npm run check` |
 | see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
 
 Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).
@@ -54,6 +56,7 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
+- **v0.8** (2026-12): Darwin Core round trip against someone else's archive (#5). New source `core/sources/dwca/`: the University of Washington, Bothell Vascular Plant Herbarium DwC-A (v1.44, 896 rows, 161 KB), saved byte for byte; adapter `core/intake/dwca.py` reads it through its own `meta.xml` and turns the 6 rows of our three taxa into `occurrence` records, values unchanged. Every other term in the archive (59) is listed in `NOT_CARRIED`; a new term in a refreshed archive stops normalize. `dist/darwin-core/` is now a full archive: `eml.xml` (dataset metadata, citing every source) and `archive.zip` (stored, fixed 1980-01-01 timestamps, byte-identical across builds), with `meta.xml` pointing at the EML. New check `core/check/dwca_roundtrip.py` (`npm run check`, part of `npm run all` and CI) reads the input archive and our zip and compares 6 rows × 13 fields; `taxonID` is not in the input and is exported blank. The archive's EML says CC BY 4.0 while its rows say CC0; both are recorded (manifest licence and citation; per-row licence not yet carried). Occurrences 15 → 21. Values unchanged.
 - **v0.7** (2026-12): `apps/viewer` (#3), a first-party GUI replacing `examples/web-viewer`. React + TypeScript + Tailwind + shadcn/ui (Select, Slider, Table, Card, Badge, HoverCard), built with Vite as its own npm workspace; nothing added to `core`. It reads `tokens.dtcg.json` through the `@lsys-tokens/core` exports, resolves `{references}` (turn bindings, aliases) instead of parsing their names, and refuses to run if `manifest.json` `schemaVersion` isn't `0.4`. Status badges tell `active` from `unverified` at a glance; hovering one shows provenance (`iss`, `iat`, `retrieved`, sources, aggregate). Expand and turtle code ported unchanged: geometry is identical to the old viewer for all three species at token values. One visible difference: the old sliders had step 1, so the browser rounded sword fern's measured angles to 25° and 81°; the new sliders use step 0.1 and draw 25.3° and 80.9°. CI builds the app; a Pages workflow can publish it. `dist/` unchanged; values unchanged.
 - **v0.6** (2026-12): First measured parameters (#4). New source `core/sources/measurements/` (GBIF media metadata for openly licensed *Polystichum munitum* images + hand-entered `measurements.json`), adapter `core/intake/measurements.py`, and a new record kind `measurement` (schema 0.4). A parameter becomes `active` only as the median of measurement records that point back at it; the validator enforces this and the image licence. Sword fern `frond-spread` is now 25.3° (median of 22.0° and 28.6°, two top-down iNaturalist photos of clumps) and `pinna-divergence` 80.9° (median of 68.2°, an iNaturalist frond, and 93.6°, a VT herbarium sheet); both were 14°. Measured by Claude on gridded copies, points recorded per image; only two images each, so treat them as first estimates. No published angle values were found. Other species unchanged and `unverified`.
 - **v0.5** (2026-12): New target `plant-modelling` (#7): one L-Py (`.lpy`) grammar per species in `core/dist/plant-modelling/`. Turn symbols resolve to their angle tokens' values, `'` becomes a length parameter scaled by `shrink`, `iterations` becomes `derivation length`; each file's header lists the token ids used, their `unverified` status and provenance. Syntax checked against the L-Py docs, not yet run in L-Py. Other outputs unchanged.

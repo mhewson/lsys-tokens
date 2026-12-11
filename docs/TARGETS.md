@@ -5,7 +5,7 @@ The aim is that each kind of consumer gets the format their own tools already re
 | Target | Consumer | Format | Status |
 |---|---|---|---|
 | `design-tokens` | Design-system and token tooling | DTCG JSON, via Style Dictionary (references kept) | built |
-| `darwin-core` | Biodiversity tools (GBIF IPT, R, OpenRefine) | Darwin Core archive: `occurrence.csv` + `meta.xml` | built |
+| `darwin-core` | Biodiversity tools (GBIF IPT, R, OpenRefine) | Darwin Core archive: `occurrence.csv` + `meta.xml` + `eml.xml`, and the same three as `archive.zip` (stored, fixed timestamps) | built; round trip checked against an outside archive |
 | `linked-data` | Ontology / semantic-web tools | JSON-LD with SKOS, Darwin Core, PROV | built |
 | `tables` | Data analysis (R, pandas, spreadsheets) | One CSV per record kind | built |
 | `plant-modelling` | L-system tools (L-Py / OpenAlea) | One `.lpy` grammar per species; turns resolved to angle constants, length as a module parameter | built (syntax checked against the L-Py docs; not yet run in L-Py) |

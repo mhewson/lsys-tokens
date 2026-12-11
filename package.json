@@ -14,6 +14,7 @@
     "normalize": "npm run normalize -w core",
     "validate": "npm run validate -w core",
     "build": "npm run build -w core",
+    "check": "npm run check -w core",
     "all": "npm run all -w core",
     "viewer:dev": "npm run dev -w apps/viewer",
     "viewer:build": "npm run build -w apps/viewer"

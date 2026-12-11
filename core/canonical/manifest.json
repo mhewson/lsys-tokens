@@ -21,6 +21,13 @@
    "version": "GBIF occurrence index",
    "retrieved": "2026-12-11T01:29:32Z"
   },
+  "dwca": {
+   "url": "https://ipt.pnwherbaria.org/archive.do?r=uwb",
+   "version": "uwb v1.44",
+   "retrieved": "2026-12-11T07:10:15Z",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "citation": "Verlinde S (2026). University of Washington, Bothell Vascular Plant Herbarium. Version 1.44. Consortium of Pacific Northwest Herbaria. Occurrence dataset. https://ipt.pnwherbaria.org/resource?r=uwb&v=1.44"
+  },
   "hand": {
    "url": null,
    "version": "edited in place",

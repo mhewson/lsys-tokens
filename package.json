@@ -15,6 +15,7 @@
     "validate": "npm run validate -w core",
     "build": "npm run build -w core",
     "all": "npm run all -w core",
-    "example:viewer": "npm run build -w examples/web-viewer"
+    "viewer:dev": "npm run dev -w apps/viewer",
+    "viewer:build": "npm run build -w apps/viewer"
   }
 }

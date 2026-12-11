@@ -20,7 +20,7 @@ flowchart LR
   B --> T2["dist/darwin-core (DwC-A)"]
   B --> T3["dist/linked-data (JSON-LD, SKOS)"]
   B --> T4["dist/tables (CSV)"]
-  T1 -.-> E["examples/web-viewer"]
+  T1 -.-> E["apps/viewer (React + shadcn/ui)"]
 ```
 
 ## Use it
@@ -29,7 +29,7 @@ flowchart LR
 | rebuild everything from the committed snapshots (offline) | `npm run all` |
 | refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`, `measurements`), then `npm run all` |
 | only check canonical | `npm run validate` |
-| see the plants | `npm run example:viewer`, open `examples/web-viewer/viewer.html` |
+| see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
 
 Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).
 
@@ -41,8 +41,8 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 - `core/canonical/`: the core artifact. One JSON file per record kind, `schema.json`, `manifest.json`. Committed and reviewed in diffs.
 - `core/build/`: one module per output target. Targets read only `canonical/`.
 - `core/dist/`: generated outputs, committed so consumers don't need to build. `core/dist/README.md` says what's there.
-- `apps/`: maintained consumers (first: `apps/viewer`, #3).
-- `examples/`: sample consumers of the contract, not part of the platform.
+- `apps/`: maintained consumers. `apps/viewer` is the GUI (React, Tailwind, shadcn/ui, Vite); see its [README](apps/viewer/README.md).
+- `examples/`: sample consumers of the contract, not part of the platform (empty since the old web viewer became `apps/viewer`).
 - `docs/`: [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md).
 
 ## Honest status
@@ -51,9 +51,10 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
 ## Backlog
-Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. Next up: #3 (`apps/viewer`).
+Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
+- **v0.7** (2026-12): `apps/viewer` (#3), a first-party GUI replacing `examples/web-viewer`. React + TypeScript + Tailwind + shadcn/ui (Select, Slider, Table, Card, Badge, HoverCard), built with Vite as its own npm workspace; nothing added to `core`. It reads `tokens.dtcg.json` through the `@lsys-tokens/core` exports, resolves `{references}` (turn bindings, aliases) instead of parsing their names, and refuses to run if `manifest.json` `schemaVersion` isn't `0.4`. Status badges tell `active` from `unverified` at a glance; hovering one shows provenance (`iss`, `iat`, `retrieved`, sources, aggregate). Expand and turtle code ported unchanged: geometry is identical to the old viewer for all three species at token values. One visible difference: the old sliders had step 1, so the browser rounded sword fern's measured angles to 25° and 81°; the new sliders use step 0.1 and draw 25.3° and 80.9°. CI builds the app; a Pages workflow can publish it. `dist/` unchanged; values unchanged.
 - **v0.6** (2026-12): First measured parameters (#4). New source `core/sources/measurements/` (GBIF media metadata for openly licensed *Polystichum munitum* images + hand-entered `measurements.json`), adapter `core/intake/measurements.py`, and a new record kind `measurement` (schema 0.4). A parameter becomes `active` only as the median of measurement records that point back at it; the validator enforces this and the image licence. Sword fern `frond-spread` is now 25.3° (median of 22.0° and 28.6°, two top-down iNaturalist photos of clumps) and `pinna-divergence` 80.9° (median of 68.2°, an iNaturalist frond, and 93.6°, a VT herbarium sheet); both were 14°. Measured by Claude on gridded copies, points recorded per image; only two images each, so treat them as first estimates. No published angle values were found. Other species unchanged and `unverified`.
 - **v0.5** (2026-12): New target `plant-modelling` (#7): one L-Py (`.lpy`) grammar per species in `core/dist/plant-modelling/`. Turn symbols resolve to their angle tokens' values, `'` becomes a length parameter scaled by `shrink`, `iterations` becomes `derivation length`; each file's header lists the token ids used, their `unverified` status and provenance. Syntax checked against the L-Py docs, not yet run in L-Py. Other outputs unchanged.
 - **v0.4** (2026-12): Monorepo (#11). Data platform moved to `core/` (`intake/`, `sources/`, `canonical/`, `build/`, `dist/`); npm workspaces for `core`, `apps/*`, `examples/*`. The contract consumers depend on (`core/dist/` + schema version) is defined in the architecture doc and exposed as `@lsys-tokens/core` package exports; the web viewer now reads through them. Root scripts unchanged. CI also builds the example. `dist/` byte-identical; values unchanged.

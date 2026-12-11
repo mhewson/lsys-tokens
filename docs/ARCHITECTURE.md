@@ -3,11 +3,11 @@
 ## Repository layout (npm workspaces)
 ```
 core/          the data platform: intake/, sources/, canonical/, build/, dist/
-apps/*         maintained consumers (first: apps/viewer, #3)
-examples/*     small demo consumers, one per output
+apps/*         maintained consumers (apps/viewer: React + shadcn/ui GUI)
+examples/*     small demo consumers (none at present; the glob stays for future ones)
 docs/          project docs (this folder)
 ```
-Root scripts (`npm run all`, `validate`, `fetch -- <name>`, `example:viewer`) delegate to the workspaces. Paths in the sections below are relative to `core/`.
+Root scripts (`npm run all`, `validate`, `fetch -- <name>`, `viewer:dev`, `viewer:build`) delegate to the workspaces. Paths in the sections below are relative to `core/`.
 
 ## The contract
 Everything outside `core/` depends on **the contract**, never on core's code:
@@ -43,7 +43,7 @@ Each output is a target module in `build/targets/<id>.mjs` exporting `{id, audie
 
 Targets are chosen by **who consumes them**, not by platform; see [TARGETS.md](TARGETS.md). Style Dictionary is used where the output is design tokens, because that is its job; record-shaped outputs (occurrences, linked data, tables) use plain exporters.
 
-`examples/` (at the repo root) holds sample consumers of the contract (currently a browser viewer). They are demos, not part of the platform; `apps/` holds maintained ones.
+`apps/` (at the repo root) holds maintained consumers of the contract, `examples/` demos. Neither is part of the platform. `apps/viewer` is a React + shadcn/ui GUI that reads `dist/design-tokens/tokens.dtcg.json`, resolves its `{references}` and refuses to run against a `schemaVersion` it was not built for. It carries its own dependencies; none of them reach `core/`.
 
 ### Run order
 ```
@@ -51,4 +51,4 @@ npm run fetch -- gbif    # optional, network
 npm run normalize        # sources -> canonical, then validate
 npm run build            # canonical -> dist
 ```
-`npm run all` = normalize + build. CI (`.github/workflows/build.yml`) runs `npm run all` and `npm run example:viewer` and fails if `canonical/`, `dist/` or example outputs differ from what was committed.
+`npm run all` = normalize + build. CI (`.github/workflows/build.yml`) runs `npm run all` and `npm run viewer:build` (typecheck + Vite build of `apps/viewer`) and fails if `canonical/` or `dist/` differ from what was committed. The viewer's build output is not committed; `.github/workflows/pages.yml` publishes it to GitHub Pages.

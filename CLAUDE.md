@@ -34,6 +34,12 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 - A new folder under `core/`, `apps/` or `examples/` gets a `README.md` context file; a new doc gets a line in `docs/README.md`; a new validator rule gets fixtures in `core/check/fixtures/`.
 - After changes: `npm run all` (runs context-check and conformance too), add a `docs/CHANGELOG.md` entry at the top (read only its first 3 lines, `head -3`, which give the format; entries are very long lines), close or comment on the issue, file follow-up issues (see below), add a decision to `docs/DECISIONS.md` if a choice would surprise a reader (append only; mark superseded ones, don't edit them).
 - Follow-ups: before finishing, open a `for-claude` issue (from `.github/ISSUE_TEMPLATE/for-claude.md`, via `gh api repos/mhewson/lsys-tokens/issues`) for each piece of work the task surfaced but didn't do: a gap, a limitation you noted, a deferred part. If an open issue already covers it, comment there instead. List them under "Follow-ups" in the PR body and the closing comment; say "none" if there are none. Don't file wishes or restate the issue's own non-goals.
+- Backlog sweep, last step of every task, so the backlog never goes stale behind the work. One `gh api` call lists open issues with their bodies; grep them for the files, record kinds, rules and issue numbers you touched, rather than reading every issue. Answer each in the PR body under "Backlog sweep":
+  1. **What did I update?** Files, record kinds, rules, outputs, decisions.
+  2. **Which issues need updating?** Open issues whose "Read first", steps or acceptance now name something you changed, moved or replaced: edit the body, adding a dated line saying what changed and why (`> Updated YYYY-MM-DD after #N: …`).
+  3. **Which issues have changed?** Now unblocked, newly blocked, partly done, overlapping, duplicated or superseded: change the body or labels to match, link the issue that changed it, and close a superseded one with a comment pointing at what replaced it.
+  4. **Which issues need adding?** The follow-ups above.
+  5. **What's next?** Choose the next open issue to work on (prefer `next`, unblocked, and the one that unblocks the most) and end the chat reply with a ready-to-paste prompt for it, e.g. `Work on issue #N in mhewson/lsys-tokens. Read CLAUDE.md first and follow its budget rules. Open a PR when done.`, plus anything to approve first (downloads, installs).
 - Don't run `npm run fetch -- po` or `dwc` (1.3 MB each) without asking.
 
 ## Network

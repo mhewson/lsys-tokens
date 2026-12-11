@@ -1,0 +1,1452 @@
+{
+ "offset": 0,
+ "limit": 5,
+ "endOfRecords": false,
+ "count": 837,
+ "results": [
+  {
+   "key": 6490992748,
+   "datasetKey": "7b742032-9940-4da3-8c1a-3eaceaed4f1f",
+   "publishingOrgKey": "df281c91-b391-4154-8cf9-5185d4e6715f",
+   "networkKeys": [
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T15:53:46.820+00:00",
+   "lastParsed": "2026-12-02T16:00:07.869+00:00",
+   "crawlId": 140,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://purl.org/dc/terms/rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=34991022",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://intermountainbiota.org/media/intermt/WS/00418/WS078650.JPG",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:9830448c-dd0f-4035-b04b-675b63a3c819",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://intermountainbiota.org/media/intermt/WS/00418/WS078650_tn.JPG",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+      "http://purl.org/dc/terms/identifier": "https://intermountainbiota.org/media/intermt/WS/00418/WS078650.JPG",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "Washington State University Marion Ownbey Herbarium (WS-WS)",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2026-08-31 16:38:38",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://intermountainbiota.org/media/intermt/WS/00418/WS078650_lg.JPG",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.gbif.org/terms/1.0/Identifier": [
+     {
+      "http://purl.org/dc/terms/identifier": "WS078650",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-08-11 10:15:20"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5QZBP",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "5QZBP",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "C7ZVJ",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "C84L5",
+       "name": "Pinidae",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "C7ZVH",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "C7ZVG",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "C84MB",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "6WHCL",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5QZBP",
+       "name": "Pseudotsuga menziesii glauca",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2685825",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "2685825",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "194",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "640",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "3925",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2685775",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2685796",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "2685825",
+       "name": "Pseudotsuga menziesii glauca",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2685825,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 194,
+   "orderKey": 640,
+   "familyKey": 3925,
+   "genusKey": 2685775,
+   "speciesKey": 2685796,
+   "acceptedTaxonKey": 2685825,
+   "scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "scientificNameAuthorship": "(Beissn.) Franco",
+   "acceptedScientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Pinales",
+   "family": "Pinaceae",
+   "genus": "Pseudotsuga",
+   "species": "Pseudotsuga menziesii",
+   "genericName": "Pseudotsuga",
+   "specificEpithet": "menziesii",
+   "infraspecificEpithet": "glauca",
+   "taxonRank": "VARIETY",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.122142,
+   "decimalLongitude": -117.50885,
+   "elevation": 1890.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.12_1",
+     "name": "Garfield"
+    }
+   },
+   "year": 2025,
+   "month": 7,
+   "day": 27,
+   "eventDate": "2025-07-27",
+   "startDayOfYear": 208,
+   "endDayOfYear": 208,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2026-08-11T10:15:20.000+00:00",
+   "lastInterpreted": "2026-12-02T16:00:07.869+00:00",
+   "references": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=34991022",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "34991022"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Washington State University Marion Ownbey Herbarium (WS-WS)",
+     "identifier": "https://intermountainbiota.org/media/intermt/WS/00418/WS078650.JPG"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "156a7557-ce84-4003-ba2e-cb00cf399f37",
+   "collectionKey": "af9a0a0f-84ea-4e2d-a91d-fdbad7215058",
+   "isInCluster": false,
+   "otherCatalogNumbers": "WS078650",
+   "recordedBy": "Walter Fertig",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Pinopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "36709",
+   "identifier": "34991022",
+   "habitat": "East-facing basalt rock/gravel and meadow community of Ligusticum, Eurybia integrifolia, Hieracium scouleri, Ceanothus velutinus, & Senecio integerrimus.",
+   "http://unknown.org/crawl_attempt": "140",
+   "http://unknown.org/recordID": "3fa9b08a-0da2-486b-a2d8-0873d156f06d",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Blue Mountains: east slope of Mount Misery, ca 1 air mile due west of junction of FS Road 4030 and FS Road 40 (road to Misery Spring campground), near head of Tucannon River, just north of Wilderness Boundary, Umatilla National Forest. T8N R42E S35 SW4 SE4 SW4 SE4",
+   "county": "Garfield",
+   "gbifID": "6490992748",
+   "occurrenceID": "3fa9b08a-0da2-486b-a2d8-0873d156f06d",
+   "taxonID": "13901",
+   "catalogNumber": "418255",
+   "institutionCode": "WS",
+   "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "accessRights": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+   "http://unknown.org/recordEnteredBy": "waltola64",
+   "verbatimElevation": "6200 ft.",
+   "reproductiveCondition": "Pistillate cones",
+   "verbatimTaxonRank": "var.",
+   "collectionID": "7a1ddfba-70c1-4cf6-a25c-a029d256805f"
+  },
+  {
+   "key": 6490986767,
+   "datasetKey": "7b742032-9940-4da3-8c1a-3eaceaed4f1f",
+   "publishingOrgKey": "df281c91-b391-4154-8cf9-5185d4e6715f",
+   "networkKeys": [
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T15:53:46.820+00:00",
+   "lastParsed": "2026-12-02T16:00:23.229+00:00",
+   "crawlId": 140,
+   "extensions": {},
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5QZBP",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "5QZBP",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "C7ZVJ",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "C84L5",
+       "name": "Pinidae",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "C7ZVH",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "C7ZVG",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "C84MB",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "6WHCL",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5QZBP",
+       "name": "Pseudotsuga menziesii glauca",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2685825",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "2685825",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "194",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "640",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "3925",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2685775",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2685796",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "2685825",
+       "name": "Pseudotsuga menziesii glauca",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2685825,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 194,
+   "orderKey": 640,
+   "familyKey": 3925,
+   "genusKey": 2685775,
+   "speciesKey": 2685796,
+   "acceptedTaxonKey": 2685825,
+   "scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "scientificNameAuthorship": "(Beissn.) Franco",
+   "acceptedScientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Pinales",
+   "family": "Pinaceae",
+   "genus": "Pseudotsuga",
+   "species": "Pseudotsuga menziesii",
+   "genericName": "Pseudotsuga",
+   "specificEpithet": "menziesii",
+   "infraspecificEpithet": "glauca",
+   "taxonRank": "VARIETY",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.082744,
+   "decimalLongitude": -117.793663,
+   "elevation": 1500.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.7_1",
+     "name": "Columbia"
+    }
+   },
+   "georeferencedBy": "Walter Fertig",
+   "year": 2025,
+   "month": 8,
+   "day": 31,
+   "eventDate": "2025-08-31",
+   "startDayOfYear": 243,
+   "endDayOfYear": 243,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2026-08-04T16:06:16.000+00:00",
+   "lastInterpreted": "2026-12-02T16:00:23.229+00:00",
+   "references": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=35108504",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "35108504"
+    }
+   ],
+   "media": [],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "156a7557-ce84-4003-ba2e-cb00cf399f37",
+   "collectionKey": "af9a0a0f-84ea-4e2d-a91d-fdbad7215058",
+   "isInCluster": false,
+   "recordedBy": "Walter Fertig",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Pinopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "36828",
+   "identifier": "35108504",
+   "habitat": "Pinus ponderosa-Pseudotsuga menziesii grove on west-facing slope or ridge with understory of Spiraea lucida, Hackelia, Acer glabrum, Thalictrum.",
+   "http://unknown.org/crawl_attempt": "140",
+   "http://unknown.org/recordID": "6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Blue Mountains, north-south trending ridge west of Fuzzy Butte and north of Happy Valley, ca 1 mile SW of Godman Butte, 18 air miles SSE of Dayton. Umatilla National Forest, Wenaha-Tucannon Wilderness Area. T7N R40E S15 NW4 NE4 SW4",
+   "county": "Columbia",
+   "gbifID": "6490986767",
+   "occurrenceID": "6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2",
+   "taxonID": "13901",
+   "institutionCode": "WS",
+   "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "accessRights": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+   "http://unknown.org/recordEnteredBy": "waltola64",
+   "verbatimElevation": "4920 ft.",
+   "reproductiveCondition": "Pistillate cones",
+   "verbatimTaxonRank": "var.",
+   "collectionID": "7a1ddfba-70c1-4cf6-a25c-a029d256805f",
+   "georeferenceSources": "GeoLocate"
+  },
+  {
+   "key": 5887301979,
+   "datasetKey": "8310f570-f762-11e1-a439-00145eb45e9a",
+   "publishingOrgKey": "06fcbbf0-0562-11d8-b851-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973"
+   ],
+   "installationKey": "240e89bc-4985-4468-aa2f-aaba905a8be4",
+   "hostingOrganizationKey": "6567af74-d231-4588-a123-5d0b7a095fda",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-10-31T20:50:36.412+00:00",
+   "lastParsed": "2026-11-05T22:54:04.099+00:00",
+   "crawlId": 343,
+   "extensions": {},
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5QZBQ",
+      "name": "Pseudotsuga menziesii var. menziesii",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>menziesii</i>"
+     },
+     "acceptedUsage": {
+      "key": "5QZBQ",
+      "name": "Pseudotsuga menziesii var. menziesii",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>menziesii</i>"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "C7ZVJ",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "C84L5",
+       "name": "Pinidae",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "C7ZVH",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "C7ZVG",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "C84MB",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "6WHCL",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5QZBQ",
+       "name": "Pseudotsuga menziesii menziesii",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2685797",
+      "name": "Pseudotsuga menziesii var. menziesii",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>menziesii</i>"
+     },
+     "acceptedUsage": {
+      "key": "2685797",
+      "name": "Pseudotsuga menziesii var. menziesii",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>menziesii</i>"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "194",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "640",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "3925",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2685775",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2685796",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "2685797",
+       "name": "Pseudotsuga menziesii menziesii",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    }
+   },
+   "taxonKey": 2685797,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 194,
+   "orderKey": 640,
+   "familyKey": 3925,
+   "genusKey": 2685775,
+   "speciesKey": 2685796,
+   "acceptedTaxonKey": 2685797,
+   "scientificName": "Pseudotsuga menziesii var. menziesii",
+   "acceptedScientificName": "Pseudotsuga menziesii var. menziesii",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Pinales",
+   "family": "Pinaceae",
+   "genus": "Pseudotsuga",
+   "species": "Pseudotsuga menziesii",
+   "genericName": "Pseudotsuga",
+   "specificEpithet": "menziesii",
+   "infraspecificEpithet": "menziesii",
+   "taxonRank": "VARIETY",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2024-08-06T00:00:00",
+   "decimalLatitude": 46.85445,
+   "decimalLongitude": -121.25879,
+   "coordinateUncertaintyInMeters": 100.0,
+   "elevation": 2150.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.39_1",
+     "name": "Yakima"
+    }
+   },
+   "higherGeography": "U.S.A., Washington, Yakima County",
+   "year": 2024,
+   "month": 7,
+   "day": 15,
+   "eventDate": "2024-07-15",
+   "startDayOfYear": 197,
+   "endDayOfYear": 197,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "INSTITUTION_MATCH_FUZZY",
+    "INSTITUTION_COLLECTION_MISMATCH"
+   ],
+   "modified": "2025-08-19T20:23:03.000+00:00",
+   "lastInterpreted": "2026-11-05T22:54:04.099+00:00",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "63b48a3d-8b71-4631-aa03-d6f18ab75bb4"
+    }
+   ],
+   "media": [],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "f93c8044-ccc4-4ed2-b8b2-03df238b7be1",
+   "isInCluster": false,
+   "recordedBy": "Winston Hackett, Iris Dimpsey, Payton Danosky, and David Giblin",
+   "identifiedBy": "Payton Danosky",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Pinopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Washington",
+   "habitat": "Primarily east and northern exposures due to steep cliffs and gullies; Phlox diffusa, Eriogonum pyrolifolium, Eriogonum ovalifolium, and Collomia debilis common.",
+   "county": "Yakima",
+   "language": "en",
+   "gbifID": "5887301979",
+   "type": "PhysicalObject",
+   "http://unknown.org/conceptualSchema": "http://digir.net/schema/conceptual/darwin/2003/1.0/darwin2.xsd",
+   "catalogNumber": "WTU-V-463901",
+   "institutionCode": "WTU",
+   "verbatimElevation": "2150 m.",
+   "reproductiveCondition": "vegetative",
+   "identificationReferences": "Flora PNW, 2nd",
+   "identifier": "63b48a3d-8b71-4631-aa03-d6f18ab75bb4",
+   "recordNumber": "24-56",
+   "http://unknown.org/dateLastUpdated": "2016-01-28T08:11:48.000Z",
+   "acceptedNameUsage": "Pseudotsuga menziesii var. menziesii",
+   "nomenclaturalCode": "ICBN",
+   "http://unknown.org/crawl_attempt": "369",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Okanogan-Wenatchee National Forest. Mt. Baldy summit area.",
+   "collectionCode": "Vascular",
+   "occurrenceID": "63b48a3d-8b71-4631-aa03-d6f18ab75bb4",
+   "http://unknown.org/code": "Vascular Plants",
+   "http://unknown.org/maxSearchResponseRecords": "6500",
+   "ownerInstitutionCode": "WTU",
+   "occurrenceRemarks": "Uncommon in rocks near summit; tree to 50 cm tall.",
+   "higherClassification": "Pinaceae",
+   "georeferenceSources": "Digital map"
+  },
+  {
+   "key": 5887353422,
+   "datasetKey": "8310f570-f762-11e1-a439-00145eb45e9a",
+   "publishingOrgKey": "06fcbbf0-0562-11d8-b851-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973"
+   ],
+   "installationKey": "240e89bc-4985-4468-aa2f-aaba905a8be4",
+   "hostingOrganizationKey": "6567af74-d231-4588-a123-5d0b7a095fda",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-10-31T20:50:36.412+00:00",
+   "lastParsed": "2026-11-05T22:54:06.211+00:00",
+   "crawlId": 343,
+   "extensions": {},
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5QZBP",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "5QZBP",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "C7ZVJ",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "C84L5",
+       "name": "Pinidae",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "C7ZVH",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "C7ZVG",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "C84MB",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "6WHCL",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5QZBP",
+       "name": "Pseudotsuga menziesii glauca",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2685825",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "2685825",
+      "name": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+      "rank": "VARIETY",
+      "code": "BOTANICAL",
+      "authorship": "(Beissn.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "infraspecificEpithet": "glauca",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> var. <i>glauca</i> (Beissn.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "194",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "640",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "3925",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2685775",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2685796",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "2685825",
+       "name": "Pseudotsuga menziesii glauca",
+       "rank": "VARIETY"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    }
+   },
+   "taxonKey": 2685825,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 194,
+   "orderKey": 640,
+   "familyKey": 3925,
+   "genusKey": 2685775,
+   "speciesKey": 2685796,
+   "acceptedTaxonKey": 2685825,
+   "scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "scientificNameAuthorship": "(Beissn.) Franco",
+   "acceptedScientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Pinales",
+   "family": "Pinaceae",
+   "genus": "Pseudotsuga",
+   "species": "Pseudotsuga menziesii",
+   "genericName": "Pseudotsuga",
+   "specificEpithet": "menziesii",
+   "infraspecificEpithet": "glauca",
+   "taxonRank": "VARIETY",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2024-07-23T00:00:00",
+   "decimalLatitude": 47.46345,
+   "decimalLongitude": -120.96522,
+   "coordinateUncertaintyInMeters": 100.0,
+   "elevation": 2010.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.19_1",
+     "name": "Kittitas"
+    }
+   },
+   "higherGeography": "U.S.A., Washington, Kittitas County",
+   "year": 2024,
+   "month": 7,
+   "day": 10,
+   "eventDate": "2024-07-10",
+   "startDayOfYear": 192,
+   "endDayOfYear": 192,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "INSTITUTION_MATCH_FUZZY",
+    "INSTITUTION_COLLECTION_MISMATCH"
+   ],
+   "modified": "2025-03-13T04:08:29.000+00:00",
+   "lastInterpreted": "2026-11-05T22:54:06.211+00:00",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "0f6090c9-370d-456c-a551-650de3bb9993"
+    }
+   ],
+   "media": [],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "f93c8044-ccc4-4ed2-b8b2-03df238b7be1",
+   "isInCluster": false,
+   "otherCatalogNumbers": "Accession: 462996",
+   "recordedBy": "Payton Danosky, Iris Dimpsey, Winston Hackett, Ted Alway, Adam Schneider, and David Giblin",
+   "identifiedBy": "Payton Danosky",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Pinopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Washington",
+   "habitat": "Phlox diffusa, Chaenactis thompsonii, and Packera streptanthifolia common. Serpentine and other ultramafic rocks primary geological influences.",
+   "county": "Kittitas",
+   "language": "en",
+   "gbifID": "5887353422",
+   "type": "PhysicalObject",
+   "http://unknown.org/conceptualSchema": "http://digir.net/schema/conceptual/darwin/2003/1.0/darwin2.xsd",
+   "catalogNumber": "462996",
+   "institutionCode": "WTU",
+   "verbatimElevation": "2010 m.",
+   "reproductiveCondition": "cones",
+   "identificationReferences": "Flora PNW, 2nd",
+   "identifier": "0f6090c9-370d-456c-a551-650de3bb9993",
+   "recordNumber": "24-106",
+   "http://unknown.org/dateLastUpdated": "2016-01-28T08:11:48.000Z",
+   "acceptedNameUsage": "Pseudotsuga menziesii var. glauca",
+   "nomenclaturalCode": "ICBN",
+   "http://unknown.org/crawl_attempt": "369",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Okanogan-Wenatchee National Forest. Wenatchee Mountains, Small Fortune Peak summit area.",
+   "collectionCode": "Vascular",
+   "occurrenceID": "0f6090c9-370d-456c-a551-650de3bb9993",
+   "http://unknown.org/code": "Vascular Plants",
+   "http://unknown.org/maxSearchResponseRecords": "6500",
+   "ownerInstitutionCode": "WTU",
+   "occurrenceRemarks": "Uncommon; tree to 1.5 meters tall.",
+   "higherClassification": "Pinaceae",
+   "georeferenceSources": "GPS"
+  },
+  {
+   "key": 5052323515,
+   "datasetKey": "c01696db-a5fe-4d3a-8b26-90760604774b",
+   "publishingOrgKey": "41d6acb0-48b5-11db-a1c2-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T10:27:32.014+00:00",
+   "lastParsed": "2026-12-02T11:05:51.066+00:00",
+   "crawlId": 453,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://midwestherbaria.org/portal/collections/individual/index.php?occid=33058183",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/sernec/MSC/MSC0294/MSC0294882.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:c1262829-640b-48a5-a5ad-5a497ee86a7d",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/sernec/MSC/MSC0294/MSC0294882_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/sernec/MSC/MSC0294/MSC0294882.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "Michigan State University",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2024-09-13 07:38:19",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/sernec/MSC/MSC0294/MSC0294882_med.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "c31f999d-44f3-4442-ac4f-900d0678ede8",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Pseudotsuga menziesii",
+      "http://purl.org/dc/terms/modified": "2024-09-12 12:59:32",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Mirb.) Franco"
+     }
+    ],
+    "http://rs.gbif.org/terms/1.0/Identifier": [
+     {
+      "http://purl.org/dc/terms/identifier": "416014",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-04-19 21:52:54"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "individualCount": 1,
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "6WHCL",
+      "name": "Pseudotsuga menziesii (Mirb.) Franco",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Mirb.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> (Mirb.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "6WHCL",
+      "name": "Pseudotsuga menziesii (Mirb.) Franco",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Mirb.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> (Mirb.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "C7ZVJ",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "C84L5",
+       "name": "Pinidae",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "C7ZVH",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "C7ZVG",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "C84MB",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "6WHCL",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "LC",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2685796",
+      "name": "Pseudotsuga menziesii (Mirb.) Franco",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Mirb.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> (Mirb.) Franco"
+     },
+     "acceptedUsage": {
+      "key": "2685796",
+      "name": "Pseudotsuga menziesii (Mirb.) Franco",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Mirb.) Franco",
+      "genericName": "Pseudotsuga",
+      "specificEpithet": "menziesii",
+      "formattedName": "<i>Pseudotsuga</i> <i>menziesii</i> (Mirb.) Franco"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "194",
+       "name": "Pinopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "640",
+       "name": "Pinales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "3925",
+       "name": "Pinaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2685775",
+       "name": "Pseudotsuga",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2685796",
+       "name": "Pseudotsuga menziesii",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "LC",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2685796,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 194,
+   "orderKey": 640,
+   "familyKey": 3925,
+   "genusKey": 2685775,
+   "speciesKey": 2685796,
+   "acceptedTaxonKey": 2685796,
+   "scientificName": "Pseudotsuga menziesii (Mirb.) Franco",
+   "scientificNameAuthorship": "(Mirb.) Franco",
+   "acceptedScientificName": "Pseudotsuga menziesii (Mirb.) Franco",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Pinales",
+   "family": "Pinaceae",
+   "genus": "Pseudotsuga",
+   "species": "Pseudotsuga menziesii",
+   "genericName": "Pseudotsuga",
+   "specificEpithet": "menziesii",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "LC",
+   "stateProvince": "Washington",
+   "gadm": {},
+   "year": 2023,
+   "month": 6,
+   "day": 9,
+   "eventDate": "2023-06-09",
+   "startDayOfYear": 160,
+   "endDayOfYear": 160,
+   "issues": [
+    "TAXON_ID_NOT_FOUND",
+    "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+    "COLLECTION_MATCH_NONE",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2025-06-28T00:20:08.000+00:00",
+   "lastInterpreted": "2026-12-02T11:05:51.066+00:00",
+   "references": "https://midwestherbaria.org/portal/collections/individual/index.php?occid=33058183",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "33058183"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "Michigan State University",
+     "identifier": "https://media01.symbiota.org/media/seinet/sernec/MSC/MSC0294/MSC0294882.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "ccdf81ad-0639-4ef8-953d-23419754d0d0",
+   "isInCluster": false,
+   "otherCatalogNumbers": "416014",
+   "recordedBy": "Alyssa M. Mollema",
+   "preparations": "sheet",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "class": "Pinopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "6",
+   "identifier": "33058183",
+   "habitat": "Bank of White Salmon River on Trout Lake Farm West property in the turnout by the South fields.",
+   "verbatimEventDate": "6/9/2023",
+   "http://unknown.org/crawl_attempt": "453",
+   "http://unknown.org/recordID": "a4f7f0b5-a1d7-4b06-b656-08801d83721a",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "county": "Klickitat",
+   "gbifID": "5052323515",
+   "occurrenceID": "a4f7f0b5-a1d7-4b06-b656-08801d83721a",
+   "taxonID": "4093",
+   "catalogNumber": "MSC0294882",
+   "institutionCode": "MSC",
+   "rights": "http://creativecommons.org/licenses/by-nc/4.0/",
+   "occurrenceRemarks": "Abundace: Scattered.; Tall fir, distinct cones.",
+   "http://unknown.org/recordEnteredBy": "Mia Hahn",
+   "collectionID": "b0178778-c5d7-11e4-b6af-00163e00498d"
+  }
+ ],
+ "facets": []
+}

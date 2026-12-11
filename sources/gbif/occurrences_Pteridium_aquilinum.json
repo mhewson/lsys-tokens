@@ -1,0 +1,1521 @@
+{
+ "offset": 0,
+ "limit": 5,
+ "endOfRecords": false,
+ "count": 552,
+ "results": [
+  {
+   "key": 6490984875,
+   "datasetKey": "7b742032-9940-4da3-8c1a-3eaceaed4f1f",
+   "publishingOrgKey": "df281c91-b391-4154-8cf9-5185d4e6715f",
+   "networkKeys": [
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T15:53:46.820+00:00",
+   "lastParsed": "2026-12-02T16:00:06.307+00:00",
+   "crawlId": 140,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://purl.org/dc/terms/rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=35000441",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://intermountainbiota.org/media/intermt/WS/00419/WS084127.JPG",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:d4335b7f-5e33-429a-a64a-d6cfc4f5efd1",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://intermountainbiota.org/media/intermt/WS/00419/WS084127_tn.JPG",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+      "http://purl.org/dc/terms/identifier": "https://intermountainbiota.org/media/intermt/WS/00419/WS084127.JPG",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "Washington State University Marion Ownbey Herbarium (WS-WS)",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2026-11-18 18:07:13",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://intermountainbiota.org/media/intermt/WS/00419/WS084127_lg.JPG",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.gbif.org/terms/1.0/Identifier": [
+     {
+      "http://purl.org/dc/terms/identifier": "WS084127",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-11-07 15:50:12"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "e4e66c4f-2574-4402-8e66-4cce5ce1355b",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Pteridium aquilinum subsp. pubescens",
+      "http://purl.org/dc/terms/modified": "2026-07-07 21:49:44",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Underw.) J.A. Thomson, Mickel & Mehltreter",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d."
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5KRMB",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "acceptedUsage": {
+      "key": "5KRMB",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "946",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "BTVYT",
+       "name": "Hypolepidoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "74L6",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4PTWY",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5KRMB",
+       "name": "Pteridium aquilinum pubescens",
+       "rank": "SUBSPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7674768",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "acceptedUsage": {
+      "key": "7674768",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "6623",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "5275011",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "5275012",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "7674768",
+       "name": "Pteridium aquilinum pubescens",
+       "rank": "SUBSPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 7674768,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 6623,
+   "genusKey": 5275011,
+   "speciesKey": 5275012,
+   "acceptedTaxonKey": 7674768,
+   "scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "scientificNameAuthorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "acceptedScientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dennstaedtiaceae",
+   "genus": "Pteridium",
+   "species": "Pteridium aquilinum",
+   "genericName": "Pteridium",
+   "specificEpithet": "aquilinum",
+   "infraspecificEpithet": "pubescens",
+   "taxonRank": "SUBSPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.11948,
+   "decimalLongitude": -117.51048,
+   "elevation": 1890.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.12_1",
+     "name": "Garfield"
+    }
+   },
+   "year": 2025,
+   "month": 7,
+   "day": 27,
+   "eventDate": "2025-07-27",
+   "startDayOfYear": 208,
+   "endDayOfYear": 208,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2026-11-18T18:07:25.000+00:00",
+   "lastInterpreted": "2026-12-02T16:00:06.307+00:00",
+   "references": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=35000441",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "35000441"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Washington State University Marion Ownbey Herbarium (WS-WS)",
+     "identifier": "https://intermountainbiota.org/media/intermt/WS/00419/WS084127.JPG"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "156a7557-ce84-4003-ba2e-cb00cf399f37",
+   "collectionKey": "af9a0a0f-84ea-4e2d-a91d-fdbad7215058",
+   "isInCluster": false,
+   "otherCatalogNumbers": "WS084127",
+   "recordedBy": "Walter Fertig",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "36744",
+   "identifier": "35000441",
+   "habitat": "Abies grandis-Pseudotsuga menziesii-Picea engelmannii forest on loamy clay soil. Dense understory of Arnica cordifolia, Trautvetteria caroliniensis, Pteridium aquilinum, Rhododendron menziesii, Vaccinium membranaceum, & Vaccinium scoparium.",
+   "http://unknown.org/crawl_attempt": "140",
+   "http://unknown.org/recordID": "9468606f-091e-4094-ba72-4c24a81327da",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Blue Mountains: south slope of Mount Misery, ca 1 air mile due west of junction of FS Road 4030 and FS Road 40 (road to Misery Spring campground), near head of Tucannon River, just inside boundary of Wenaha-Tucannon Wilderness Area, Umatilla National Forest. T7N R42E S2 NE4 SW4 NW4 NE4",
+   "county": "Garfield",
+   "gbifID": "6490984875",
+   "occurrenceID": "9468606f-091e-4094-ba72-4c24a81327da",
+   "taxonID": "170916",
+   "catalogNumber": "419515",
+   "institutionCode": "WS",
+   "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "accessRights": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+   "http://unknown.org/recordEnteredBy": "waltola64",
+   "verbatimElevation": "6200 ft.",
+   "reproductiveCondition": "Vegetative",
+   "verbatimTaxonRank": "subsp.",
+   "collectionID": "7a1ddfba-70c1-4cf6-a25c-a029d256805f"
+  },
+  {
+   "key": 6490987389,
+   "datasetKey": "7b742032-9940-4da3-8c1a-3eaceaed4f1f",
+   "publishingOrgKey": "df281c91-b391-4154-8cf9-5185d4e6715f",
+   "networkKeys": [
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T15:53:46.820+00:00",
+   "lastParsed": "2026-12-02T16:00:04.948+00:00",
+   "crawlId": 140,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://purl.org/dc/terms/rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=34888518",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://intermountainbiota.org/media/intermt/WS/00418/WS077149.JPG",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:eac9f523-472c-443d-b77f-d10c66117abc",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://intermountainbiota.org/media/intermt/WS/00418/WS077149_tn.JPG",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+      "http://purl.org/dc/terms/identifier": "https://intermountainbiota.org/media/intermt/WS/00418/WS077149.JPG",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "Washington State University Marion Ownbey Herbarium (WS-WS)",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2026-07-23 17:49:25",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://intermountainbiota.org/media/intermt/WS/00418/WS077149_lg.JPG",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.gbif.org/terms/1.0/Identifier": [
+     {
+      "http://purl.org/dc/terms/identifier": "WS077149",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-07-16 20:57:04"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "2fa8837b-d8b7-4da0-b0e0-a7945a8ad330",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Pteridium aquilinum subsp. pubescens",
+      "http://purl.org/dc/terms/modified": "2026-06-24 22:26:34",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Underw.) J.A. Thomson, Mickel & Mehltreter",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d."
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5KRMB",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "acceptedUsage": {
+      "key": "5KRMB",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "946",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "BTVYT",
+       "name": "Hypolepidoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "74L6",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4PTWY",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5KRMB",
+       "name": "Pteridium aquilinum pubescens",
+       "rank": "SUBSPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7674768",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "acceptedUsage": {
+      "key": "7674768",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "6623",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "5275011",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "5275012",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "7674768",
+       "name": "Pteridium aquilinum pubescens",
+       "rank": "SUBSPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 7674768,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 6623,
+   "genusKey": 5275011,
+   "speciesKey": 5275012,
+   "acceptedTaxonKey": 7674768,
+   "scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "scientificNameAuthorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "acceptedScientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dennstaedtiaceae",
+   "genus": "Pteridium",
+   "species": "Pteridium aquilinum",
+   "genericName": "Pteridium",
+   "specificEpithet": "aquilinum",
+   "infraspecificEpithet": "pubescens",
+   "taxonRank": "SUBSPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.19485,
+   "decimalLongitude": -117.66084,
+   "elevation": 1036.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.7_1",
+     "name": "Columbia"
+    }
+   },
+   "year": 2025,
+   "month": 7,
+   "day": 6,
+   "eventDate": "2025-07-06",
+   "startDayOfYear": 187,
+   "endDayOfYear": 187,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2026-07-16T20:57:04.000+00:00",
+   "lastInterpreted": "2026-12-02T16:00:04.948+00:00",
+   "references": "https://intermountainbiota.org/portal/collections/individual/index.php?occid=34888518",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "34888518"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Washington State University Marion Ownbey Herbarium (WS-WS)",
+     "identifier": "https://intermountainbiota.org/media/intermt/WS/00418/WS077149.JPG"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "156a7557-ce84-4003-ba2e-cb00cf399f37",
+   "collectionKey": "af9a0a0f-84ea-4e2d-a91d-fdbad7215058",
+   "isInCluster": true,
+   "otherCatalogNumbers": "WS077149",
+   "recordedBy": "Walter Fertig",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "36639",
+   "identifier": "34888518",
+   "habitat": "Steep, north-facing mid slope in recent burned area. Sprouts of Abies grandis and Pinus ponderosa scattered. Veg cover 25%. Soil sandy-ashy.",
+   "http://unknown.org/crawl_attempt": "140",
+   "http://unknown.org/recordID": "067c8ed3-88de-47a4-a1b2-40a6a4cbded3",
+   "associatedTaxa": "Holodiscus discolor, Rubus parviflorus, Ceanothus sanguineus, Spiraea lucida, Chamaenerion angustifolium",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Blue Mountains: south bank of Tucannon River, south of FS Road 4712 to Ruckert Camp, ca 0.5 miles east of Ladybug Campground. Wenaha-Tucannon Wilderness Area, Umatilla National Forest. T8N R41E S3 SE4 SW4 SE4",
+   "county": "Columbia",
+   "gbifID": "6490987389",
+   "occurrenceID": "067c8ed3-88de-47a4-a1b2-40a6a4cbded3",
+   "taxonID": "170916",
+   "catalogNumber": "418073",
+   "institutionCode": "WS",
+   "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "occurrenceRemarks": "No sporangia.",
+   "accessRights": "License for specimen data: Public Domain (https://creativecommons.org/publicdomain/zero/1.0/). License for media, including photographs and images of specimens: CC BY-NC-SA 3.0 License (http://creativecommons.org/licenses/by-nc-sa/3.0/us/). Users of the data are encouraged to acknowledge the source of the data if any of these records or media are used for publications, analyses, reports, or on web sites. The provider of the data, and its staff, are not responsible for damages, injury or loss due to the use of these data. Fitness of use must be determined by the user of the data.",
+   "http://unknown.org/recordEnteredBy": "waltola64",
+   "verbatimElevation": "3400 ft.",
+   "reproductiveCondition": "Vegetative",
+   "verbatimTaxonRank": "subsp.",
+   "collectionID": "7a1ddfba-70c1-4cf6-a25c-a029d256805f"
+  },
+  {
+   "key": 5887265040,
+   "datasetKey": "8310f570-f762-11e1-a439-00145eb45e9a",
+   "publishingOrgKey": "06fcbbf0-0562-11d8-b851-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973"
+   ],
+   "installationKey": "240e89bc-4985-4468-aa2f-aaba905a8be4",
+   "hostingOrganizationKey": "6567af74-d231-4588-a123-5d0b7a095fda",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-10-31T20:50:36.412+00:00",
+   "lastParsed": "2026-11-05T22:54:01.039+00:00",
+   "crawlId": 343,
+   "extensions": {},
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4PTWY",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "acceptedUsage": {
+      "key": "4PTWY",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "946",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "BTVYT",
+       "name": "Hypolepidoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "74L6",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4PTWY",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "5275012",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "acceptedUsage": {
+      "key": "5275012",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "6623",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "5275011",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "5275012",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    }
+   },
+   "taxonKey": 5275012,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 6623,
+   "genusKey": 5275011,
+   "speciesKey": 5275012,
+   "acceptedTaxonKey": 5275012,
+   "scientificName": "Pteridium aquilinum (L.) Kuhn",
+   "scientificNameAuthorship": "(L.) Kuhn",
+   "acceptedScientificName": "Pteridium aquilinum (L.) Kuhn",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dennstaedtiaceae",
+   "genus": "Pteridium",
+   "species": "Pteridium aquilinum",
+   "genericName": "Pteridium",
+   "specificEpithet": "aquilinum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.496912,
+   "decimalLongitude": -121.084192,
+   "elevation": 1290.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.39_1",
+     "name": "Yakima"
+    }
+   },
+   "higherGeography": "U.S.A., Washington, Yakima County",
+   "year": 2024,
+   "month": 6,
+   "day": 26,
+   "eventDate": "2024-06-26",
+   "startDayOfYear": 178,
+   "endDayOfYear": 178,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "INSTITUTION_MATCH_FUZZY",
+    "INSTITUTION_COLLECTION_MISMATCH"
+   ],
+   "modified": "2025-08-29T03:32:15.000+00:00",
+   "lastInterpreted": "2026-11-05T22:54:01.039+00:00",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "8ec8212d-8425-451c-ae2b-13f5c4ab724e"
+    }
+   ],
+   "media": [],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "f93c8044-ccc4-4ed2-b8b2-03df238b7be1",
+   "isInCluster": false,
+   "otherCatalogNumbers": "Accession: 463602",
+   "recordedBy": "T.R. Belfield",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Washington",
+   "habitat": "Occurring in forested upland areas of dry open slopes.",
+   "county": "Yakima",
+   "language": "en",
+   "gbifID": "5887265040",
+   "type": "PhysicalObject",
+   "http://unknown.org/conceptualSchema": "http://digir.net/schema/conceptual/darwin/2003/1.0/darwin2.xsd",
+   "catalogNumber": "463602",
+   "institutionCode": "WTU",
+   "verbatimElevation": "4230 ft.",
+   "reproductiveCondition": "vegetative",
+   "identifier": "8ec8212d-8425-451c-ae2b-13f5c4ab724e",
+   "recordNumber": "s.n.",
+   "http://unknown.org/dateLastUpdated": "2016-01-28T08:11:48.000Z",
+   "acceptedNameUsage": "Pteridium aquilinum",
+   "nomenclaturalCode": "ICBN",
+   "http://unknown.org/crawl_attempt": "369",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Darland Mountain. Along the Middle Fork of the Ahtanum River.",
+   "collectionCode": "Vascular",
+   "occurrenceID": "8ec8212d-8425-451c-ae2b-13f5c4ab724e",
+   "http://unknown.org/code": "Vascular Plants",
+   "http://unknown.org/maxSearchResponseRecords": "6500",
+   "ownerInstitutionCode": "WTU",
+   "higherClassification": "Dennstaedtiaceae"
+  },
+  {
+   "key": 4062226444,
+   "datasetKey": "e053ff53-c156-4e2e-b9b5-4462e9625424",
+   "publishingOrgKey": "90fd6680-349f-11d8-aa2d-b8a03c50a862",
+   "installationKey": "c4e134d3-c68f-406d-a116-6a37895602e0",
+   "hostingOrganizationKey": "90fd6680-349f-11d8-aa2d-b8a03c50a862",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-12-09T22:37:04.129+00:00",
+   "lastParsed": "2026-12-09T22:50:16.102+00:00",
+   "crawlId": 228,
+   "extensions": {},
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "individualCount": 2,
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "5KRMB",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "acceptedUsage": {
+      "key": "5KRMB",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "946",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "BTVYT",
+       "name": "Hypolepidoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "74L6",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4PTWY",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "5KRMB",
+       "name": "Pteridium aquilinum pubescens",
+       "rank": "SUBSPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7674768",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "acceptedUsage": {
+      "key": "7674768",
+      "name": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "rank": "SUBSPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "infraspecificEpithet": "pubescens",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> subsp. <i>pubescens</i> (Underw.) J.A.Thomson, Mickel & Mehltr."
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "6623",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "5275011",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "5275012",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      },
+      {
+       "key": "7674768",
+       "name": "Pteridium aquilinum pubescens",
+       "rank": "SUBSPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 7674768,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 6623,
+   "genusKey": 5275011,
+   "speciesKey": 5275012,
+   "acceptedTaxonKey": 7674768,
+   "scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "scientificNameAuthorship": "(Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "acceptedScientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dennstaedtiaceae",
+   "genus": "Pteridium",
+   "species": "Pteridium aquilinum",
+   "genericName": "Pteridium",
+   "specificEpithet": "aquilinum",
+   "infraspecificEpithet": "pubescens",
+   "taxonRank": "SUBSPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.695556,
+   "decimalLongitude": -121.111667,
+   "elevation": 1179.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.39_1",
+     "name": "Yakima"
+    }
+   },
+   "year": 2022,
+   "month": 8,
+   "day": 8,
+   "eventDate": "2022-08-08",
+   "startDayOfYear": 220,
+   "endDayOfYear": 220,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "TAXON_ID_NOT_FOUND",
+    "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+    "INSTITUTION_MATCH_NONE"
+   ],
+   "modified": "2022-12-20T14:05:00.000+00:00",
+   "lastInterpreted": "2026-12-09T22:50:16.102+00:00",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "urn:catalog:MO:Tropicos:103253532"
+    }
+   ],
+   "media": [],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "Tropicos",
+   "recordedBy": "Andrew Townesmith|Natalie Konig",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Missouri Botanical Garden",
+   "nomenclaturalStatus": "No opinion",
+   "recordNumber": "4236",
+   "identifier": "urn:catalog:MO:Tropicos:103253532",
+   "nomenclaturalCode": "ICNafp",
+   "locality": "Wenatchee National Forest. Along Forest Service road 1500, 2,3 miles N of intersection with US route 12.",
+   "county": "Yakima",
+   "fieldNumber": "1045",
+   "collectionCode": "Tropicos",
+   "gbifID": "4062226444",
+   "occurrenceID": "urn:catalog:MO:Tropicos:103253532",
+   "type": "PhysicalObject",
+   "taxonID": "50324889",
+   "catalogNumber": "103253532",
+   "ownerInstitutionCode": "MOBOT",
+   "bibliographicCitation": "http://www.tropicos.org/Specimen/103253532",
+   "collectionID": "http://biocol.org/urn:lsid:biocol.org:col:15859"
+  },
+  {
+   "key": 3404203462,
+   "datasetKey": "3fed506c-d04f-4cd4-b373-bd602572f39b",
+   "publishingOrgKey": "e794e60e-e558-4549-99f8-cfb241cdce24",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "1de87984-ce7c-407c-988c-a28014ae53ad",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-04T00:23:41.218+00:00",
+   "lastParsed": "2026-12-04T00:23:59.105+00:00",
+   "crawlId": 384,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://biorepo.neonscience.org/portal/collections/individual/index.php?occid=875366",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://biorepo.neonscience.org/media/NEON_TPLC-HV/B00000054/B00000054907_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:4a7fe93a-8a5f-40c7-bb3a-d317ae508559",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://biorepo.neonscience.org/media/NEON_TPLC-HV/B00000054/B00000054907_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "http://purl.org/dc/terms/identifier": "https://biorepo.neonscience.org/media/NEON_TPLC-HV/B00000054/B00000054907_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "NEON (National Ecological Observatory Network) Biorepository",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2022-04-28 11:15:23",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://biorepo.neonscience.org/media/NEON_TPLC-HV/B00000054/B00000054907.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-SA (Attribution-ShareAlike)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "7963ecd8-e23e-4259-a8b9-abf40137ceff",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Pteridium aquilinum",
+      "http://purl.org/dc/terms/modified": "2025-06-27 19:10:33",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "Jenni Linden (ORCID 0000-0001-8510-4041)",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "2021-06-09T19:00:00Z",
+      "http://rs.tdwg.org/dwc/terms/genus": "Pteridium",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "aquilinum"
+     }
+    ],
+    "http://rs.gbif.org/terms/1.0/Identifier": [
+     {
+      "http://purl.org/dc/terms/title": "NEON sampleCode (barcode)",
+      "http://purl.org/dc/terms/identifier": "B00000054907",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-08-27 14:07:52"
+     },
+     {
+      "http://purl.org/dc/terms/title": "NEON sampleID",
+      "http://purl.org/dc/terms/identifier": "PLA.ABBY.20210609.09:00.JL.V185",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-08-27 14:07:52"
+     },
+     {
+      "http://purl.org/dc/terms/title": "NEON sampleUUID",
+      "http://purl.org/dc/terms/identifier": "20cd9987-5d8c-49fd-a412-7b2446ccc5eb",
+      "https://symbiota.org/terms/identifier/initialTimestamp": "2026-08-27 14:07:52"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4PTWY",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "acceptedUsage": {
+      "key": "4PTWY",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "946",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "BTVYT",
+       "name": "Hypolepidoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "74L6",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4PTWY",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "5275012",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "acceptedUsage": {
+      "key": "5275012",
+      "name": "Pteridium aquilinum (L.) Kuhn",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(L.) Kuhn",
+      "genericName": "Pteridium",
+      "specificEpithet": "aquilinum",
+      "formattedName": "<i>Pteridium</i> <i>aquilinum</i> (L.) Kuhn"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "6623",
+       "name": "Dennstaedtiaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "5275011",
+       "name": "Pteridium",
+       "rank": "GENUS"
+      },
+      {
+       "key": "5275012",
+       "name": "Pteridium aquilinum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 5275012,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 6623,
+   "genusKey": 5275011,
+   "speciesKey": 5275012,
+   "acceptedTaxonKey": 5275012,
+   "scientificName": "Pteridium aquilinum (L.) Kuhn",
+   "scientificNameAuthorship": "(L.) Kuhn",
+   "acceptedScientificName": "Pteridium aquilinum (L.) Kuhn",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dennstaedtiaceae",
+   "genus": "Pteridium",
+   "species": "Pteridium aquilinum",
+   "genericName": "Pteridium",
+   "specificEpithet": "aquilinum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2021-06-09T19:00:00",
+   "decimalLatitude": 45.763636,
+   "decimalLongitude": -122.330485,
+   "coordinateUncertaintyInMeters": 5.0,
+   "elevation": 361.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.6_1",
+     "name": "Clark"
+    }
+   },
+   "year": 2021,
+   "month": 6,
+   "day": 9,
+   "eventDate": "2021-06-09",
+   "startDayOfYear": 160,
+   "endDayOfYear": 160,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "AMBIGUOUS_INSTITUTION"
+   ],
+   "modified": "2026-08-28T17:06:53.000+00:00",
+   "lastInterpreted": "2026-12-04T00:23:59.105+00:00",
+   "references": "https://biorepo.neonscience.org/portal/collections/individual/index.php?occid=875366",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "875366"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "NEON (National Ecological Observatory Network) Biorepository",
+     "identifier": "https://biorepo.neonscience.org/media/NEON_TPLC-HV/B00000054/B00000054907_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "otherCatalogNumbers": "NEON sampleUUID: 20cd9987-5d8c-49fd-a412-7b2446ccc5eb|NEON sampleCode (barcode): B00000054907|NEON sampleID: PLA.ABBY.20210609.09:00.JL.V185",
+   "recordedBy": "J. Linden",
+   "identifiedBy": "Jenni Linden (ORCID 0000-0001-8510-4041)",
+   "preparations": "herbarium sheet",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "185",
+   "identifier": "875366",
+   "habitat": "Disturbed reproduction area",
+   "http://unknown.org/recordID": "uuid:ff5d6b82-1239-4152-b2de-21310e035c55",
+   "associatedTaxa": "Pseudotsuga menziesii var. menziesii, Alnus rubra, Chamerion angustifolium",
+   "locality": "Domain 16, Abby Road NEON, NEON Plot ABBY_072",
+   "county": "Clark",
+   "collectionCode": "TPLC-HV",
+   "gbifID": "3404203462",
+   "occurrenceID": "https://doi.org/10.58052/NEON0514P",
+   "taxonID": "28926",
+   "taxonRemarks": "Identification source: harvested from NEON API",
+   "catalogNumber": "NEON0514P",
+   "institutionCode": "NEON",
+   "locationID": "ABBY",
+   "rights": "https://creativecommons.org/licenses/by/4.0/",
+   "ownerInstitutionCode": "NEON",
+   "occurrenceRemarks": "No spores present; Terrestrial plant herbarium voucher collected during NEON plant diversity survey protocols conducted 1-2 annually.",
+   "collectionID": "951b3637-fded-4c51-a565-e0e12063c408"
+  }
+ ],
+ "facets": []
+}

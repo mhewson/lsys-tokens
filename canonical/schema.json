@@ -1,0 +1,35 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/mhewson/lsys-tokens/canonical/schema.json",
+ "title": "lsys-tokens canonical file",
+ "description": "One file per record kind. Every record has the same shape. See docs/SCHEMA.md.",
+ "type": "object",
+ "required": ["kind", "records"],
+ "properties": {
+  "kind": {"$ref": "#/$defs/record/properties/kind"},
+  "records": {"type": "array", "items": {"$ref": "#/$defs/record"}}
+ },
+ "$defs": {
+  "record": {
+   "type": "object",
+   "required": ["id", "label", "kind", "value", "type", "definition", "sources", "provenance", "status", "context"],
+   "additionalProperties": false,
+   "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_-]+(\\.[a-z0-9_-]+)*$", "description": "Dotted path, unique across canonical/. Other records point at it as {id}."},
+    "label": {"type": "string"},
+    "kind": {"enum": ["structure", "alias", "field", "taxon", "occurrence", "parameter"]},
+    "value": {"description": "The record's value. A string of the form {id} is a reference to another record."},
+    "type": {"type": ["string", "null"], "description": "Value type: ontology-term, alias, iri, gbif-taxon-key, dwc-occurrence, number, grammar."},
+    "definition": {"type": "string"},
+    "sources": {"type": "array", "items": {"type": "object", "required": ["system", "id", "iri"],
+     "properties": {"system": {"type": "string"}, "id": {"type": "string"}, "iri": {"type": "string"}}}},
+    "provenance": {"type": "object", "required": ["iss", "iat", "retrieved"], "properties": {
+     "iss": {"type": "string", "minLength": 1, "description": "Who issued the value (borrowed from JWT)."},
+     "iat": {"type": "string", "minLength": 1, "description": "When the issuer issued it: a release, version or date."},
+     "retrieved": {"type": ["string", "null"], "description": "When we took the source snapshot; null if unknown or hand-authored."}}},
+    "status": {"enum": ["active", "unverified", "deprecated"]},
+    "context": {"type": "object", "description": "Kind-specific extras (borrowed from OpenFeature's evaluation context)."}
+   }
+  }
+ }
+}

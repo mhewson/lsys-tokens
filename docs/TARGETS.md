@@ -1,0 +1,31 @@
+# Output targets
+
+The aim is that each kind of consumer gets the format their own tools already read. No platform is the default: design tokens are one output among several, and the web viewer is only an example.
+
+| Target | Consumer | Format | Status |
+|---|---|---|---|
+| `design-tokens` | Design-system and token tooling | DTCG JSON, via Style Dictionary (references kept) | built |
+| `darwin-core` | Biodiversity tools (GBIF IPT, R, OpenRefine) | Darwin Core archive: `occurrence.csv` + `meta.xml` | built |
+| `linked-data` | Ontology / semantic-web tools | JSON-LD with SKOS, Darwin Core, PROV | built |
+| `tables` | Data analysis (R, pandas, spreadsheets) | One CSV per record kind | built |
+| `plant-modelling` | L-system tools (e.g. L-Py) | Grammar files | idea |
+| `cidoc-crm` | Museum / collections systems | CIDOC-CRM RDF | idea |
+
+`dist/README.md` is generated from the target modules, so it always matches what was built.
+
+## Adding a target
+1. Create `build/targets/<id>.mjs`:
+   ```js
+   export default {
+     id: 'my-target',
+     audience: 'Who uses it and with which tools',
+     formats: ['file.ext (what it is)'],
+     run({ records, byId, ofKind, manifest, out }) { /* write files into out */ return ['file.ext']; },
+   };
+   ```
+2. Add it to `TARGETS` in `build/build.mjs`.
+3. Keep `status` and provenance in the output in whatever form the format allows, so an `unverified` value never looks like a measured one.
+4. Write no timestamps or other run-dependent data: outputs must be identical when canonical is unchanged.
+
+## Design tokens and other platforms
+DTCG is itself platform-neutral. If a consumer needs a platform format (Android resources, Swift, Compose, CSS…), add a platform to the Style Dictionary config in `build/targets/design-tokens.mjs`; nothing upstream changes.

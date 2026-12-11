@@ -1,0 +1,620 @@
+{
+ "@context": {
+  "lsys": "https://github.com/mhewson/lsys-tokens#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "dwc": "http://rs.tdwg.org/dwc/terms/",
+  "prov": "http://www.w3.org/ns/prov#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+ },
+ "@graph": [
+  {
+   "@id": "lsys:scheme",
+   "@type": "skos:ConceptScheme",
+   "skos:prefLabel": "lsys-tokens plant structures",
+   "lsys:schemaVersion": "0.3"
+  },
+  {
+   "@id": "lsys:alias.rachis",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "rachis",
+   "skos:scopeNote": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context.",
+   "skos:closeMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0020055"
+   },
+   "lsys:aliasOf": {
+    "@id": "lsys:structure.leaf-rachis"
+   },
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-10"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-3404203462",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "https://doi.org/10.58052/NEON0514P",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pteridium aquilinum (L.) Kuhn",
+   "dwc:taxonID": "5275012",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 45.763636,
+   "dwc:decimalLongitude": -122.330485,
+   "dwc:eventDate": "2021-06-09",
+   "dwc:institutionCode": "NEON",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/3404203462"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "NEON",
+   "lsys:issued": "2026-12-04"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-4062226444",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "urn:catalog:MO:Tropicos:103253532",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "dwc:taxonID": "5275012",
+   "dwc:taxonRank": "SUBSPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.695556,
+   "dwc:decimalLongitude": -121.111667,
+   "dwc:eventDate": "2022-08-08",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/4062226444"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "GBIF",
+   "lsys:issued": "2026-12-09"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-5052323515",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "a4f7f0b5-a1d7-4b06-b656-08801d83721a",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pseudotsuga menziesii (Mirb.) Franco",
+   "dwc:taxonID": "2685796",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:eventDate": "2023-06-09",
+   "dwc:institutionCode": "MSC",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/5052323515"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "MSC",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-5887265040",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "8ec8212d-8425-451c-ae2b-13f5c4ab724e",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pteridium aquilinum (L.) Kuhn",
+   "dwc:taxonID": "5275012",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.496912,
+   "dwc:decimalLongitude": -121.084192,
+   "dwc:eventDate": "2024-06-26",
+   "dwc:institutionCode": "WTU",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/5887265040"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WTU",
+   "lsys:issued": "2026-11-05"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-5887301979",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "63b48a3d-8b71-4631-aa03-d6f18ab75bb4",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pseudotsuga menziesii var. menziesii",
+   "dwc:taxonID": "2685796",
+   "dwc:taxonRank": "VARIETY",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.85445,
+   "dwc:decimalLongitude": -121.25879,
+   "dwc:eventDate": "2024-07-15",
+   "dwc:institutionCode": "WTU",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/5887301979"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WTU",
+   "lsys:issued": "2026-11-05"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-5887353422",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "0f6090c9-370d-456c-a551-650de3bb9993",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "dwc:taxonID": "2685796",
+   "dwc:taxonRank": "VARIETY",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 47.46345,
+   "dwc:decimalLongitude": -120.96522,
+   "dwc:eventDate": "2024-07-10",
+   "dwc:institutionCode": "WTU",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/5887353422"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WTU",
+   "lsys:issued": "2026-11-05"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-5887391524",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "7f90ee34-ecdc-467a-981c-c0a576f106a7",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 47.652,
+   "dwc:decimalLongitude": -122.31,
+   "dwc:eventDate": "2025-03-31",
+   "dwc:institutionCode": "WTU",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/5887391524"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WTU",
+   "lsys:issued": "2026-11-05"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-5887450622",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "195bd1ca-228e-4e0e-9936-a1bcee463193",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 47.26725,
+   "dwc:decimalLongitude": -121.16667,
+   "dwc:eventDate": "2025-05-13",
+   "dwc:institutionCode": "WTU",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/5887450622"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WTU",
+   "lsys:issued": "2026-11-05"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6176437144",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "5e93884f-f607-4f80-a2e6-0ec17047d042",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 47.5436,
+   "dwc:decimalLongitude": -121.8377,
+   "dwc:eventDate": "2025-03-19",
+   "dwc:institutionCode": "SRP",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6176437144"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "SRP",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6176460438",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "ad53015a-b5d2-47e0-a533-a35a2f00d13c",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.868771,
+   "dwc:decimalLongitude": -117.150925,
+   "dwc:eventDate": "2024-03-23",
+   "dwc:institutionCode": "ID",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6176460438"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "ID",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6490984875",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "9468606f-091e-4094-ba72-4c24a81327da",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "dwc:taxonID": "5275012",
+   "dwc:taxonRank": "SUBSPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.11948,
+   "dwc:decimalLongitude": -117.51048,
+   "dwc:eventDate": "2025-07-27",
+   "dwc:institutionCode": "WS",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6490984875"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WS",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6490986767",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "dwc:taxonID": "2685796",
+   "dwc:taxonRank": "VARIETY",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.082744,
+   "dwc:decimalLongitude": -117.793663,
+   "dwc:eventDate": "2025-08-31",
+   "dwc:institutionCode": "WS",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6490986767"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WS",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6490987389",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "067c8ed3-88de-47a4-a1b2-40a6a4cbded3",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+   "dwc:taxonID": "5275012",
+   "dwc:taxonRank": "SUBSPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.19485,
+   "dwc:decimalLongitude": -117.66084,
+   "dwc:eventDate": "2025-07-06",
+   "dwc:institutionCode": "WS",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6490987389"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WS",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6490992748",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "3fa9b08a-0da2-486b-a2d8-0873d156f06d",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+   "dwc:taxonID": "2685796",
+   "dwc:taxonRank": "VARIETY",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.122142,
+   "dwc:decimalLongitude": -117.50885,
+   "dwc:eventDate": "2025-07-27",
+   "dwc:institutionCode": "WS",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6490992748"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WS",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6555640337",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "ea66ea47-dfd8-4a90-a43d-20684618535c",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": 46.871044,
+   "dwc:decimalLongitude": -117.148496,
+   "dwc:eventDate": "2026-07-12",
+   "dwc:institutionCode": "WS",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6555640337"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "WS",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:structure.branch",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "branch",
+   "skos:definition": "A shoot axis (PO:00025029) that develops from an axillary bud meristem (PO:0000232) or from equal divisions of a meristematic apical cell (PO:0030007).",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0025073"
+   },
+   "lsys:lsystemSymbol": "[",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.compound-leaf",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "compound leaf",
+   "skos:definition": "A leaf having two or more distinct leaflets that are evident as such from early in development.",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0020043"
+   },
+   "lsys:lsystemSymbol": "C",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.leaf",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "leaf",
+   "skos:definition": "A phyllome (PO:0006001) that is not associated with a reproductive structure.",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0025034"
+   },
+   "lsys:lsystemSymbol": "L",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.leaf-rachis",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "leaf rachis",
+   "skos:definition": "A stalk (PO:0025066) that is the main axis of a pinnate or more highly compound leaf, that bears leaflets or divisions of the axis.",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0020055"
+   },
+   "lsys:lsystemSymbol": "R",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.leaflet",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "leaflet",
+   "skos:definition": "A cardinal organ part (PO:0025001) that is one of the ultimate segments of a compound leaf (PO:0020043).",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0020049"
+   },
+   "lsys:lsystemSymbol": "P",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.shoot-axis",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "shoot axis",
+   "skos:definition": "A plant axis (PO:0025004) that is part of a shoot system (PO:0009006).",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0025029"
+   },
+   "lsys:lsystemSymbol": "A",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.stem-internode",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "stem internode",
+   "skos:definition": "A shoot axis internode (PO:0005005) that is part of a stem (PO:0009047).",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0020142"
+   },
+   "lsys:lsystemSymbol": "F",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.stem-node",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "stem node",
+   "skos:definition": "A shoot axis node (PO:0005004) that is part of a stem (PO:0009047).",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0020141"
+   },
+   "lsys:lsystemSymbol": "N",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:structure.strobilus",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "strobilus",
+   "skos:definition": "A reproductive shoot system (PO:0025082) consisting of a number of sporophylls (PO:0009026) or plant ovule (PO:0020003)-bearing modified leaves (PO:0025034) grouped terminally on a stem (PO:0009047).",
+   "skos:exactMatch": {
+    "@id": "http://purl.obolibrary.org/obo/PO_0025083"
+   },
+   "lsys:lsystemSymbol": "S",
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "Planteome/plant-ontology",
+   "lsys:issued": "releases/2026-01-09"
+  },
+  {
+   "@id": "lsys:taxon.polystichum-munitum",
+   "@type": "dwc:Taxon",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:taxonRank": "SPECIES",
+   "skos:exactMatch": {
+    "@id": "https://www.gbif.org/species/2651122"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "GBIF Backbone Taxonomy",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:taxon.pseudotsuga-menziesii",
+   "@type": "dwc:Taxon",
+   "dwc:scientificName": "Pseudotsuga menziesii (Mirb.) Franco",
+   "dwc:family": "Pinaceae",
+   "dwc:taxonRank": "SPECIES",
+   "skos:exactMatch": {
+    "@id": "https://www.gbif.org/species/2685796"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "GBIF Backbone Taxonomy",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:taxon.pteridium-aquilinum",
+   "@type": "dwc:Taxon",
+   "dwc:scientificName": "Pteridium aquilinum (L.) Kuhn",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:taxonRank": "SPECIES",
+   "skos:exactMatch": {
+    "@id": "https://www.gbif.org/species/5275012"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "GBIF Backbone Taxonomy",
+   "lsys:issued": "2026-12-11"
+  }
+ ]
+}

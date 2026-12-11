@@ -1,0 +1,36 @@
+{
+ "iss": "hand-estimate",
+ "authored": "2026-12-10",
+ "about": "NOT measured data. Author estimates, status=unverified until checked against specimens. v0.2 split the single v0.1 angle per structure; the values are still the v0.1 values.",
+ "turnPairs": {"+": "-", "<": ">"},
+ "angleDefs": {
+  "frond-spread": ["Angle between neighbouring fronds as they fan out from the rhizome", "structure.leaf"],
+  "pinna-divergence": ["Angle between a pinna and the rachis it grows from", "structure.leaf-rachis"],
+  "pinnule-divergence": ["Angle between a pinnule and the pinna axis it grows from", "structure.leaflet"],
+  "branch-divergence": ["Angle between a lateral branch and the main stem", "structure.branch"],
+  "needle-divergence": ["Angle between a needle and the branch it grows from", "structure.leaf"]
+ },
+ "species": {
+  "polystichum-munitum": {
+   "note": "Sword fern: clump of once-pinnate fronds",
+   "axiom": "[<<<<A][<<A][A][>>A][>>>>A]", "rules": {"A": "F[+P]F[-P]'A", "P": "FFL"},
+   "angles": {"frond-spread": 14, "pinna-divergence": 14},
+   "turns": {"<": "frond-spread", "+": "pinna-divergence"},
+   "iterations": 14, "shrink": 0.93
+  },
+  "pteridium-aquilinum": {
+   "note": "Bracken: single tall, repeatedly divided frond",
+   "axiom": "A", "rules": {"A": "F[+B]F[-B]'A", "B": "F[<P][>P]'B", "P": "FL"},
+   "angles": {"pinna-divergence": 55, "pinnule-divergence": 55},
+   "turns": {"+": "pinna-divergence", "<": "pinnule-divergence"},
+   "iterations": 9, "shrink": 0.85
+  },
+  "pseudotsuga-menziesii": {
+   "note": "Douglas fir: central leader, near-horizontal whorled branches",
+   "axiom": "FFFA", "rules": {"A": "F[+B][-B]'A", "B": "F[<L][>L]'B"},
+   "angles": {"branch-divergence": 72, "needle-divergence": 72},
+   "turns": {"+": "branch-divergence", "<": "needle-divergence"},
+   "iterations": 16, "shrink": 0.9
+  }
+ }
+}

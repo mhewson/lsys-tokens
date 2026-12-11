@@ -1,0 +1,4 @@
+id,label,kind,value,type,status,iss,iat,retrieved,source_system,source_id,source_iri,definition,context
+taxon.polystichum-munitum,Polystichum munitum (Kaulf.) C.Presl,taxon,2651122,gbif-taxon-key,active,GBIF Backbone Taxonomy,2026-12-11,2026-12-11T00:16:50Z,GBIF,2651122,https://www.gbif.org/species/2651122,,"{""family"":""Dryopteridaceae"",""rank"":""SPECIES"",""occurrencesInWashington"":15167}"
+taxon.pseudotsuga-menziesii,Pseudotsuga menziesii (Mirb.) Franco,taxon,2685796,gbif-taxon-key,active,GBIF Backbone Taxonomy,2026-12-11,2026-12-11T00:16:50Z,GBIF,2685796,https://www.gbif.org/species/2685796,,"{""family"":""Pinaceae"",""rank"":""SPECIES"",""occurrencesInWashington"":9944}"
+taxon.pteridium-aquilinum,Pteridium aquilinum (L.) Kuhn,taxon,5275012,gbif-taxon-key,active,GBIF Backbone Taxonomy,2026-12-11,2026-12-11T00:16:50Z,GBIF,5275012,https://www.gbif.org/species/5275012,,"{""family"":""Dennstaedtiaceae"",""rank"":""SPECIES"",""occurrencesInWashington"":6851}"

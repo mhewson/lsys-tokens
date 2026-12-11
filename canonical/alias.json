@@ -1,0 +1,32 @@
+{
+ "kind": "alias",
+ "records": [
+  {
+   "id": "alias.rachis",
+   "label": "rachis",
+   "kind": "alias",
+   "value": "{structure.leaf-rachis}",
+   "type": "alias",
+   "definition": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context.",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0020055",
+     "iri": "http://purl.obolibrary.org/obo/PO_0020055"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "target": "structure.leaf-rachis",
+    "targetLabel": "leaf rachis",
+    "match": "skos:closeMatch",
+    "via": "hand mapping"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "about": "Our name -> source term, used only when our name is neither a PO term name nor a PO EXACT synonym. Each one is a judgement call, so it stays unverified.",
+ "aliases": {
+  "rachis": {
+   "target": "leaf rachis",
+   "match": "skos:closeMatch",
+   "iss": "hand-mapping",
+   "authored": "2026-12-10",
+   "note": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context."
+  }
+ }
+}

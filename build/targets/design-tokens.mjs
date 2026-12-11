@@ -1,0 +1,36 @@
+// Design tokens (DTCG JSON) via Style Dictionary.
+// DTCG is platform-neutral; Style Dictionary is the transform engine, so a consumer who needs
+// another platform format (Android XML, Swift, CSS, Compose...) adds a platform here, nothing else.
+import StyleDictionary from 'style-dictionary';
+import { put } from '../lib.mjs';
+
+export default {
+  id: 'design-tokens',
+  audience: 'Design-system and token tooling (Style Dictionary, Tokens Studio, Terrazzo, any DTCG reader)',
+  formats: ['tokens.dtcg.json (DTCG, references kept as {id})'],
+  async run({ records, out }) {
+    // canonical records -> DTCG token tree (occurrences are data, not tokens)
+    const tokens = {};
+    for (const r of records) {
+      if (r.kind === 'occurrence') continue;
+      const leaf = { $value: r.value, $description: (r.definition || '').slice(0, 300) };
+      if (r.type === 'number') leaf.$type = 'number';
+      leaf.$extensions = { 'org.lsys': { type: r.type, kind: r.kind, sources: r.sources,
+        provenance: r.provenance, status: r.status, context: r.context } };
+      put(tokens, r.id.split('.'), leaf);
+    }
+    const sd = new StyleDictionary({
+      tokens, usesDtcg: true, log: { verbosity: 'silent', warnings: 'disabled' },
+      hooks: { formats: {
+        // keep the original (unresolved) values so {references} survive, as DTCG intends
+        'lsys/dtcg': ({ dictionary }) => {
+          const tree = { $description: 'lsys-tokens design tokens, built from canonical/ by Style Dictionary' };
+          for (const t of dictionary.allTokens) put(tree, t.path, t.original);
+          return JSON.stringify(tree, null, 1) + '\n';
+        } } },
+      platforms: { dtcg: { buildPath: out + '/', files: [{ destination: 'tokens.dtcg.json', format: 'lsys/dtcg' }] } },
+    });
+    await sd.buildAllPlatforms();
+    return ['tokens.dtcg.json'];
+  },
+};

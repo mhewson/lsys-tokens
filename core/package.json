@@ -15,7 +15,8 @@
     "normalize": "python3 -m intake normalize",
     "validate": "python3 -m intake validate",
     "build": "node build/build.mjs",
-    "all": "npm run normalize && npm run build"
+    "all": "npm run normalize && npm run build && npm run check",
+    "check": "python3 -m check.dwca_roundtrip"
   },
   "devDependencies": {
     "style-dictionary": "^5.8.0"

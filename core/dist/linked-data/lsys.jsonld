@@ -32,6 +32,156 @@
    "lsys:issued": "2026-12-10"
   },
   {
+   "@id": "lsys:occurrence.dwca-uwb-016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0",
+   "dwc:basisOfRecord": "PreservedSpecimen",
+   "dwc:scientificName": "Polystichum munitum",
+   "dwc:taxonRank": "species",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": "47.862967",
+   "dwc:decimalLongitude": "-122.221683",
+   "dwc:eventDate": "2009-06-07",
+   "dwc:institutionCode": "UWB",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://ipt.pnwherbaria.org/archive.do?r=uwb"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UWB",
+   "lsys:issued": "2018-03-13"
+  },
+  {
+   "@id": "lsys:occurrence.dwca-uwb-67d7a3f3-1315-4116-a177-98373b48b43a",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "67d7a3f3-1315-4116-a177-98373b48b43a",
+   "dwc:basisOfRecord": "PreservedSpecimen",
+   "dwc:scientificName": "Pseudotsuga menziesii",
+   "dwc:taxonRank": "species",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": "47.76224",
+   "dwc:decimalLongitude": "-122.19017",
+   "dwc:eventDate": "2019-02-02",
+   "dwc:institutionCode": "UWB",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://ipt.pnwherbaria.org/archive.do?r=uwb"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UWB",
+   "lsys:issued": "2019-10-17"
+  },
+  {
+   "@id": "lsys:occurrence.dwca-uwb-6baf3cb3-2818-469e-a13a-7f2cdef4e03d",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "6baf3cb3-2818-469e-a13a-7f2cdef4e03d",
+   "dwc:basisOfRecord": "PreservedSpecimen",
+   "dwc:scientificName": "Pseudotsuga menziesii",
+   "dwc:taxonRank": "species",
+   "dwc:family": "Pinaceae",
+   "dwc:genus": "Pseudotsuga",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": "47.759111",
+   "dwc:decimalLongitude": "-122.190194",
+   "dwc:eventDate": "2015-05-09",
+   "dwc:institutionCode": "UWB",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pseudotsuga-menziesii"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://ipt.pnwherbaria.org/archive.do?r=uwb"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UWB",
+   "lsys:issued": "2018-04-16"
+  },
+  {
+   "@id": "lsys:occurrence.dwca-uwb-85ec0532-bfb9-4363-8ada-210450d4f817",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "85ec0532-bfb9-4363-8ada-210450d4f817",
+   "dwc:basisOfRecord": "PreservedSpecimen",
+   "dwc:scientificName": "Pteridium aquilinum",
+   "dwc:taxonRank": "species",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": "47.760863",
+   "dwc:decimalLongitude": "-122.193117",
+   "dwc:eventDate": "2009-09-28",
+   "dwc:institutionCode": "UWB",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://ipt.pnwherbaria.org/archive.do?r=uwb"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UWB",
+   "lsys:issued": "2018-08-17"
+  },
+  {
+   "@id": "lsys:occurrence.dwca-uwb-b6b52d07-f596-40ca-8cae-e70f18850fc6",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "b6b52d07-f596-40ca-8cae-e70f18850fc6",
+   "dwc:basisOfRecord": "PreservedSpecimen",
+   "dwc:scientificName": "Pteridium aquilinum",
+   "dwc:taxonRank": "species",
+   "dwc:family": "Dennstaedtiaceae",
+   "dwc:genus": "Pteridium",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": "47.759444",
+   "dwc:decimalLongitude": "-122.191111",
+   "dwc:eventDate": "2010-05-20",
+   "dwc:institutionCode": "UWB",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.pteridium-aquilinum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://ipt.pnwherbaria.org/archive.do?r=uwb"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UWB",
+   "lsys:issued": "2018-03-13"
+  },
+  {
+   "@id": "lsys:occurrence.dwca-uwb-ca66df92-3429-4e14-bb2f-8a47d76743a2",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "ca66df92-3429-4e14-bb2f-8a47d76743a2",
+   "dwc:basisOfRecord": "PreservedSpecimen",
+   "dwc:scientificName": "Polystichum munitum",
+   "dwc:taxonRank": "species",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Washington",
+   "dwc:decimalLatitude": "47.786664",
+   "dwc:decimalLongitude": "-122.090025",
+   "dwc:eventDate": "2016-03-05",
+   "dwc:institutionCode": "UWB",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://ipt.pnwherbaria.org/archive.do?r=uwb"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UWB",
+   "lsys:issued": "2018-04-10"
+  },
+  {
    "@id": "lsys:occurrence.gbif-3404203462",
    "@type": "dwc:Occurrence",
    "dwc:occurrenceID": "https://doi.org/10.58052/NEON0514P",

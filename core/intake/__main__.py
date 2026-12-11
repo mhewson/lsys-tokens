@@ -1,25 +1,26 @@
-"""python3 -m intake fetch [po dwc gbif measurements]   refresh source snapshots (network)
+"""python3 -m intake fetch [po dwc gbif measurements dwca]   refresh source snapshots (network)
 python3 -m intake normalize             snapshots + hand values -> canonical/ (offline), then validate
 python3 -m intake validate              check canonical/ only"""
 import sys
-from . import dwc, gbif, hand, measurements, po, validate
+from . import dwc, dwca, gbif, hand, measurements, po, validate
 from .common import CANON, manifest, write_json
 
-ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif, "measurements": measurements}  # hand/ is edited by people, never fetched
+ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif, "measurements": measurements, "dwca": dwca}  # hand/ is edited by people, never fetched
 SCHEMA_VERSION = "0.4"
 
 
 def normalize():
     h = hand.load()
     measured, by_param = measurements.normalize()
-    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + measurements.derive(hand.normalize(h), by_param) + measured
+    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + dwca.normalize() + measurements.derive(hand.normalize(h), by_param) + measured
     by_kind = {}
     for r in records: by_kind.setdefault(r["kind"], []).append(r)
     for f in CANON.glob("*.json"):
         if f.stem not in ("manifest", "schema") and f.stem not in by_kind: f.unlink()
     for kind, rs in by_kind.items():
         write_json(CANON / f"{kind}.json", {"kind": kind, "records": sorted(rs, key=lambda r: r["id"])})
-    srcs = {n: {k: manifest(n).get(k) for k in ("url", "version", "retrieved")} for n in ADAPTERS}
+    keep = lambda m: {k: m.get(k) for k in ("url", "version", "retrieved")} | {k: m[k] for k in ("license", "citation") if m.get(k)}
+    srcs = {n: keep(manifest(n)) for n in ADAPTERS}
     srcs["hand"] = {k: manifest("hand").get(k) for k in ("url", "version", "retrieved")}
     write_json(CANON / "manifest.json", {"schemaVersion": SCHEMA_VERSION, "sources": srcs,
                                          "files": sorted(f"{k}.json" for k in by_kind)})

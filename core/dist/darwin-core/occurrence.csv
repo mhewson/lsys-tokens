@@ -1,4 +1,10 @@
 occurrenceID,basisOfRecord,scientificName,taxonID,taxonRank,kingdom,family,genus,countryCode,stateProvince,decimalLatitude,decimalLongitude,eventDate,institutionCode
+016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0,PreservedSpecimen,Polystichum munitum,,species,,Dryopteridaceae,Polystichum,US,Washington,47.862967,-122.221683,2009-06-07,UWB
+67d7a3f3-1315-4116-a177-98373b48b43a,PreservedSpecimen,Pseudotsuga menziesii,,species,,Pinaceae,Pseudotsuga,US,Washington,47.76224,-122.19017,2019-02-02,UWB
+6baf3cb3-2818-469e-a13a-7f2cdef4e03d,PreservedSpecimen,Pseudotsuga menziesii,,species,,Pinaceae,Pseudotsuga,US,Washington,47.759111,-122.190194,2015-05-09,UWB
+85ec0532-bfb9-4363-8ada-210450d4f817,PreservedSpecimen,Pteridium aquilinum,,species,,Dennstaedtiaceae,Pteridium,US,Washington,47.760863,-122.193117,2009-09-28,UWB
+b6b52d07-f596-40ca-8cae-e70f18850fc6,PreservedSpecimen,Pteridium aquilinum,,species,,Dennstaedtiaceae,Pteridium,US,Washington,47.759444,-122.191111,2010-05-20,UWB
+ca66df92-3429-4e14-bb2f-8a47d76743a2,PreservedSpecimen,Polystichum munitum,,species,,Dryopteridaceae,Polystichum,US,Washington,47.786664,-122.090025,2016-03-05,UWB
 https://doi.org/10.58052/NEON0514P,PRESERVED_SPECIMEN,Pteridium aquilinum (L.) Kuhn,5275012,SPECIES,Plantae,Dennstaedtiaceae,Pteridium,US,Washington,45.763636,-122.330485,2021-06-09,NEON
 urn:catalog:MO:Tropicos:103253532,PRESERVED_SPECIMEN,"Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",5275012,SUBSPECIES,Plantae,Dennstaedtiaceae,Pteridium,US,Washington,46.695556,-121.111667,2022-08-08,
 a4f7f0b5-a1d7-4b06-b656-08801d83721a,PRESERVED_SPECIMEN,Pseudotsuga menziesii (Mirb.) Franco,2685796,SPECIES,Plantae,Pinaceae,Pseudotsuga,US,Washington,,,2023-06-09,MSC

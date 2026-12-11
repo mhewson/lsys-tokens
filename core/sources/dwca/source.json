@@ -1,0 +1,12 @@
+{
+ "name": "dwca",
+ "url": "https://ipt.pnwherbaria.org/archive.do?r=uwb",
+ "iss": "University of Washington, Bothell Vascular Plant Herbarium",
+ "version": "uwb v1.44",
+ "retrieved": "2026-12-11T07:10:15Z",
+ "files": [
+  "dwca-uwb.zip"
+ ],
+ "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+ "citation": "Verlinde S (2026). University of Washington, Bothell Vascular Plant Herbarium. Version 1.44. Consortium of Pacific Northwest Herbaria. Occurrence dataset. https://ipt.pnwherbaria.org/resource?r=uwb&v=1.44"
+}

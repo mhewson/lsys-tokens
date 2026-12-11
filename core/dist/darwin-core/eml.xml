@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" packageId="lsys-tokens/darwin-core/schema-0.4" system="https://github.com/mhewson/lsys-tokens" scope="system" xml:lang="en">
+ <dataset>
+  <title xml:lang="en">lsys-tokens: occurrences of the modelled plant taxa</title>
+  <creator>
+   <organizationName>lsys-tokens</organizationName>
+   <onlineUrl>https://github.com/mhewson/lsys-tokens</onlineUrl>
+  </creator>
+  <metadataProvider>
+   <organizationName>lsys-tokens</organizationName>
+   <onlineUrl>https://github.com/mhewson/lsys-tokens</onlineUrl>
+  </metadataProvider>
+  <language>en</language>
+  <abstract>
+   <para>21 occurrence records of 3 taxa, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source.</para>
+  </abstract>
+  <intellectualRights>
+   <para>Each record keeps the licence and citation requirements of the dataset it came from; see the sources listed under methods.</para>
+  </intellectualRights>
+  <taxonomicCoverage>
+   <taxonomicClassification>
+    <taxonRankName>SPECIES</taxonRankName>
+    <taxonRankValue>Polystichum munitum (Kaulf.) C.Presl</taxonRankValue>
+   </taxonomicClassification>
+   <taxonomicClassification>
+    <taxonRankName>SPECIES</taxonRankName>
+    <taxonRankValue>Pseudotsuga menziesii (Mirb.) Franco</taxonRankValue>
+   </taxonomicClassification>
+   <taxonomicClassification>
+    <taxonRankName>SPECIES</taxonRankName>
+    <taxonRankValue>Pteridium aquilinum (L.) Kuhn</taxonRankValue>
+   </taxonomicClassification>
+  </taxonomicCoverage>
+  <contact>
+   <organizationName>lsys-tokens</organizationName>
+   <onlineUrl>https://github.com/mhewson/lsys-tokens</onlineUrl>
+  </contact>
+  <methods>
+   <methodStep>
+    <description>
+     <para>Source po: http://purl.obolibrary.org/obo/po.obo (releases/2026-01-09)</para>
+    </description>
+   </methodStep>
+   <methodStep>
+    <description>
+     <para>Source dwc: https://raw.githubusercontent.com/tdwg/dwc/master/vocabulary/term_versions.csv (term_versions.csv @ master)</para>
+    </description>
+   </methodStep>
+   <methodStep>
+    <description>
+     <para>Source gbif: https://api.gbif.org/v1/ (GBIF Backbone Taxonomy + occurrence index)</para>
+    </description>
+   </methodStep>
+   <methodStep>
+    <description>
+     <para>Source measurements: https://api.gbif.org/v1/ (GBIF occurrence index)</para>
+    </description>
+   </methodStep>
+   <methodStep>
+    <description>
+     <para>Source dwca: https://ipt.pnwherbaria.org/archive.do?r=uwb (uwb v1.44), licence http://creativecommons.org/licenses/by/4.0/legalcode. Cite as: Verlinde S (2026). University of Washington, Bothell Vascular Plant Herbarium. Version 1.44. Consortium of Pacific Northwest Herbaria. Occurrence dataset. https://ipt.pnwherbaria.org/resource?r=uwb&amp;v=1.44</para>
+    </description>
+   </methodStep>
+  </methods>
+ </dataset>
+</eml:eml>

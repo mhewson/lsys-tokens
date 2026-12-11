@@ -22,7 +22,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `alias` | PO synonym or `sources/hand/aliases.json` | `{structure.…}` | `match` (SKOS), `via`, `target` |
 | `field` | Darwin Core term list | term IRI | `column` (export order) |
 | `taxon` | GBIF | GBIF taxon key | `family`, `rank`, `occurrencesInWashington` |
-| `occurrence` | GBIF | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field) |
+| `occurrence` | GBIF, or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field) |
 | `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number or grammar | `taxon`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `handEstimate` |
 | `measurement` | `sources/measurements/measurements.json` (one per image measured) | degrees | `parameter` `{lsystem.…}`, `taxon`, `unit`, `licence`, `rightsHolder`, `basisOfRecord`, `points`, `note`; `sources` = GBIF occurrence + image IRI; `iss` = who measured, `iat` = when |
 

@@ -1,4 +1,4 @@
-# lsys-tokens v0.3
+# lsys-tokens v0.4
 
 Public plant vocabularies → **one canonical schema** → outputs for whatever tools a consumer already uses.
 
@@ -6,16 +6,16 @@ It applies design-system practice (semantic tokens, references, provenance, one 
 
 ```mermaid
 flowchart LR
-  subgraph intake["intake/ (Python)"]
+  subgraph intake["core/intake/ (Python)"]
     PO[Plant Ontology] --> S
     DWC[Darwin Core terms] --> S
     GBIF[GBIF REST API] --> S
-    S["sources/ snapshots"] --> N[normalize]
-    H["sources/hand/ (people edit)"] --> N
+    S["core/sources/ snapshots"] --> N[normalize]
+    H["core/sources/hand/ (people edit)"] --> N
   end
-  N --> C[("canonical/ (source of truth)")]
+  N --> C[("core/canonical/ (source of truth)")]
   C --> V{validate}
-  V --> B["build/ (Node)"]
+  V --> B["core/build/ (Node)"]
   B --> T1["dist/design-tokens (DTCG via Style Dictionary)"]
   B --> T2["dist/darwin-core (DwC-A)"]
   B --> T3["dist/linked-data (JSON-LD, SKOS)"]
@@ -31,15 +31,18 @@ flowchart LR
 | only check canonical | `npm run validate` |
 | see the plants | `npm run example:viewer`, open `examples/web-viewer/viewer.html` |
 
-Needs Python 3.9+ (standard library only) and Node 20+ (`npm install` once, for Style Dictionary).
+Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).
 
 ## Where things live
-- `sources/<name>/`: raw snapshots exactly as fetched, plus `source.json` (url, version, retrieved). `sources/hand/` holds values we set ourselves.
-- `intake/`: one adapter per source: `fetch()` (network) and `normalize()` (offline, snapshot → records).
-- `canonical/`: the core artifact. One JSON file per record kind, `schema.json`, `manifest.json`. Committed and reviewed in diffs.
-- `build/`: one module per output target. Targets read only `canonical/`.
-- `dist/`: generated outputs, committed so consumers don't need to build. `dist/README.md` says what's there.
-- `examples/`: sample consumers of `dist/`, not part of the platform.
+Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` consume it. Consumers depend only on **the contract** (`core/dist/` + `core/canonical/schema.json`, versioned by `schemaVersion`), read through `@lsys-tokens/core/...` package exports; see [architecture](docs/ARCHITECTURE.md#the-contract).
+
+- `core/sources/<name>/`: raw snapshots exactly as fetched, plus `source.json` (url, version, retrieved). `core/sources/hand/` holds values we set ourselves.
+- `core/intake/`: one adapter per source: `fetch()` (network) and `normalize()` (offline, snapshot → records).
+- `core/canonical/`: the core artifact. One JSON file per record kind, `schema.json`, `manifest.json`. Committed and reviewed in diffs.
+- `core/build/`: one module per output target. Targets read only `canonical/`.
+- `core/dist/`: generated outputs, committed so consumers don't need to build. `core/dist/README.md` says what's there.
+- `apps/`: maintained consumers (first: `apps/viewer`, #3).
+- `examples/`: sample consumers of the contract, not part of the platform.
 - `docs/`: [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md).
 
 ## Honest status
@@ -48,9 +51,10 @@ Needs Python 3.9+ (standard library only) and Node 20+ (`npm install` once, for 
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
 ## Backlog
-Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. Next up: #11 (monorepo), then #3 (`apps/viewer`).
+Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. Next up: #3 (`apps/viewer`).
 
 ## Changelog
+- **v0.4** (2026-12): Monorepo (#11). Data platform moved to `core/` (`intake/`, `sources/`, `canonical/`, `build/`, `dist/`); npm workspaces for `core`, `apps/*`, `examples/*`. The contract consumers depend on (`core/dist/` + schema version) is defined in the architecture doc and exposed as `@lsys-tokens/core` package exports; the web viewer now reads through them. Root scripts unchanged. CI also builds the example. `dist/` byte-identical; values unchanged.
 - **v0.3** (2026-12): Restructure. Intake split into per-source adapters (fetch → snapshot → normalize). `canonical/` is now the committed source of truth (one file per kind, JSON Schema, manifest), and occurrences are canonical records instead of bypassing it. Hand-set values moved out of code into `sources/hand/`. A validator enforces the schema, references, turn bindings and "hand values are never active". Outputs are now build targets aimed at consumer tools: design tokens (via Style Dictionary), Darwin Core archive, JSON-LD/SKOS, CSV tables. The web viewer moved to `examples/`. Outputs are deterministic (no build timestamps). Values unchanged.
 - **v0.2**: Alias layer (`rachis` → `leaf rachis`, PO:0020055, unverified). Single `angle` token split into per-structure tokens with a `turns` binding.
 - **v0.1**: First pipeline: PO + DwC + GBIF intake, canonical schema, DTCG and DwC exports, L-system viewer.

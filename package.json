@@ -1,18 +1,20 @@
 {
   "name": "lsys-tokens",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "description": "Public plant vocabularies -> one canonical schema -> outputs for many kinds of tools",
   "type": "module",
+  "workspaces": [
+    "core",
+    "apps/*",
+    "examples/*"
+  ],
   "scripts": {
-    "fetch": "python3 -m intake fetch",
-    "normalize": "python3 -m intake normalize",
-    "validate": "python3 -m intake validate",
-    "build": "node build/build.mjs",
-    "all": "npm run normalize && npm run build",
-    "example:viewer": "node examples/web-viewer/build.mjs"
-  },
-  "devDependencies": {
-    "style-dictionary": "^5.8.0"
+    "fetch": "npm run fetch -w core --",
+    "normalize": "npm run normalize -w core",
+    "validate": "npm run validate -w core",
+    "build": "npm run build -w core",
+    "all": "npm run all -w core",
+    "example:viewer": "npm run build -w examples/web-viewer"
   }
 }

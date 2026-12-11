@@ -10,5 +10,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm ci
-      - run: npm run all            # offline: committed snapshots -> canonical -> dist
-      - run: git diff --exit-code   # canonical/ and dist/ must match what is committed
+      - run: npm run all            # offline: committed snapshots -> core/canonical -> core/dist
+      - run: npm run example:viewer # example consumers still build against the contract
+      - run: git diff --exit-code   # canonical, dist and example outputs must match what is committed

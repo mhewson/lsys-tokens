@@ -25,3 +25,6 @@ Intake stays in the Python standard library (no install needed to normalize). Bu
 
 ## 0008: dist/ is committed (v0.3)
 Outputs are deterministic (no build timestamps), so committing them costs only real diffs, and consumers can take files without installing anything. CI fails if `dist/` is out of date.
+
+## 0009: Monorepo with a published contract; GUI stays in-repo for now (v0.4)
+The data platform moved to `core/`; consumers live in `apps/` (maintained) and `examples/` (demos), joined by plain npm workspaces (no Turborepo/Nx at this size). Consumers read only the contract, `core/dist/` plus `canonical/schema.json` versioned by `manifest.json` `schemaVersion`, through `@lsys-tokens/core` package exports, so a relative path into `core/` or an import of its code fails. The GUI (#3) starts in `apps/viewer` and moves to its own repository only once the contract is stable; until then one repo keeps contract changes and their consumers in the same PR. Source paths inside `core/` (`intake/`, `build/`) did not change, so their `ROOT` constants needed no edit.

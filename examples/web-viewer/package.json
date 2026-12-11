@@ -1,0 +1,13 @@
+{
+  "name": "@lsys-tokens/example-web-viewer",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Example consumer: reads the design-tokens output from the core contract.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@lsys-tokens/core": "*"
+  }
+}

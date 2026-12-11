@@ -1,0 +1,23 @@
+{
+  "name": "@lsys-tokens/core",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Data platform: sources -> canonical -> dist. Consumers depend on the contract (dist/ + canonical/schema.json), never on this code.",
+  "type": "module",
+  "exports": {
+    "./dist/*": "./dist/*",
+    "./schema.json": "./canonical/schema.json",
+    "./manifest.json": "./canonical/manifest.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "fetch": "python3 -m intake fetch",
+    "normalize": "python3 -m intake normalize",
+    "validate": "python3 -m intake validate",
+    "build": "node build/build.mjs",
+    "all": "npm run normalize && npm run build"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.8.0"
+  }
+}

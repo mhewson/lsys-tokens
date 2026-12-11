@@ -48,14 +48,7 @@ Needs Python 3.9+ (standard library only) and Node 20+ (`npm install` once, for 
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
 ## Backlog
-Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude). Each is written to be picked up cold.
-- #4 Measure sword fern angles: the first `active` parameters (split angles still share one value: fern 14/14, bracken 55/55, fir 72/72)
-- #5 Darwin Core: import an external archive and re-export it unchanged
-- #6 CIDOC-CRM target · #8 Plant-modelling (L-Py) target
-- #7 Alias audit: frond, pinna, pinnule, needle
-- #9 Validate linked-data output with an RDF library
-- #10 Refresh PO and DwC snapshots
-- #3 Example viewer rebuilt with shadcn/ui
+Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. Next up: #11 (monorepo), then #3 (`apps/viewer`).
 
 ## Changelog
 - **v0.3** (2026-12): Restructure. Intake split into per-source adapters (fetch → snapshot → normalize). `canonical/` is now the committed source of truth (one file per kind, JSON Schema, manifest), and occurrences are canonical records instead of bypassing it. Hand-set values moved out of code into `sources/hand/`. A validator enforces the schema, references, turn bindings and "hand values are never active". Outputs are now build targets aimed at consumer tools: design tokens (via Style Dictionary), Darwin Core archive, JSON-LD/SKOS, CSV tables. The web viewer moved to `examples/`. Outputs are deterministic (no build timestamps). Values unchanged.

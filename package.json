@@ -1,6 +1,6 @@
 {
   "name": "lsys-tokens",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "description": "Public plant vocabularies -> one canonical schema -> outputs for many kinds of tools",
   "type": "module",
@@ -19,7 +19,7 @@
     "build": "npm run build -w core",
     "check": "npm run check -w core",
     "conformance": "npm run conformance -w core",
-    "all": "npm run context-check && npm run check:contract && npm run all -w core",
+    "all": "npm run context-check && npm run check:contract && npm run all -w core && npm run test -w apps/viewer",
     "viewer:dev": "npm run dev -w apps/viewer",
     "viewer:build": "npm run build -w apps/viewer",
     "context-check": "python3 core/check/context_check.py",

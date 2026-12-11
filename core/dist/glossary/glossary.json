@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.5",
+ "schemaVersion": "0.6",
  "entries": [
   {
    "id": "state.lateral-arrangement.alternate",
@@ -732,7 +732,6 @@
    "usedBy": {
     "symbol": "L",
     "drawnBy": [
-     "Polystichum munitum (Kaulf.) C.Presl",
      "Pseudotsuga menziesii (Mirb.) Franco",
      "Pteridium aquilinum (L.) Kuhn"
     ],
@@ -1041,7 +1040,6 @@
    "usedBy": {
     "symbol": "L",
     "drawnBy": [
-     "Polystichum munitum (Kaulf.) C.Presl",
      "Pseudotsuga menziesii (Mirb.) Franco",
      "Pteridium aquilinum (L.) Kuhn"
     ],
@@ -1575,13 +1573,11 @@
    "usedBy": {
     "symbol": "F",
     "drawnBy": [
-     "Polystichum munitum (Kaulf.) C.Presl",
      "Pseudotsuga menziesii (Mirb.) Franco",
      "Pteridium aquilinum (L.) Kuhn"
     ],
     "parameters": [],
     "plants": [
-     "Polystichum munitum (Kaulf.) C.Presl",
      "Pseudotsuga menziesii (Mirb.) Franco",
      "Pteridium aquilinum (L.) Kuhn"
     ],

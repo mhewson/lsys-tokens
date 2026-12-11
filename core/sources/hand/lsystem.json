@@ -14,7 +14,13 @@
  "species": {
   "polystichum-munitum": {
    "note": "Sword fern: clump of once-pinnate fronds",
-   "axiom": "[<<<<A][<<A][A][>>A][>>>>A]", "rules": {"A": "F[+P]F[-P]'A", "P": "FFL"},
+   "grammarAuthored": "2026-12-11",
+   "grammarNote": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet, so the drawn plant is unchanged.",
+   "axiom": "[<<<<A(0)][<<A(0)][A(0)][>>A(0)][>>>>A(0)]",
+   "rules": {
+    "A": {"params": ["i"], "cases": [{"condition": "i < {lsystem.polystichum-munitum.iterations}", "successor": "F[+P(i / {lsystem.polystichum-munitum.iterations})]F[-P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"}]},
+    "P": {"params": ["t"], "cases": [{"successor": "FFL"}]}
+   },
    "angles": {"frond-spread": 14, "pinna-insertion": 14},
    "turns": {"<": "frond-spread", "+": "pinna-insertion"},
    "iterations": 14, "shrink": 0.93,

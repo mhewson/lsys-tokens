@@ -1,0 +1,12 @@
+{
+  "about": "An expression naming a parameter the rule does not declare.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P.cases.0.successor",
+      "value": "FF[+P(u)]L"
+    }
+  ],
+  "error": "unbound name 'u'"
+}

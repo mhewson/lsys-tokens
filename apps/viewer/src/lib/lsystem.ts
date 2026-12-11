@@ -1,17 +1,15 @@
-// L-system expansion and turtle renderer, ported unchanged in behaviour from the old examples/web-viewer/template.html.
+// Turtle renderer, ported unchanged in behaviour from the old examples/web-viewer/template.html. Expansion is
+// parametric since #28 (./grammar.ts); the turtle reads only module symbols, so parameters do not change the drawing yet.
 
-export function expand(axiom: string, rules: Record<string, string>, n: number): string {
-  let s = axiom;
-  for (let i = 0; i < n && s.length < 400000; i++) s = [...s].map(c => rules[c] ?? c).join('');
-  return s;
-}
+export { expand } from './grammar';
+import type { Module } from './grammar';
 
 export type Segment = [x0: number, y0: number, x1: number, y1: number, width: number];
 export type Leaf = [x: number, y: number, angle: number, length: number];
 
-/** Walk the turtle over an expanded string. turns: symbol -> [angle name, sign]; angles: angle name -> degrees. */
+/** Walk the turtle over an expanded word. turns: symbol -> [angle name, sign]; angles: angle name -> degrees. */
 export function interpret(
-  s: string,
+  word: Module[],
   turns: Record<string, [string, number]>,
   angles: Record<string, number>,
   shrink: number,
@@ -19,7 +17,7 @@ export function interpret(
   const segs: Segment[] = [], leaves: Leaf[] = [];
   let x = 0, y = 0, a = -90, len = 1, w = 1;
   const st: [number, number, number, number, number][] = [];
-  for (const c of s) {
+  for (const [c] of word) {
     if (c === 'F') {
       const nx = x + len * Math.cos(a * Math.PI / 180), ny = y + len * Math.sin(a * Math.PI / 180);
       segs.push([x, y, nx, ny, w]); x = nx; y = ny;

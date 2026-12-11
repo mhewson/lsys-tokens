@@ -8,6 +8,7 @@ Python (standard library only): one adapter per source, plus the validator. Run 
 | `hand.py` | `sources/hand/` → records, all `unverified` |
 | `__main__.py` | the `ADAPTERS` registry and `normalize()`, which writes `canonical/` then validates |
 | `validate.py` | every validator rule. `check(records)` returns errors; `run()` loads `canonical/` and exits 1 on any |
+| `grammar.py` | reference parser and evaluator for parametric grammars and their expression language (docs/GRAMMAR.md); used by `validate.py` and `check/grammar_conformance.py` |
 | `common.py` | paths, JSON writing, source manifests |
 
 ## Contract with neighbours

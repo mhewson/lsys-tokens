@@ -1,0 +1,11 @@
+{
+  "about": "Only 0, 1, 2 written as numbers; everything else a token.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.A.cases.0.condition",
+      "value": "i < 2 * {lsystem.polystichum-munitum.iterations} - 1"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "about": "An expression reading a token that is not a number.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P.cases.0.successor",
+      "value": "FF[+P({lsystem.polystichum-munitum.turns})]L"
+    }
+  ],
+  "error": "is not a number token"
+}

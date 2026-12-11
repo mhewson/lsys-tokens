@@ -19,7 +19,7 @@
     "label": {"type": "string"},
     "kind": {"enum": ["structure", "alias", "field", "taxon", "occurrence", "parameter", "measurement", "quality", "state"]},
     "value": {"description": "The record's value. A string of the form {id} is a reference to another record."},
-    "type": {"type": ["string", "null"], "description": "Value type: ontology-term, alias, iri, gbif-taxon-key, dwc-occurrence, number, boolean, grammar, state (a reference to a state record)."},
+    "type": {"type": ["string", "null"], "description": "Value type: ontology-term, alias, iri, gbif-taxon-key, dwc-occurrence, number, boolean, grammar (axiom string, turns, or rules: symbol -> successor string, or {params, cases: [{condition?, successor}]}; see docs/GRAMMAR.md), state (a reference to a state record)."},
     "definition": {"type": "string"},
     "sources": {"type": "array", "items": {"type": "object", "required": ["system", "id", "iri"],
      "properties": {"system": {"type": "string"}, "id": {"type": "string"}, "iri": {"type": "string"},

@@ -2,6 +2,7 @@
 import json, re, statistics, sys
 from .common import CANON
 from .measurements import OPEN
+from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
 GRAMMAR_SAFE = set("[]'")  # non-letter symbols that are not turns
@@ -41,13 +42,7 @@ def check(records):
     for r in records:  # every {reference} in value/context must point at a record
         for target in REF.findall(json.dumps([r["value"], r["context"]])):
             if target not in ids: errs.append(f"{r['id']}: reference to missing {{{target}}}")
-    for r in records:  # every turn symbol in a grammar must be bound in that species' turns
-        if r["kind"] == "parameter" and r["id"].endswith((".axiom", ".rules")):
-            sp = r["id"].rsplit(".", 1)[0]
-            text = r["value"] if isinstance(r["value"], str) else "".join(r["value"].values())
-            bound = set((ids.get(sp + ".turns") or {"value": {}})["value"])
-            loose = {c for c in text if not c.isalnum() and c not in GRAMMAR_SAFE} - bound
-            if loose: errs.append(f"{r['id']}: turn symbols {sorted(loose)} not bound in {sp}.turns")
+    errs += grammars(records, ids)
     for r in records:  # an active parameter must be the median of measurement records that point back at it
         if r["kind"] == "parameter" and r["status"] == "active":
             ms = [ids.get(t) for t in REF.findall(json.dumps(r["context"].get("measurements", [])))]
@@ -62,6 +57,51 @@ def check(records):
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
     return errs + descriptors(records, ids)
+
+
+# --- parametric grammars (#28, docs/GRAMMAR.md) ---
+
+LITERALS = {0, 1, 2}  # structural constants; every other number in a grammar is a {token}
+
+
+def grammars(records, ids):
+    """Per species: rules and axiom parse, modules get as many parameters as their rule declares, every
+    {token} in an expression is a number parameter, no literals but 0, 1, 2, every turn symbol is bound."""
+    errs = []
+    for r in records:
+        if r["kind"] != "parameter" or not r["id"].endswith(".rules"): continue
+        sp, rid = r["id"][:-len(".rules")], r["id"]
+        try:
+            compiled = compile_rules(r["value"])
+        except (GrammarError, KeyError, TypeError, AttributeError) as e:
+            errs.append(f"{rid}: does not parse: {e}"); continue
+        axiom_rec = ids.get(sp + ".axiom")
+        words = [(rid + f" rule {s}", w, cond) for s, (_, cases) in compiled.items() for cond, w in cases]
+        if axiom_rec:
+            try: words.append((sp + ".axiom", parse_word(axiom_rec["value"]), None))
+            except GrammarError as e: errs.append(f"{sp}.axiom: does not parse: {e}")
+        bound = set((ids.get(sp + ".turns") or {"value": {}})["value"])
+        for where, w, cond in words:
+            errs += arity_errors(w, compiled, where)
+            trees = [a for _, args in w for a in args] + ([cond] if cond else [])
+            for node in (n for t in trees for n in walk(t)):
+                if node[0] == "num" and node[1] not in LITERALS:
+                    errs.append(f"{where}: use a token for {node[1]}; only 0, 1, 2 may be written as numbers")
+                if node[0] == "ref":
+                    t = ids.get(node[1])
+                    if t and not (t["kind"] == "parameter" and t["type"] == "number"):
+                        errs.append(f"{where}: {{{node[1]}}} is not a number token")
+                if node[0] == "call" and node[1] == "profile":
+                    errs.append(f"{where}: profile() needs profile tokens, which arrive with #24")
+            loose = {s for s, _ in w if not s.isalnum() and s not in GRAMMAR_SAFE} - bound
+            if loose: errs.append(f"{where}: turn symbols {sorted(loose)} not bound in {sp}.turns")
+    return errs
+
+
+def first_cases(rules):
+    """{symbol: bare successor of its first case}: what the descriptor checks read (docs/GRAMMAR.md)."""
+    try: return {s: skeleton(r["cases"][0]["successor"]) for s, r in normalize_rules(rules).items()}
+    except (KeyError, TypeError, AttributeError, IndexError): return {}
 
 
 # --- named states (#55): a descriptor names a state; the grammar must draw what it claims ---
@@ -110,7 +150,7 @@ def descriptors(records, ids):
         if drawn is not claim and not c.get("note"):
             errs.append(f"{rid}: drawing something other than the claim needs context.note")
         sp = rid.split(".descriptor.")[0]
-        rules = (ids.get(sp + ".rules") or {}).get("value") or {}
+        rules = first_cases((ids.get(sp + ".rules") or {}).get("value") or {})
         turns = (ids.get(sp + ".turns") or {}).get("value") or {}
         q = c["quality"][1:-1].split(".", 1)[1]
         for sym in [c["rule"]] if "rule" in c else c.get("rules", []):

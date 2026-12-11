@@ -4,7 +4,7 @@ import tokensJson from '@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json';
 import manifest from '@lsys-tokens/core/manifest.json';
 
 /** Schema version of the contract this app was written against (core/canonical/manifest.json). */
-export const BUILT_FOR_SCHEMA = '0.5';
+export const BUILT_FOR_SCHEMA = '0.6';
 export const schemaVersion: string = manifest.schemaVersion;
 export const schemaMatches = schemaVersion === BUILT_FOR_SCHEMA;
 
@@ -25,12 +25,14 @@ export interface Token<V = unknown> {
   $extensions: { 'org.lsys': Meta };
   key?: string;
 }
+import type { Rules } from './grammar';
+
 export interface Turn { angle: string; sign: number }
 export interface LSystem {
   angle: Record<string, Token<number>>;
   axiom: Token<string>;
   iterations: Token<number>;
-  rules: Token<Record<string, string>>;
+  rules: Token<Rules>;
   shrink: Token<number>;
   turns: Token<Record<string, Turn>>;
 }
@@ -78,4 +80,11 @@ export function turnBindings(species: string): Record<string, [string, number]> 
     out[sym] = [name, sign];
   }
   return out;
+}
+
+/** A token's number, for {token} references in grammar expressions. Throws if it is not a number. */
+export function tokenNumber(id: string): number {
+  const v = resolveValue(resolveRef(`{${id}}`));
+  if (typeof v !== 'number') throw new Error(`{${id}} is not a number token`);
+  return v;
 }

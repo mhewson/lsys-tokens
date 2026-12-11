@@ -1,0 +1,301 @@
+"""Reference parser and evaluator for parametric L-system grammars (docs/GRAMMAR.md, #28).
+
+Standard library only, no eval: an expression can read its rule's parameters and {token} values,
+nothing else. Every other evaluator (the viewer's, the L-Py export) must reproduce what this one
+expands; check/grammar_conformance.py holds them to the shared conformance grammar.
+
+    rules = normalize_rules(record["value"])      # old {"A": "F[+P]A"} form is a rule with no parameters
+    word  = expand(axiom, rules, n, tokens)        # [(symbol, (args...)), ...]
+    module_string(word)                            # "F[+P(0.5)]A(1)"
+"""
+import math, re
+
+KEYWORDS = {"and", "or", "not"}
+FUNCS = {"min": (2, None), "max": (2, None), "clamp": (3, 3), "profile": (2, 2)}  # name: (min args, max args)
+NAME = re.compile(r"[a-z_][a-z0-9_]*")
+TOKEN = re.compile(r"\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}|(\d+(?:\.\d+)?)|([a-z_][a-z0-9_]*)|(<=|>=|==|!=|[-+*/^(),<>])|(\S)")
+NUMERIC_SYMBOLS = set()  # symbols that may take arguments without a rule (none yet: F, turns and L come with #25/#26)
+
+
+class GrammarError(ValueError):
+    pass
+
+
+# --- expressions -------------------------------------------------------------------------------
+
+def tokenize(text):
+    out = []
+    for m in TOKEN.finditer(text):
+        ref, num, name, op, bad = m.groups()
+        if bad: raise GrammarError(f"unexpected character {bad!r} in {text!r}")
+        out.append(("ref", ref) if ref else ("num", num) if num else ("name", name) if name else ("op", op))
+    return out
+
+
+class Parser:
+    """Recursive descent over docs/GRAMMAR.md. Each node is (type, ...) and every node is typed: num or bool."""
+
+    def __init__(self, text, params):
+        self.text, self.toks, self.i, self.params = text, tokenize(text), 0, params
+
+    def peek(self, kind=None, val=None):
+        t = self.toks[self.i] if self.i < len(self.toks) else (None, None)
+        return t if (kind is None or t[0] == kind) and (val is None or t[1] == val) else None
+
+    def take(self, kind=None, val=None):
+        t = self.peek(kind, val)
+        if t: self.i += 1
+        return t
+
+    def need(self, kind, val):
+        if not self.take(kind, val): raise GrammarError(f"expected {val!r} in {self.text!r}")
+
+    def full(self, want):
+        node = self.expr()
+        if self.i < len(self.toks): raise GrammarError(f"unexpected {self.toks[self.i][1]!r} in {self.text!r}")
+        if typeof(node) != want: raise GrammarError(f"{self.text!r} is a {'number' if typeof(node) == 'num' else 'condition'}, expected a {'number' if want == 'num' else 'condition'}")
+        return node
+
+    def expr(self):
+        node = self.and_()
+        while self.take("name", "or"): node = ("or", self.want(node, "bool"), self.want(self.and_(), "bool"))
+        return node
+
+    def and_(self):
+        node = self.not_()
+        while self.take("name", "and"): node = ("and", self.want(node, "bool"), self.want(self.not_(), "bool"))
+        return node
+
+    def not_(self):
+        if self.take("name", "not"): return ("not", self.want(self.not_(), "bool"))
+        return self.cmp()
+
+    def cmp(self):
+        node = self.sum()
+        for op in ("<", "<=", ">", ">=", "==", "!="):
+            if self.take("op", op):
+                node = ("cmp", op, self.want(node, "num"), self.want(self.sum(), "num"))
+                if any(self.peek("op", o) for o in ("<", "<=", ">", ">=", "==", "!=")):
+                    raise GrammarError(f"comparisons do not chain in {self.text!r}; use and")
+                break
+        return node
+
+    def sum(self):
+        node = self.prod()
+        while True:
+            t = self.take("op", "+") or self.take("op", "-")
+            if not t: return node
+            node = ("bin", t[1], self.want(node, "num"), self.want(self.prod(), "num"))
+
+    def prod(self):
+        node = self.unary()
+        while True:
+            t = self.take("op", "*") or self.take("op", "/")
+            if not t: return node
+            node = ("bin", t[1], self.want(node, "num"), self.want(self.unary(), "num"))
+
+    def unary(self):
+        if self.take("op", "-"): return ("neg", self.want(self.unary(), "num"))
+        return self.pow()
+
+    def pow(self):
+        node = self.atom()
+        if self.take("op", "^"): node = ("bin", "^", self.want(node, "num"), self.want(self.unary(), "num"))
+        return node
+
+    def atom(self):
+        if t := self.take("num"): return ("num", float(t[1]) if "." in t[1] else int(t[1]))
+        if t := self.take("ref"): return ("ref", t[1])
+        if self.take("op", "("):
+            node = self.expr(); self.need("op", ")"); return node
+        if t := self.take("name"):
+            name = t[1]
+            if name in FUNCS:
+                self.need("op", "(")
+                args = [self.expr()]
+                while self.take("op", ","): args.append(self.expr())
+                self.need("op", ")")
+                lo, hi = FUNCS[name]
+                if len(args) < lo or (hi and len(args) > hi):
+                    raise GrammarError(f"{name}() takes {lo}{'' if hi == lo else '+' if not hi else f'-{hi}'} arguments in {self.text!r}")
+                if name == "profile" and args[0][0] != "ref": raise GrammarError(f"profile() needs a {{token}} first in {self.text!r}")
+                return ("call", name, [a if name == "profile" and k == 0 else self.want(a, "num") for k, a in enumerate(args)])
+            if name in KEYWORDS: raise GrammarError(f"unexpected {name!r} in {self.text!r}")
+            if name not in self.params: raise GrammarError(f"unbound name {name!r} in {self.text!r}")
+            return ("name", name)
+        got = self.peek()
+        raise GrammarError(f"unexpected {got[1]!r} in {self.text!r}" if got[0] else f"{self.text!r} ends too early")
+
+    def want(self, node, kind):
+        if typeof(node) != kind: raise GrammarError(f"expected a {'number' if kind == 'num' else 'condition'} in {self.text!r}")
+        return node
+
+
+def typeof(node):
+    return "bool" if node[0] in ("or", "and", "not", "cmp") else "num"
+
+
+def parse_expr(text, params=(), want="num"):
+    return Parser(text, set(params)).full(want)
+
+
+def walk(node):
+    """Every node of an expression tree, depth first."""
+    yield node
+    for part in node[1:]:
+        if isinstance(part, tuple): yield from walk(part)
+        if isinstance(part, list):
+            for p in part: yield from walk(p)
+
+
+def evaluate(node, env, tokens):
+    k = node[0]
+    if k == "num": return node[1]
+    if k == "name": return env[node[1]]
+    if k == "ref":
+        if node[1] not in tokens: raise GrammarError(f"unknown token {{{node[1]}}}")
+        return tokens[node[1]]
+    if k == "neg": return -evaluate(node[1], env, tokens)
+    if k == "not": return not evaluate(node[1], env, tokens)
+    if k == "and": return evaluate(node[1], env, tokens) and evaluate(node[2], env, tokens)
+    if k == "or": return evaluate(node[1], env, tokens) or evaluate(node[2], env, tokens)
+    if k == "cmp":
+        a, b = evaluate(node[2], env, tokens), evaluate(node[3], env, tokens)
+        return {"<": a < b, "<=": a <= b, ">": a > b, ">=": a >= b, "==": a == b, "!=": a != b}[node[1]]
+    if k == "bin":
+        a, b = evaluate(node[2], env, tokens), evaluate(node[3], env, tokens)
+        if node[1] == "/" and b == 0: raise GrammarError("division by zero")
+        if node[1] == "^" and a < 0 and b != int(b): raise GrammarError("negative number to a fractional power")
+        try:
+            v = {"+": lambda: a + b, "-": lambda: a - b, "*": lambda: a * b, "/": lambda: a / b, "^": lambda: float(a) ** b}[node[1]]()
+        except OverflowError:
+            v = float("inf")
+        if not math.isfinite(v): raise GrammarError("result is not a finite number")
+        return v
+    if k == "call":
+        if node[1] == "profile": raise GrammarError("profile() needs profile tokens, which arrive with #24")
+        args = [evaluate(a, env, tokens) for a in node[2]]
+        if node[1] == "clamp": return min(max(args[0], args[1]), args[2])
+        return min(args) if node[1] == "min" else max(args)
+    raise GrammarError(f"bad node {k}")
+
+
+# --- module strings ----------------------------------------------------------------------------
+
+def split_args(text):
+    """Split 'a, min(b, c)' at top-level commas."""
+    out, depth, cur = [], 0, ""
+    for c in text:
+        depth += (c == "(") - (c == ")")
+        if c == "," and depth == 0: out.append(cur); cur = ""
+        else: cur += c
+    return out + [cur]
+
+
+def parse_word(text, params=()):
+    """A successor or axiom: [(symbol, [arg trees])]. A symbol is one character; whitespace is ignored."""
+    out, i = [], 0
+    while i < len(text):
+        c = text[i]
+        if c.isspace(): i += 1; continue
+        if c in "(),{}": raise GrammarError(f"unexpected {c!r} at {i} in {text!r}")
+        i += 1
+        args = []
+        if i < len(text) and text[i] == "(":
+            depth, j = 0, i
+            while j < len(text):
+                depth += (text[j] == "(") - (text[j] == ")")
+                if depth == 0: break
+                j += 1
+            if depth: raise GrammarError(f"unclosed '(' after {c!r} in {text!r}")
+            inner = text[i + 1:j]
+            if not inner.strip(): raise GrammarError(f"empty argument list after {c!r} in {text!r}")
+            args = [parse_expr(a, params, "num") for a in split_args(inner)]
+            i = j + 1
+        out.append((c, args))
+    depth = 0
+    for c, _ in out:
+        depth += (c == "[") - (c == "]")
+        if depth < 0: break
+    if depth: raise GrammarError(f"unbalanced brackets in {text!r}")
+    return out
+
+
+def skeleton(text):
+    """The bare symbol string, parameters stripped: 'F[+P(t)]A(t+1)' -> 'F[+P]A'. Descriptor checks read this."""
+    out, depth = "", 0
+    for c in text:
+        if c == "(": depth += 1
+        elif c == ")": depth -= 1
+        elif depth == 0 and not c.isspace(): out += c
+    return out
+
+
+def normalize_rules(value):
+    """Canonical rules value -> {symbol: {"params": [...], "cases": [{"condition"?, "successor"}]}}."""
+    out = {}
+    for sym, r in value.items():
+        if isinstance(r, str): r = {"params": [], "cases": [{"successor": r}]}
+        extra = set(r) - {"params", "cases"}
+        if extra: raise GrammarError(f"rule {sym}: unknown field(s) {sorted(extra)}")
+        out[sym] = {"params": list(r.get("params", [])), "cases": list(r["cases"])}
+    return out
+
+
+def compile_rules(rules):
+    """Parse every rule; raises GrammarError on the first problem (validate.py reports them all)."""
+    out = {}
+    for sym, r in normalize_rules(rules).items():
+        ps = r["params"]
+        for c in r["cases"]:
+            extra = set(c) - {"condition", "successor"}
+            if extra: raise GrammarError(f"rule {sym}: unknown case field(s) {sorted(extra)} (probability and context are reserved for #29, #30)")
+        for p in ps:
+            if not NAME.fullmatch(p) or p in KEYWORDS or p in FUNCS: raise GrammarError(f"rule {sym}: bad parameter name {p!r}")
+        if len(set(ps)) != len(ps): raise GrammarError(f"rule {sym}: repeated parameter")
+        cases = [(parse_expr(c["condition"], ps, "bool") if "condition" in c else None, parse_word(c["successor"], ps))
+                 for c in r["cases"]]
+        out[sym] = (ps, cases)
+    return out
+
+
+def arity_errors(word, compiled, where):
+    errs = []
+    for sym, args in word:
+        want = len(compiled[sym][0]) if sym in compiled else 0
+        if len(args) != want and sym not in NUMERIC_SYMBOLS:
+            errs.append(f"{where}: module {sym} takes {want} parameter(s), given {len(args)}")
+    return errs
+
+
+def expand(axiom, rules, n, tokens, limit=400000):
+    """Rewrite n times in parallel. In each rule the first case whose condition holds applies; no case, no change."""
+    compiled = compile_rules(rules)
+    word = [(s, tuple(evaluate(a, {}, tokens) for a in args)) for s, args in parse_word(axiom)]
+    for _ in range(n):
+        if len(word) >= limit: break
+        nxt = []
+        for sym, vals in word:
+            rule = compiled.get(sym)
+            if rule is None: nxt.append((sym, vals)); continue
+            ps, cases = rule
+            if len(vals) != len(ps): raise GrammarError(f"module {sym} takes {len(ps)} parameter(s), given {len(vals)}")
+            env = dict(zip(ps, vals))
+            for cond, succ in cases:
+                if cond is None or evaluate(cond, env, tokens):
+                    nxt += [(s, tuple(evaluate(a, env, tokens) for a in args)) for s, args in succ]
+                    break
+            else:
+                nxt.append((sym, vals))
+        word = nxt
+    return word
+
+
+def fmt(x):
+    """Numbers in module strings: rounded to 6 decimals, trailing zeros dropped, -0 -> 0."""
+    s = f"{x:.6f}".rstrip("0").rstrip(".")
+    return "0" if s in ("-0", "") else s
+
+
+def module_string(word):
+    return "".join(s + (f"({','.join(fmt(v) for v in vals)})" if vals else "") for s, vals in word)

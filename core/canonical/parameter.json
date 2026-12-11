@@ -61,18 +61,19 @@
    "id": "lsystem.polystichum-munitum.axiom",
    "label": "axiom",
    "kind": "parameter",
-   "value": "[<<<<A][<<A][A][>>A][>>>>A]",
+   "value": "[<<<<A(0)][<<A(0)][A(0)][>>A(0)][>>>>A(0)]",
    "type": "grammar",
    "definition": "Sword fern: clump of once-pinnate fronds",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",
-    "iat": "2026-12-10",
+    "iat": "2026-12-11",
     "retrieved": null
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.polystichum-munitum}"
+    "taxon": "{taxon.polystichum-munitum}",
+    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet, so the drawn plant is unchanged."
    }
   },
   {
@@ -164,20 +165,40 @@
    "label": "rules",
    "kind": "parameter",
    "value": {
-    "A": "F[+P]F[-P]'A",
-    "P": "FFL"
+    "A": {
+     "params": [
+      "i"
+     ],
+     "cases": [
+      {
+       "condition": "i < {lsystem.polystichum-munitum.iterations}",
+       "successor": "F[+P(i / {lsystem.polystichum-munitum.iterations})]F[-P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"
+      }
+     ]
+    },
+    "P": {
+     "params": [
+      "t"
+     ],
+     "cases": [
+      {
+       "successor": "FFL"
+      }
+     ]
+    }
    },
    "type": "grammar",
    "definition": "Sword fern: clump of once-pinnate fronds",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",
-    "iat": "2026-12-10",
+    "iat": "2026-12-11",
     "retrieved": null
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.polystichum-munitum}"
+    "taxon": "{taxon.polystichum-munitum}",
+    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet, so the drawn plant is unchanged."
    }
   },
   {

@@ -1,0 +1,12 @@
+{
+  "about": "A condition that does not parse.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.A.cases.0.condition",
+      "value": "i < < 2"
+    }
+  ],
+  "error": "does not parse"
+}

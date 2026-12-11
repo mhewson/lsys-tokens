@@ -1,0 +1,12 @@
+{
+  "about": "A module used with fewer parameters than its rule declares.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.axiom",
+      "path": "value",
+      "value": "[A][A(0)]"
+    }
+  ],
+  "error": "module A takes 1 parameter(s), given 0"
+}

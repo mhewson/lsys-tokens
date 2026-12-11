@@ -30,6 +30,7 @@
  "files": [
   "alias.json",
   "field.json",
+  "measurement.json",
   "occurrence.json",
   "parameter.json",
   "structure.json",

@@ -17,6 +17,12 @@ Everything outside `core/` depends on **the contract**, never on core's code:
 
 Consumers declare a dependency on `@lsys-tokens/core` and read files through its package exports: `@lsys-tokens/core/dist/<target>/<file>`, `@lsys-tokens/core/schema.json`, `@lsys-tokens/core/manifest.json`. Nothing else is exported, so importing `intake/` or `build/` (or a relative path into `core/`) is not allowed. A breaking change to `dist/` layout or the schema bumps `schemaVersion` and core's major (minor while 0.x) version.
 
+CI enforces this (both run on every push and pull request; see `.github/workflows/build.yml`):
+
+- `npm run check:contract` (`scripts/check-contract.mjs`, also part of `npm run all`) fails if a file under `apps/` or `examples/` uses a relative path into `core/` or imports an `@lsys-tokens/core/...` path that core's `exports` doesn't list.
+- `npm run check:schema-version -- <base-ref>` (`scripts/check-schema-version.mjs`, pull requests only) fails if `canonical/schema.json` changed, or files were added to or removed from `dist/`, without a change to `SCHEMA_VERSION` in `intake/__main__.py`. Value changes inside existing dist files don't count.
+- Both `package.json` files declare `"engines": {"node": ">=20.6"}` (`import.meta.resolve` needs 20.6).
+
 ## Stages
 Three stages with hard boundaries. Each stage reads only from the one before it.
 

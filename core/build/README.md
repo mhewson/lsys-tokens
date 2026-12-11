@@ -6,7 +6,7 @@ Node: canonical → `dist/`. `build.mjs` loads `canonical/`, runs each target in
 |---|---|
 | `build.mjs` | loader and target list |
 | `targets/<id>.mjs` | one output each: `{id, audience, formats, run(ctx)}`, writing into `dist/<id>/` |
-| `lib.mjs` | shared helpers (reference resolution, CSV, file writing) |
+| `lib.mjs` | shared helpers: `loadCanonical()` (`{manifest, records, byId (a Map), ofKind(k)}`, the same fields a target's `run` gets), `refId(v)` (`"{x.y}"` → `"x.y"`, else null; follow it with `byId`), `put(tree, path, leaf)`, `toCSV`/`parseCSV`, `xmlEsc`, `zipStore` (deterministic stored zip). Use these rather than reading the file |
 | `vocab.mjs` | vocabulary entries shared by `glossary` and `linked-data` |
 
 ## Contract with neighbours

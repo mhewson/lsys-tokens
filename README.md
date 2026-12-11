@@ -47,14 +47,15 @@ Needs Python 3.9+ (standard library only) and Node 20+ (`npm install` once, for 
 - L-system grammars, angles, iterations and the rachis alias are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`.
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
-## Gaps found (next candidates)
-1. **No measured morphology yet.** Pull branching angles from trait data or measure specimen images, then flip parameters from `unverified` to `active` with real provenance.
-2. **Split angles still share one value.** Each species' two angles are equal (fern 14/14, bracken 55/55, fir 72/72), carried over from v0.1. The sword fern's pinnae at 14° are clearly too narrow.
-3. **Darwin Core round-trip is still one-way.** The build re-reads its own export. A real test would import an external DwC archive and export it unchanged.
-4. **CIDOC-CRM target not started.** The bridge: herbarium specimens are both museum objects and occurrence records.
-5. **No plant-modelling target.** L-system users work in tools like L-Py; a grammar export for them would be the domain-native counterpart to the web example.
-6. **Only one hand alias,** and its match type (`skos:closeMatch`) is our own call. Check our other names ("frond", "pinna", "pinnule", "needle") the same way.
-7. **Linked-data output is checked as JSON only,** not yet loaded into an RDF tool.
+## Backlog
+Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude). Each is written to be picked up cold.
+- #4 Measure sword fern angles: the first `active` parameters (split angles still share one value: fern 14/14, bracken 55/55, fir 72/72)
+- #5 Darwin Core: import an external archive and re-export it unchanged
+- #6 CIDOC-CRM target · #8 Plant-modelling (L-Py) target
+- #7 Alias audit: frond, pinna, pinnule, needle
+- #9 Validate linked-data output with an RDF library
+- #10 Refresh PO and DwC snapshots
+- #3 Example viewer rebuilt with shadcn/ui
 
 ## Changelog
 - **v0.3** (2026-12): Restructure. Intake split into per-source adapters (fetch → snapshot → normalize). `canonical/` is now the committed source of truth (one file per kind, JSON Schema, manifest), and occurrences are canonical records instead of bypassing it. Hand-set values moved out of code into `sources/hand/`. A validator enforces the schema, references, turn bindings and "hand values are never active". Outputs are now build targets aimed at consumer tools: design tokens (via Style Dictionary), Darwin Core archive, JSON-LD/SKOS, CSV tables. The web viewer moved to `examples/`. Outputs are deterministic (no build timestamps). Values unchanged.

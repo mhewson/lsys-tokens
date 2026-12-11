@@ -8,7 +8,7 @@ The aim is that each kind of consumer gets the format their own tools already re
 | `darwin-core` | Biodiversity tools (GBIF IPT, R, OpenRefine) | Darwin Core archive: `occurrence.csv` + `meta.xml` | built |
 | `linked-data` | Ontology / semantic-web tools | JSON-LD with SKOS, Darwin Core, PROV | built |
 | `tables` | Data analysis (R, pandas, spreadsheets) | One CSV per record kind | built |
-| `plant-modelling` | L-system tools (e.g. L-Py) | Grammar files | idea |
+| `plant-modelling` | L-system tools (L-Py / OpenAlea) | One `.lpy` grammar per species; turns resolved to angle constants, length as a module parameter | built (syntax checked against the L-Py docs; not yet run in L-Py) |
 | `cidoc-crm` | Museum / collections systems | CIDOC-CRM RDF | idea |
 
 `core/dist/README.md` is generated from the target modules, so it always matches what was built.

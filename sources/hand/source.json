@@ -1,0 +1,13 @@
+{
+ "name": "hand",
+ "url": null,
+ "iss": "lsys-tokens authors",
+ "version": "edited in place",
+ "retrieved": null,
+ "files": [
+  "structures.json",
+  "aliases.json",
+  "lsystem.json"
+ ],
+ "note": "Values we set ourselves. Never fetched; every record from here is status=unverified."
+}

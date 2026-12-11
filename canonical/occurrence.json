@@ -1,0 +1,605 @@
+{
+ "kind": "occurrence",
+ "records": [
+  {
+   "id": "occurrence.gbif-3404203462",
+   "label": "Pteridium aquilinum 2021-06-09",
+   "kind": "occurrence",
+   "value": "https://doi.org/10.58052/NEON0514P",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3404203462",
+     "iri": "https://www.gbif.org/occurrence/3404203462"
+    }
+   ],
+   "provenance": {
+    "iss": "NEON",
+    "iat": "2026-12-04",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "dwc": {
+     "occurrenceID": "https://doi.org/10.58052/NEON0514P",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pteridium aquilinum (L.) Kuhn",
+     "taxonID": "5275012",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dennstaedtiaceae",
+     "genus": "Pteridium",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 45.763636,
+     "decimalLongitude": -122.330485,
+     "eventDate": "2021-06-09",
+     "institutionCode": "NEON"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-4062226444",
+   "label": "Pteridium aquilinum 2022-08-08",
+   "kind": "occurrence",
+   "value": "urn:catalog:MO:Tropicos:103253532",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "4062226444",
+     "iri": "https://www.gbif.org/occurrence/4062226444"
+    }
+   ],
+   "provenance": {
+    "iss": "GBIF",
+    "iat": "2026-12-09",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "dwc": {
+     "occurrenceID": "urn:catalog:MO:Tropicos:103253532",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+     "taxonID": "5275012",
+     "taxonRank": "SUBSPECIES",
+     "kingdom": "Plantae",
+     "family": "Dennstaedtiaceae",
+     "genus": "Pteridium",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.695556,
+     "decimalLongitude": -121.111667,
+     "eventDate": "2022-08-08",
+     "institutionCode": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5052323515",
+   "label": "Pseudotsuga menziesii 2023-06-09",
+   "kind": "occurrence",
+   "value": "a4f7f0b5-a1d7-4b06-b656-08801d83721a",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5052323515",
+     "iri": "https://www.gbif.org/occurrence/5052323515"
+    }
+   ],
+   "provenance": {
+    "iss": "MSC",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "dwc": {
+     "occurrenceID": "a4f7f0b5-a1d7-4b06-b656-08801d83721a",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pseudotsuga menziesii (Mirb.) Franco",
+     "taxonID": "2685796",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Pinaceae",
+     "genus": "Pseudotsuga",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": "",
+     "decimalLongitude": "",
+     "eventDate": "2023-06-09",
+     "institutionCode": "MSC"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5887265040",
+   "label": "Pteridium aquilinum 2024-06-26",
+   "kind": "occurrence",
+   "value": "8ec8212d-8425-451c-ae2b-13f5c4ab724e",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5887265040",
+     "iri": "https://www.gbif.org/occurrence/5887265040"
+    }
+   ],
+   "provenance": {
+    "iss": "WTU",
+    "iat": "2026-11-05",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "dwc": {
+     "occurrenceID": "8ec8212d-8425-451c-ae2b-13f5c4ab724e",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pteridium aquilinum (L.) Kuhn",
+     "taxonID": "5275012",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dennstaedtiaceae",
+     "genus": "Pteridium",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.496912,
+     "decimalLongitude": -121.084192,
+     "eventDate": "2024-06-26",
+     "institutionCode": "WTU"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5887301979",
+   "label": "Pseudotsuga menziesii 2024-07-15",
+   "kind": "occurrence",
+   "value": "63b48a3d-8b71-4631-aa03-d6f18ab75bb4",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5887301979",
+     "iri": "https://www.gbif.org/occurrence/5887301979"
+    }
+   ],
+   "provenance": {
+    "iss": "WTU",
+    "iat": "2026-11-05",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "dwc": {
+     "occurrenceID": "63b48a3d-8b71-4631-aa03-d6f18ab75bb4",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pseudotsuga menziesii var. menziesii",
+     "taxonID": "2685796",
+     "taxonRank": "VARIETY",
+     "kingdom": "Plantae",
+     "family": "Pinaceae",
+     "genus": "Pseudotsuga",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.85445,
+     "decimalLongitude": -121.25879,
+     "eventDate": "2024-07-15",
+     "institutionCode": "WTU"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5887353422",
+   "label": "Pseudotsuga menziesii 2024-07-10",
+   "kind": "occurrence",
+   "value": "0f6090c9-370d-456c-a551-650de3bb9993",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5887353422",
+     "iri": "https://www.gbif.org/occurrence/5887353422"
+    }
+   ],
+   "provenance": {
+    "iss": "WTU",
+    "iat": "2026-11-05",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "dwc": {
+     "occurrenceID": "0f6090c9-370d-456c-a551-650de3bb9993",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+     "taxonID": "2685796",
+     "taxonRank": "VARIETY",
+     "kingdom": "Plantae",
+     "family": "Pinaceae",
+     "genus": "Pseudotsuga",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 47.46345,
+     "decimalLongitude": -120.96522,
+     "eventDate": "2024-07-10",
+     "institutionCode": "WTU"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5887391524",
+   "label": "Polystichum munitum 2025-03-31",
+   "kind": "occurrence",
+   "value": "7f90ee34-ecdc-467a-981c-c0a576f106a7",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5887391524",
+     "iri": "https://www.gbif.org/occurrence/5887391524"
+    }
+   ],
+   "provenance": {
+    "iss": "WTU",
+    "iat": "2026-11-05",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "7f90ee34-ecdc-467a-981c-c0a576f106a7",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 47.652,
+     "decimalLongitude": -122.31,
+     "eventDate": "2025-03-31",
+     "institutionCode": "WTU"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5887450622",
+   "label": "Polystichum munitum 2025-05-13",
+   "kind": "occurrence",
+   "value": "195bd1ca-228e-4e0e-9936-a1bcee463193",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5887450622",
+     "iri": "https://www.gbif.org/occurrence/5887450622"
+    }
+   ],
+   "provenance": {
+    "iss": "WTU",
+    "iat": "2026-11-05",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "195bd1ca-228e-4e0e-9936-a1bcee463193",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 47.26725,
+     "decimalLongitude": -121.16667,
+     "eventDate": "2025-05-13",
+     "institutionCode": "WTU"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6176437144",
+   "label": "Polystichum munitum 2025-03-19",
+   "kind": "occurrence",
+   "value": "5e93884f-f607-4f80-a2e6-0ec17047d042",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6176437144",
+     "iri": "https://www.gbif.org/occurrence/6176437144"
+    }
+   ],
+   "provenance": {
+    "iss": "SRP",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "5e93884f-f607-4f80-a2e6-0ec17047d042",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 47.5436,
+     "decimalLongitude": -121.8377,
+     "eventDate": "2025-03-19",
+     "institutionCode": "SRP"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6176460438",
+   "label": "Polystichum munitum 2024-03-23",
+   "kind": "occurrence",
+   "value": "ad53015a-b5d2-47e0-a533-a35a2f00d13c",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6176460438",
+     "iri": "https://www.gbif.org/occurrence/6176460438"
+    }
+   ],
+   "provenance": {
+    "iss": "ID",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "ad53015a-b5d2-47e0-a533-a35a2f00d13c",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.868771,
+     "decimalLongitude": -117.150925,
+     "eventDate": "2024-03-23",
+     "institutionCode": "ID"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6490984875",
+   "label": "Pteridium aquilinum 2025-07-27",
+   "kind": "occurrence",
+   "value": "9468606f-091e-4094-ba72-4c24a81327da",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6490984875",
+     "iri": "https://www.gbif.org/occurrence/6490984875"
+    }
+   ],
+   "provenance": {
+    "iss": "WS",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "dwc": {
+     "occurrenceID": "9468606f-091e-4094-ba72-4c24a81327da",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+     "taxonID": "5275012",
+     "taxonRank": "SUBSPECIES",
+     "kingdom": "Plantae",
+     "family": "Dennstaedtiaceae",
+     "genus": "Pteridium",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.11948,
+     "decimalLongitude": -117.51048,
+     "eventDate": "2025-07-27",
+     "institutionCode": "WS"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6490986767",
+   "label": "Pseudotsuga menziesii 2025-08-31",
+   "kind": "occurrence",
+   "value": "6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6490986767",
+     "iri": "https://www.gbif.org/occurrence/6490986767"
+    }
+   ],
+   "provenance": {
+    "iss": "WS",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "dwc": {
+     "occurrenceID": "6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+     "taxonID": "2685796",
+     "taxonRank": "VARIETY",
+     "kingdom": "Plantae",
+     "family": "Pinaceae",
+     "genus": "Pseudotsuga",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.082744,
+     "decimalLongitude": -117.793663,
+     "eventDate": "2025-08-31",
+     "institutionCode": "WS"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6490987389",
+   "label": "Pteridium aquilinum 2025-07-06",
+   "kind": "occurrence",
+   "value": "067c8ed3-88de-47a4-a1b2-40a6a4cbded3",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6490987389",
+     "iri": "https://www.gbif.org/occurrence/6490987389"
+    }
+   ],
+   "provenance": {
+    "iss": "WS",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "dwc": {
+     "occurrenceID": "067c8ed3-88de-47a4-a1b2-40a6a4cbded3",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pteridium aquilinum subsp. pubescens (Underw.) J.A.Thomson, Mickel & Mehltr.",
+     "taxonID": "5275012",
+     "taxonRank": "SUBSPECIES",
+     "kingdom": "Plantae",
+     "family": "Dennstaedtiaceae",
+     "genus": "Pteridium",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.19485,
+     "decimalLongitude": -117.66084,
+     "eventDate": "2025-07-06",
+     "institutionCode": "WS"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6490992748",
+   "label": "Pseudotsuga menziesii 2025-07-27",
+   "kind": "occurrence",
+   "value": "3fa9b08a-0da2-486b-a2d8-0873d156f06d",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6490992748",
+     "iri": "https://www.gbif.org/occurrence/6490992748"
+    }
+   ],
+   "provenance": {
+    "iss": "WS",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "dwc": {
+     "occurrenceID": "3fa9b08a-0da2-486b-a2d8-0873d156f06d",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Pseudotsuga menziesii var. glauca (Beissn.) Franco",
+     "taxonID": "2685796",
+     "taxonRank": "VARIETY",
+     "kingdom": "Plantae",
+     "family": "Pinaceae",
+     "genus": "Pseudotsuga",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.122142,
+     "decimalLongitude": -117.50885,
+     "eventDate": "2025-07-27",
+     "institutionCode": "WS"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6555640337",
+   "label": "Polystichum munitum 2026-07-12",
+   "kind": "occurrence",
+   "value": "ea66ea47-dfd8-4a90-a43d-20684618535c",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6555640337",
+     "iri": "https://www.gbif.org/occurrence/6555640337"
+    }
+   ],
+   "provenance": {
+    "iss": "WS",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "ea66ea47-dfd8-4a90-a43d-20684618535c",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 46.871044,
+     "decimalLongitude": -117.148496,
+     "eventDate": "2026-07-12",
+     "institutionCode": "WS"
+    }
+   }
+  }
+ ]
+}

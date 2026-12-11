@@ -1,0 +1,11 @@
+{
+ "name": "dwc",
+ "url": "https://raw.githubusercontent.com/tdwg/dwc/master/vocabulary/term_versions.csv",
+ "iss": "tdwg/dwc",
+ "version": "term_versions.csv @ master",
+ "retrieved": null,
+ "files": [
+  "dwc_terms.csv"
+ ],
+ "note": "Snapshot taken before v0.3; exact retrieval time not recorded. Run `python3 -m intake fetch dwc` to refresh."
+}

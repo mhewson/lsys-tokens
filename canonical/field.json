@@ -1,0 +1,341 @@
+{
+ "kind": "field",
+ "records": [
+  {
+   "id": "field.dwc.basisOfRecord",
+   "label": "Basis Of Record",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/basisOfRecord",
+   "type": "iri",
+   "definition": "The specific nature of the data record.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "basisOfRecord",
+     "iri": "http://rs.tdwg.org/dwc/terms/basisOfRecord"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2023-09-13",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 1
+   }
+  },
+  {
+   "id": "field.dwc.countryCode",
+   "label": "Country Code",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/countryCode",
+   "type": "iri",
+   "definition": "The standard code for the country in which the dcterms:Location occurs.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "countryCode",
+     "iri": "http://rs.tdwg.org/dwc/terms/countryCode"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 8
+   }
+  },
+  {
+   "id": "field.dwc.decimalLatitude",
+   "label": "Decimal Latitude",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/decimalLatitude",
+   "type": "iri",
+   "definition": "A geographic latitude (in decimal degrees, using the spatial reference system given in dwc:geodeticDatum) of a dcterms:Location.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "decimalLatitude",
+     "iri": "http://rs.tdwg.org/dwc/terms/decimalLatitude"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 10
+   }
+  },
+  {
+   "id": "field.dwc.decimalLongitude",
+   "label": "Decimal Longitude",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/decimalLongitude",
+   "type": "iri",
+   "definition": "A geographic longitude (in decimal degrees, using the spatial reference system given in dwc:geodeticDatum) of a dcterms:Location.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "decimalLongitude",
+     "iri": "http://rs.tdwg.org/dwc/terms/decimalLongitude"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 11
+   }
+  },
+  {
+   "id": "field.dwc.eventDate",
+   "label": "Event Date",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/eventDate",
+   "type": "iri",
+   "definition": "A date-time or time interval during which a dwc:Event occurred.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "eventDate",
+     "iri": "http://rs.tdwg.org/dwc/terms/eventDate"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 12
+   }
+  },
+  {
+   "id": "field.dwc.family",
+   "label": "Family",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/family",
+   "type": "iri",
+   "definition": "The full scientific name of the family in which the dwc:Taxon is classified.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "family",
+     "iri": "http://rs.tdwg.org/dwc/terms/family"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2023-06-28",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 6
+   }
+  },
+  {
+   "id": "field.dwc.genus",
+   "label": "Genus",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/genus",
+   "type": "iri",
+   "definition": "The full scientific name of the genus in which the dwc:Taxon is classified.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "genus",
+     "iri": "http://rs.tdwg.org/dwc/terms/genus"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2023-06-28",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 7
+   }
+  },
+  {
+   "id": "field.dwc.institutionCode",
+   "label": "Institution Code",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/institutionCode",
+   "type": "iri",
+   "definition": "A name (or acronym) in use by an institution having custody of a resource.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "institutionCode",
+     "iri": "http://rs.tdwg.org/dwc/terms/institutionCode"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 13
+   }
+  },
+  {
+   "id": "field.dwc.kingdom",
+   "label": "Kingdom",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/kingdom",
+   "type": "iri",
+   "definition": "The full scientific name of the kingdom in which the dwc:Taxon is classified.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "kingdom",
+     "iri": "http://rs.tdwg.org/dwc/terms/kingdom"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2023-06-28",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 5
+   }
+  },
+  {
+   "id": "field.dwc.occurrenceID",
+   "label": "Occurrence ID",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/occurrenceID",
+   "type": "iri",
+   "definition": "An identifier for a dwc:Occurrence (as opposed to a particular digital record of a dwc:Occurrence).",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "occurrenceID",
+     "iri": "http://rs.tdwg.org/dwc/terms/occurrenceID"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 0
+   }
+  },
+  {
+   "id": "field.dwc.scientificName",
+   "label": "Scientific Name",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/scientificName",
+   "type": "iri",
+   "definition": "The full scientific name, with authorship and date information if known. When forming part of a dwc:Identification, this should be the name in lowest level taxonomic rank that can be determined.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "scientificName",
+     "iri": "http://rs.tdwg.org/dwc/terms/scientificName"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 2
+   }
+  },
+  {
+   "id": "field.dwc.stateProvince",
+   "label": "First Order Division",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/stateProvince",
+   "type": "iri",
+   "definition": "The name of the next smaller administrative region than country (state, province, canton, department, region, etc.) in which the dcterms:Location occurs.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "stateProvince",
+     "iri": "http://rs.tdwg.org/dwc/terms/stateProvince"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2023-06-28",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 9
+   }
+  },
+  {
+   "id": "field.dwc.taxonID",
+   "label": "Taxon ID",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/taxonID",
+   "type": "iri",
+   "definition": "An identifier for a dwc:Taxon.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "taxonID",
+     "iri": "http://rs.tdwg.org/dwc/terms/taxonID"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 3
+   }
+  },
+  {
+   "id": "field.dwc.taxonRank",
+   "label": "Taxon Rank",
+   "kind": "field",
+   "value": "http://rs.tdwg.org/dwc/terms/taxonRank",
+   "type": "iri",
+   "definition": "The taxonomic rank of the most specific name in the dwc:scientificName.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "taxonRank",
+     "iri": "http://rs.tdwg.org/dwc/terms/taxonRank"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2026-05-26",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 4
+   }
+  }
+ ]
+}

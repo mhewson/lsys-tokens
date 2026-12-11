@@ -1,0 +1,22 @@
+{
+ "name": "gbif",
+ "url": "https://api.gbif.org/v1/",
+ "iss": "GBIF",
+ "version": "GBIF Backbone Taxonomy + occurrence index",
+ "retrieved": "2026-12-11T00:16:50Z",
+ "files": [
+  "match_Polystichum_munitum.json",
+  "count_Polystichum_munitum.json",
+  "occurrences_Polystichum_munitum.json",
+  "match_Pteridium_aquilinum.json",
+  "count_Pteridium_aquilinum.json",
+  "occurrences_Pteridium_aquilinum.json",
+  "match_Pseudotsuga_menziesii.json",
+  "count_Pseudotsuga_menziesii.json",
+  "occurrences_Pseudotsuga_menziesii.json"
+ ],
+ "query": {
+  "stateProvince": "Washington",
+  "sample": 5
+ }
+}

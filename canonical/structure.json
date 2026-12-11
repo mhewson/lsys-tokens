@@ -1,0 +1,224 @@
+{
+ "kind": "structure",
+ "records": [
+  {
+   "id": "structure.branch",
+   "label": "branch",
+   "kind": "structure",
+   "value": "PO:0025073",
+   "type": "ontology-term",
+   "definition": "A shoot axis (PO:00025029) that develops from an axillary bud meristem (PO:0000232) or from equal divisions of a meristematic apical cell (PO:0030007).",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0025073",
+     "iri": "http://purl.obolibrary.org/obo/PO_0025073"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "["
+   }
+  },
+  {
+   "id": "structure.compound-leaf",
+   "label": "compound leaf",
+   "kind": "structure",
+   "value": "PO:0020043",
+   "type": "ontology-term",
+   "definition": "A leaf having two or more distinct leaflets that are evident as such from early in development.",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0020043",
+     "iri": "http://purl.obolibrary.org/obo/PO_0020043"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "C"
+   }
+  },
+  {
+   "id": "structure.leaf",
+   "label": "leaf",
+   "kind": "structure",
+   "value": "PO:0025034",
+   "type": "ontology-term",
+   "definition": "A phyllome (PO:0006001) that is not associated with a reproductive structure.",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0025034",
+     "iri": "http://purl.obolibrary.org/obo/PO_0025034"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "L"
+   }
+  },
+  {
+   "id": "structure.leaf-rachis",
+   "label": "leaf rachis",
+   "kind": "structure",
+   "value": "PO:0020055",
+   "type": "ontology-term",
+   "definition": "A stalk (PO:0025066) that is the main axis of a pinnate or more highly compound leaf, that bears leaflets or divisions of the axis.",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0020055",
+     "iri": "http://purl.obolibrary.org/obo/PO_0020055"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "R",
+    "aliases": [
+     "rachis"
+    ]
+   }
+  },
+  {
+   "id": "structure.leaflet",
+   "label": "leaflet",
+   "kind": "structure",
+   "value": "PO:0020049",
+   "type": "ontology-term",
+   "definition": "A cardinal organ part (PO:0025001) that is one of the ultimate segments of a compound leaf (PO:0020043).",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0020049",
+     "iri": "http://purl.obolibrary.org/obo/PO_0020049"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "P"
+   }
+  },
+  {
+   "id": "structure.shoot-axis",
+   "label": "shoot axis",
+   "kind": "structure",
+   "value": "PO:0025029",
+   "type": "ontology-term",
+   "definition": "A plant axis (PO:0025004) that is part of a shoot system (PO:0009006).",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0025029",
+     "iri": "http://purl.obolibrary.org/obo/PO_0025029"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "A"
+   }
+  },
+  {
+   "id": "structure.stem-internode",
+   "label": "stem internode",
+   "kind": "structure",
+   "value": "PO:0020142",
+   "type": "ontology-term",
+   "definition": "A shoot axis internode (PO:0005005) that is part of a stem (PO:0009047).",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0020142",
+     "iri": "http://purl.obolibrary.org/obo/PO_0020142"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "F"
+   }
+  },
+  {
+   "id": "structure.stem-node",
+   "label": "stem node",
+   "kind": "structure",
+   "value": "PO:0020141",
+   "type": "ontology-term",
+   "definition": "A shoot axis node (PO:0005004) that is part of a stem (PO:0009047).",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0020141",
+     "iri": "http://purl.obolibrary.org/obo/PO_0020141"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "N"
+   }
+  },
+  {
+   "id": "structure.strobilus",
+   "label": "strobilus",
+   "kind": "structure",
+   "value": "PO:0025083",
+   "type": "ontology-term",
+   "definition": "A reproductive shoot system (PO:0025082) consisting of a number of sporophylls (PO:0009026) or plant ovule (PO:0020003)-bearing modified leaves (PO:0025034) grouped terminally on a stem (PO:0009047).",
+   "sources": [
+    {
+     "system": "PO",
+     "id": "PO:0025083",
+     "iri": "http://purl.obolibrary.org/obo/PO_0025083"
+    }
+   ],
+   "provenance": {
+    "iss": "Planteome/plant-ontology",
+    "iat": "releases/2026-01-09",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "lsystemSymbol": "S"
+   }
+  }
+ ]
+}

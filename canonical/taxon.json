@@ -1,0 +1,83 @@
+{
+ "kind": "taxon",
+ "records": [
+  {
+   "id": "taxon.polystichum-munitum",
+   "label": "Polystichum munitum (Kaulf.) C.Presl",
+   "kind": "taxon",
+   "value": "2651122",
+   "type": "gbif-taxon-key",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2651122",
+     "iri": "https://www.gbif.org/species/2651122"
+    }
+   ],
+   "provenance": {
+    "iss": "GBIF Backbone Taxonomy",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "family": "Dryopteridaceae",
+    "rank": "SPECIES",
+    "occurrencesInWashington": 15167
+   }
+  },
+  {
+   "id": "taxon.pseudotsuga-menziesii",
+   "label": "Pseudotsuga menziesii (Mirb.) Franco",
+   "kind": "taxon",
+   "value": "2685796",
+   "type": "gbif-taxon-key",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2685796",
+     "iri": "https://www.gbif.org/species/2685796"
+    }
+   ],
+   "provenance": {
+    "iss": "GBIF Backbone Taxonomy",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "family": "Pinaceae",
+    "rank": "SPECIES",
+    "occurrencesInWashington": 9944
+   }
+  },
+  {
+   "id": "taxon.pteridium-aquilinum",
+   "label": "Pteridium aquilinum (L.) Kuhn",
+   "kind": "taxon",
+   "value": "5275012",
+   "type": "gbif-taxon-key",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5275012",
+     "iri": "https://www.gbif.org/species/5275012"
+    }
+   ],
+   "provenance": {
+    "iss": "GBIF Backbone Taxonomy",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-11T00:16:50Z"
+   },
+   "status": "active",
+   "context": {
+    "family": "Dennstaedtiaceae",
+    "rank": "SPECIES",
+    "occurrencesInWashington": 6851
+   }
+  }
+ ]
+}

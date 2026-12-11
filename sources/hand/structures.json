@@ -1,0 +1,7 @@
+{
+ "about": "L-system symbol -> OUR name for the plant structure it draws. Names are resolved to Plant Ontology terms through the alias layer.",
+ "symbols": {
+  "F": "stem internode", "N": "stem node", "A": "shoot axis", "[": "branch",
+  "L": "leaf", "P": "leaflet", "C": "compound leaf", "R": "rachis", "S": "strobilus"
+ }
+}

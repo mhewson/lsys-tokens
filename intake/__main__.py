@@ -1,0 +1,38 @@
+"""python3 -m intake fetch [po dwc gbif]   refresh source snapshots (network)
+python3 -m intake normalize             snapshots + hand values -> canonical/ (offline), then validate
+python3 -m intake validate              check canonical/ only"""
+import sys
+from . import dwc, gbif, hand, po, validate
+from .common import CANON, manifest, write_json
+
+ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif}  # hand/ is edited by people, never fetched
+SCHEMA_VERSION = "0.3"
+
+
+def normalize():
+    h = hand.load()
+    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + hand.normalize(h)
+    by_kind = {}
+    for r in records: by_kind.setdefault(r["kind"], []).append(r)
+    for f in CANON.glob("*.json"):
+        if f.stem not in ("manifest", "schema") and f.stem not in by_kind: f.unlink()
+    for kind, rs in by_kind.items():
+        write_json(CANON / f"{kind}.json", {"kind": kind, "records": sorted(rs, key=lambda r: r["id"])})
+    srcs = {n: {k: manifest(n).get(k) for k in ("url", "version", "retrieved")} for n in ADAPTERS}
+    srcs["hand"] = {k: manifest("hand").get(k) for k in ("url", "version", "retrieved")}
+    write_json(CANON / "manifest.json", {"schemaVersion": SCHEMA_VERSION, "sources": srcs,
+                                         "files": sorted(f"{k}.json" for k in by_kind)})
+    validate.run()
+
+
+def main(argv):
+    cmd, args = (argv[0] if argv else "normalize"), argv[1:]
+    if cmd == "fetch":
+        for n in args or ADAPTERS:
+            print("fetch", n); ADAPTERS[n].fetch()
+    elif cmd == "normalize": normalize()
+    elif cmd == "validate": validate.run()
+    else: sys.exit(__doc__)
+
+
+main(sys.argv[1:])

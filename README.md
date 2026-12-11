@@ -1,30 +1,63 @@
-# lsys-tokens v0.2
+# lsys-tokens v0.3
 
-Public plant vocabularies → one canonical schema → semantic tokens → L-system plants.
+Public plant vocabularies → **one canonical schema** → outputs for whatever tools a consumer already uses.
 
-Run: `python3 pipeline.py` (needs internet access to api.gbif.org; Python standard library only).
+It applies design-system practice (semantic tokens, references, provenance, one source of truth) to research vocabularies: the Plant Ontology, Darwin Core and GBIF, plus hand-set L-system grammars that grow plants from the data.
 
-## Flow
-- **Intake:** `raw/po.obo` (Plant Ontology, 2026-01-09 release), `raw/dwc_terms.csv` (Darwin Core term list), GBIF API (taxa, Washington record counts, 15 specimen records).
-- **Canonical:** `out/canonical.json`. Every record has the same shape: id, label, kind, value, type, definition, sources, provenance (`iss`/`iat`, borrowed from JWT), status, context (borrowed from OpenFeature).
-- **Alias layer:** our name → source term. Lookup order: PO term name, then PO EXACT synonym (`status: active`), then a hand mapping in `HAND_ALIASES` (`status: unverified`, `iss: hand-mapping`). Each alias is a `kind: alias` record whose value is a DTCG reference to the structure token (e.g. `alias.rachis` → `{structure.leaf-rachis}`), with the SKOS match type and the reasoning in `definition`.
-- **Semantic angle tokens:** each species has per-structure angle tokens (`lsystem.<sp>.angle.<structure>`) and a `turns` token that binds each turn symbol pair (`+ -`, `< >`) to one angle token by DTCG reference. The pipeline fails if a grammar uses a turn symbol that isn't bound.
-- **Exports:** `out/tokens.dtcg.json` (DTCG), `out/occurrences.dwc.csv` (Darwin Core), `out/viewer.html` (reads the tokens).
+```mermaid
+flowchart LR
+  subgraph intake["intake/ (Python)"]
+    PO[Plant Ontology] --> S
+    DWC[Darwin Core terms] --> S
+    GBIF[GBIF REST API] --> S
+    S["sources/ snapshots"] --> N[normalize]
+    H["sources/hand/ (people edit)"] --> N
+  end
+  N --> C[("canonical/ (source of truth)")]
+  C --> V{validate}
+  V --> B["build/ (Node)"]
+  B --> T1["dist/design-tokens (DTCG via Style Dictionary)"]
+  B --> T2["dist/darwin-core (DwC-A)"]
+  B --> T3["dist/linked-data (JSON-LD, SKOS)"]
+  B --> T4["dist/tables (CSV)"]
+  T1 -.-> E["examples/web-viewer"]
+```
+
+## Use it
+| I want to… | Run |
+|---|---|
+| rebuild everything from the committed snapshots (offline) | `npm run all` |
+| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`), then `npm run all` |
+| only check canonical | `npm run validate` |
+| see the plants | `npm run example:viewer`, open `examples/web-viewer/viewer.html` |
+
+Needs Python 3.9+ (standard library only) and Node 20+ (`npm install` once, for Style Dictionary).
+
+## Where things live
+- `sources/<name>/`: raw snapshots exactly as fetched, plus `source.json` (url, version, retrieved). `sources/hand/` holds values we set ourselves.
+- `intake/`: one adapter per source: `fetch()` (network) and `normalize()` (offline, snapshot → records).
+- `canonical/`: the core artifact. One JSON file per record kind, `schema.json`, `manifest.json`. Committed and reviewed in diffs.
+- `build/`: one module per output target. Targets read only `canonical/`.
+- `dist/`: generated outputs, committed so consumers don't need to build. `dist/README.md` says what's there.
+- `examples/`: sample consumers of `dist/`, not part of the platform.
+- `docs/`: [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md).
 
 ## Honest status
-- Structure terms and taxa come from public sources (`status: active`).
-- L-system grammars, angles and iterations are hand estimates (`status: unverified`). They are not measured data.
-- The rachis alias is a judgement call (`status: unverified`): PO has no bare "rachis", only leaf rachis (PO:0020055) plus "inflorescence rachis" synonyms on other terms.
+- Structure terms, Darwin Core fields, taxa and occurrences come from public sources (`status: active`).
+- L-system grammars, angles, iterations and the rachis alias are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`.
+- The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
-## Gaps found (v0.3 candidates)
-1. ~~"rachis" is not a Plant Ontology term name.~~ Done in v0.2 (alias layer).
-2. ~~One `angle` token does two jobs.~~ Done in v0.2 (per-structure angle tokens).
-3. **No measured morphology yet.** Pull branching angles from trait data or measure specimen images, then flip parameters from `unverified` to `active` with real provenance.
-4. **The Darwin Core round-trip test is shallow.** It only re-reads its own export. A real test would import a DwC archive and export it again unchanged.
-5. **CIDOC-CRM export not started.** The bridge: herbarium specimens are both museum objects and occurrence records.
-6. **Split angles still share one value.** v0.2 kept the v0.1 numbers, so the two angles in each species are equal (fern 14/14, bracken 55/55, fir 72/72). The sword fern's pinnae at 14° are clearly too narrow. The tokens can now differ; they need real values (see gap 3).
-7. **Only one hand alias so far,** and its SKOS match type (`closeMatch`) is our own call. Worth checking other names we use (e.g. "frond", "pinna", "pinnule", "needle") against PO the same way.
+## Backlog
+Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude). Each is written to be picked up cold.
+- #4 Measure sword fern angles: the first `active` parameters (split angles still share one value: fern 14/14, bracken 55/55, fir 72/72)
+- #5 Darwin Core: import an external archive and re-export it unchanged
+- #6 CIDOC-CRM target · #8 Plant-modelling (L-Py) target
+- #7 Alias audit: frond, pinna, pinnule, needle
+- #9 Validate linked-data output with an RDF library
+- #10 Refresh PO and DwC snapshots
+- #3 Example viewer rebuilt with shadcn/ui
 
 ## Changelog
-- **v0.2** (2026-12): Alias layer (`kind: alias` records; `rachis` → `leaf rachis`, PO:0020055, hand mapping, unverified). The PO parser now reads synonyms. The single `angle` token per species is split into per-structure tokens (`frond-spread`, `pinna-divergence`, `pinnule-divergence`, `branch-divergence`, `needle-divergence`), with a `turns` token mapping symbols to them; the grammars use `< >` for the second structure. The viewer has one slider per angle token, plus turn and alias tables. Values are unchanged, and each plant draws exactly as in v0.1 (checked). Schema version 0.2.
+- **v0.3** (2026-12): Restructure. Intake split into per-source adapters (fetch → snapshot → normalize). `canonical/` is now the committed source of truth (one file per kind, JSON Schema, manifest), and occurrences are canonical records instead of bypassing it. Hand-set values moved out of code into `sources/hand/`. A validator enforces the schema, references, turn bindings and "hand values are never active". Outputs are now build targets aimed at consumer tools: design tokens (via Style Dictionary), Darwin Core archive, JSON-LD/SKOS, CSV tables. The web viewer moved to `examples/`. Outputs are deterministic (no build timestamps). Values unchanged.
+- **v0.2**: Alias layer (`rachis` → `leaf rachis`, PO:0020055, unverified). Single `angle` token split into per-structure tokens with a `turns` binding.
 - **v0.1**: First pipeline: PO + DwC + GBIF intake, canonical schema, DTCG and DwC exports, L-system viewer.

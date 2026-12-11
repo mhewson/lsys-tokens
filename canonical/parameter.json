@@ -1,0 +1,456 @@
+{
+ "kind": "parameter",
+ "records": [
+  {
+   "id": "lsystem.polystichum-munitum.angle.frond-spread",
+   "label": "angle.frond-spread",
+   "kind": "parameter",
+   "value": 14,
+   "type": "number",
+   "definition": "Angle between neighbouring fronds as they fan out from the rhizome",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "structure": "{structure.leaf}"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.angle.pinna-divergence",
+   "label": "angle.pinna-divergence",
+   "kind": "parameter",
+   "value": 14,
+   "type": "number",
+   "definition": "Angle between a pinna and the rachis it grows from",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "structure": "{structure.leaf-rachis}"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.axiom",
+   "label": "axiom",
+   "kind": "parameter",
+   "value": "[<<<<A][<<A][A][>>A][>>>>A]",
+   "type": "grammar",
+   "definition": "Sword fern: clump of once-pinnate fronds",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.iterations",
+   "label": "iterations",
+   "kind": "parameter",
+   "value": 14,
+   "type": "number",
+   "definition": "Sword fern: clump of once-pinnate fronds",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.rules",
+   "label": "rules",
+   "kind": "parameter",
+   "value": {
+    "A": "F[+P]F[-P]'A",
+    "P": "FFL"
+   },
+   "type": "grammar",
+   "definition": "Sword fern: clump of once-pinnate fronds",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.shrink",
+   "label": "shrink",
+   "kind": "parameter",
+   "value": 0.93,
+   "type": "number",
+   "definition": "Sword fern: clump of once-pinnate fronds",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.turns",
+   "label": "turns",
+   "kind": "parameter",
+   "value": {
+    "<": {
+     "angle": "{lsystem.polystichum-munitum.angle.frond-spread}",
+     "sign": 1
+    },
+    ">": {
+     "angle": "{lsystem.polystichum-munitum.angle.frond-spread}",
+     "sign": -1
+    },
+    "+": {
+     "angle": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+     "sign": 1
+    },
+    "-": {
+     "angle": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+     "sign": -1
+    }
+   },
+   "type": "grammar",
+   "definition": "Turn symbol -> angle token it rotates by (sign +1 left, -1 right)",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.angle.branch-divergence",
+   "label": "angle.branch-divergence",
+   "kind": "parameter",
+   "value": 72,
+   "type": "number",
+   "definition": "Angle between a lateral branch and the main stem",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "unit": "deg",
+    "structure": "{structure.branch}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.angle.needle-divergence",
+   "label": "angle.needle-divergence",
+   "kind": "parameter",
+   "value": 72,
+   "type": "number",
+   "definition": "Angle between a needle and the branch it grows from",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "unit": "deg",
+    "structure": "{structure.leaf}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.axiom",
+   "label": "axiom",
+   "kind": "parameter",
+   "value": "FFFA",
+   "type": "grammar",
+   "definition": "Douglas fir: central leader, near-horizontal whorled branches",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.iterations",
+   "label": "iterations",
+   "kind": "parameter",
+   "value": 16,
+   "type": "number",
+   "definition": "Douglas fir: central leader, near-horizontal whorled branches",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.rules",
+   "label": "rules",
+   "kind": "parameter",
+   "value": {
+    "A": "F[+B][-B]'A",
+    "B": "F[<L][>L]'B"
+   },
+   "type": "grammar",
+   "definition": "Douglas fir: central leader, near-horizontal whorled branches",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.shrink",
+   "label": "shrink",
+   "kind": "parameter",
+   "value": 0.9,
+   "type": "number",
+   "definition": "Douglas fir: central leader, near-horizontal whorled branches",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.turns",
+   "label": "turns",
+   "kind": "parameter",
+   "value": {
+    "+": {
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}",
+     "sign": 1
+    },
+    "-": {
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.branch-divergence}",
+     "sign": -1
+    },
+    "<": {
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}",
+     "sign": 1
+    },
+    ">": {
+     "angle": "{lsystem.pseudotsuga-menziesii.angle.needle-divergence}",
+     "sign": -1
+    }
+   },
+   "type": "grammar",
+   "definition": "Turn symbol -> angle token it rotates by (sign +1 left, -1 right)",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.angle.pinna-divergence",
+   "label": "angle.pinna-divergence",
+   "kind": "parameter",
+   "value": 55,
+   "type": "number",
+   "definition": "Angle between a pinna and the rachis it grows from",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "unit": "deg",
+    "structure": "{structure.leaf-rachis}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.angle.pinnule-divergence",
+   "label": "angle.pinnule-divergence",
+   "kind": "parameter",
+   "value": 55,
+   "type": "number",
+   "definition": "Angle between a pinnule and the pinna axis it grows from",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "unit": "deg",
+    "structure": "{structure.leaflet}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.axiom",
+   "label": "axiom",
+   "kind": "parameter",
+   "value": "A",
+   "type": "grammar",
+   "definition": "Bracken: single tall, repeatedly divided frond",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.iterations",
+   "label": "iterations",
+   "kind": "parameter",
+   "value": 9,
+   "type": "number",
+   "definition": "Bracken: single tall, repeatedly divided frond",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.rules",
+   "label": "rules",
+   "kind": "parameter",
+   "value": {
+    "A": "F[+B]F[-B]'A",
+    "B": "F[<P][>P]'B",
+    "P": "FL"
+   },
+   "type": "grammar",
+   "definition": "Bracken: single tall, repeatedly divided frond",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.shrink",
+   "label": "shrink",
+   "kind": "parameter",
+   "value": 0.85,
+   "type": "number",
+   "definition": "Bracken: single tall, repeatedly divided frond",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.turns",
+   "label": "turns",
+   "kind": "parameter",
+   "value": {
+    "+": {
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}",
+     "sign": 1
+    },
+    "-": {
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinna-divergence}",
+     "sign": -1
+    },
+    "<": {
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}",
+     "sign": 1
+    },
+    ">": {
+     "angle": "{lsystem.pteridium-aquilinum.angle.pinnule-divergence}",
+     "sign": -1
+    }
+   },
+   "type": "grammar",
+   "definition": "Turn symbol -> angle token it rotates by (sign +1 left, -1 right)",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}"
+   }
+  }
+ ]
+}

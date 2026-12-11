@@ -72,6 +72,19 @@ def normalize(hand):
                 definition=alias["note"], sources=[src(t)], iss=alias["iss"], iat=alias["iat"],
                 retrieved=alias["retrieved"], status=alias["status"],
                 context={"target": sid, "targetLabel": t["name"], "match": alias["match"], "via": alias["via"]}))
+    # Hand aliases for names that have no L-system symbol of their own (frond, pinna, needle…):
+    # names we use in angle definitions and docs. They must point at a structure we already have.
+    done = {r["label"] for r in out if r["kind"] == "alias"}
+    by_label = {r["label"]: r for r in out if r["kind"] == "structure"}
+    for name, h in sorted(hand_aliases["aliases"].items()):
+        if name in done: continue
+        s = by_label.get(h["target"])
+        if s is None:
+            missing.append(f"{name} -> {h['target']} (target is not a structure)"); continue
+        s["context"].setdefault("aliases", []).append(name)
+        out.append(record("alias." + name.replace(" ", "-"), name, "alias", value=ref(s["id"]), vtype="alias",
+            definition=h["note"], sources=s["sources"], iss=h["iss"], iat=h["authored"], retrieved=None,
+            status="unverified", context={"target": s["id"], "targetLabel": s["label"], "match": h["match"], "via": "hand mapping"}))
     if missing:
         raise SystemExit(f"po: no PO term or alias for {missing}; add one to sources/hand/aliases.json")
     return out

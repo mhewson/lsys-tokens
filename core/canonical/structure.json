@@ -46,7 +46,10 @@
    },
    "status": "active",
    "context": {
-    "lsystemSymbol": "C"
+    "lsystemSymbol": "C",
+    "aliases": [
+     "frond"
+    ]
    }
   },
   {
@@ -70,7 +73,10 @@
    },
    "status": "active",
    "context": {
-    "lsystemSymbol": "L"
+    "lsystemSymbol": "L",
+    "aliases": [
+     "needle"
+    ]
    }
   },
   {
@@ -121,7 +127,11 @@
    },
    "status": "active",
    "context": {
-    "lsystemSymbol": "P"
+    "lsystemSymbol": "P",
+    "aliases": [
+     "pinna",
+     "pinnule"
+    ]
    }
   },
   {

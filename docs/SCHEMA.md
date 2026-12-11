@@ -1,4 +1,4 @@
-# Canonical schema (v0.4)
+# Canonical schema (v0.5)
 
 Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
 
@@ -6,11 +6,11 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 |---|---|
 | `id` | Dotted path, unique across canonical (`structure.leaf-rachis`). Also its address for references. |
 | `label` | Human name. |
-| `kind` | `structure`, `alias`, `field`, `taxon`, `occurrence`, `parameter`, `measurement`. Decides which file it lives in. |
+| `kind` | `structure`, `alias`, `field`, `taxon`, `occurrence`, `parameter`, `measurement`, `quality`, `state`. Decides which file it lives in. |
 | `value` | The value. A string `{id}` is a **reference** to another record (DTCG reference syntax). |
-| `type` | Value type: `ontology-term`, `alias`, `iri`, `gbif-taxon-key`, `dwc-occurrence`, `number`, `grammar`. |
+| `type` | Value type: `ontology-term`, `alias`, `iri`, `gbif-taxon-key`, `dwc-occurrence`, `number`, `boolean`, `grammar`, `state` (a reference to a state record). |
 | `definition` | Text definition, from the source where there is one. |
-| `sources` | `[{system, id, iri}]`: where the value is defined externally. |
+| `sources` | `[{system, id, iri}]`: where the value is defined externally. Optional `label`, and `match` (SKOS) when a record's sources match it differently. |
 | `provenance` | `iss` who issued it, `iat` when they issued it (release/version/date), `retrieved` when we took the snapshot (`null` = unknown or hand-authored). Borrowed from JWT. |
 | `status` | `active` (from a public source, or derived from measurement records), `unverified` (hand estimate or judgement call), `deprecated`. |
 | `context` | Kind-specific extras. Borrowed from OpenFeature's evaluation context. |
@@ -23,7 +23,9 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `field` | Darwin Core term list | term IRI | `column` (export order) |
 | `taxon` | GBIF | GBIF taxon key | `family`, `rank`, `occurrencesInWashington` |
 | `occurrence` | GBIF, or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field) |
-| `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number or grammar | `taxon`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `handEstimate` |
+| `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number, grammar, or `{state.…}` (descriptors) | `taxon`, `quality` `{quality.…}`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `handEstimate`; descriptors: see below |
+| `quality` | `sources/hand/qualities.json` | main ontology term (PATO, TO, FLOPO) or null | `unit`, `scale` (continuous, ordinal, nominal, constants, model parameter), `note`; each source keeps its own `match` |
+| `state` | `sources/hand/qualities.json` `states` | what the validator checks: pinnation degree, laterals per node, apex continues (boolean), or degrees for a constant | `quality` `{quality.…}`, `scale`, `minimum` (value is a lower bound), `citation` (literature, not a SKOS match) |
 | `measurement` | `sources/measurements/measurements.json` (one per image measured) | degrees | `parameter` `{lsystem.…}`, `taxon`, `unit`, `licence`, `rightsHolder`, `basisOfRecord`, `points`, `note`; `sources` = GBIF occurrence + image IRI; `iss` = who measured, `iat` = when |
 
 ## L-system parameters
@@ -39,3 +41,16 @@ A parameter is `active` only when measurement records exist for it: its value is
 
 ## Alias layer
 Our name → source term, tried in order: PO term name; PO EXACT synonym (`active`, `skos:exactMatch`); hand mapping in `sources/hand/aliases.json` (`unverified`, match type and reasoning recorded). A hand alias can also name something with no L-system symbol of its own (frond, pinna, pinnule, needle): it must point at an existing structure, which lists it in `context.aliases`.
+
+## Qualities, states and descriptors (v0.5, #55)
+A **quality** is a species-neutral property (insertion angle, leaf dissection, phyllotactic divergence angle). Numeric parameters point at theirs with `context.quality`. Some qualities have **states**, the shared values of the semantic layer: an ordered scale (dissection: simple 0, pinnate 1, bipinnate 2, tripinnate 3), a nominal one (arrangement: alternate, opposite, whorled, spiral; branching mode: monopodial, sympodial) or a set of constants (divergence angle: distichous 180°, decussate 90°, golden 137.5°). Each state cites an ontology term.
+
+A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose value is a state reference: what the plant is claimed to be. Context: `quality`, `rule` (or `rules`) and `lateral` (grammar symbols the claim is about), `structure`, optional `divergence` (a divergence-angle state), and `drawnAs` + `note` when a 2D grammar can only draw a stand-in. The validator checks the grammar against what it draws:
+
+| Quality | Check |
+|---|---|
+| dissection | levels of lateral-bearing axes below `rule` = the state's degree |
+| lateral arrangement | `lateral`s per node on `rule` (nodes split at `F`) = the state's value (whorled: at least 3); an opposite pair turns to both sides |
+| divergence 180° (distichous) | successive laterals turn to alternating sides; any other constant needs a `note`, since 2D can't draw it |
+| branching mode | each listed rule ends by rewriting its own apex (monopodial) or doesn't (sympodial) |
+| any | `drawnAs` differing from the claim needs `context.note`; a state must belong to the descriptor's quality |

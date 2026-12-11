@@ -198,8 +198,8 @@
    }
   },
   {
-   "id": "measurement.polystichum-munitum.pinna-divergence.inat-608780971",
-   "label": "pinna-divergence inat-608780971",
+   "id": "measurement.polystichum-munitum.pinna-insertion.inat-608780971",
+   "label": "pinna-insertion inat-608780971",
    "kind": "measurement",
    "value": 68.2,
    "type": "number",
@@ -223,7 +223,7 @@
    },
    "status": "active",
    "context": {
-    "parameter": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
     "taxon": "{taxon.polystichum-munitum}",
     "unit": "deg",
     "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
@@ -316,8 +316,8 @@
    }
   },
   {
-   "id": "measurement.polystichum-munitum.pinna-divergence.vt-285972",
-   "label": "pinna-divergence vt-285972",
+   "id": "measurement.polystichum-munitum.pinna-insertion.vt-285972",
+   "label": "pinna-insertion vt-285972",
    "kind": "measurement",
    "value": 93.6,
    "type": "number",
@@ -341,7 +341,7 @@
    },
    "status": "active",
    "context": {
-    "parameter": "{lsystem.polystichum-munitum.angle.pinna-divergence}",
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
     "taxon": "{taxon.polystichum-munitum}",
     "unit": "deg",
     "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",

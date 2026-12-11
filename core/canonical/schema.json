@@ -17,12 +17,13 @@
    "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9_-]+(\\.[a-z0-9_-]+)*$", "description": "Dotted path, unique across canonical/. Other records point at it as {id}."},
     "label": {"type": "string"},
-    "kind": {"enum": ["structure", "alias", "field", "taxon", "occurrence", "parameter", "measurement"]},
+    "kind": {"enum": ["structure", "alias", "field", "taxon", "occurrence", "parameter", "measurement", "quality", "state"]},
     "value": {"description": "The record's value. A string of the form {id} is a reference to another record."},
-    "type": {"type": ["string", "null"], "description": "Value type: ontology-term, alias, iri, gbif-taxon-key, dwc-occurrence, number, grammar."},
+    "type": {"type": ["string", "null"], "description": "Value type: ontology-term, alias, iri, gbif-taxon-key, dwc-occurrence, number, boolean, grammar, state (a reference to a state record)."},
     "definition": {"type": "string"},
     "sources": {"type": "array", "items": {"type": "object", "required": ["system", "id", "iri"],
-     "properties": {"system": {"type": "string"}, "id": {"type": "string"}, "iri": {"type": "string"}}}},
+     "properties": {"system": {"type": "string"}, "id": {"type": "string"}, "iri": {"type": "string"},
+      "label": {"type": "string"}, "match": {"type": "string", "description": "SKOS match from this record to this source term, when it differs per source."}}}},
     "provenance": {"type": "object", "required": ["iss", "iat", "retrieved"], "properties": {
      "iss": {"type": "string", "minLength": 1, "description": "Who issued the value (borrowed from JWT)."},
      "iat": {"type": "string", "minLength": 1, "description": "When the issuer issued it: a release, version or date."},

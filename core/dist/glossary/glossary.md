@@ -1,8 +1,8 @@
 # lsys-tokens glossary
 
-Generated from `canonical/` (schema 0.4) by the `glossary` target. Do not edit; change the sources and rebuild.
+Generated from `canonical/` (schema 0.5) by the `glossary` target. Do not edit; change the sources and rebuild.
 
-9 terms and 5 aliases. Status `unverified` means a hand estimate or judgement call; `active` means taken from a public source or measured. Quoted source definitions keep their ontology's wording and licence.
+30 terms and 5 aliases. Status `unverified` means a hand estimate or judgement call; `active` means taken from a public source or measured. Quoted source definitions keep their ontology's wording and licence.
 
 ## Gap map
 
@@ -10,17 +10,96 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 
 | Term | Kind | Status | Symbol | Plants | Parameters | Measured |
 |---|---|---|---|---|---|---|
-| [branch](#structure-branch) ⚠️ | structure | active | `[` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 1 | used, measured nowhere |
+| [alternate](#state-lateral-arrangement-alternate) ⚠️ | state | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 2 | used, measured nowhere |
+| [arrangement of lateral organs along an axis](#quality-lateral-arrangement) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 5 | used, measured nowhere |
+| [azimuth between neighbouring organs around a crown](#quality-crown-azimuth) | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl* | 1 | yes |
+| [bipinnate](#state-dissection-bipinnate) ⚠️ | state | unverified |  | *Pteridium aquilinum (L.) Kuhn* | 1 | used, measured nowhere |
+| [branch](#structure-branch) ⚠️ | structure | active | `[` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 2 | used, measured nowhere |
+| [branching mode](#quality-branching-mode) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
 | [compound leaf](#structure-compound-leaf) ⚠️ | structure | active | `C` |  | 0 | defined, used nowhere |
-| [leaf](#structure-leaf) | structure | active | `L` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 2 | yes |
+| [decussate (90 deg)](#state-divergence-angle-decussate) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
+| [derivation depth](#quality-derivation-depth) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
+| [distichous (180 deg)](#state-divergence-angle-distichous) ⚠️ | state | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 2 | used, measured nowhere |
+| [divergence angle (phyllotactic)](#quality-divergence-angle) ⚠️ | quality | unverified |  |  | 0 | defined, used nowhere |
+| [golden angle (about 137.5 deg)](#state-divergence-angle-golden) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
+| [insertion angle](#quality-insertion-angle) | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 5 | yes |
+| [leaf](#structure-leaf) | structure | active | `L` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | yes |
+| [leaf dissection](#quality-dissection) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 2 | used, measured nowhere |
 | [leaf rachis](#structure-leaf-rachis) | structure | active | `R` | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 2 | yes |
-| [leaflet](#structure-leaflet) ⚠️ | structure | active | `P` | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 1 | used, measured nowhere |
+| [leaflet](#structure-leaflet) ⚠️ | structure | active | `P` | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
+| [monopodial](#state-branching-mode-monopodial) ⚠️ | state | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
+| [opposite](#state-lateral-arrangement-opposite) ⚠️ | state | unverified |  | *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
+| [pinnate (once-pinnate)](#state-dissection-pinnate) ⚠️ | state | unverified |  | *Polystichum munitum (Kaulf.) C.Presl* | 1 | used, measured nowhere |
+| [segment length ratio](#quality-segment-length-ratio) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
 | [shoot axis](#structure-shoot-axis) ⚠️ | structure | active | `A` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 0 | used, measured nowhere |
+| [simple](#state-dissection-simple) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
+| [spiral](#state-lateral-arrangement-spiral) ⚠️ | state | unverified |  | *Pseudotsuga menziesii (Mirb.) Franco* | 1 | used, measured nowhere |
 | [stem internode](#structure-stem-internode) ⚠️ | structure | active | `F` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 0 | used, measured nowhere |
 | [stem node](#structure-stem-node) ⚠️ | structure | active | `N` |  | 0 | defined, used nowhere |
 | [strobilus](#structure-strobilus) ⚠️ | structure | active | `S` |  | 0 | defined, used nowhere |
+| [sympodial](#state-branching-mode-sympodial) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
+| [tripinnate](#state-dissection-tripinnate) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
+| [whorled](#state-lateral-arrangement-whorled) ⚠️ | state | unverified |  | *Pseudotsuga menziesii (Mirb.) Franco* | 1 | used, measured nowhere |
 
 ## Terms
+
+### alternate
+<a id="state-lateral-arrangement-alternate"></a>
+
+`state.lateral-arrangement.alternate` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** One lateral organ per node, successive ones placed one above the other.
+
+**Sources:** [PATO:0001932](http://purl.obolibrary.org/obo/PATO_0001932) `skos:exactMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinna-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+### arrangement of lateral organs along an axis
+<a id="quality-lateral-arrangement"></a>
+
+`quality.lateral-arrangement` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** How lateral organs are placed along their axis: alternate, opposite, whorled, spiral.
+
+**Sources:** [TO:0006014](http://purl.obolibrary.org/obo/TO_0006014) `skos:broadMatch`, TO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** Was implicit in rule structure; since v0.12 each plant states it as a descriptor and the validator checks the grammar against it. Two arrangements are 2D stand-ins, not botanical claims: Douglas-fir branches are drawn as an opposite pair but are whorled, and its needles are drawn as opposite pairs but are spirally inserted on the twig. 3D (#26) can draw them truly.
+
+### azimuth between neighbouring organs around a crown
+<a id="quality-crown-azimuth"></a>
+
+`quality.crown-azimuth` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Angle, seen from above, between neighbouring organs arising from the same point (fronds around a fern crown).
+
+**Sources:** [PATO:0002326](http://purl.obolibrary.org/obo/PATO_0002326) `skos:broadMatch`, PATO version unknown; [TO:0006014](http://purl.obolibrary.org/obo/TO_0006014) `skos:relatedMatch`, TO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured)
+
+> **Note:** This is the quantity the frond-spread measurements (v0.6) recorded. The grammar uses the same value as a side-view elevation fan, which is a different quantity; #21 splits it into frond-azimuth (this quality) and frond-elevation (an insertion-type angle against the vertical, unmeasured). Closest botanical idea is the phyllotactic divergence angle (quality divergence-angle), but between neighbours rather than successive fronds.
+
+### bipinnate
+<a id="state-dissection-bipinnate"></a>
+
+`state.dissection.bipinnate` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Pinnate, with each pinna itself pinnate (divided into pinnules).
+
+**Sources:** [FLOPO:0991014](http://purl.obolibrary.org/obo/FLOPO_0991014) `skos:exactMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.pteridium-aquilinum.descriptor.dissection` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them.
 
 ### branch
 <a id="structure-branch"></a>
@@ -33,7 +112,22 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `[`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.pseudotsuga-menziesii.angle.branch-divergence` (unverified) · ⚠️ **used, measured nowhere**
+**Used by:** grammar symbol `[`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.pseudotsuga-menziesii.angle.branch-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+### branching mode
+<a id="quality-branching-mode"></a>
+
+`quality.branching-mode` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Whether the main axis keeps growing from its own apex (monopodial) or is continued by laterals (sympodial).
+
+**Sources:** none
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.branching-mode` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.branching-mode` (unverified), `lsystem.pteridium-aquilinum.descriptor.branching-mode` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** All three grammars are monopodial (each axis rule ends by re-writing its own apex). Was implicit in rule structure; since v0.12 each plant states it as a descriptor and the validator checks the grammar against it.
 
 ### compound leaf
 <a id="structure-compound-leaf"></a>
@@ -49,6 +143,66 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
 **Used by:** grammar symbol `C`, in no grammar · ⚠️ **defined, used nowhere**
+
+### decussate (90 deg)
+<a id="state-divergence-angle-decussate"></a>
+
+`state.divergence-angle.decussate` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Opposite pairs, each pair at right angles to the pair before: a quarter turn between successive pairs.
+
+**Sources:** [PATO:0001953](http://purl.obolibrary.org/obo/PATO_0001953) `skos:closeMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** nothing · ⚠️ **defined, used nowhere**
+
+> **Note:** 180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values).
+
+### derivation depth
+<a id="quality-derivation-depth"></a>
+
+`quality.derivation-depth` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Number of rewriting steps the L-system runs.
+
+**Sources:** none
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.iterations` (unverified), `lsystem.pseudotsuga-menziesii.iterations` (unverified), `lsystem.pteridium-aquilinum.iterations` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** Not a botanical quality, and no ontology term should be forced onto it. It stands in for developmental age or the number of metamers (e.g. pinna pairs per frond), which are measurable; a future version could derive it from a counted quality instead of hand-setting it.
+
+### distichous (180 deg)
+<a id="state-divergence-angle-distichous"></a>
+
+`state.divergence-angle.distichous` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Successive organs in two opposite rows, so each is half a turn from the one before.
+
+**Sources:** [PATO:0001952](http://purl.obolibrary.org/obo/PATO_0001952) `skos:closeMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinna-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** 180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values).
+
+### divergence angle (phyllotactic)
+<a id="quality-divergence-angle"></a>
+
+`quality.divergence-angle` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Angle around the stem, seen from above, between successive lateral organs along an axis. Distichous arrangement gives 180 deg, decussate pairs 90 deg, Fibonacci spirals approach the golden angle (about 137.5 deg).
+
+**Sources:** [PATO:0002326](http://purl.obolibrary.org/obo/PATO_0002326) `skos:broadMatch`, PATO version unknown; [TO:0006014](http://purl.obolibrary.org/obo/TO_0006014) `skos:relatedMatch`, TO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** nothing · ⚠️ **defined, used nowhere**
+
+> **Note:** Not the same as an insertion angle (angle between organ and axis), which our parameters used to call 'divergence'. Values here are shared constants, not measurements: a plant claims one by reference, never by copying the number. A 2D grammar can only draw 180 deg (laterals on alternating sides); the others wait for 3D (#26).
 
 ### frond
 <a id="alias-frond"></a>
@@ -67,6 +221,36 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Used by:** grammar symbol `C`, in no grammar · ⚠️ **defined, used nowhere**
 
+### golden angle (about 137.5 deg)
+<a id="state-divergence-angle-golden"></a>
+
+`state.divergence-angle.golden` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** The angle Fibonacci spiral phyllotaxis approaches: 360 deg x (2 - phi), 137.5077... deg, one decimal here (Prusinkiewicz & Lindenmayer 1990, ch. 4).
+
+**Sources:** [FLOPO:0991114](http://purl.obolibrary.org/obo/FLOPO_0991114) `skos:broadMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** nothing · ⚠️ **defined, used nowhere**
+
+> **Note:** 180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values).
+
+### insertion angle
+<a id="quality-insertion-angle"></a>
+
+`quality.insertion-angle` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Angle between a lateral organ and the axis that bears it, measured at the point of attachment.
+
+**Sources:** [PATO:0002326](http://purl.obolibrary.org/obo/PATO_0002326) `skos:broadMatch`, PATO version unknown; [TO:1000009](http://purl.obolibrary.org/obo/TO_1000009) `skos:narrowMatch`, TO version unknown; [TO:0000206](http://purl.obolibrary.org/obo/TO_0000206) `skos:narrowMatch`, TO version unknown; [FLOPO:0020839](http://purl.obolibrary.org/obo/FLOPO_0020839) `skos:narrowMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.angle.pinna-insertion` (measured), `lsystem.pseudotsuga-menziesii.angle.branch-insertion` (unverified), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pteridium-aquilinum.angle.pinna-insertion` (unverified), `lsystem.pteridium-aquilinum.angle.pinnule-insertion` (unverified)
+
+> **Note:** Renamed in v0.12 (#55): these parameters were called '-divergence'. In botany 'divergence angle' is the phyllotactic angle between successive organs around the stem (quality divergence-angle), a different quantity. Each insertion angle involves two structures, the lateral organ and the bearing axis (see `parameters`); a parameter still points at one.
+
 ### leaf
 <a id="structure-leaf"></a>
 
@@ -80,7 +264,22 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `L`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-divergence` (unverified)
+**Used by:** grammar symbol `L`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
+
+### leaf dissection
+<a id="quality-dissection"></a>
+
+`quality.dissection` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** How many times a compound leaf is divided: once-pinnate, bipinnate, tripinnate.
+
+**Sources:** [PATO:0000410](http://purl.obolibrary.org/obo/PATO_0000410) `skos:broadMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.dissection` (unverified), `lsystem.pteridium-aquilinum.descriptor.dissection` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** Not a number: since v0.12 each fern states it as a descriptor, and the validator checks that the grammar's nesting depth (axes bearing laterals, from the frond axis down) equals the state's degree.
 
 ### leaf rachis
 <a id="structure-leaf-rachis"></a>
@@ -95,7 +294,7 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `R`, in no grammar; parameters `lsystem.polystichum-munitum.angle.pinna-divergence` (measured), `lsystem.pteridium-aquilinum.angle.pinna-divergence` (unverified)
+**Used by:** grammar symbol `R`, in no grammar; parameters `lsystem.polystichum-munitum.angle.pinna-insertion` (measured), `lsystem.pteridium-aquilinum.angle.pinna-insertion` (unverified)
 
 ### leaflet
 <a id="structure-leaflet"></a>
@@ -110,7 +309,20 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.pteridium-aquilinum.angle.pinnule-divergence` (unverified) · ⚠️ **used, measured nowhere**
+**Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.angle.pinnule-insertion` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+### monopodial
+<a id="state-branching-mode-monopodial"></a>
+
+`state.branching-mode.monopodial` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** The main axis keeps growing from its own apex; laterals stay subordinate.
+
+**Sources:** [FLOPO:0991355](http://purl.obolibrary.org/obo/FLOPO_0991355) `skos:exactMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.branching-mode` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.branching-mode` (unverified), `lsystem.pteridium-aquilinum.descriptor.branching-mode` (unverified) · ⚠️ **used, measured nowhere**
 
 ### needle
 <a id="alias-needle"></a>
@@ -127,7 +339,20 @@ Our name for [leaf](#structure-leaf) (`skos:broadMatch`).
 
 **Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `L`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-divergence` (unverified)
+**Used by:** grammar symbol `L`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
+
+### opposite
+<a id="state-lateral-arrangement-opposite"></a>
+
+`state.lateral-arrangement.opposite` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Two lateral organs per node, on opposite sides of the axis.
+
+**Sources:** [PATO:0001933](http://purl.obolibrary.org/obo/PATO_0001933) `skos:exactMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
 
 ### pinna
 <a id="alias-pinna"></a>
@@ -144,7 +369,22 @@ Our name for [leaflet](#structure-leaflet) (`skos:closeMatch`).
 
 **Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.pteridium-aquilinum.angle.pinnule-divergence` (unverified) · ⚠️ **used, measured nowhere**
+**Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.angle.pinnule-insertion` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+### pinnate (once-pinnate)
+<a id="state-dissection-pinnate"></a>
+
+`state.dissection.pinnate` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Leaflets (pinnae) on each side of a common axis, the leaflets themselves undivided.
+
+**Sources:** [PATO:0000410](http://purl.obolibrary.org/obo/PATO_0000410) `skos:closeMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.descriptor.dissection` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them.
 
 ### pinnule
 <a id="alias-pinnule"></a>
@@ -161,7 +401,7 @@ Our name for [leaflet](#structure-leaflet) (`skos:broadMatch`).
 
 **Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.pteridium-aquilinum.angle.pinnule-divergence` (unverified) · ⚠️ **used, measured nowhere**
+**Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.angle.pinnule-insertion` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
 
 ### rachis
 <a id="alias-rachis"></a>
@@ -178,7 +418,22 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 
 **Provenance:** issued by hand-mapping, 2026-12-10; retrieved unknown or hand-authored
 
-**Used by:** grammar symbol `R`, in no grammar; parameters `lsystem.polystichum-munitum.angle.pinna-divergence` (measured), `lsystem.pteridium-aquilinum.angle.pinna-divergence` (unverified)
+**Used by:** grammar symbol `R`, in no grammar; parameters `lsystem.polystichum-munitum.angle.pinna-insertion` (measured), `lsystem.pteridium-aquilinum.angle.pinna-insertion` (unverified)
+
+### segment length ratio
+<a id="quality-segment-length-ratio"></a>
+
+`quality.segment-length-ratio` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Length of a segment relative to the segment before it along the same axis (how quickly an axis tapers).
+
+**Sources:** [PATO:0001470](http://purl.obolibrary.org/obo/PATO_0001470) `skos:broadMatch`, PATO version unknown; [FLOPO:0993401](http://purl.obolibrary.org/obo/FLOPO_0993401) `skos:relatedMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.shrink` (unverified), `lsystem.pseudotsuga-menziesii.shrink` (unverified), `lsystem.pteridium-aquilinum.shrink` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** No ontology term found for a length ratio between successive internodes or segments. It could be measured from the same images as the angles (segment lengths along a rachis). One value per species today, applied to every axis; real ratios likely differ between rachis, pinna and branch.
 
 ### shoot axis
 <a id="structure-shoot-axis"></a>
@@ -192,6 +447,34 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
 **Used by:** grammar symbol `A`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* · ⚠️ **used, measured nowhere**
+
+### simple
+<a id="state-dissection-simple"></a>
+
+`state.dissection.simple` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Undivided: no leaflets.
+
+**Sources:** [PATO:0001503](http://purl.obolibrary.org/obo/PATO_0001503) `skos:broadMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** nothing · ⚠️ **defined, used nowhere**
+
+> **Note:** Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them.
+
+### spiral
+<a id="state-lateral-arrangement-spiral"></a>
+
+`state.lateral-arrangement.spiral` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** One lateral organ per node, inserted along a spiral round the axis. A kind of alternate arrangement; a 2D grammar can only draw it as alternate.
+
+**Sources:** [FLOPO:0991114](http://purl.obolibrary.org/obo/FLOPO_0991114) `skos:exactMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified) · ⚠️ **used, measured nowhere**
 
 ### stem internode
 <a id="structure-stem-internode"></a>
@@ -231,3 +514,44 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 **Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
 
 **Used by:** grammar symbol `S`, in no grammar · ⚠️ **defined, used nowhere**
+
+### sympodial
+<a id="state-branching-mode-sympodial"></a>
+
+`state.branching-mode.sympodial` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** The axis is continued by a series of laterals, each apex ending its growth.
+
+**Sources:** [FLOPO:0991347](http://purl.obolibrary.org/obo/FLOPO_0991347) `skos:exactMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** nothing · ⚠️ **defined, used nowhere**
+
+### tripinnate
+<a id="state-dissection-tripinnate"></a>
+
+`state.dissection.tripinnate` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Bipinnate, with each pinnule itself pinnate.
+
+**Sources:** [FLOPO:0991159](http://purl.obolibrary.org/obo/FLOPO_0991159) `skos:exactMatch`, FLOPO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** nothing · ⚠️ **defined, used nowhere**
+
+> **Note:** Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them.
+
+### whorled
+<a id="state-lateral-arrangement-whorled"></a>
+
+`state.lateral-arrangement.whorled` · state · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Three or more lateral organs per node, around the axis.
+
+**Sources:** [PATO:0001951](http://purl.obolibrary.org/obo/PATO_0001951) `skos:exactMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified) · ⚠️ **used, measured nowhere**

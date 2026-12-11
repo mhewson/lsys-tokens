@@ -2,35 +2,52 @@
  "iss": "hand-estimate",
  "authored": "2026-12-10",
  "about": "NOT measured data. Author estimates, status=unverified until checked against specimens. v0.2 split the single v0.1 angle per structure; the values are still the v0.1 values.",
+ "descriptorsAbout": "Botanical descriptors each plant claims, as named states from qualities.json (added 2026-12-11, #55). `rule` is the axis rule the claim is about, `lateral` the lateral symbol on it. `drawnAs` is what the 2D grammar actually draws when it can't draw the claim; it needs a `note`. `divergence` is the claimed phyllotactic constant. The validator checks each grammar against what it draws.",
  "turnPairs": {"+": "-", "<": ">"},
  "angleDefs": {
   "frond-spread": ["Angle between neighbouring fronds as they fan out from the rhizome", "structure.leaf"],
-  "pinna-divergence": ["Angle between a pinna and the rachis it grows from", "structure.leaf-rachis"],
-  "pinnule-divergence": ["Angle between a pinnule and the pinna axis it grows from", "structure.leaflet"],
-  "branch-divergence": ["Angle between a lateral branch and the main stem", "structure.branch"],
-  "needle-divergence": ["Angle between a needle and the branch it grows from", "structure.leaf"]
+  "pinna-insertion": ["Angle between a pinna and the rachis it grows from", "structure.leaf-rachis"],
+  "pinnule-insertion": ["Angle between a pinnule and the pinna axis it grows from", "structure.leaflet"],
+  "branch-insertion": ["Angle between a lateral branch and the main stem", "structure.branch"],
+  "needle-insertion": ["Angle between a needle and the branch it grows from", "structure.leaf"]
  },
  "species": {
   "polystichum-munitum": {
    "note": "Sword fern: clump of once-pinnate fronds",
    "axiom": "[<<<<A][<<A][A][>>A][>>>>A]", "rules": {"A": "F[+P]F[-P]'A", "P": "FFL"},
-   "angles": {"frond-spread": 14, "pinna-divergence": 14},
-   "turns": {"<": "frond-spread", "+": "pinna-divergence"},
-   "iterations": 14, "shrink": 0.93
+   "angles": {"frond-spread": 14, "pinna-insertion": 14},
+   "turns": {"<": "frond-spread", "+": "pinna-insertion"},
+   "iterations": 14, "shrink": 0.93,
+   "descriptors": {
+    "dissection": {"state": "dissection.pinnate", "rule": "A"},
+    "pinna-arrangement": {"state": "lateral-arrangement.alternate", "rule": "A", "lateral": "P", "structure": "structure.leaflet", "divergence": "distichous"},
+    "branching-mode": {"state": "branching-mode.monopodial", "rules": ["A"]}
+   }
   },
   "pteridium-aquilinum": {
    "note": "Bracken: single tall, repeatedly divided frond",
    "axiom": "A", "rules": {"A": "F[+B]F[-B]'A", "B": "F[<P][>P]'B", "P": "FL"},
-   "angles": {"pinna-divergence": 55, "pinnule-divergence": 55},
-   "turns": {"+": "pinna-divergence", "<": "pinnule-divergence"},
-   "iterations": 9, "shrink": 0.85
+   "angles": {"pinna-insertion": 55, "pinnule-insertion": 55},
+   "turns": {"+": "pinna-insertion", "<": "pinnule-insertion"},
+   "iterations": 9, "shrink": 0.85,
+   "descriptors": {
+    "dissection": {"state": "dissection.bipinnate", "rule": "A", "note": "Bracken fronds are described as 2-3-pinnate (tripinnate near the base of large fronds); the grammar draws two levels, which is the bipinnate claim."},
+    "pinna-arrangement": {"state": "lateral-arrangement.alternate", "rule": "A", "lateral": "B", "divergence": "distichous"},
+    "pinnule-arrangement": {"state": "lateral-arrangement.opposite", "rule": "B", "lateral": "P", "structure": "structure.leaflet"},
+    "branching-mode": {"state": "branching-mode.monopodial", "rules": ["A", "B"]}
+   }
   },
   "pseudotsuga-menziesii": {
    "note": "Douglas fir: central leader, near-horizontal whorled branches",
    "axiom": "FFFA", "rules": {"A": "F[+B][-B]'A", "B": "F[<L][>L]'B"},
-   "angles": {"branch-divergence": 72, "needle-divergence": 72},
-   "turns": {"+": "branch-divergence", "<": "needle-divergence"},
-   "iterations": 16, "shrink": 0.9
+   "angles": {"branch-insertion": 72, "needle-insertion": 72},
+   "turns": {"+": "branch-insertion", "<": "needle-insertion"},
+   "iterations": 16, "shrink": 0.9,
+   "descriptors": {
+    "branch-arrangement": {"state": "lateral-arrangement.whorled", "drawnAs": "lateral-arrangement.opposite", "rule": "A", "lateral": "B", "structure": "structure.branch", "note": "Branches are whorled; a 2D side view can only show two per node."},
+    "needle-arrangement": {"state": "lateral-arrangement.spiral", "drawnAs": "lateral-arrangement.opposite", "rule": "B", "lateral": "L", "structure": "structure.leaf", "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Their divergence angle has not been checked, so no constant is claimed."},
+    "branching-mode": {"state": "branching-mode.monopodial", "rules": ["A", "B"]}
+   }
   }
  }
 }

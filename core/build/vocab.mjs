@@ -1,9 +1,8 @@
 // The project vocabulary, assembled from canonical for the glossary and linked-data targets.
-// A term is any record of a TERM_KIND. `quality` is listed ahead of its schema (#54 part 2):
-// when quality records appear they join the glossary and the SKOS scheme with no change here.
+// A term is any record of a TERM_KIND: structures, qualities and their named states (#55), aliases.
 import { refId } from './lib.mjs';
 
-export const TERM_KINDS = ['structure', 'quality', 'alias'];
+export const TERM_KINDS = ['structure', 'quality', 'state', 'alias'];
 
 // Licence of each source ontology's text, for attribution when its definitions are quoted.
 // Only systems whose licence is recorded here get one printed; others say "see source".
@@ -33,7 +32,7 @@ export function vocabulary({ records, byId, ofKind, manifest }) {
 
   const usage = term => {
     // records outside the vocabulary that point at this term anywhere in their context
-    const params = ofKind('parameter').filter(p => refsIn(p.context).includes(term.id))
+    const params = ofKind('parameter').filter(p => refsIn([p.value, p.context]).includes(term.id))
       .map(p => ({ id: p.id, status: p.status, measured: (p.context.n ?? 0) > 0, taxon: taxonLabel(p.context.taxon) }));
     const sym = term.context.lsystemSymbol;
     const drawnBy = sym ? [...grammars].filter(([, g]) => g.includes(sym)).map(([t]) => byId.get(t)?.label ?? t).sort() : [];
@@ -60,7 +59,7 @@ export function vocabulary({ records, byId, ofKind, manifest }) {
       ...(target ? { aliasOf: { id: target.id, label: target.label } } : {}),
       definition: fromSource ? null : r.definition || null,
       sourceDefinition,
-      sources: r.sources.map(s => ({ system: s.system, id: s.id, iri: s.iri, match, version: version(s.system) })),
+      sources: r.sources.map(s => ({ system: s.system, id: s.id, iri: s.iri, match: s.match ?? match, version: version(s.system) })),
       aliases,
       status: r.status,
       provenance: r.provenance,

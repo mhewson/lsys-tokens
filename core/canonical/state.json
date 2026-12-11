@@ -1,0 +1,369 @@
+{
+ "kind": "state",
+ "records": [
+  {
+   "id": "state.branching-mode.monopodial",
+   "label": "monopodial",
+   "kind": "state",
+   "value": true,
+   "type": "boolean",
+   "definition": "The main axis keeps growing from its own apex; laterals stay subordinate.",
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991355",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991355",
+     "label": "monopodial",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.branching-mode}",
+    "scale": "nominal"
+   }
+  },
+  {
+   "id": "state.branching-mode.sympodial",
+   "label": "sympodial",
+   "kind": "state",
+   "value": false,
+   "type": "boolean",
+   "definition": "The axis is continued by a series of laterals, each apex ending its growth.",
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991347",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991347",
+     "label": "sympodial",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.branching-mode}",
+    "scale": "nominal"
+   }
+  },
+  {
+   "id": "state.dissection.bipinnate",
+   "label": "bipinnate",
+   "kind": "state",
+   "value": 2,
+   "type": "number",
+   "definition": "Pinnate, with each pinna itself pinnate (divided into pinnules).",
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991014",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991014",
+     "label": "bipinnate",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.dissection}",
+    "scale": "ordinal",
+    "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   }
+  },
+  {
+   "id": "state.dissection.pinnate",
+   "label": "pinnate (once-pinnate)",
+   "kind": "state",
+   "value": 1,
+   "type": "number",
+   "definition": "Leaflets (pinnae) on each side of a common axis, the leaflets themselves undivided.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0000410",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0000410",
+     "label": "pinnate",
+     "match": "skos:closeMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.dissection}",
+    "scale": "ordinal",
+    "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   }
+  },
+  {
+   "id": "state.dissection.simple",
+   "label": "simple",
+   "kind": "state",
+   "value": 0,
+   "type": "number",
+   "definition": "Undivided: no leaflets.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001503",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001503",
+     "label": "simple",
+     "match": "skos:broadMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.dissection}",
+    "scale": "ordinal",
+    "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   }
+  },
+  {
+   "id": "state.dissection.tripinnate",
+   "label": "tripinnate",
+   "kind": "state",
+   "value": 3,
+   "type": "number",
+   "definition": "Bipinnate, with each pinnule itself pinnate.",
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991159",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991159",
+     "label": "tripinnate",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.dissection}",
+    "scale": "ordinal",
+    "note": "Lobed but not compound states (pinnatifid, FLOPO:0991078) are a different scale and are left out until a plant needs them."
+   }
+  },
+  {
+   "id": "state.divergence-angle.decussate",
+   "label": "decussate (90 deg)",
+   "kind": "state",
+   "value": 90,
+   "type": "number",
+   "definition": "Opposite pairs, each pair at right angles to the pair before: a quarter turn between successive pairs.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001953",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001953",
+     "label": "decussate",
+     "match": "skos:closeMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.divergence-angle}",
+    "scale": "constants",
+    "note": "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+   }
+  },
+  {
+   "id": "state.divergence-angle.distichous",
+   "label": "distichous (180 deg)",
+   "kind": "state",
+   "value": 180,
+   "type": "number",
+   "definition": "Successive organs in two opposite rows, so each is half a turn from the one before.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001952",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001952",
+     "label": "distichous",
+     "match": "skos:closeMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.divergence-angle}",
+    "scale": "constants",
+    "note": "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values)."
+   }
+  },
+  {
+   "id": "state.divergence-angle.golden",
+   "label": "golden angle (about 137.5 deg)",
+   "kind": "state",
+   "value": 137.5,
+   "type": "number",
+   "definition": "The angle Fibonacci spiral phyllotaxis approaches: 360 deg x (2 - phi), 137.5077... deg, one decimal here (Prusinkiewicz & Lindenmayer 1990, ch. 4).",
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991114",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991114",
+     "label": "spirally arranged",
+     "match": "skos:broadMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.divergence-angle}",
+    "scale": "constants",
+    "note": "180 and 90 follow from the definitions of the cited terms (half and quarter turn). 137.5 is cited to ABOP ch. 4, page not checked here. No plant claims the golden angle yet: Douglas-fir needles are spiral, but nobody has checked that their divergence is Fibonacci, so no value is claimed (#55 non-goal: no invented values).",
+    "citation": {
+     "system": "ABOP",
+     "id": "Prusinkiewicz & Lindenmayer 1990, The Algorithmic Beauty of Plants, ch. 4 (Phyllotaxis)",
+     "iri": "http://algorithmicbotany.org/papers/abop/abop.pdf"
+    }
+   }
+  },
+  {
+   "id": "state.lateral-arrangement.alternate",
+   "label": "alternate",
+   "kind": "state",
+   "value": 1,
+   "type": "number",
+   "definition": "One lateral organ per node, successive ones placed one above the other.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001932",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001932",
+     "label": "alternate placement",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.lateral-arrangement}",
+    "scale": "nominal"
+   }
+  },
+  {
+   "id": "state.lateral-arrangement.opposite",
+   "label": "opposite",
+   "kind": "state",
+   "value": 2,
+   "type": "number",
+   "definition": "Two lateral organs per node, on opposite sides of the axis.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001933",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001933",
+     "label": "opposite",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.lateral-arrangement}",
+    "scale": "nominal"
+   }
+  },
+  {
+   "id": "state.lateral-arrangement.spiral",
+   "label": "spiral",
+   "kind": "state",
+   "value": 1,
+   "type": "number",
+   "definition": "One lateral organ per node, inserted along a spiral round the axis. A kind of alternate arrangement; a 2D grammar can only draw it as alternate.",
+   "sources": [
+    {
+     "system": "FLOPO",
+     "id": "FLOPO:0991114",
+     "iri": "http://purl.obolibrary.org/obo/FLOPO_0991114",
+     "label": "spirally arranged",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.lateral-arrangement}",
+    "scale": "nominal"
+   }
+  },
+  {
+   "id": "state.lateral-arrangement.whorled",
+   "label": "whorled",
+   "kind": "state",
+   "value": 3,
+   "type": "number",
+   "definition": "Three or more lateral organs per node, around the axis.",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001951",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001951",
+     "label": "whorled",
+     "match": "skos:exactMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "quality": "{quality.lateral-arrangement}",
+    "scale": "nominal",
+    "minimum": true
+   }
+  }
+ ]
+}

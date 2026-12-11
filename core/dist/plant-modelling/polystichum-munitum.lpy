@@ -3,16 +3,16 @@
 # Values are hand estimates (unverified) unless marked active (median of measurements; see core/canonical/measurement.json).
 # Tokens used (id = value; status; provenance):
 #   lsystem.polystichum-munitum.angle.frond-spread = 25.3; active; lsys-tokens measurements (median), 2026-12-11
-#   lsystem.polystichum-munitum.angle.pinna-divergence = 80.9; active; lsys-tokens measurements (median), 2026-12-11
+#   lsystem.polystichum-munitum.angle.pinna-insertion = 80.9; active; lsys-tokens measurements (median), 2026-12-11
 #   lsystem.polystichum-munitum.axiom = "[<<<<A][<<A][A][>>A][>>>>A]"; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.iterations = 14; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.rules = {"A":"F[+P]F[-P]'A","P":"FFL"}; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.shrink = 0.93; unverified; hand-estimate, 2026-12-10
-#   lsystem.polystichum-munitum.turns = {"<":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":1},">":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":-1},"+":{"angle":"{lsystem.polystichum-munitum.angle.pinna-divergence}","sign":1},"-":{"angle":"{lsystem.polystichum-munitum.angle.pinna-divergence}","sign":-1}}; unverified; hand-estimate, 2026-12-10
+#   lsystem.polystichum-munitum.turns = {"<":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":1},">":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":-1},"+":{"angle":"{lsystem.polystichum-munitum.angle.pinna-insertion}","sign":1},"-":{"angle":"{lsystem.polystichum-munitum.angle.pinna-insertion}","sign":-1}}; unverified; hand-estimate, 2026-12-10
 # Notes: turns are in one plane (around U), as in the web viewer; branch width is not exported.
 
 FROND_SPREAD = 25.3  # deg, lsystem.polystichum-munitum.angle.frond-spread
-PINNA_DIVERGENCE = 80.9  # deg, lsystem.polystichum-munitum.angle.pinna-divergence
+PINNA_INSERTION = 80.9  # deg, lsystem.polystichum-munitum.angle.pinna-insertion
 SHRINK = 0.93  # lsystem.polystichum-munitum.shrink
 
 module A, P
@@ -22,7 +22,7 @@ Axiom: [+(FROND_SPREAD)+(FROND_SPREAD)+(FROND_SPREAD)+(FROND_SPREAD)A(1)][+(FRON
 derivation length: 14  # lsystem.polystichum-munitum.iterations
 production:
 
-A(l) --> F(l)[+(PINNA_DIVERGENCE)P(l)]F(l)[-(PINNA_DIVERGENCE)P(l)]A(l*SHRINK)
+A(l) --> F(l)[+(PINNA_INSERTION)P(l)]F(l)[-(PINNA_INSERTION)P(l)]A(l*SHRINK)
 P(l) --> F(l)F(l)~l(l)
 
 endlsystem

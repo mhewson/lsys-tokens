@@ -1,0 +1,26 @@
+{
+ "name": "measurements",
+ "url": "https://api.gbif.org/v1/",
+ "iss": "GBIF (media metadata); measured by the people named in measurements.json",
+ "version": "GBIF occurrence index",
+ "retrieved": "2026-12-11T01:29:32Z",
+ "files": [
+  "candidates_preserved_specimen.json",
+  "candidates_human_observation.json",
+  "measurements.json"
+ ],
+ "query": {
+  "species": "Polystichum munitum",
+  "stateProvince": "Washington",
+  "mediaType": "StillImage",
+  "license": [
+   "CC0_1_0",
+   "CC_BY_4_0"
+  ],
+  "basisOfRecord": [
+   "PRESERVED_SPECIMEN",
+   "HUMAN_OBSERVATION"
+  ],
+  "sample": 10
+ }
+}

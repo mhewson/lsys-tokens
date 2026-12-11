@@ -1,6 +1,7 @@
 """Check canonical/ against canonical/schema.json plus cross-record rules. Exit 1 on any error."""
-import json, re, sys
+import json, re, statistics, sys
 from .common import CANON
+from .measurements import OPEN
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
 GRAMMAR_SAFE = set("[]'")  # non-letter symbols that are not turns
@@ -37,6 +38,19 @@ def run():
             bound = set((ids.get(sp + ".turns") or {"value": {}})["value"])
             loose = {c for c in text if not c.isalnum() and c not in GRAMMAR_SAFE} - bound
             if loose: errs.append(f"{r['id']}: turn symbols {sorted(loose)} not bound in {sp}.turns")
+    for r in records:  # an active parameter must be the median of measurement records that point back at it
+        if r["kind"] == "parameter" and r["status"] == "active":
+            ms = [ids.get(t) for t in REF.findall(json.dumps(r["context"].get("measurements", [])))]
+            if not ms: errs.append(f"{r['id']}: active parameter needs context.measurements"); continue
+            if any(m is None or m["kind"] != "measurement" or m["context"].get("parameter") != "{" + r["id"] + "}" for m in ms):
+                errs.append(f"{r['id']}: context.measurements must be measurement records of this parameter"); continue
+            if r["value"] != round(statistics.median(m["value"] for m in ms), 1):
+                errs.append(f"{r['id']}: value is not the median of its measurements")
+        if r["kind"] == "measurement":
+            if not any(o in r["context"].get("licence", "") for o in OPEN):
+                errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
+            if not any(s["system"] == "image" for s in r["sources"]):
+                errs.append(f"{r['id']}: measurement needs its image in sources")
     by_kind = {}
     for r in records: by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
     print(f"validate: {len(records)} records {by_kind}; {len(errs)} errors")

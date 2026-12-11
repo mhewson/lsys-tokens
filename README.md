@@ -27,7 +27,7 @@ flowchart LR
 | I want to… | Run |
 |---|---|
 | rebuild everything from the committed snapshots (offline) | `npm run all` |
-| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`), then `npm run all` |
+| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`, `measurements`), then `npm run all` |
 | only check canonical | `npm run validate` |
 | see the plants | `npm run example:viewer`, open `examples/web-viewer/viewer.html` |
 
@@ -47,13 +47,14 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 
 ## Honest status
 - Structure terms, Darwin Core fields, taxa and occurrences come from public sources (`status: active`).
-- L-system grammars, angles, iterations and the rachis alias are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`.
+- Sword fern's two angles are measured from four openly licensed images (`active`, see v0.6). All other L-system grammars, angles, iterations and the rachis alias are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`; a value turns `active` only as the median of measurement records (`core/sources/measurements/`).
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
 ## Backlog
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. Next up: #3 (`apps/viewer`).
 
 ## Changelog
+- **v0.6** (2026-12): First measured parameters (#4). New source `core/sources/measurements/` (GBIF media metadata for openly licensed *Polystichum munitum* images + hand-entered `measurements.json`), adapter `core/intake/measurements.py`, and a new record kind `measurement` (schema 0.4). A parameter becomes `active` only as the median of measurement records that point back at it; the validator enforces this and the image licence. Sword fern `frond-spread` is now 25.3° (median of 22.0° and 28.6°, two top-down iNaturalist photos of clumps) and `pinna-divergence` 80.9° (median of 68.2°, an iNaturalist frond, and 93.6°, a VT herbarium sheet); both were 14°. Measured by Claude on gridded copies, points recorded per image; only two images each, so treat them as first estimates. No published angle values were found. Other species unchanged and `unverified`.
 - **v0.5** (2026-12): New target `plant-modelling` (#7): one L-Py (`.lpy`) grammar per species in `core/dist/plant-modelling/`. Turn symbols resolve to their angle tokens' values, `'` becomes a length parameter scaled by `shrink`, `iterations` becomes `derivation length`; each file's header lists the token ids used, their `unverified` status and provenance. Syntax checked against the L-Py docs, not yet run in L-Py. Other outputs unchanged.
 - **v0.4** (2026-12): Monorepo (#11). Data platform moved to `core/` (`intake/`, `sources/`, `canonical/`, `build/`, `dist/`); npm workspaces for `core`, `apps/*`, `examples/*`. The contract consumers depend on (`core/dist/` + schema version) is defined in the architecture doc and exposed as `@lsys-tokens/core` package exports; the web viewer now reads through them. Root scripts unchanged. CI also builds the example. `dist/` byte-identical; values unchanged.
 - **v0.3** (2026-12): Restructure. Intake split into per-source adapters (fetch → snapshot → normalize). `canonical/` is now the committed source of truth (one file per kind, JSON Schema, manifest), and occurrences are canonical records instead of bypassing it. Hand-set values moved out of code into `sources/hand/`. A validator enforces the schema, references, turn bindings and "hand values are never active". Outputs are now build targets aimed at consumer tools: design tokens (via Style Dictionary), Darwin Core archive, JSON-LD/SKOS, CSV tables. The web viewer moved to `examples/`. Outputs are deterministic (no build timestamps). Values unchanged.

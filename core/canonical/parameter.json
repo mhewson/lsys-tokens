@@ -5,40 +5,54 @@
    "id": "lsystem.polystichum-munitum.angle.frond-spread",
    "label": "angle.frond-spread",
    "kind": "parameter",
-   "value": 14,
+   "value": 25.3,
    "type": "number",
    "definition": "Angle between neighbouring fronds as they fan out from the rhizome",
    "sources": [],
    "provenance": {
-    "iss": "hand-estimate",
-    "iat": "2026-12-10",
-    "retrieved": null
+    "iss": "lsys-tokens measurements (median)",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-11T01:29:32Z"
    },
-   "status": "unverified",
+   "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
     "unit": "deg",
-    "structure": "{structure.leaf}"
+    "structure": "{structure.leaf}",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-604891196}",
+     "{measurement.polystichum-munitum.frond-spread.inat-607874746}"
+    ],
+    "aggregate": "median",
+    "n": 2,
+    "handEstimate": 14
    }
   },
   {
    "id": "lsystem.polystichum-munitum.angle.pinna-divergence",
    "label": "angle.pinna-divergence",
    "kind": "parameter",
-   "value": 14,
+   "value": 80.9,
    "type": "number",
    "definition": "Angle between a pinna and the rachis it grows from",
    "sources": [],
    "provenance": {
-    "iss": "hand-estimate",
-    "iat": "2026-12-10",
-    "retrieved": null
+    "iss": "lsys-tokens measurements (median)",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-11T01:29:32Z"
    },
-   "status": "unverified",
+   "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
     "unit": "deg",
-    "structure": "{structure.leaf-rachis}"
+    "structure": "{structure.leaf-rachis}",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-divergence.inat-608780971}",
+     "{measurement.polystichum-munitum.pinna-divergence.vt-285972}"
+    ],
+    "aggregate": "median",
+    "n": 2,
+    "handEstimate": 14
    }
   },
   {

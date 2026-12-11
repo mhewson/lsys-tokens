@@ -17,7 +17,7 @@
    "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9_-]+(\\.[a-z0-9_-]+)*$", "description": "Dotted path, unique across canonical/. Other records point at it as {id}."},
     "label": {"type": "string"},
-    "kind": {"enum": ["structure", "alias", "field", "taxon", "occurrence", "parameter"]},
+    "kind": {"enum": ["structure", "alias", "field", "taxon", "occurrence", "parameter", "measurement"]},
     "value": {"description": "The record's value. A string of the form {id} is a reference to another record."},
     "type": {"type": ["string", "null"], "description": "Value type: ontology-term, alias, iri, gbif-taxon-key, dwc-occurrence, number, grammar."},
     "definition": {"type": "string"},

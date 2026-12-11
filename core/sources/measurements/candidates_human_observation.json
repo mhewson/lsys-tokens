@@ -1,0 +1,3229 @@
+{
+ "offset": 0,
+ "limit": 10,
+ "endOfRecords": false,
+ "count": 1696,
+ "results": [
+  {
+   "key": 5938076002,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T10:59:20.865+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:48:54Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604891196",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604891196",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:48:54Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891225/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604891225",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604891225",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:48:54Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891241/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604891241",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604891241",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-02T22:53:51",
+   "decimalLatitude": 48.706775,
+   "decimalLongitude": -122.328944,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.37_1",
+     "name": "Whatcom"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 2,
+   "eventDate": "2026-01-02T13:48:54",
+   "startDayOfYear": 2,
+   "endDayOfYear": 2,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-03T19:31:55.000+00:00",
+   "lastInterpreted": "2026-12-04T10:59:20.865+00:00",
+   "references": "https://www.inaturalist.org/observations/333211159",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "333211159"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604891196",
+     "created": "2026-01-02T21:48:54.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604891225",
+     "created": "2026-01-02T21:48:54.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891225/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604891241",
+     "created": "2026-01-02T21:48:54.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891241/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Timothy McNitt",
+   "identifiedBy": "Timothy McNitt",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Timothy McNitt",
+   "identifier": "333211159",
+   "http://unknown.org/nick": "frondsinhighplaces",
+   "verbatimEventDate": "2026-01-02 13:48:54",
+   "verbatimLocality": "Sudden Valley, WA 98229, USA",
+   "collectionCode": "Observations",
+   "gbifID": "5938076002",
+   "occurrenceID": "https://www.inaturalist.org/observations/333211159",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "333211159",
+   "institutionCode": "iNaturalist",
+   "eventTime": "13:48:54-08:00",
+   "identificationID": "745731381"
+  },
+  {
+   "key": 5938102896,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T10:36:32.171+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T14:11:53-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604933931/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604933931",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Ryan McMinds",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604933931",
+      "http://purl.org/dc/terms/creator": "Ryan McMinds"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-03T01:45:39",
+   "decimalLatitude": 47.029172,
+   "decimalLongitude": -122.890053,
+   "coordinateUncertaintyInMeters": 14.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.34_1",
+     "name": "Thurston"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 2,
+   "eventDate": "2026-01-02T14:11:53",
+   "startDayOfYear": 2,
+   "endDayOfYear": 2,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-03T04:33:55.000+00:00",
+   "lastInterpreted": "2026-12-04T10:36:32.171+00:00",
+   "references": "https://www.inaturalist.org/observations/333229870",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "333229870"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604933931",
+     "created": "2026-01-02T22:11:53.000+00:00",
+     "creator": "Ryan McMinds",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Ryan McMinds",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604933931/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Ryan McMinds",
+   "identifiedBy": "Ryan McMinds",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [
+    {
+     "type": "ORCID",
+     "value": "https://orcid.org/0000-0001-6333-6845"
+    }
+   ],
+   "identifiedByIDs": [
+    {
+     "type": "ORCID",
+     "value": "https://orcid.org/0000-0001-6333-6845"
+    }
+   ],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Ryan McMinds",
+   "identifier": "333229870",
+   "http://unknown.org/nick": "rmcminds",
+   "verbatimEventDate": "2026-01-02 14:11:53",
+   "verbatimLocality": "Henderson Blvd SE, Olympia, WA, US",
+   "collectionCode": "Observations",
+   "gbifID": "5938102896",
+   "occurrenceID": "https://www.inaturalist.org/observations/333229870",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "333229870",
+   "institutionCode": "iNaturalist",
+   "eventTime": "14:11:53-08:00",
+   "identificationID": "745780140"
+  },
+  {
+   "key": 5938129533,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T09:50:16.088+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-01T23:45:09Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650695/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604650695",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Dominique Menard",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604650695",
+      "http://purl.org/dc/terms/creator": "Dominique Menard"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-01T23:45:09Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650709/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604650709",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Dominique Menard",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604650709",
+      "http://purl.org/dc/terms/creator": "Dominique Menard"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-01T23:45:09Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650723/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604650723",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Dominique Menard",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604650723",
+      "http://purl.org/dc/terms/creator": "Dominique Menard"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-02T01:58:17",
+   "decimalLatitude": 47.66525,
+   "decimalLongitude": -122.412805,
+   "coordinateUncertaintyInMeters": 3.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 1,
+   "eventDate": "2026-01-01T15:45:09",
+   "startDayOfYear": 1,
+   "endDayOfYear": 1,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-02T01:59:27.000+00:00",
+   "lastInterpreted": "2026-12-04T09:50:16.088+00:00",
+   "references": "https://www.inaturalist.org/observations/333089845",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "333089845"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604650695",
+     "created": "2026-01-01T23:45:09.000+00:00",
+     "creator": "Dominique Menard",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Dominique Menard",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650695/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604650709",
+     "created": "2026-01-01T23:45:09.000+00:00",
+     "creator": "Dominique Menard",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Dominique Menard",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650709/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604650723",
+     "created": "2026-01-01T23:45:09.000+00:00",
+     "creator": "Dominique Menard",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Dominique Menard",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650723/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Dominique Menard",
+   "identifiedBy": "Dominique Menard",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Dominique Menard",
+   "identifier": "333089845",
+   "http://unknown.org/nick": "dominiquejoy",
+   "verbatimEventDate": "2026-01-01 15:45:09",
+   "verbatimLocality": "Discovery Park Road & Texas Way, Seattle, WA 98199, USA",
+   "collectionCode": "Observations",
+   "gbifID": "5938129533",
+   "occurrenceID": "https://www.inaturalist.org/observations/333089845",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "333089845",
+   "institutionCode": "iNaturalist",
+   "eventTime": "15:45:09-08:00",
+   "identificationID": "745389277"
+  },
+  {
+   "key": 5938510708,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T09:50:23.020+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:19:50Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604893131",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604893131",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:19:50Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893152/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604893152",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604893152",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:19:50Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893167/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604893167",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604893167",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-02T21:19:50Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893181/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604893181",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604893181",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-02T23:01:55",
+   "decimalLatitude": 48.711253,
+   "decimalLongitude": -122.325592,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.37_1",
+     "name": "Whatcom"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 2,
+   "eventDate": "2026-01-02T13:19:50",
+   "startDayOfYear": 2,
+   "endDayOfYear": 2,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-03T19:30:37.000+00:00",
+   "lastInterpreted": "2026-12-04T09:50:23.020+00:00",
+   "references": "https://www.inaturalist.org/observations/333211932",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "333211932"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604893131",
+     "created": "2026-01-02T21:19:50.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604893152",
+     "created": "2026-01-02T21:19:50.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893152/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604893167",
+     "created": "2026-01-02T21:19:50.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893167/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604893181",
+     "created": "2026-01-02T21:19:50.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893181/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Timothy McNitt",
+   "identifiedBy": "Timothy McNitt",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Timothy McNitt",
+   "identifier": "333211932",
+   "http://unknown.org/nick": "frondsinhighplaces",
+   "verbatimEventDate": "2026-01-02 13:19:50",
+   "verbatimLocality": "Sudden Valley, WA 98229, USA",
+   "collectionCode": "Observations",
+   "gbifID": "5938510708",
+   "occurrenceID": "https://www.inaturalist.org/observations/333211932",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "333211932",
+   "institutionCode": "iNaturalist",
+   "eventTime": "13:19:50-08:00",
+   "identificationID": "745733677"
+  },
+  {
+   "key": 5938519310,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T09:50:21.878+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-01T15:08:58-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604712150",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604712150",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-01T15:09:04-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604712152",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604712152",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-01T15:09:19-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712164/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/604712164",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "604712164",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-02T07:01:59",
+   "decimalLatitude": 48.698428,
+   "decimalLongitude": -122.453214,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.37_1",
+     "name": "Whatcom"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 1,
+   "eventDate": "2026-01-01T15:08",
+   "startDayOfYear": 1,
+   "endDayOfYear": 1,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-03T19:38:14.000+00:00",
+   "lastInterpreted": "2026-12-04T09:50:21.878+00:00",
+   "references": "https://www.inaturalist.org/observations/333119938",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "333119938"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604712150",
+     "created": "2026-01-01T23:08:58.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604712152",
+     "created": "2026-01-01T23:09:04.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/604712164",
+     "created": "2026-01-01T23:09:19.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712164/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Timothy McNitt",
+   "identifiedBy": "Timothy McNitt",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Timothy McNitt",
+   "identifier": "333119938",
+   "http://unknown.org/nick": "frondsinhighplaces",
+   "verbatimEventDate": "2026/01/01 3:08 PM",
+   "verbatimLocality": "Lake Padded Park, Bellingham, WA, USA",
+   "collectionCode": "Observations",
+   "gbifID": "5938519310",
+   "occurrenceID": "https://www.inaturalist.org/observations/333119938",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "333119938",
+   "institutionCode": "iNaturalist",
+   "eventTime": "15:08:00-08:00",
+   "identificationID": "745465190"
+  },
+  {
+   "key": 6129832030,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T11:23:22.433+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-09T21:12:20Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/606726766/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/606726766",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Collier Sparks",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "606726766",
+      "http://purl.org/dc/terms/creator": "Collier Sparks"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-09T22:29:51",
+   "decimalLatitude": 47.859622,
+   "decimalLongitude": -122.052489,
+   "coordinateUncertaintyInMeters": 297.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.31_1",
+     "name": "Snohomish"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 9,
+   "eventDate": "2026-01-09T13:12:20",
+   "startDayOfYear": 9,
+   "endDayOfYear": 9,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-10-29T12:30:35.000+00:00",
+   "lastInterpreted": "2026-12-04T11:23:22.433+00:00",
+   "references": "https://www.inaturalist.org/observations/334138552",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "334138552"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/606726766",
+     "created": "2026-01-09T21:12:20.000+00:00",
+     "creator": "Collier Sparks",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "Collier Sparks",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/606726766/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Collier Sparks",
+   "identifiedBy": "Collier Sparks",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Collier Sparks",
+   "identifier": "334138552",
+   "http://unknown.org/nick": "sardinemachine",
+   "verbatimEventDate": "2026-01-09 13:12:20-08:00",
+   "verbatimLocality": "Lord Hill Regional Park, Snohomish, WA, US",
+   "collectionCode": "Observations",
+   "gbifID": "6129832030",
+   "occurrenceID": "https://www.inaturalist.org/observations/334138552",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "334138552",
+   "institutionCode": "iNaturalist",
+   "eventTime": "13:12:20-08:00",
+   "identificationID": "748509891"
+  },
+  {
+   "key": 6130159328,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T11:23:22.383+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-13T13:57:03-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/607874746",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "607874746",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-13T13:57:12-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874754/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/607874754",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "607874754",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-13T13:57:31-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874758/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/607874758",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "607874758",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-13T13:57:50-08:00",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874767/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/607874767",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Timothy McNitt",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "607874767",
+      "http://purl.org/dc/terms/creator": "Timothy McNitt"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-14T08:56:05",
+   "decimalLatitude": 48.967289,
+   "decimalLongitude": -122.653408,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.37_1",
+     "name": "Whatcom"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 13,
+   "eventDate": "2026-01-13T13:57",
+   "startDayOfYear": 13,
+   "endDayOfYear": 13,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-14T23:07:06.000+00:00",
+   "lastInterpreted": "2026-12-04T11:23:22.383+00:00",
+   "references": "https://www.inaturalist.org/observations/334702690",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "334702690"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/607874746",
+     "created": "2026-01-13T21:57:03.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/607874754",
+     "created": "2026-01-13T21:57:12.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874754/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/607874758",
+     "created": "2026-01-13T21:57:31.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874758/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/607874767",
+     "created": "2026-01-13T21:57:50.000+00:00",
+     "creator": "Timothy McNitt",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/",
+     "rightsHolder": "Timothy McNitt",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874767/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Timothy McNitt",
+   "identifiedBy": "Timothy McNitt",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Timothy McNitt",
+   "identifier": "334702690",
+   "http://unknown.org/nick": "frondsinhighplaces",
+   "verbatimEventDate": "2026/01/13 1:57 PM",
+   "verbatimLocality": "Fenton Preserve, Whatcom County, WA, USA",
+   "collectionCode": "Observations",
+   "gbifID": "6130159328",
+   "occurrenceID": "https://www.inaturalist.org/observations/334702690",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "334702690",
+   "institutionCode": "iNaturalist",
+   "eventTime": "13:57:00-08:00",
+   "identificationID": "750203642"
+  },
+  {
+   "key": 6130638320,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T09:50:55.843+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-18T19:00:47Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/609079550/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/609079550",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Sage Osterling",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "609079550",
+      "http://purl.org/dc/terms/creator": "Sage Osterling"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-19T00:51:11",
+   "decimalLatitude": 47.518367,
+   "decimalLongitude": -122.256242,
+   "coordinateUncertaintyInMeters": 4.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 18,
+   "eventDate": "2026-01-18T11:00:47",
+   "startDayOfYear": 18,
+   "endDayOfYear": 18,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-19T02:05:34.000+00:00",
+   "lastInterpreted": "2026-12-04T09:50:55.843+00:00",
+   "references": "https://www.inaturalist.org/observations/335293842",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "335293842"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/609079550",
+     "created": "2026-01-18T19:00:47.000+00:00",
+     "creator": "Sage Osterling",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Sage Osterling",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/609079550/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Sage Osterling",
+   "identifiedBy": "Sage Osterling",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Sage Osterling",
+   "identifier": "335293842",
+   "http://unknown.org/nick": "sageost",
+   "verbatimEventDate": "2026-01-18 11:00:47-08:00",
+   "verbatimLocality": "S Redwing St, Seattle, WA, US",
+   "collectionCode": "Observations",
+   "gbifID": "6130638320",
+   "occurrenceID": "https://www.inaturalist.org/observations/335293842",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "335293842",
+   "institutionCode": "iNaturalist",
+   "eventTime": "11:00:47-08:00",
+   "identificationID": "751954104"
+  },
+  {
+   "key": 6130758607,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T10:12:55.870+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-17T22:39:23Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780971/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/608780971",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Michelle Moyer",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "608780971",
+      "http://purl.org/dc/terms/creator": "Michelle Moyer"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-17T22:39:23Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780998/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/608780998",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Michelle Moyer",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "608780998",
+      "http://purl.org/dc/terms/creator": "Michelle Moyer"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-17T22:39:23Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781016/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/608781016",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Michelle Moyer",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "608781016",
+      "http://purl.org/dc/terms/creator": "Michelle Moyer"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-17T22:39:23Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781032/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/608781032",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Michelle Moyer",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "608781032",
+      "http://purl.org/dc/terms/creator": "Michelle Moyer"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-18T00:56:38",
+   "decimalLatitude": 47.272133,
+   "decimalLongitude": -122.020108,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 17,
+   "eventDate": "2026-01-17T14:39:23",
+   "startDayOfYear": 17,
+   "endDayOfYear": 17,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-18T01:43:22.000+00:00",
+   "lastInterpreted": "2026-12-04T10:12:55.870+00:00",
+   "references": "https://www.inaturalist.org/observations/335143803",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "335143803"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/608780971",
+     "created": "2026-01-17T22:39:23.000+00:00",
+     "creator": "Michelle Moyer",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "Michelle Moyer",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780971/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/608780998",
+     "created": "2026-01-17T22:39:23.000+00:00",
+     "creator": "Michelle Moyer",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "Michelle Moyer",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780998/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/608781016",
+     "created": "2026-01-17T22:39:23.000+00:00",
+     "creator": "Michelle Moyer",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "Michelle Moyer",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781016/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/608781032",
+     "created": "2026-01-17T22:39:23.000+00:00",
+     "creator": "Michelle Moyer",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "Michelle Moyer",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781032/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Michelle Moyer",
+   "identifiedBy": "Michelle Moyer",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Michelle Moyer",
+   "identifier": "335143803",
+   "http://unknown.org/nick": "mdrogge",
+   "verbatimEventDate": "2026-01-17 14:39:23",
+   "verbatimLocality": "Auburn, WA 98092, USA",
+   "collectionCode": "Observations",
+   "gbifID": "6130758607",
+   "occurrenceID": "https://www.inaturalist.org/observations/335143803",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "335143803",
+   "institutionCode": "iNaturalist",
+   "eventTime": "14:39:23-08:00",
+   "identificationID": "751548307"
+  },
+  {
+   "key": 6130970223,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "datasetCategory": [
+    "CitizenScience"
+   ],
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T22:55:27.739+00:00",
+   "lastParsed": "2026-12-04T09:50:35.723+00:00",
+   "crawlId": 618,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/created": "2026-01-09T21:19:50Z",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/606724975/original.jpg",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/606724975",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/rightsHolder": "Collier Sparks",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "606724975",
+      "http://purl.org/dc/terms/creator": "Collier Sparks"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "dateIdentified": "2026-01-09T22:20:50",
+   "decimalLatitude": 47.860037,
+   "decimalLongitude": -122.052978,
+   "coordinateUncertaintyInMeters": 1596.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.31_1",
+     "name": "Snohomish"
+    }
+   },
+   "year": 2026,
+   "month": 1,
+   "day": 9,
+   "eventDate": "2026-01-09T13:19:50",
+   "startDayOfYear": 9,
+   "endDayOfYear": 9,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-10-29T12:30:15.000+00:00",
+   "lastInterpreted": "2026-12-04T09:50:35.723+00:00",
+   "references": "https://www.inaturalist.org/observations/334137622",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "334137622"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/606724975",
+     "created": "2026-01-09T21:19:50.000+00:00",
+     "creator": "Collier Sparks",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "Collier Sparks",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/606724975/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Collier Sparks",
+   "identifiedBy": "Collier Sparks",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Collier Sparks",
+   "identifier": "334137622",
+   "http://unknown.org/nick": "sardinemachine",
+   "verbatimEventDate": "2026-01-09 13:19:50-08:00",
+   "verbatimLocality": "Lord Hill Regional Park, Snohomish, WA, US",
+   "collectionCode": "Observations",
+   "gbifID": "6130970223",
+   "occurrenceID": "https://www.inaturalist.org/observations/334137622",
+   "taxonID": "47751",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "334137622",
+   "institutionCode": "iNaturalist",
+   "eventTime": "13:19:50-08:00",
+   "identificationID": "748507039"
+  }
+ ],
+ "facets": []
+}

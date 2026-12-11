@@ -9,7 +9,7 @@ export default {
   audience: 'Design-system and token tooling (Style Dictionary, Tokens Studio, Terrazzo, any DTCG reader)',
   formats: ['tokens.dtcg.json (DTCG, references kept as {id})'],
   async run({ records, out }) {
-    // canonical records -> DTCG token tree (occurrences are data, not tokens)
+    // canonical records -> DTCG token tree (occurrences are data, not tokens; measurements stay, so measured values' {references} resolve)
     const tokens = {};
     for (const r of records) {
       if (r.kind === 'occurrence') continue;

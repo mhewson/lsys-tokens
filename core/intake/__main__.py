@@ -1,17 +1,18 @@
-"""python3 -m intake fetch [po dwc gbif]   refresh source snapshots (network)
+"""python3 -m intake fetch [po dwc gbif measurements]   refresh source snapshots (network)
 python3 -m intake normalize             snapshots + hand values -> canonical/ (offline), then validate
 python3 -m intake validate              check canonical/ only"""
 import sys
-from . import dwc, gbif, hand, po, validate
+from . import dwc, gbif, hand, measurements, po, validate
 from .common import CANON, manifest, write_json
 
-ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif}  # hand/ is edited by people, never fetched
-SCHEMA_VERSION = "0.3"
+ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif, "measurements": measurements}  # hand/ is edited by people, never fetched
+SCHEMA_VERSION = "0.4"
 
 
 def normalize():
     h = hand.load()
-    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + hand.normalize(h)
+    measured, by_param = measurements.normalize()
+    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + measurements.derive(hand.normalize(h), by_param) + measured
     by_kind = {}
     for r in records: by_kind.setdefault(r["kind"], []).append(r)
     for f in CANON.glob("*.json"):

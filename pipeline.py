@@ -1,4 +1,4 @@
-"""lsys-tokens v0.1 — intake -> canonical -> exports.
+"""lsys-tokens v0.2 — intake -> canonical -> exports.
 
 Intake:  Plant Ontology (OBO), Darwin Core term list (CSV), GBIF API (JSON)
 Canonical: out/canonical.json  (one record shape for everything)
@@ -35,23 +35,63 @@ def read_obo(path):
             elif k == "name": cur["name"] = v
             elif k == "def": cur["def"] = v.split('"')[1] if '"' in v else v
             elif k == "is_obsolete": cur["obsolete"] = v == "true"
+            elif k == "synonym" and '"' in v:  # e.g. "leaf rhachis (exact)" EXACT [...]
+                txt, rest = v.split('"')[1], v.split('"')[2].split()
+                cur.setdefault("synonyms", []).append(
+                    {"text": txt.rsplit(" (", 1)[0], "scope": rest[0] if rest else ""})
     return terms, version
 
-PO_WANTED = {  # L-system symbol -> Plant Ontology term name
+PO_WANTED = {  # L-system symbol -> OUR name for the structure (may differ from the PO name)
     "F": "stem internode", "N": "stem node", "A": "shoot axis", "[": "branch",
     "L": "leaf", "P": "leaflet", "C": "compound leaf", "R": "rachis", "S": "strobilus"}
 
+# ---------- alias layer: our name -> source term ----------
+# Used only when our name is neither a PO term name nor a PO EXACT synonym.
+# Hand mappings are judgement calls, so they stay status=unverified.
+HAND_ALIASES = {
+    "rachis": {"target": "leaf rachis", "match": "skos:closeMatch",
+               "note": "In lsys-tokens 'rachis' always means the axis of a frond or other compound "
+                       "leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from "
+                       "inflorescence rachis (a synonym on other terms), so our name is broader than "
+                       "the PO term and only matches it in our context."}}
+
 po, po_version = read_obo(RAW / "po.obo")
-by_name = {t.get("name"): t for t in po.values() if not t.get("obsolete")}
-canon, missing = [], []
+live = [t for t in po.values() if not t.get("obsolete")]
+by_name = {t.get("name"): t for t in live}
+by_exact_syn = {s["text"]: t for t in live for s in t.get("synonyms", []) if s["scope"] == "EXACT"}
+
+def po_source(t):
+    return {"system": "PO", "id": t["id"], "iri": "http://purl.obolibrary.org/obo/" + t["id"].replace(":", "_")}
+
+def resolve(name):
+    """our name -> (PO term, alias info or None). Order: PO name, PO exact synonym, hand alias."""
+    if name in by_name: return by_name[name], None
+    if name in by_exact_syn:
+        return by_exact_syn[name], {"match": "skos:exactMatch", "via": "PO EXACT synonym",
+                                    "iss": "Planteome/plant-ontology", "status": "active",
+                                    "note": f"'{name}' is an EXACT synonym in PO"}
+    h = HAND_ALIASES.get(name)
+    if h and h["target"] in by_name:
+        return by_name[h["target"]], {"match": h["match"], "via": "hand mapping",
+                                      "iss": "hand-mapping (v0.2)", "status": "unverified", "note": h["note"]}
+    return None, None
+
+canon, missing, aliases = [], [], []
 for sym, name in PO_WANTED.items():
-    t = by_name.get(name)
+    t, alias = resolve(name)
     if not t: missing.append(name); continue
-    canon.append(record(f"structure.{name.replace(' ', '-')}", name, "structure",
-        value=t["id"], vtype="ontology-term", definition=t.get("def", ""),
-        sources=[{"system": "PO", "id": t["id"],
-                  "iri": "http://purl.obolibrary.org/obo/" + t["id"].replace(":", "_")}],
-        iss="Planteome/plant-ontology", iat=po_version, context={"lsystemSymbol": sym}))
+    sid = f"structure.{t['name'].replace(' ', '-')}"
+    canon.append(record(sid, t["name"], "structure",
+        value=t["id"], vtype="ontology-term", definition=t.get("def", ""), sources=[po_source(t)],
+        iss="Planteome/plant-ontology", iat=po_version,
+        context={"lsystemSymbol": sym} | ({"aliases": [name]} if alias else {})))
+    if alias:
+        aliases.append(name)
+        canon.append(record(f"alias.{name.replace(' ', '-')}", name, "alias",
+            value="{" + sid + "}", vtype="alias", definition=alias["note"], sources=[po_source(t)],
+            iss=alias["iss"], iat=NOW[:10] if alias["via"] == "hand mapping" else po_version,
+            status=alias["status"],
+            context={"target": sid, "targetLabel": t["name"], "match": alias["match"], "via": alias["via"]}))
 
 # ---------- intake: Darwin Core terms (only the ones our records use) ----------
 DWC_USED = ["occurrenceID", "basisOfRecord", "scientificName", "taxonID", "taxonRank", "kingdom",
@@ -88,32 +128,68 @@ for s in SPECIES:
         occ_rows.append({k: o.get(k, "") for k in DWC_USED} | {"taxonID": str(key)})
 
 # ---------- hand-set L-system parameters (honestly labelled) ----------
-LSYS = {  # NOT measured data: author estimates, status=unverified until checked against specimens
-    "polystichum-munitum": {"axiom": "[++++A][++A][A][--A][----A]", "rules": {"A": "F[+P]F[-P]'A", "P": "FFL"},
-                            "angle": 14, "iterations": 14, "shrink": 0.93,
+# Semantic angle tokens: each turn symbol pair is bound to ONE per-structure angle token,
+# the way a design system binds a component property to a semantic token, not a raw value.
+ANGLE_DEFS = {
+    "frond-spread": ("Angle between neighbouring fronds as they fan out from the rhizome", "structure.leaf"),
+    "pinna-divergence": ("Angle between a pinna and the rachis it grows from", "structure.leaf-rachis"),
+    "pinnule-divergence": ("Angle between a pinnule and the pinna axis it grows from", "structure.leaflet"),
+    "branch-divergence": ("Angle between a lateral branch and the main stem", "structure.branch"),
+    "needle-divergence": ("Angle between a needle and the branch it grows from", "structure.leaf")}
+LSYS = {  # NOT measured data: author estimates, status=unverified until checked against specimens.
+          # v0.2 split the single v0.1 `angle` per structure; values are unchanged from v0.1.
+    "polystichum-munitum": {"axiom": "[<<<<A][<<A][A][>>A][>>>>A]", "rules": {"A": "F[+P]F[-P]'A", "P": "FFL"},
+                            "angles": {"frond-spread": 14, "pinna-divergence": 14},
+                            "turns": {"<": "frond-spread", "+": "pinna-divergence"},
+                            "iterations": 14, "shrink": 0.93,
                             "note": "Sword fern: clump of once-pinnate fronds"},
-    "pteridium-aquilinum": {"axiom": "A", "rules": {"A": "F[+B]F[-B]'A", "B": "F[+P][-P]'B", "P": "FL"},
-                            "angle": 55, "iterations": 9, "shrink": 0.85,
+    "pteridium-aquilinum": {"axiom": "A", "rules": {"A": "F[+B]F[-B]'A", "B": "F[<P][>P]'B", "P": "FL"},
+                            "angles": {"pinna-divergence": 55, "pinnule-divergence": 55},
+                            "turns": {"+": "pinna-divergence", "<": "pinnule-divergence"},
+                            "iterations": 9, "shrink": 0.85,
                             "note": "Bracken: single tall, repeatedly divided frond"},
-    "pseudotsuga-menziesii": {"axiom": "FFFA", "rules": {"A": "F[+B][-B]'A", "B": "F[+L][-L]'B"},
-                              "angle": 72, "iterations": 16, "shrink": 0.9,
+    "pseudotsuga-menziesii": {"axiom": "FFFA", "rules": {"A": "F[+B][-B]'A", "B": "F[<L][>L]'B"},
+                              "angles": {"branch-divergence": 72, "needle-divergence": 72},
+                              "turns": {"+": "branch-divergence", "<": "needle-divergence"},
+                              "iterations": 16, "shrink": 0.9,
                               "note": "Douglas fir: central leader, near-horizontal whorled branches"}}
+PAIR = {"+": "-", "<": ">"}  # left-turn symbol -> right-turn symbol
+hand = dict(iss="hand-estimate (v0.1)", status="unverified")
 for sp, p in LSYS.items():
-    for k in ("axiom", "rules", "angle", "iterations", "shrink"):
+    for k in ("axiom", "rules", "iterations", "shrink"):
         canon.append(record(f"lsystem.{sp}.{k}", k, "parameter", value=p[k],
-            vtype={"angle": "number", "iterations": "number", "shrink": "number"}.get(k, "grammar"),
-            definition=p["note"], iss="hand-estimate (v0.1)", iat=NOW[:10],
-            status="unverified", context={"taxon": sp}))
+            vtype="number" if k in ("iterations", "shrink") else "grammar",
+            definition=p["note"], iat=NOW[:10], context={"taxon": sp}, **hand))
+    for name, deg in p["angles"].items():
+        desc, structure = ANGLE_DEFS[name]
+        canon.append(record(f"lsystem.{sp}.angle.{name}", f"angle.{name}", "parameter", value=deg,
+            vtype="number", definition=desc, iat=NOW[:10],
+            context={"taxon": sp, "unit": "deg", "structure": "{" + structure + "}",
+                     "splitFrom": f"lsystem.{sp}.angle (v0.1)"}, **hand))
+    turns = {}
+    for left, name in p["turns"].items():
+        ref = "{" + f"lsystem.{sp}.angle.{name}" + "}"
+        turns[left], turns[PAIR[left]] = {"angle": ref, "sign": 1}, {"angle": ref, "sign": -1}
+    canon.append(record(f"lsystem.{sp}.turns", "turns", "parameter", value=turns, vtype="grammar",
+        definition="Turn symbol -> angle token it rotates by (sign +1 left, -1 right)",
+        iat=NOW[:10], context={"taxon": sp}, iss="hand-estimate (v0.2)", status="unverified"))
 
-json.dump({"schemaVersion": "0.1", "generated": NOW, "missingSourceTerms": missing,
-           "records": canon}, open(OUT / "canonical.json", "w"), indent=1)
+# every turn symbol in every grammar must be bound to an angle token
+for sp, p in LSYS.items():
+    text = p["axiom"] + "".join(p["rules"].values())
+    bound = set(p["turns"]) | {PAIR[s] for s in p["turns"]}
+    unbound = {c for c in text if c in "+-<>"} - bound
+    assert not unbound, f"{sp}: unbound turn symbols {unbound}"
+
+json.dump({"schemaVersion": "0.2", "generated": NOW, "missingSourceTerms": missing,
+           "aliasedTerms": aliases, "records": canon}, open(OUT / "canonical.json", "w"), indent=1)
 
 # ---------- export: DTCG ----------
 def put(tree, path, leaf):
     for p in path[:-1]: tree = tree.setdefault(p, {})
     tree[path[-1]] = leaf
 DTCG_TYPE = {"number": "number"}  # everything else is a non-standard type, declared in $extensions
-dtcg = {"$description": "lsys-tokens v0.1, generated from canonical.json"}
+dtcg = {"$description": "lsys-tokens v0.2, generated from canonical.json"}
 for r in canon:
     leaf = {"$value": r["value"], "$description": r["definition"][:300]}
     if r["type"] in DTCG_TYPE: leaf["$type"] = DTCG_TYPE[r["type"]]
@@ -132,6 +208,6 @@ ok = all(str(a[k]) == b[k] for a, b in zip(occ_rows, back) for k in DWC_USED)
 html = (ROOT / "viewer_template.html").read_text().replace("/*TOKENS*/null", json.dumps(dtcg))
 (OUT / "viewer.html").write_text(html)
 
-print(f"records: {len(canon)}  missing PO terms: {missing}")
+print(f"records: {len(canon)}  missing PO terms: {missing}  aliased: {aliases}")
 print(f"occurrence rows: {len(occ_rows)}  DwC round-trip identical: {ok}")
 print({r['label']: r['context'].get('occurrencesInWashington') for r in canon if r['kind'] == 'taxon'})

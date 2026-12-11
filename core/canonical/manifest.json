@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.3",
+ "schemaVersion": "0.4",
  "sources": {
   "po": {
    "url": "http://purl.obolibrary.org/obo/po.obo",
@@ -15,6 +15,11 @@
    "url": "https://api.gbif.org/v1/",
    "version": "GBIF Backbone Taxonomy + occurrence index",
    "retrieved": "2026-12-11T00:16:50Z"
+  },
+  "measurements": {
+   "url": "https://api.gbif.org/v1/",
+   "version": "GBIF occurrence index",
+   "retrieved": "2026-12-11T01:29:32Z"
   },
   "hand": {
    "url": null,

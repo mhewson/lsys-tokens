@@ -11,7 +11,7 @@
    "@id": "lsys:scheme",
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": "lsys-tokens plant structures",
-   "lsys:schemaVersion": "0.3"
+   "lsys:schemaVersion": "0.4"
   },
   {
    "@id": "lsys:alias.rachis",

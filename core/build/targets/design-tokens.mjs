@@ -9,10 +9,10 @@ export default {
   audience: 'Design-system and token tooling (Style Dictionary, Tokens Studio, Terrazzo, any DTCG reader)',
   formats: ['tokens.dtcg.json (DTCG, references kept as {id})'],
   async run({ records, out }) {
-    // canonical records -> DTCG token tree (occurrences are data, not tokens)
+    // canonical records -> DTCG token tree (occurrences and measurements are data, not tokens)
     const tokens = {};
     for (const r of records) {
-      if (r.kind === 'occurrence') continue;
+      if (r.kind === 'occurrence' || r.kind === 'measurement') continue;
       const leaf = { $value: r.value, $description: (r.definition || '').slice(0, 300) };
       if (r.type === 'number') leaf.$type = 'number';
       leaf.$extensions = { 'org.lsys': { type: r.type, kind: r.kind, sources: r.sources,

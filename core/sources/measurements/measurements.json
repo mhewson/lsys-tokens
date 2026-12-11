@@ -1,0 +1,4 @@
+{
+ "about": "One entry per measurement of one openly licensed GBIF image. Edited by people. id: short unique slug; angle: the angle token name (frond-spread, pinna-divergence); occurrence: GBIF occurrence key (must be in candidates_*.json); image: the media identifier IRI from that occurrence; value: degrees; points: the image pixel coordinates the angle was computed from; method: how.",
+ "measurements": []
+}

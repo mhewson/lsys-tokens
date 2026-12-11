@@ -23,7 +23,7 @@ Three stages with hard boundaries. Each stage reads only from the one before it.
 ### 1. Intake: `sources/` + `intake/` (Python, standard library)
 Each external source has an adapter in `intake/<name>.py` with two functions:
 
-- **`fetch()`**: the only code that touches the network. It calls the REST API or downloads the file and saves the response **as is** into `sources/<name>/`, then writes `sources/<name>/source.json` (url, issuer, version, retrieval time, file list). Run it on purpose: `npm run fetch -- <name>`.
+- **`fetch()`**: the only code that touches the network (the hosts each adapter needs are listed in `CLAUDE.md` → Network). It calls the REST API or downloads the file and saves the response **as is** into `sources/<name>/`, then writes `sources/<name>/source.json` (url, issuer, version, retrieval time, file list). Run it on purpose: `npm run fetch -- <name>`.
 - **`normalize()`**: reads only the snapshot and returns canonical records. It runs offline and gives the same result every time, so anyone can rebuild without network access.
 
 `sources/hand/` is the one source that people edit directly: symbol names, aliases and L-system values. It goes through the same normalize step, and everything from it is `status: unverified`.

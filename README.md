@@ -47,7 +47,7 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 - `core/dist/`: generated outputs, committed so consumers don't need to build. `core/dist/README.md` says what's there.
 - `apps/`: maintained consumers. `apps/viewer` is the GUI (React, Tailwind, shadcn/ui, Vite); see its [README](apps/viewer/README.md).
 - `examples/`: sample consumers of the contract, not part of the platform (empty since the old web viewer became `apps/viewer`).
-- `docs/`: [index](docs/README.md) of every doc with when to read it: [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md), [changelog](docs/CHANGELOG.md).
+- `docs/`: [index](docs/README.md) of every doc with when to read it: [vision](docs/VISION.md), [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md), [changelog](docs/CHANGELOG.md).
 
 Each folder has a `README.md` saying what it is, its contract with its neighbours, and what not to read there. [`CLAUDE.md`](CLAUDE.md) routes a task to the few files it needs.
 

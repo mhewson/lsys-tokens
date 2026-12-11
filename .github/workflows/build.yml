@@ -5,11 +5,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0}      # the version-bump check compares with the base branch
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm ci
+      - run: npm run check:contract # consumers read core only through its package exports
       - run: npm run all            # offline: committed snapshots -> core/canonical -> core/dist
       - run: npm run viewer:build   # apps/viewer typechecks and builds against the contract
       - run: git diff --exit-code   # canonical and dist must match what is committed
+      - if: github.event_name == 'pull_request'
+        run: npm run check:schema-version -- origin/${{ github.base_ref }}  # schema or dist layout changed => SCHEMA_VERSION bumped

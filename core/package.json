@@ -4,6 +4,9 @@
   "private": true,
   "description": "Data platform: sources -> canonical -> dist. Consumers depend on the contract (dist/ + canonical/schema.json), never on this code.",
   "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
   "exports": {
     "./dist/*": "./dist/*",
     "./schema.json": "./canonical/schema.json",

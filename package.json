@@ -4,6 +4,9 @@
   "private": true,
   "description": "Public plant vocabularies -> one canonical schema -> outputs for many kinds of tools",
   "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
   "workspaces": [
     "core",
     "apps/*",
@@ -16,9 +19,11 @@
     "build": "npm run build -w core",
     "check": "npm run check -w core",
     "conformance": "npm run conformance -w core",
-    "all": "npm run context-check && npm run all -w core",
+    "all": "npm run context-check && npm run check:contract && npm run all -w core",
     "viewer:dev": "npm run dev -w apps/viewer",
     "viewer:build": "npm run build -w apps/viewer",
-    "context-check": "python3 core/check/context_check.py"
+    "context-check": "python3 core/check/context_check.py",
+    "check:contract": "node scripts/check-contract.mjs",
+    "check:schema-version": "node scripts/check-schema-version.mjs"
   }
 }

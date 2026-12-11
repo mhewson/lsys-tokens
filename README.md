@@ -22,6 +22,7 @@ flowchart LR
   B --> T3["dist/linked-data (JSON-LD, SKOS)"]
   B --> T4["dist/tables (CSV)"]
   B --> T6["dist/glossary (markdown + JSON)"]
+  B --> T7["dist/typescript (typed angle constants)"]
   T1 -.-> E["apps/viewer (React + shadcn/ui)"]
 ```
 

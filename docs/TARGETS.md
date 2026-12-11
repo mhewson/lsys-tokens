@@ -10,6 +10,7 @@ The aim is that each kind of consumer gets the format their own tools already re
 | `glossary` | People reading the vocabulary; tools wanting terms as data | `glossary.md` (GitHub renders it) and `glossary.json`: every structure and alias (and quality, once that kind exists) with definitions, source definitions quoted with licence, SKOS match per alias, sources, status, provenance, and where each term is used, with a gap map | built |
 | `tables` | Data analysis (R, pandas, spreadsheets) | One CSV per record kind | built |
 | `plant-modelling` | L-system tools (L-Py / OpenAlea) | One `.lpy` grammar per species; turns resolved to angle constants, length as a module parameter | built (syntax checked against the L-Py docs; not yet run in L-Py) |
+| `typescript` | TypeScript code (apps, scripts, generators) | `angles.ts`: one typed `export const` per angle parameter (degrees, unit, status, provenance issuer), an `AngleId` union and an `angles` map | built |
 | `cidoc-crm` | Museum / collections systems | CIDOC-CRM RDF | idea |
 
 `core/dist/README.md` is generated from the target modules, so it always matches what was built.

@@ -38,4 +38,4 @@ The validator rejects a grammar that uses a turn symbol with no binding.
 A parameter is `active` only when measurement records exist for it: its value is the median of their values (one decimal), `context.measurements` lists them by reference, and each points back with `context.parameter`. The validator checks all of that, and that every measured image is CC0 or CC BY 4.0. Hand values stay `unverified`; the hand estimate a measurement replaced is kept as `context.handEstimate`.
 
 ## Alias layer
-Our name → source term, tried in order: PO term name; PO EXACT synonym (`active`, `skos:exactMatch`); hand mapping in `sources/hand/aliases.json` (`unverified`, match type and reasoning recorded).
+Our name → source term, tried in order: PO term name; PO EXACT synonym (`active`, `skos:exactMatch`); hand mapping in `sources/hand/aliases.json` (`unverified`, match type and reasoning recorded). A hand alias can also name something with no L-system symbol of its own (frond, pinna, pinnule, needle): it must point at an existing structure, which lists it in `context.aliases`.

@@ -6,7 +6,35 @@
    "match": "skos:closeMatch",
    "iss": "hand-mapping",
    "authored": "2026-12-10",
-   "note": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context."
+   "note": "In lsys-tokens 'rachis' always means the axis of a frond or other compound leaf. PO has no bare 'rachis'; it splits leaf rachis (PO:0020055) from inflorescence rachis (a synonym on other terms), so our name is broader than the PO term and only matches it in our context. Re-checked 2026-12-11 (#8): still closeMatch. Every grammar uses rachis for the axis of a compound frond, which is exactly PO's definition, but the bare word is broader in botany."
+  },
+  "frond": {
+   "target": "compound leaf",
+   "match": "skos:broadMatch",
+   "iss": "hand-mapping",
+   "authored": "2026-12-11",
+   "note": "Fern leaf. PO lists 'frond' only as a NARROW synonym of vascular leaf (PO:0009025), with no EXACT match. Every frond we model (sword fern once-pinnate, bracken 2-3-pinnate) is a compound leaf, so in lsys-tokens a frond is a narrower kind of compound leaf (PO:0020043). It would be wrong for ferns with simple fronds, which we don't model."
+  },
+  "pinna": {
+   "target": "leaflet",
+   "match": "skos:closeMatch",
+   "iss": "hand-mapping",
+   "authored": "2026-12-11",
+   "note": "Primary division of a fern frond. PO lists 'pinna' as a NARROW synonym of leaflet (PO:0020049, 'one of the ultimate segments of a compound leaf'). That holds for once-pinnate sword fern, where pinnae are the ultimate segments. In bracken the pinnae are themselves divided into pinnules, so they are not ultimate segments and not leaflets; PO has no term for a non-ultimate division. Hence closeMatch, not broadMatch."
+  },
+  "pinnule": {
+   "target": "leaflet",
+   "match": "skos:broadMatch",
+   "iss": "hand-mapping",
+   "authored": "2026-12-11",
+   "note": "Ultimate segment of a 2-or-more-pinnate frond. PO lists 'pinnule' as a NARROW synonym of leaflet (PO:0020049); a pinnule is always an ultimate segment of a compound leaf, so it is a narrower kind of leaflet."
+  },
+  "needle": {
+   "target": "leaf",
+   "match": "skos:broadMatch",
+   "iss": "hand-mapping",
+   "authored": "2026-12-11",
+   "note": "Conifer leaf. PO has no 'needle'; it lists 'needle-like leaf' as a NARROW synonym of vascular leaf (PO:0009025). Our L-system maps L to leaf (PO:0025034), and a Douglas-fir needle is a narrower kind of leaf."
   }
  }
 }

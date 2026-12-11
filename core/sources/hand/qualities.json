@@ -1,0 +1,127 @@
+{
+ "about": "Semantic layer inventory (#54 part 1): the botanical qualities our grammars and parameters actually use, each mapped to ontology terms (PATO, Plant Trait Ontology TO, Flora Phenotype Ontology FLOPO) looked up in OLS on 2026-12-11. Hand judgement, so everything is unverified. Not read by normalize yet: part 2 adds a `quality` record kind and wires this in. `terms[].match` is SKOS from our quality to the ontology term.",
+ "iss": "hand-mapping",
+ "authored": "2026-12-11",
+ "status": "unverified",
+ "qualities": {
+  "insertion-angle": {
+   "label": "insertion angle",
+   "definition": "Angle between a lateral organ and the axis that bears it, measured at the point of attachment.",
+   "unit": "deg",
+   "scale": "continuous",
+   "terms": [
+    {"id": "PATO:0002326", "label": "angle", "match": "skos:broadMatch"},
+    {"id": "TO:1000009", "label": "branch angle", "match": "skos:narrowMatch", "for": "branch-divergence"},
+    {"id": "TO:0000206", "label": "leaf angle", "match": "skos:narrowMatch", "for": "needle-divergence"},
+    {"id": "FLOPO:0020839", "label": "leaflet angle", "match": "skos:narrowMatch", "for": "pinna-divergence (sword fern), pinnule-divergence"}
+   ],
+   "usedBy": [
+    "lsystem.polystichum-munitum.angle.pinna-divergence",
+    "lsystem.pteridium-aquilinum.angle.pinna-divergence",
+    "lsystem.pteridium-aquilinum.angle.pinnule-divergence",
+    "lsystem.pseudotsuga-menziesii.angle.branch-divergence",
+    "lsystem.pseudotsuga-menziesii.angle.needle-divergence"
+   ],
+   "note": "Our parameter ids call these 'divergence'. In botany 'divergence angle' usually means the phyllotactic angle between successive organs around the stem (e.g. ~137.5 deg in spiral phyllotaxis), which is a different quantity. These five are insertion (branching) angles. Each involves two structures, the lateral organ and the bearing axis, so a parameter needs both (see `structures`), not the single `structure` it has now."
+  },
+  "crown-azimuth": {
+   "label": "azimuth between neighbouring organs around a crown",
+   "definition": "Angle, seen from above, between neighbouring organs arising from the same point (fronds around a fern crown).",
+   "unit": "deg",
+   "scale": "continuous",
+   "terms": [
+    {"id": "PATO:0002326", "label": "angle", "match": "skos:broadMatch"},
+    {"id": "TO:0006014", "label": "phyllotaxy", "match": "skos:relatedMatch"}
+   ],
+   "usedBy": ["lsystem.polystichum-munitum.angle.frond-spread"],
+   "note": "This is the quantity the frond-spread measurements (v0.6) recorded. The grammar uses the same value as a side-view elevation fan, which is a different quantity; #21 splits it into frond-azimuth (this quality) and frond-elevation (an insertion-type angle against the vertical, unmeasured). Closest botanical idea is the phyllotactic divergence angle, but between neighbours rather than successive fronds."
+  },
+  "segment-length-ratio": {
+   "label": "segment length ratio",
+   "definition": "Length of a segment relative to the segment before it along the same axis (how quickly an axis tapers).",
+   "unit": "ratio",
+   "scale": "continuous",
+   "terms": [
+    {"id": "PATO:0001470", "label": "ratio", "match": "skos:broadMatch"},
+    {"id": "FLOPO:0993401", "label": "stem internode decreased length", "match": "skos:relatedMatch"}
+   ],
+   "usedBy": [
+    "lsystem.polystichum-munitum.shrink",
+    "lsystem.pteridium-aquilinum.shrink",
+    "lsystem.pseudotsuga-menziesii.shrink"
+   ],
+   "note": "No ontology term found for a length ratio between successive internodes or segments. It could be measured from the same images as the angles (segment lengths along a rachis). One value per species today, applied to every axis; real ratios likely differ between rachis, pinna and branch."
+  },
+  "dissection": {
+   "label": "leaf dissection",
+   "definition": "How many times a compound leaf is divided: once-pinnate, bipinnate, tripinnate.",
+   "unit": null,
+   "scale": "ordinal character state",
+   "terms": [
+    {"id": "PATO:0000410", "label": "pinnate", "match": "skos:broadMatch"},
+    {"id": "FLOPO:0907004", "label": "leaf pinnately compound", "match": "skos:closeMatch", "for": "sword fern (once-pinnate)"},
+    {"id": "FLOPO:0991014", "label": "bipinnate", "match": "skos:closeMatch", "for": "bracken (2-3-pinnate; grammar draws 2 levels)"}
+   ],
+   "usedBy": [
+    "lsystem.polystichum-munitum.rules",
+    "lsystem.pteridium-aquilinum.rules"
+   ],
+   "note": "Not a number: it is implicit in rule structure (how many nested axis symbols a frond has). Making it an explicit state would let the validator check that a grammar's nesting matches the stated dissection."
+  },
+  "lateral-arrangement": {
+   "label": "arrangement of lateral organs along an axis",
+   "definition": "How lateral organs are placed along their axis: alternate, opposite, whorled, spiral.",
+   "unit": null,
+   "scale": "nominal character state",
+   "terms": [
+    {"id": "TO:0006014", "label": "phyllotaxy", "match": "skos:broadMatch"},
+    {"id": "FLOPO:0000918", "label": "leaflet alternate placement", "match": "skos:closeMatch", "for": "sword fern pinnae, bracken pinnae: F[+X]F[-X]"},
+    {"id": "FLOPO:0001320", "label": "leaflet opposite", "match": "skos:closeMatch", "for": "bracken pinnules: F[<P][>P]"},
+    {"id": "PATO:0001951", "label": "whorled", "match": "skos:closeMatch", "for": "Douglas-fir branches: F[+B][-B] is a 2D stand-in for a whorl"}
+   ],
+   "usedBy": [
+    "lsystem.polystichum-munitum.rules",
+    "lsystem.pteridium-aquilinum.rules",
+    "lsystem.pseudotsuga-menziesii.rules"
+   ],
+   "note": "Implicit in rule structure. Two arrangements are 2D stand-ins, not botanical claims: Douglas-fir branches are drawn as an opposite pair but are whorled, and its needles are drawn as opposite pairs but are spirally inserted on the twig. 3D (#26) can draw them truly."
+  },
+  "branching-mode": {
+   "label": "branching mode",
+   "definition": "Whether the main axis keeps growing from its own apex (monopodial) or is continued by laterals (sympodial).",
+   "unit": null,
+   "scale": "nominal character state",
+   "terms": [
+    {"id": "FLOPO:0991355", "label": "monopodial", "match": "skos:closeMatch"}
+   ],
+   "usedBy": [
+    "lsystem.polystichum-munitum.rules",
+    "lsystem.pteridium-aquilinum.rules",
+    "lsystem.pseudotsuga-menziesii.rules"
+   ],
+   "note": "All three grammars are monopodial (each axis rule ends by re-writing its own apex). Implicit in rule structure."
+  },
+  "derivation-depth": {
+   "label": "derivation depth",
+   "definition": "Number of rewriting steps the L-system runs.",
+   "unit": "count",
+   "scale": "model parameter",
+   "terms": [],
+   "usedBy": [
+    "lsystem.polystichum-munitum.iterations",
+    "lsystem.pteridium-aquilinum.iterations",
+    "lsystem.pseudotsuga-menziesii.iterations"
+   ],
+   "note": "Not a botanical quality, and no ontology term should be forced onto it. It stands in for developmental age or the number of metamers (e.g. pinna pairs per frond), which are measurable; a future version could derive it from a counted quality instead of hand-setting it."
+  }
+ },
+ "parameters": {
+  "about": "Each angle parameter's structures, after the #8 aliases. `organ` is the lateral organ the angle belongs to, `axis` the axis it is measured against. `current` is the single structure the parameter points at today.",
+  "lsystem.polystichum-munitum.angle.frond-spread": {"quality": "crown-azimuth", "organ": "structure.compound-leaf", "axis": null, "current": "structure.leaf"},
+  "lsystem.polystichum-munitum.angle.pinna-divergence": {"quality": "insertion-angle", "organ": "structure.leaflet", "axis": "structure.leaf-rachis", "current": "structure.leaf-rachis"},
+  "lsystem.pteridium-aquilinum.angle.pinna-divergence": {"quality": "insertion-angle", "organ": null, "axis": "structure.leaf-rachis", "current": "structure.leaf-rachis", "gap": "bracken pinnae are divided, so not leaflets; PO has no term for a non-ultimate division (grammar symbol B)"},
+  "lsystem.pteridium-aquilinum.angle.pinnule-divergence": {"quality": "insertion-angle", "organ": "structure.leaflet", "axis": null, "current": "structure.leaflet", "gap": "the pinna axis it is measured against has no PO term (symbol B)"},
+  "lsystem.pseudotsuga-menziesii.angle.branch-divergence": {"quality": "insertion-angle", "organ": "structure.branch", "axis": "structure.shoot-axis", "current": "structure.branch"},
+  "lsystem.pseudotsuga-menziesii.angle.needle-divergence": {"quality": "insertion-angle", "organ": "structure.leaf", "axis": "structure.branch", "current": "structure.leaf"}
+ }
+}

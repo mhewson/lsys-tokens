@@ -16,8 +16,9 @@
     "build": "npm run build -w core",
     "check": "npm run check -w core",
     "conformance": "npm run conformance -w core",
-    "all": "npm run all -w core",
+    "all": "npm run context-check && npm run all -w core",
     "viewer:dev": "npm run dev -w apps/viewer",
-    "viewer:build": "npm run build -w apps/viewer"
+    "viewer:build": "npm run build -w apps/viewer",
+    "context-check": "python3 core/check/context_check.py"
   }
 }

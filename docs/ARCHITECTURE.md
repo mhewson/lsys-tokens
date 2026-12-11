@@ -50,6 +50,6 @@ Targets are chosen by **who consumes them**, not by platform; see [TARGETS.md](T
 npm run fetch -- gbif    # optional, network
 npm run normalize        # sources -> canonical, then validate
 npm run build            # canonical -> dist
-npm run check            # dist/darwin-core vs the outside archive in sources/dwca/
+npm run check            # dist/darwin-core vs the outside archive; validator conformance fixtures
 ```
-`npm run all` = normalize + build + check. The check (`check/dwca_roundtrip.py`) is a test, not a stage: it reads an input snapshot and an output to prove the Darwin Core path loses nothing it claims to carry. CI (`.github/workflows/build.yml`) runs `npm run all` and `npm run viewer:build` (typecheck + Vite build of `apps/viewer`) and fails if `canonical/` or `dist/` differ from what was committed. The viewer's build output is not committed; `.github/workflows/pages.yml` publishes it to GitHub Pages.
+`npm run all` = context-check + normalize + build + check. The checks in `check/` are tests, not stages: `dwca_roundtrip.py` reads an input snapshot and an output to prove the Darwin Core path loses nothing it claims to carry; `conformance.py` runs every validator rule against committed pass and fail fixtures; `context_check.py` checks that the folder context files and the `CLAUDE.md` router still match the repo (see `check/README.md`). CI (`.github/workflows/build.yml`) runs `npm run all` and `npm run viewer:build` (typecheck + Vite build of `apps/viewer`) and fails if `canonical/` or `dist/` differ from what was committed. The viewer's build output is not committed; `.github/workflows/pages.yml` publishes it to GitHub Pages.

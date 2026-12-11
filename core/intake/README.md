@@ -1,0 +1,19 @@
+# core/intake/
+
+Python (standard library only): one adapter per source, plus the validator. Run as `python3 -m intake fetch|normalize|validate` from `core/`, or via the root npm scripts. Not the output code (that's `build/`).
+
+| File | What |
+|---|---|
+| `<name>.py` (`po`, `dwc`, `gbif`, `measurements`, `dwca`) | `fetch()` saves a snapshot to `sources/<name>/` (the only network code); `normalize()` turns the snapshot into records, offline and deterministic |
+| `hand.py` | `sources/hand/` → records, all `unverified` |
+| `__main__.py` | the `ADAPTERS` registry and `normalize()`, which writes `canonical/` then validates |
+| `validate.py` | every validator rule. `check(records)` returns errors; `run()` loads `canonical/` and exits 1 on any |
+| `common.py` | paths, JSON writing, source manifests |
+
+## Contract with neighbours
+Reads `sources/`; writes `canonical/`. Never reads `dist/` or `build/`. The record shape is `canonical/schema.json` (`docs/SCHEMA.md`).
+
+## Before changing
+- An adapter: `docs/ARCHITECTURE.md` (Stages, Adding a source) and only the adapter you're changing.
+- A validator rule: `core/check/README.md`. Every rule needs pass and fail fixtures in `core/check/fixtures/`.
+- Then `npm run all` from the root.

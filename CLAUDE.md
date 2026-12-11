@@ -1,16 +1,27 @@
-# Notes for Claude
+# Notes for Claude (and any agent)
 
-The owner is on a small plan: read only the files a task needs, avoid big data pulls, no subagents, ask before anything expensive.
+This file is the router: rules, budget, and what to read for each task. What a folder is, its contract and what not to read there live in that folder's `README.md`. Docs index and cold-start reading order: `docs/README.md`. Convention: docs/DECISIONS.md 0018.
 
-## Read first, by task
-- Any task: `README.md` (flow, changelog). The backlog is GitHub issues labelled `for-claude`; read the issue you were given. GitHub GraphQL is blocked in Claude sessions, so use `gh api repos/mhewson/lsys-tokens/...` (REST).
-- Record shape or a new kind: `docs/SCHEMA.md`, `core/canonical/schema.json`.
-- New or changed source: `docs/ARCHITECTURE.md`, the relevant `core/intake/<name>.py`.
-- New or changed output: `docs/TARGETS.md`, `core/build/build.mjs`, one existing `core/build/targets/*.mjs` as a model.
-- L-system values or aliases: `core/sources/hand/*.json` (data, not code).
+## Budget
+The owner is on a small plan: read only the files your task's row names (plus the issue), avoid big data pulls, no subagents, ask before anything expensive. Each row's must-read set stays under 40 KB; `npm run context-check` enforces it.
+
+## Read first
+The backlog is GitHub issues labelled `for-claude`; read the one you were given and the files its "Read first" names. GitHub GraphQL is blocked in Claude sessions, so use `gh api repos/mhewson/lsys-tokens/...` (REST).
+
+| Task | Read |
+|---|---|
+| Any task | `README.md` |
+| Record shape or a new kind | `docs/SCHEMA.md`, `core/canonical/README.md`, `core/canonical/schema.json` |
+| New or changed source | `docs/ARCHITECTURE.md`, `core/intake/README.md`, `core/intake/<name>.py` |
+| New or changed output target | `docs/TARGETS.md`, `core/build/README.md`, `core/build/build.mjs`, `core/build/targets/<name>.mjs` (one, as a model) |
+| Validator rule or its fixtures | `core/check/README.md`, `core/intake/validate.py`, `docs/SCHEMA.md` |
+| L-system values or aliases | `core/sources/README.md`, `core/sources/hand/*.json` (data, not code) |
+| The viewer app | `apps/viewer/README.md`, `docs/ARCHITECTURE.md` (the contract) |
+| Why something is the way it is | `docs/README.md`, then only the relevant entries of `docs/DECISIONS.md` |
+| Repo conventions, routing, this file | `docs/README.md`, `core/check/context_check.py` |
 
 ## Don't read unless needed
-`core/sources/po/po.obo` (1.3 MB) and `core/sources/dwc/dwc_terms.csv` (1.3 MB): grep them. `core/dist/` and `core/canonical/*.json` are generated: inspect with a one-line script, not a full read.
+`core/sources/po/po.obo` (1.3 MB) and `core/sources/dwc/dwc_terms.csv` (1.3 MB): grep them. `core/dist/` and `core/canonical/*.json` (except `schema.json`) are generated: inspect with a one-line script, not a full read.
 
 ## Rules
 - Layout: `core/` (data platform), `apps/*` (maintained consumers), `examples/*` (demo consumers), `docs/` at the root. npm workspaces; run scripts from the root.
@@ -19,7 +30,8 @@ The owner is on a small plan: read only the files a task needs, avoid big data p
 - Every hand-set value stays `status: unverified` with provenance; the validator enforces it.
 - Outputs must be deterministic: no timestamps in canonical or dist.
 - No platform is the default (see docs/DECISIONS.md 0005).
-- After changes: `npm run all`, update README changelog, close or comment on the issue, add a decision to `docs/DECISIONS.md` if a choice would surprise a reader.
+- A new folder under `core/`, `apps/` or `examples/` gets a `README.md` context file; a new doc gets a line in `docs/README.md`; a new validator rule gets fixtures in `core/check/fixtures/`.
+- After changes: `npm run all` (runs context-check and conformance too), add a `docs/CHANGELOG.md` entry, close or comment on the issue, add a decision to `docs/DECISIONS.md` if a choice would surprise a reader (append only; mark superseded ones, don't edit them).
 - Don't run `npm run fetch -- po` or `dwc` (1.3 MB each) without asking.
 
 ## Network

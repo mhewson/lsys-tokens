@@ -1,0 +1,11 @@
+{
+  "about": "A record without a definition.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "structure.leaf",
+      "path": "definition"
+    }
+  ],
+  "error": "structure.leaf: missing 'definition'"
+}

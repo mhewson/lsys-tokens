@@ -13,10 +13,20 @@ def load():
 
 
 def run():
+    records = load()
+    errs = check(records)
+    by_kind = {}
+    for r in records: by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
+    print(f"validate: {len(records)} records {by_kind}; {len(errs)} errors")
+    for e in errs: print("  " + e)
+    if errs: sys.exit(1)
+
+
+def check(records):
+    """Every rule, on a list of records in memory. Returns error strings; check/conformance.py tests each one."""
     rec = json.load(open(CANON / "schema.json", encoding="utf-8"))["$defs"]["record"]
     kinds, statuses = rec["properties"]["kind"]["enum"], rec["properties"]["status"]["enum"]
-    records, errs = load(), []
-    ids = {}
+    errs, ids = [], {}
     for r in records:
         rid = r.get("id", "?")
         if rid in ids: errs.append(f"{rid}: duplicate id")
@@ -51,12 +61,7 @@ def run():
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
-    errs += descriptors(records, ids)
-    by_kind = {}
-    for r in records: by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
-    print(f"validate: {len(records)} records {by_kind}; {len(errs)} errors")
-    for e in errs: print("  " + e)
-    if errs: sys.exit(1)
+    return errs + descriptors(records, ids)
 
 
 # --- named states (#55): a descriptor names a state; the grammar must draw what it claims ---

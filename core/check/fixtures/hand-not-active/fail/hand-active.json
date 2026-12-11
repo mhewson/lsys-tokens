@@ -1,0 +1,12 @@
+{
+  "about": "A hand-set grammar marked active.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.axiom",
+      "path": "status",
+      "value": "active"
+    }
+  ],
+  "error": "lsystem.pteridium-aquilinum.axiom: hand-set values cannot be active"
+}

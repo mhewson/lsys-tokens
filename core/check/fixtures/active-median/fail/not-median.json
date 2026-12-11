@@ -1,0 +1,12 @@
+{
+  "about": "An active value that isn't the median.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "value",
+      "value": 25.0
+    }
+  ],
+  "error": "lsystem.polystichum-munitum.angle.frond-spread: value is not the median"
+}

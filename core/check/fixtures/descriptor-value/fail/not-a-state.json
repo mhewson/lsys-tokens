@@ -1,0 +1,12 @@
+{
+  "about": "A descriptor whose value is a structure.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.dissection",
+      "path": "value",
+      "value": "{structure.leaf}"
+    }
+  ],
+  "error": "value must reference a state"
+}

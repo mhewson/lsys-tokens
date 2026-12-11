@@ -1,0 +1,13 @@
+{
+  "about": "A new state of an existing quality.",
+  "patch": [
+    {
+      "op": "copy",
+      "id": "state.dissection.tripinnate",
+      "as": "state.dissection.quadripinnate",
+      "set": {
+        "value": 4
+      }
+    }
+  ]
+}

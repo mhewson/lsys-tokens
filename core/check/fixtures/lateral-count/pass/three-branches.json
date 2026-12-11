@@ -1,0 +1,16 @@
+{
+  "about": "Douglas-fir draws three branches and claims whorled with no stand-in.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pseudotsuga-menziesii.rules",
+      "path": "value.A",
+      "value": "F[+B][-B][+B]'A"
+    },
+    {
+      "op": "unset",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "context.drawnAs"
+    }
+  ]
+}

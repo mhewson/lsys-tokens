@@ -1,0 +1,12 @@
+{
+  "about": "A divergence that is a dissection state.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "context.divergence",
+      "value": "{state.dissection.pinnate}"
+    }
+  ],
+  "error": "divergence must be a divergence-angle state"
+}

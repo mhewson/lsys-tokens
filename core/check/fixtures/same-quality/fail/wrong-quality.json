@@ -1,0 +1,12 @@
+{
+  "about": "#55: state from the wrong quality.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "value",
+      "value": "{state.dissection.pinnate}"
+    }
+  ],
+  "error": "belongs to another quality"
+}

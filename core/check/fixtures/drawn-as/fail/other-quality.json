@@ -1,0 +1,12 @@
+{
+  "about": "A stand-in from another quality.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "context.drawnAs",
+      "value": "{state.dissection.bipinnate}"
+    }
+  ],
+  "error": "drawnAs must be a state of the same quality"
+}

@@ -1,0 +1,11 @@
+{
+  "about": "A new record of a known kind.",
+  "patch": [
+    {
+      "op": "copy",
+      "id": "quality.dissection",
+      "as": "quality.dissection-copy",
+      "set": {}
+    }
+  ]
+}

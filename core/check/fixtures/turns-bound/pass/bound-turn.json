@@ -1,0 +1,11 @@
+{
+  "about": "A turn symbol bound in the plant's turns.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": "F+FL"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "about": "#55: pinnae drawn on the same side.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.A",
+      "value": "F[+P]F[+P]'A"
+    }
+  ],
+  "error": "state.divergence-angle.distichous needs successive P on alternating sides"
+}

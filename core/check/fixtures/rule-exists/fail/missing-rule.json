@@ -1,0 +1,12 @@
+{
+  "about": "A descriptor naming a rule the grammar lacks.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.dissection",
+      "path": "context.rule",
+      "value": "Z"
+    }
+  ],
+  "error": "rule 'Z' not in lsystem.polystichum-munitum.rules"
+}

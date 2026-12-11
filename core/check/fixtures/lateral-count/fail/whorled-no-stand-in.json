@@ -1,0 +1,11 @@
+{
+  "about": "#55: whorled claim with no stand-in.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "context.drawnAs"
+    }
+  ],
+  "error": "rule A has [2] B per node, state.lateral-arrangement.whorled needs 3"
+}

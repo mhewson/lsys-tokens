@@ -1,0 +1,23 @@
+# docs/
+
+Project documentation: why the project is shaped as it is, and the rules a change has to keep. Not code, and nothing here is generated. Folder-level detail (what a folder holds, what not to read in it) lives in that folder's own `README.md`; `CLAUDE.md` at the root routes a task to the files it needs.
+
+## Cold start
+Reading order for someone (or a session) new to the project: [VISION](VISION.md) → the root [README](../README.md) → [ARCHITECTURE](ARCHITECTURE.md) → [SCHEMA](SCHEMA.md) → [DECISIONS](DECISIONS.md), reading only the decisions that touch your task (their titles are enough to choose).
+
+## Index
+Sizes are rough and checked by `npm run context-check`; update them when a doc grows.
+
+| Doc | Read it when | Size |
+|---|---|---|
+| [VISION.md](VISION.md) | starting cold, or weighing whether a change moves the project toward its aims; hypotheses, not claims | ~4 KB |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | changing a stage, a source, the contract with consumers, or the run order | ~5 KB |
+| [SCHEMA.md](SCHEMA.md) | changing the record shape, a kind, a validator rule, or descriptors | ~7 KB |
+| [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
+| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~14 KB |
+| [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~11 KB |
+
+## Conventions
+- Decisions are append-only and numbered in order. A decision that is replaced stays, with a line "Superseded by NNNN" under its title.
+- An issue names the docs it depends on in its "Read first" section (`.github/ISSUE_TEMPLATE/for-claude.md`).
+- A new doc gets a row here, with its size.

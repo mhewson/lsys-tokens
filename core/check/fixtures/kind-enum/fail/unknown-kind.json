@@ -1,0 +1,12 @@
+{
+  "about": "A kind the schema doesn't list.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "structure.leaf",
+      "path": "kind",
+      "value": "organ"
+    }
+  ],
+  "error": "unknown kind 'organ'"
+}

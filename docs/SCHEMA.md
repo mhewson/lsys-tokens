@@ -54,3 +54,6 @@ A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose valu
 | divergence 180° (distichous) | successive laterals turn to alternating sides; any other constant needs a `note`, since 2D can't draw it |
 | branching mode | each listed rule ends by rewriting its own apex (monopodial) or doesn't (sympodial) |
 | any | `drawnAs` differing from the claim needs `context.note`; a state must belong to the descriptor's quality |
+
+## Conformance fixtures (#65)
+Every validator rule, here and in the record rules above, has committed fixtures in `core/check/fixtures/<rule>/{pass,fail}/*.json`: a small patch to the canonical records, plus, for a fail, the expected error substring. `npm run conformance` (also part of `npm run check`, `npm run all` and CI) applies each patch in memory and runs `intake.validate.check`; it fails if a pass fixture errors, a fail fixture passes, or a rule folder lacks either kind. The eight wrong claims from #55 are the fixtures whose `about` starts with "#55". A new rule needs its folder in the same change; the patch ops are documented at the top of `core/check/conformance.py`.

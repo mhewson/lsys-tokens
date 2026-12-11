@@ -1,0 +1,17 @@
+{
+  "about": "Bracken claims tripinnate and draws bipinnate, with its note.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.descriptor.dissection",
+      "path": "value",
+      "value": "{state.dissection.tripinnate}"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.descriptor.dissection",
+      "path": "context.drawnAs",
+      "value": "{state.dissection.bipinnate}"
+    }
+  ]
+}

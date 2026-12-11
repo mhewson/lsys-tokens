@@ -1,0 +1,12 @@
+{
+  "about": "CC BY-NC is not open enough.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196",
+      "path": "context.licence",
+      "value": "http://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "error": "image licence must be CC0 or CC BY 4.0"
+}

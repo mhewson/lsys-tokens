@@ -1,0 +1,12 @@
+{
+  "about": "#55: sympodial claim on a monopodial grammar.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+      "path": "value",
+      "value": "{state.branching-mode.sympodial}"
+    }
+  ],
+  "error": "rule A ends with its own apex"
+}

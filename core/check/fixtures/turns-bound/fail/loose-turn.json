@@ -1,0 +1,12 @@
+{
+  "about": "A turn symbol the plant never binds.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": "F*FL"
+    }
+  ],
+  "error": "turn symbols ['*'] not bound in lsystem.polystichum-munitum.turns"
+}

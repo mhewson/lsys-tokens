@@ -1,0 +1,11 @@
+{
+  "about": "An alias pointed at another existing structure.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "alias.frond",
+      "path": "value",
+      "value": "{structure.leaf}"
+    }
+  ]
+}

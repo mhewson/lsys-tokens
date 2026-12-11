@@ -1,0 +1,16 @@
+{
+  "about": "Douglas-fir claims the opposite pairs its grammar draws, so no stand-in.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "value",
+      "value": "{state.lateral-arrangement.opposite}"
+    },
+    {
+      "op": "unset",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "context.drawnAs"
+    }
+  ]
+}

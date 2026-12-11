@@ -1,0 +1,11 @@
+{
+  "about": "A lateral group may hold more than one organ.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.rules",
+      "path": "value.B",
+      "value": "F[<PL][>PL]'B"
+    }
+  ]
+}

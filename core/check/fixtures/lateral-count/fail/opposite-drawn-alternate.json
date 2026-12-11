@@ -1,0 +1,12 @@
+{
+  "about": "Bracken pinnules claimed opposite but drawn one per node.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.rules",
+      "path": "value.B",
+      "value": "F[<P]F[>P]'B"
+    }
+  ],
+  "error": "state.lateral-arrangement.opposite needs 2"
+}

@@ -1,0 +1,12 @@
+{
+  "about": "#55: bracken loses a level.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.rules",
+      "path": "value.B",
+      "value": "F'B"
+    }
+  ],
+  "error": "grammar nests 1 level(s) below A, state.dissection.bipinnate needs 2"
+}

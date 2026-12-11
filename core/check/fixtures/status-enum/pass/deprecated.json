@@ -1,0 +1,11 @@
+{
+  "about": "deprecated is a listed status.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196",
+      "path": "status",
+      "value": "deprecated"
+    }
+  ]
+}

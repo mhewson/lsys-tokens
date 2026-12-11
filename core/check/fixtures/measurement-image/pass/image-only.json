@@ -1,0 +1,10 @@
+{
+  "about": "The image source alone is enough.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196",
+      "path": "sources.0"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "about": "#55: stand-in without a note.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+      "path": "context.note"
+    }
+  ],
+  "error": "drawing something other than the claim needs context.note"
+}

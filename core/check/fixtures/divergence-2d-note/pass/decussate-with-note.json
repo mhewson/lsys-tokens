@@ -1,0 +1,17 @@
+{
+  "about": "Decussate claimed, with a note that 2D can't show it.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "context.divergence",
+      "value": "{state.divergence-angle.decussate}"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "context.note",
+      "value": "Decussate in life; a 2D grammar can't show the quarter turn."
+    }
+  ]
+}

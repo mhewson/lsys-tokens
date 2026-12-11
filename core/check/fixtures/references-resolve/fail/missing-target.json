@@ -1,0 +1,12 @@
+{
+  "about": "A reference to a record that doesn't exist.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "alias.frond",
+      "path": "value",
+      "value": "{structure.frond-blade}"
+    }
+  ],
+  "error": "alias.frond: reference to missing {structure.frond-blade}"
+}

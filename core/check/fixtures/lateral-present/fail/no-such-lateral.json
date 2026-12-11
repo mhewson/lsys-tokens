@@ -1,0 +1,12 @@
+{
+  "about": "An arrangement claimed for a lateral the rule never bears.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+      "path": "context.lateral",
+      "value": "Q"
+    }
+  ],
+  "error": "rule A bears no Q"
+}

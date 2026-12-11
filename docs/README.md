@@ -10,7 +10,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 
 | Doc | Read it when | Size |
 |---|---|---|
-| [VISION.md](VISION.md) | starting cold, or weighing whether a change moves the project toward its aims; hypotheses, not claims | ~3 KB |
+| [VISION.md](VISION.md) | starting cold, or weighing whether a change moves the project toward its aims; hypotheses, not claims | ~4 KB |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | changing a stage, a source, the contract with consumers, or the run order | ~5 KB |
 | [SCHEMA.md](SCHEMA.md) | changing the record shape, a kind, a validator rule, or descriptors | ~7 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |

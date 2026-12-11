@@ -2,30 +2,25 @@
 
 Deliberately unfinished. This is where the project is trying to go, written as hypotheses so each can be tested and dropped if it fails. The rest of `docs/` describes what is built; this describes why it might matter. Nothing here is a claim about plants that the data supports yet.
 
-## 1. A transform tool for datasets (built, being tested)
-**Hypothesis:** many public datasets with different shapes can be unified into one canonical record set, a single source of truth, and every consumer can get it in the format its own tools already read.
+## The aim: from outcomes to the processes that cause them
+Catalogues record outcomes: a leaf leaves its axis at 81°, a frond is pinnate. The aim is to record what *causes* the outcome: the **parts** involved (meristem, primordium, vascular tissue, leaf), the **processes** acting on them (hormone transport, cell division and expansion, phloem flow, chloroplast development, response to light and gravity) and the **systems** they form, with rates and inputs that can be run as a model. An angle then becomes an output, such as "this rate of this process, under this much light, gives this angle", not only a number someone saw.
 
-That is the pipeline today: Plant Ontology, Darwin Core, GBIF, an outside herbarium archive and hand values → `core/canonical/` → design tokens, Darwin Core archive, linked data, tables, L-Py grammars, a glossary. It holds while each new source and target fits without bending the schema, and while round trips (like the Darwin Core check) lose nothing they claim to carry.
+Measurement still matters, as the check on the model rather than the goal. When a model's output and a measurement disagree, either the model is missing a process or the measurement is off, and finding out which is the science.
 
-## 2. Design-system practice as a method for research vocabularies
-**Hypothesis:** what design systems learned about naming and sharing values works for scientific vocabularies too: primitive values, a semantic layer that says what a value means, references instead of copies, provenance on everything, one source and many outputs.
+## How the project gets there
+1. **One canonical source of truth (built).** Many datasets in different shapes (Plant Ontology, Darwin Core, GBIF, an outside herbarium archive, hand values) become one record set, and each consumer gets the format its own tools read. It holds while new sources and targets fit without bending the schema and round trips lose nothing they claim to carry.
+2. **Discipline about what is known (built).** Every value carries provenance and a status. A guess can't be promoted to fact; a measured value has to be the median of measurements that point back at it; a claim ("this fern is pinnate") is checked against the grammar that draws it. This discipline is the method, not housekeeping: the later layers depend on telling observed, derived and modelled values apart.
+3. **A semantic layer (started).** Qualities and named states (insertion angle; pinnate, opposite, distichous) mean the same thing across species, as semantic tokens do in a design system. They are the shared terms that processes and outcomes are described in.
+4. **A generative layer (next).** L-system grammars already generate form from rules; today their parameters are fixed numbers. The step is making parameters outputs of process models whose inputs are themselves records (rates, light, time), the way a design system computes a colour ramp from a few inputs instead of storing every swatch.
+5. **An explanatory layer (long term).** For any value, which processes produce it, which explanations agree or conflict (development, lineage, function), and what evidence would settle it. Lineage works like theming: a genus carries shared process settings, and a species its deviations.
 
-In design systems a semantic token ("danger") sits between a raw value and its uses. Here a quality (insertion angle, leaf dissection) and its named states (pinnate, opposite, distichous) play that role between a measured number and the grammars that draw it. The test is whether this layer makes data easier to share, compare and check than the field's existing tools, not just whether it looks familiar to designers.
-
-## 3. Taxonomy informed by more than observation (the long one)
-Taxonomy mostly catalogues what is observed. **Question:** can other fields say *why* a value is what it is, and can the canonical hold that?
-
-Take one value, the angle at which a leaf leaves its axis, exported today as a design token:
-- **Development:** is the angle a parameter of a growth process? L-systems and phyllotaxis models generate form from a few rules; a value like the golden angle (137.5°) is a consequence of a process, not just an observation.
-- **Evolution:** does the same quality cluster by lineage? If it does, a genus could carry a default and a species its deviation, the way a theme overrides a base token.
-- **Function and physics:** does the angle follow from light capture, water shedding or mechanical load, so that it recurs in unrelated structures that face the same problem?
-
-If any of these holds, a record could carry not only "measured as 81°" but "predicted by model M with parameter p", and a mismatch between the two would be a finding. That is the deeper design-system connection: tokens that know where their values come from and what constrains them.
+## Language, and keeping the nuance
+Botany has described plants in Latin for centuries (diagnoses of new names could be in English only from 2012), while this project's working vocabulary is English. Neither should be the key: ontology IDs and record ids are the language-neutral anchors, and every label, in any language, points at one. Mapping one vocabulary onto another loses meaning, so the project never pretends it doesn't. Aliases state how close a match is (exact, close, broad), a stand-in says what it stands in for, and a 2D drawing is recorded as "drawn as" rather than claimed as the plant. The goal is not one truth but one place where different descriptions are linked, with how well each link holds.
 
 ## What would test this, small first
-- More than one species per genus, measured on the same quality, to see if lineage shows (needs the taxonomic-defaults work noted in decision 0017).
-- One record kind that links a parameter to a model or literature value, kept apart from measured values, so prediction and observation can be compared.
-- The same quality measured in unrelated plants with similar forms.
+- One process model for one quality, such as insertion angle as a function of a growth rate and a light input, stored beside the measured values, so model and observation can be compared.
+- More than one species per genus, measured on the same quality, to see whether lineage shows (the taxonomic-defaults work in decision 0017).
+- The same quality measured in unrelated plants with similar forms, to separate shared function from shared ancestry.
 
 ## Not now
-Making claims about evolution or development from three species. Hand values stay `unverified`; a hypothesis here never changes a record's status.
+Claims about mechanism or evolution from three species. Hand values stay `unverified`, and so will model outputs until they are checked against measurements; a hypothesis here never changes a record's status.

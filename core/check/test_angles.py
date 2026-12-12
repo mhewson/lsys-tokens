@@ -89,7 +89,15 @@ class PinnaInsertion(unittest.TestCase):
 class Aggregate(unittest.TestCase):
     def test_per_image_then_across(self):
         got = angles.aggregate({"a": [10, 12], "b": [20], "c": [30], "d": [40], "e": [100]})
-        self.assertEqual(got, {"value": 30, "n": 5, "q1": 20, "q3": 40, "iqr": 20})
+        self.assertEqual(got, {"value": 30, "n": 5, "min": 11, "max": 100, "q1": 20, "q3": 40, "iqr": 20})
+
+    def test_no_quartiles_below_five(self):
+        got = angles.aggregate({"a": [10, 12], "b": [20], "c": [30], "d": [40]})
+        self.assertEqual(got, {"value": 25, "n": 4, "min": 11, "max": 40})
+
+    def test_uncertainty(self):
+        self.assertEqual(angles.uncertainty([10, 20, 30, 40, 50]), 10)  # q1 20, q3 40
+        self.assertEqual(angles.uncertainty({"0.1a": 10, "0.3a": 20, "0.5a": 30, "0.7a": 40, "0.9a": 500}), 10)
 
     def test_agreement(self):
         self.assertIsNone(angles.agreement({"a": [1], "b": [2]}))

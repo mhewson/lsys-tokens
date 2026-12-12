@@ -1,0 +1,8 @@
+{
+  "about": "No checksum, but an explicit reason why not.",
+  "patch": [
+    {"op": "unset", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.sha256"},
+    {"op": "unset", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.bytes"},
+    {"op": "set", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.unfingerprinted", "value": "image deleted before it was fingerprinted"}
+  ]
+}

@@ -65,6 +65,12 @@ def check(records):
         if r["kind"] == "measurement":
             if not any(o in r["context"].get("licence", "") for o in OPEN):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
+            c = r["context"]  # #48: every image is credited, so its rights holder and licence IRI must be there
+            if not isinstance(c.get("rightsHolder"), str) or not c["rightsHolder"].strip() \
+                    or (c["rightsHolder"] == "unknown" and not c.get("note", "").strip()):
+                errs.append(f"{r['id']}: measurement needs a rightsHolder (or \"unknown\" with a note)")
+            if not re.match(r"https?://\S+$", c.get("licence") or ""):
+                errs.append(f"{r['id']}: measurement licence must be an IRI")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
             try: got = angles.compute(r["context"].get("quantity"), r["context"].get("landmarks") or {"landmarks": [], "curves": []})

@@ -9,6 +9,7 @@
 #   lsystem.polystichum-munitum.rules = {"A":{"params":["i"],"cases":[{"condition":"i < {lsystem.polystichum-munitum.iterations}","successor":"F[+P(i / {lsystem.polystichum-munitum.iterations})]F[-P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"}]},"P":{"params":["t"],"cases":[{"successor":"FFL"}]}}; unverified; hand-estimate, 2026-12-11
 #   lsystem.polystichum-munitum.shrink = 0.93; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.turns = {"<":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":1},">":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":-1},"+":{"angle":"{lsystem.polystichum-munitum.angle.pinna-insertion}","sign":1},"-":{"angle":"{lsystem.polystichum-munitum.angle.pinna-insertion}","sign":-1}}; unverified; hand-estimate, 2026-12-10
+# Measured values credit the images they come from: dist/credits/CREDITS.md (CC BY 4.0 asks for attribution).
 # Notes: turns are in one plane (around U), as in the web viewer; branch width is not exported.
 
 FROND_SPREAD = 33.7  # deg, lsystem.polystichum-munitum.angle.frond-spread

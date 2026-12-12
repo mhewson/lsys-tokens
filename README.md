@@ -23,6 +23,7 @@ flowchart LR
   B --> T4["dist/tables (CSV)"]
   B --> T6["dist/glossary (markdown + JSON)"]
   B --> T7["dist/typescript (typed angle constants)"]
+  B --> T8["dist/credits (image attribution)"]
   T1 -.-> E["apps/viewer (React + shadcn/ui)"]
 ```
 
@@ -54,7 +55,7 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 
 ## Honest status
 - Structure terms, Darwin Core fields, taxa and occurrences come from public sources (`status: active`).
-- Sword fern's two angles are being measured under a written protocol ([MEASUREMENT](docs/MEASUREMENT.md)): both are `active` (frond-spread from 16 images, pinna-insertion from 5), each with its spread (n, min, max, IQR) and every measurement with an uncertainty. All other L-system grammars, angles, iterations and the hand aliases (rachis, frond, pinna, pinnule, needle) are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`; a value turns `active` only as the aggregate of at least 5 images' computed measurements (`core/sources/measurements/`).
+- Sword fern's two angles are being measured under a written protocol ([MEASUREMENT](docs/MEASUREMENT.md)): frond-spread from 4 images, pinna-insertion from 3, so both stay `unverified` until 5 images count. All L-system grammars, angles, iterations and the hand aliases (rachis, frond, pinna, pinnule, needle) are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`; a value turns `active` only as the aggregate of at least 5 images' computed measurements (`core/sources/measurements/`).
 - Qualities, named states and plant descriptors are hand judgement (`unverified`), each state citing an ontology term; the validator checks every grammar against the states its plant claims.
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
@@ -62,4 +63,4 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
-See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.21** (2026-12), uncertainty on measurements and spread on measured parameters.
+See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.22** (2026-12), credits for every measured image.

@@ -1,0 +1,12 @@
+{
+  "about": "A licence given as a name, not an IRI a reader can follow.",
+  "error": "measurement licence must be an IRI",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.licence",
+      "value": "creativecommons.org/licenses/by/4.0 (CC BY 4.0)"
+    }
+  ]
+}

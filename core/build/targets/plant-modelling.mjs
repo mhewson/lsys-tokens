@@ -136,6 +136,8 @@ function grammarFile(species, p, byId) {
   L.push('# Tokens used (id = value; status; provenance):');
   for (const r of used.sort((a, b) => a.id.localeCompare(b.id)))
     L.push(`#   ${r.id} = ${JSON.stringify(r.value)}; ${r.status}; ${prov(r)}${spread(r)}`);
+  if (used.some(r => r.context?.measurements))
+    L.push('# Measured values credit the images they come from: dist/credits/CREDITS.md (CC BY 4.0 asks for attribution).');
   L.push('# Notes: turns are in one plane (around U), as in the web viewer; branch width is not exported.');
   L.push('');
   return L.join('\n') + '\n' + constLines.join('\n') + '\n' + body;

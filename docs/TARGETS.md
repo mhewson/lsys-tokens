@@ -11,6 +11,7 @@ The aim is that each kind of consumer gets the format their own tools already re
 | `tables` | Data analysis (R, pandas, spreadsheets) | One CSV per record kind | built |
 | `plant-modelling` | L-system tools (L-Py / OpenAlea) | One `.lpy` grammar per species; turns and other tokens resolved to named constants, length as the first module parameter, rule parameters and conditions in L-Py's native syntax (#28) | built (syntax checked against the L-Py docs; its expansion of the conformance grammar is checked by a small reader of that subset, not yet run in L-Py) |
 | `typescript` | TypeScript code (apps, scripts, generators) | `angles.ts`: one typed `export const` per angle parameter (degrees, unit, status, provenance issuer), an `AngleId` union and an `angles` map | built |
+| `credits` | Anyone reusing a measured value | `CREDITS.md` and `credits.csv`: per measured image, rights holder, licence with link, image IRI, GBIF occurrence link, and the tokens it contributed to (#48); referenced from `dist/README.md`, measured design tokens (`$extensions.org.lsys.credits`) and L-Py headers | built |
 | `cidoc-crm` | Museum / collections systems | CIDOC-CRM RDF | idea |
 
 `core/dist/README.md` is generated from the target modules, so it always matches what was built.

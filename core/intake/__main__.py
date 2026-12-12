@@ -7,7 +7,7 @@ from . import dwc, dwca, gbif, hand, measurements, po, validate
 from .common import CANON, manifest, write_json
 
 ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif, "measurements": measurements, "dwca": dwca}  # hand/ is edited by people, never fetched
-SCHEMA_VERSION = "0.7"
+SCHEMA_VERSION = "0.8"
 
 
 def normalize():

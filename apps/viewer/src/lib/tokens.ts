@@ -4,7 +4,7 @@ import tokensJson from '@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json';
 import manifest from '@lsys-tokens/core/manifest.json';
 
 /** Schema version of the contract this app was written against (core/canonical/manifest.json). */
-export const BUILT_FOR_SCHEMA = '0.7';
+export const BUILT_FOR_SCHEMA = '0.8';
 export const schemaVersion: string = manifest.schemaVersion;
 export const schemaMatches = schemaVersion === BUILT_FOR_SCHEMA;
 

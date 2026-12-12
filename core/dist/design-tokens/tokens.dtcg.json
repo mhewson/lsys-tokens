@@ -643,7 +643,8 @@
          "rightsHolder": "Alex Melnychuk",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above; lower fronds partly withered but followable"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
@@ -750,7 +751,8 @@
          "rightsHolder": "Ethan Schovanek",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604571451.claude}"
@@ -862,7 +864,8 @@
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "crown partly hidden; centre placed where the rachises converge"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}"
@@ -989,7 +992,8 @@
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "#20 image, re-annotated under protocol 1"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}"
@@ -1106,7 +1110,8 @@
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": ""
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}"
@@ -1208,7 +1213,8 @@
          "rightsHolder": "Ethan Schovanek",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant on moss seen from above; fronds lie flat"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604910220.claude}"
@@ -1315,7 +1321,8 @@
          "rightsHolder": "Thomas Koffel",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above at the foot of a trunk; crown centre visible"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604920255.claude}"
@@ -1442,7 +1449,8 @@
          "rightsHolder": "Nathan Odgers",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-605796894.claude}"
@@ -1559,7 +1567,8 @@
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "#20 image, re-annotated under protocol 1"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
@@ -1671,7 +1680,8 @@
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above in ivy; crown centre partly hidden, placed where the rachises converge"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-610992519.claude}"
@@ -1788,7 +1798,8 @@
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above; crown centre visible"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-611217163.claude}"
@@ -1885,7 +1896,8 @@
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant on a slope, seen from above"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-620085390.claude}"
@@ -2022,7 +2034,8 @@
          "rightsHolder": "Tom and T Herman",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "large crown seen from above; frond tips run out of frame"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-621935164.claude}"
@@ -2174,7 +2187,8 @@
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "large crown seen obliquely from above; fronds crowded on the far side"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-674258530.claude}"
@@ -2271,7 +2285,8 @@
          "rightsHolder": "Casey H. Richart",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant at the foot of a trunk, seen from above; old fronds lie under it"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-720773489.claude}"
@@ -2373,7 +2388,8 @@
          "rightsHolder": "Peter L Achuff",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above; a dead brown frond is not counted"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-727495988.claude}"
@@ -2560,7 +2576,8 @@
          "rightsHolder": "Botanical Research Institute of Texas",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "leftmost of three whole fronds on the sheet; at 0.1 the left-side pinnae are folded, so left missing; pressing can change angles"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
@@ -2764,7 +2781,8 @@
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "frond lying on the ground, seen from above; its base meets the crown at the top of the image, where the lowest pinnae are partly covered"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
@@ -2946,7 +2964,8 @@
          "rightsHolder": "Moscow State University (copyright is managed by Dr. Alexey P. Seregin)",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
@@ -3143,7 +3162,8 @@
          "rightsHolder": "The University of Texas at Austin",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
@@ -3339,7 +3359,8 @@
          "rightsHolder": "UCSB - University of California Santa Barbara Herbarium",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "leftmost of two whole fronds on the sheet; pinna midpoints estimated where pinnae run past the crop"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
@@ -3398,7 +3419,8 @@
         "q3": 43.5,
         "iqr": 14.1,
         "handEstimate": 14
-       }
+       },
+       "credits": "../credits/CREDITS.md"
       }
      },
      "key": "{lsystem.polystichum-munitum.angle.frond-spread}"
@@ -3439,7 +3461,8 @@
         "q3": 79.7,
         "iqr": 5.9,
         "handEstimate": 14
-       }
+       },
+       "credits": "../credits/CREDITS.md"
       }
      },
      "key": "{lsystem.polystichum-munitum.angle.pinna-insertion}"

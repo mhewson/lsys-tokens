@@ -56,8 +56,9 @@ def check(records):
         agg, c = angles.aggregate(by_image), r["context"]
         if (r["value"] if r["status"] == "active" else c.get("measuredMedian")) != agg["value"]:
             errs.append(f"{r['id']}: value is not the median of its per-image medians")
-        if any(c.get(k) != agg[k] for k in ("n", "q1", "q3", "iqr")):
-            errs.append(f"{r['id']}: context n, q1, q3, iqr do not match its measurements")
+        if any(c.get(k) != agg.get(k) for k in angles.SPREAD):
+            errs.append(f"{r['id']}: context n, min, max, q1, q3, iqr do not match its measurements"
+                        f" (quartiles only from {angles.IQR_MIN} images)")
         if r["status"] == "active" and agg["n"] < MIN_IMAGES:
             errs.append(f"{r['id']}: active needs at least {MIN_IMAGES} counted images, has {agg['n']}")
     for r in records:
@@ -76,7 +77,13 @@ def check(records):
             except (angles.ProtocolError, IndexError, TypeError) as e:
                 errs.append(f"{r['id']}: landmarks do not follow the protocol: {e}"); continue
             if got["value"] != r["value"] or got["parts"] != r["context"].get("parts"):
-                errs.append(f"{r['id']}: value does not match its landmarks (recomputed {got['value']})")
+                errs.append(f"{r['id']}: value does not match its landmarks (recomputed {got['value']})"); continue
+            u = r["context"].get("uncertainty")  # #40: value, unit, method; the method's value is recomputed
+            if not isinstance(u, dict) or not isinstance(u.get("value"), (int, float)) or u.get("unit") != r["context"].get("unit") \
+                    or u.get("method") != angles.UNCERTAINTY:
+                errs.append(f"{r['id']}: measurement needs context.uncertainty {{value, unit (the record's), method: {angles.UNCERTAINTY}}}")
+            elif u["value"] != angles.uncertainty(got["parts"]):
+                errs.append(f"{r['id']}: uncertainty does not match its parts (recomputed {angles.uncertainty(got['parts'])})")
     return errs + descriptors(records, ids)
 
 

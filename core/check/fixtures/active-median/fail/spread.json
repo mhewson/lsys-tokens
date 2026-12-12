@@ -1,6 +1,6 @@
 {
   "about": "A reported spread that doesn't match the measurements.",
-  "error": "context n, q1, q3, iqr do not match",
+  "error": "context n, min, max, q1, q3, iqr do not match",
   "patch": [
     {
       "op": "set",

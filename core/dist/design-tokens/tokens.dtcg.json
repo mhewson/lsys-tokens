@@ -632,6 +632,12 @@
           23.2,
           116.6
          ],
+         "uncertainty": {
+          "value": 10.8,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Alex Melnychuk",
@@ -733,6 +739,12 @@
           39.1,
           91.5
          ],
+         "uncertainty": {
+          "value": 13.7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
          "rightsHolder": "Ethan Schovanek",
@@ -839,6 +851,12 @@
           24.3,
           58.9
          ],
+         "uncertainty": {
+          "value": 5.6,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
@@ -960,6 +978,12 @@
           21.7,
           22.2
          ],
+         "uncertainty": {
+          "value": 6.1,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
@@ -1071,6 +1095,12 @@
           31.3,
           35.2
          ],
+         "uncertainty": {
+          "value": 1.7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
@@ -1167,6 +1197,12 @@
           136.4,
           112.1
          ],
+         "uncertainty": {
+          "value": 29.4,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
          "rightsHolder": "Ethan Schovanek",
@@ -1268,6 +1304,12 @@
           68,
           34.4
          ],
+         "uncertainty": {
+          "value": 9.6,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Thomas Koffel",
@@ -1389,6 +1431,12 @@
           33.2,
           31.3
          ],
+         "uncertainty": {
+          "value": 6.7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Nathan Odgers",
@@ -1500,6 +1548,12 @@
           32.7,
           36.3
          ],
+         "uncertainty": {
+          "value": 2.3,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
@@ -1606,6 +1660,12 @@
           20.3,
           32.4
          ],
+         "uncertainty": {
+          "value": 6.2,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
@@ -1717,6 +1777,12 @@
           24.1,
           24.7
          ],
+         "uncertainty": {
+          "value": 6.3,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
@@ -1808,6 +1874,12 @@
           46.7,
           85.3
          ],
+         "uncertainty": {
+          "value": 11.9,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
@@ -1939,6 +2011,12 @@
           31.7,
           35.4
          ],
+         "uncertainty": {
+          "value": 5,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Tom and T Herman",
@@ -2085,6 +2163,12 @@
           8.8,
           12.5
          ],
+         "uncertainty": {
+          "value": 6.6,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
@@ -2176,6 +2260,12 @@
           61.2,
           22.8
          ],
+         "uncertainty": {
+          "value": 15.1,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Casey H. Richart",
@@ -2272,6 +2362,12 @@
           18.7,
           81.9
          ],
+         "uncertainty": {
+          "value": 20,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Peter L Achuff",
@@ -2452,6 +2548,12 @@
           "0.7b": 81.3,
           "0.9a": 64.8,
           "0.9b": 79.7
+         },
+         "uncertainty": {
+          "value": 3.9,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
          },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
@@ -2651,6 +2753,12 @@
           "0.9a": 64.2,
           "0.9b": 68.9
          },
+         "uncertainty": {
+          "value": 7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
@@ -2826,6 +2934,12 @@
           "0.7b": 69.8,
           "0.9a": 49.6,
           "0.9b": 78.9
+         },
+         "uncertainty": {
+          "value": 9,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
          },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
@@ -3018,6 +3132,12 @@
           "0.9a": 78.5,
           "0.9b": 40
          },
+         "uncertainty": {
+          "value": 7.2,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "The University of Texas at Austin",
@@ -3208,6 +3328,12 @@
           "0.9a": 76.7,
           "0.9b": 84.1
          },
+         "uncertainty": {
+          "value": 6.8,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
          "rightsHolder": "UCSB - University of California Santa Barbara Herbarium",
@@ -3266,6 +3392,8 @@
         "aggregate": "per-image median, then median across images",
         "minimumImages": 5,
         "n": 16,
+        "min": 18.7,
+        "max": 60.5,
         "q1": 29.4,
         "q3": 43.5,
         "iqr": 14.1,
@@ -3305,6 +3433,8 @@
         "aggregate": "per-image median, then median across images",
         "minimumImages": 5,
         "n": 5,
+        "min": 70.3,
+        "max": 93.6,
         "q1": 73.8,
         "q3": 79.7,
         "iqr": 5.9,

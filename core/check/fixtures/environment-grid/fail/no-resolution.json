@@ -1,0 +1,5 @@
+{
+  "about": "A covariate that doesn't say its resolution.",
+  "patch": [{"op": "unset", "id": "environment.gbif-1801068395.annual-mean-temperature", "path": "context.resolution"}],
+  "error": "environment value needs scope grid-cell"
+}

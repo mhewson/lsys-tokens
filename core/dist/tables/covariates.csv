@@ -1,0 +1,28 @@
+gbif_occurrence,variable,value,unit,scope,dataset,model,resolution,period,depth,cell_latitude,cell_longitude,coordinate_uncertainty_m,status,licence,id
+1801068395,annual-mean-temperature,7.9,Cel,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,52.800003,-132,2500,active,CC BY 4.0,environment.gbif-1801068395.annual-mean-temperature
+1801068395,annual-precipitation,2018,mm,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,52.800003,-132,2500,active,CC BY 4.0,environment.gbif-1801068395.annual-precipitation
+1801068395,soil-ph-0-30cm,5.2,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,2500,active,CC BY 4.0,environment.gbif-1801068395.soil-ph-0-30cm
+2807596884,annual-mean-temperature,8.1,Cel,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,47.600006,-117,,active,CC BY 4.0,environment.gbif-2807596884.annual-mean-temperature
+2807596884,annual-precipitation,667,mm,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,47.600006,-117,,active,CC BY 4.0,environment.gbif-2807596884.annual-precipitation
+2807596884,soil-ph-0-30cm,6.3,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-2807596884.soil-ph-0-30cm
+3969638424,annual-mean-temperature,5.4,Cel,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,47.40001,-121.399994,,active,CC BY 4.0,environment.gbif-3969638424.annual-mean-temperature
+3969638424,annual-precipitation,2104,mm,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,47.40001,-121.399994,,active,CC BY 4.0,environment.gbif-3969638424.annual-precipitation
+3969638424,soil-ph-0-30cm,5.2,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-3969638424.soil-ph-0-30cm
+4608088692,annual-mean-temperature,9.6,Cel,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,49.90001,-125.2,4000,active,CC BY 4.0,environment.gbif-4608088692.annual-mean-temperature
+4608088692,annual-precipitation,2099,mm,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,49.90001,-125.2,4000,active,CC BY 4.0,environment.gbif-4608088692.annual-precipitation
+4608088692,soil-ph-0-30cm,5.6,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,4000,active,CC BY 4.0,environment.gbif-4608088692.soil-ph-0-30cm
+5205833622,annual-mean-temperature,6.6,Cel,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,54.300003,-130.3,8,active,CC BY 4.0,environment.gbif-5205833622.annual-mean-temperature
+5205833622,annual-precipitation,2887,mm,grid-cell,Open-Meteo Climate API (CMIP6 HighResMIP),MRI_AGCM3_2_S,"20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",1991-01-01/2020-12-31,,54.300003,-130.3,8,active,CC BY 4.0,environment.gbif-5205833622.annual-precipitation
+5205833622,soil-ph-0-30cm,4.9,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,8,active,CC BY 4.0,environment.gbif-5205833622.soil-ph-0-30cm
+5938043898,soil-ph-0-30cm,5.9,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-5938043898.soil-ph-0-30cm
+5938076002,soil-ph-0-30cm,5.4,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-5938076002.soil-ph-0-30cm
+5938450382,soil-ph-0-30cm,5.8,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,4,active,CC BY 4.0,environment.gbif-5938450382.soil-ph-0-30cm
+5938510708,soil-ph-0-30cm,5.8,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-5938510708.soil-ph-0-30cm
+5938519310,soil-ph-0-30cm,5.7,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-5938519310.soil-ph-0-30cm
+6130159328,soil-ph-0-30cm,5.6,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-6130159328.soil-ph-0-30cm
+6131093810,soil-ph-0-30cm,6,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,4,active,CC BY 4.0,environment.gbif-6131093810.soil-ph-0-30cm
+6133197057,soil-ph-0-30cm,5,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,4,active,CC BY 4.0,environment.gbif-6133197057.soil-ph-0-30cm
+6179153374,soil-ph-0-30cm,5.9,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,14,active,CC BY 4.0,environment.gbif-6179153374.soil-ph-0-30cm
+6179290104,soil-ph-0-30cm,5.8,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-6179290104.soil-ph-0-30cm
+6520295696,soil-ph-0-30cm,6.1,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,,active,CC BY 4.0,environment.gbif-6520295696.soil-ph-0-30cm
+6552118325,soil-ph-0-30cm,5.5,pH,grid-cell,SoilGrids,,250 m,,0-30 cm,,,6,active,CC BY 4.0,environment.gbif-6552118325.soil-ph-0-30cm

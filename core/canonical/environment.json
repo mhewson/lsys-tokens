@@ -1,0 +1,1254 @@
+{
+ "kind": "environment",
+ "records": [
+  {
+   "id": "environment.gbif-1801068395.annual-mean-temperature",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 1801068395",
+   "kind": "environment",
+   "value": 7.9,
+   "type": "number",
+   "definition": "Mean of the daily mean 2 m air temperature over 1991-2020, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1801068395",
+     "iri": "https://www.gbif.org/occurrence/1801068395"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-mean-temperature",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=52.757038&longitude=-132.040532&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-mean-temperature",
+    "unit": "Cel",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "1801068395",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
+    ],
+    "coordinates": [
+     52.757038,
+     -132.040532
+    ],
+    "coordinateUncertaintyInMeters": 2500.0,
+    "cell": [
+     52.800003,
+     -132.0
+    ],
+    "cellElevation": 190.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-1801068395.annual-precipitation",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 1801068395",
+   "kind": "environment",
+   "value": 2018,
+   "type": "number",
+   "definition": "Total daily precipitation over 1991-2020 divided by 30, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1801068395",
+     "iri": "https://www.gbif.org/occurrence/1801068395"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-precipitation",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=52.757038&longitude=-132.040532&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-precipitation",
+    "unit": "mm",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "1801068395",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
+    ],
+    "coordinates": [
+     52.757038,
+     -132.040532
+    ],
+    "coordinateUncertaintyInMeters": 2500.0,
+    "cell": [
+     52.800003,
+     -132.0
+    ],
+    "cellElevation": 190.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-1801068395.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 1801068395",
+   "kind": "environment",
+   "value": 5.2,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1801068395",
+     "iri": "https://www.gbif.org/occurrence/1801068395"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-132.040532&lat=52.757038&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "1801068395",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
+    ],
+    "coordinates": [
+     52.757038,
+     -132.040532
+    ],
+    "coordinateUncertaintyInMeters": 2500.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-2807596884.annual-mean-temperature",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 2807596884",
+   "kind": "environment",
+   "value": 8.1,
+   "type": "number",
+   "definition": "Mean of the daily mean 2 m air temperature over 1991-2020, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2807596884",
+     "iri": "https://www.gbif.org/occurrence/2807596884"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-mean-temperature",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=47.59787&longitude=-117.04413&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-mean-temperature",
+    "unit": "Cel",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "2807596884",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+    ],
+    "coordinates": [
+     47.59787,
+     -117.04413
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "cell": [
+     47.600006,
+     -117.0
+    ],
+    "cellElevation": 892.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-2807596884.annual-precipitation",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 2807596884",
+   "kind": "environment",
+   "value": 667,
+   "type": "number",
+   "definition": "Total daily precipitation over 1991-2020 divided by 30, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2807596884",
+     "iri": "https://www.gbif.org/occurrence/2807596884"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-precipitation",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=47.59787&longitude=-117.04413&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-precipitation",
+    "unit": "mm",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "2807596884",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+    ],
+    "coordinates": [
+     47.59787,
+     -117.04413
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "cell": [
+     47.600006,
+     -117.0
+    ],
+    "cellElevation": 892.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-2807596884.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 2807596884",
+   "kind": "environment",
+   "value": 6.3,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2807596884",
+     "iri": "https://www.gbif.org/occurrence/2807596884"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-117.04413&lat=47.59787&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "2807596884",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+    ],
+    "coordinates": [
+     47.59787,
+     -117.04413
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-3969638424.annual-mean-temperature",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 3969638424",
+   "kind": "environment",
+   "value": 5.4,
+   "type": "number",
+   "definition": "Mean of the daily mean 2 m air temperature over 1991-2020, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3969638424",
+     "iri": "https://www.gbif.org/occurrence/3969638424"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-mean-temperature",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=47.419&longitude=-121.423&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-mean-temperature",
+    "unit": "Cel",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "3969638424",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
+    ],
+    "coordinates": [
+     47.419,
+     -121.423
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "cell": [
+     47.40001,
+     -121.399994
+    ],
+    "cellElevation": 1045.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-3969638424.annual-precipitation",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 3969638424",
+   "kind": "environment",
+   "value": 2104,
+   "type": "number",
+   "definition": "Total daily precipitation over 1991-2020 divided by 30, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3969638424",
+     "iri": "https://www.gbif.org/occurrence/3969638424"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-precipitation",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=47.419&longitude=-121.423&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-precipitation",
+    "unit": "mm",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "3969638424",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
+    ],
+    "coordinates": [
+     47.419,
+     -121.423
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "cell": [
+     47.40001,
+     -121.399994
+    ],
+    "cellElevation": 1045.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-3969638424.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 3969638424",
+   "kind": "environment",
+   "value": 5.2,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3969638424",
+     "iri": "https://www.gbif.org/occurrence/3969638424"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-121.423&lat=47.419&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "3969638424",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
+    ],
+    "coordinates": [
+     47.419,
+     -121.423
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-4608088692.annual-mean-temperature",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 4608088692",
+   "kind": "environment",
+   "value": 9.6,
+   "type": "number",
+   "definition": "Mean of the daily mean 2 m air temperature over 1991-2020, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "4608088692",
+     "iri": "https://www.gbif.org/occurrence/4608088692"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-mean-temperature",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=49.87759&longitude=-125.14458&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-mean-temperature",
+    "unit": "Cel",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "4608088692",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
+    ],
+    "coordinates": [
+     49.87759,
+     -125.14458
+    ],
+    "coordinateUncertaintyInMeters": 4000.0,
+    "cell": [
+     49.90001,
+     -125.2
+    ],
+    "cellElevation": 42.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-4608088692.annual-precipitation",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 4608088692",
+   "kind": "environment",
+   "value": 2099,
+   "type": "number",
+   "definition": "Total daily precipitation over 1991-2020 divided by 30, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "4608088692",
+     "iri": "https://www.gbif.org/occurrence/4608088692"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-precipitation",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=49.87759&longitude=-125.14458&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-precipitation",
+    "unit": "mm",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "4608088692",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
+    ],
+    "coordinates": [
+     49.87759,
+     -125.14458
+    ],
+    "coordinateUncertaintyInMeters": 4000.0,
+    "cell": [
+     49.90001,
+     -125.2
+    ],
+    "cellElevation": 42.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-4608088692.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 4608088692",
+   "kind": "environment",
+   "value": 5.6,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "4608088692",
+     "iri": "https://www.gbif.org/occurrence/4608088692"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-125.14458&lat=49.87759&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "4608088692",
+    "measurements": [
+     "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
+    ],
+    "coordinates": [
+     49.87759,
+     -125.14458
+    ],
+    "coordinateUncertaintyInMeters": 4000.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-5205833622.annual-mean-temperature",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 5205833622",
+   "kind": "environment",
+   "value": 6.6,
+   "type": "number",
+   "definition": "Mean of the daily mean 2 m air temperature over 1991-2020, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5205833622",
+     "iri": "https://www.gbif.org/occurrence/5205833622"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-mean-temperature",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=54.30081&longitude=-130.341363&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-mean-temperature",
+    "unit": "Cel",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5205833622",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
+    ],
+    "coordinates": [
+     54.30081,
+     -130.341363
+    ],
+    "coordinateUncertaintyInMeters": 8.0,
+    "cell": [
+     54.300003,
+     -130.3
+    ],
+    "cellElevation": 36.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-5205833622.annual-precipitation",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 5205833622",
+   "kind": "environment",
+   "value": 2887,
+   "type": "number",
+   "definition": "Total daily precipitation over 1991-2020 divided by 30, in the model grid cell holding the occurrence.",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5205833622",
+     "iri": "https://www.gbif.org/occurrence/5205833622"
+    },
+    {
+     "system": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+     "id": "annual-precipitation",
+     "iri": "https://climate-api.open-meteo.com/v1/climate?latitude=54.30081&longitude=-130.341363&start_date=1991-01-01&end_date=2020-12-31&models=MRI_AGCM3_2_S&daily=temperature_2m_mean%2Cprecipitation_sum"
+    }
+   ],
+   "provenance": {
+    "iss": "Open-Meteo; model by the Meteorological Research Institute, Japan (CMIP6)",
+    "iat": "MRI_AGCM3_2_S, historical 1991-2020",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "annual-precipitation",
+    "unit": "mm",
+    "dataset": "Open-Meteo Climate API (CMIP6 HighResMIP)",
+    "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5205833622",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
+    ],
+    "coordinates": [
+     54.30081,
+     -130.341363
+    ],
+    "coordinateUncertaintyInMeters": 8.0,
+    "cell": [
+     54.300003,
+     -130.3
+    ],
+    "cellElevation": 36.0,
+    "period": "1991-01-01/2020-12-31",
+    "model": "MRI_AGCM3_2_S"
+   }
+  },
+  {
+   "id": "environment.gbif-5205833622.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5205833622",
+   "kind": "environment",
+   "value": 4.9,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5205833622",
+     "iri": "https://www.gbif.org/occurrence/5205833622"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-130.341363&lat=54.30081&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5205833622",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
+    ],
+    "coordinates": [
+     54.30081,
+     -130.341363
+    ],
+    "coordinateUncertaintyInMeters": 8.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-5938043898.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938043898",
+   "kind": "environment",
+   "value": 5.9,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938043898",
+     "iri": "https://www.gbif.org/occurrence/5938043898"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-123.00392&lat=38.532739&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5938043898",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-604920255.claude}"
+    ],
+    "coordinates": [
+     38.532739,
+     -123.00392
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-5938076002.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938076002",
+   "kind": "environment",
+   "value": 5.4,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938076002",
+     "iri": "https://www.gbif.org/occurrence/5938076002"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-122.328944&lat=48.706775&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5938076002",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}"
+    ],
+    "coordinates": [
+     48.706775,
+     -122.328944
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-5938450382.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938450382",
+   "kind": "environment",
+   "value": 5.8,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938450382",
+     "iri": "https://www.gbif.org/occurrence/5938450382"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-123.353692&lat=48.86608&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5938450382",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-604571451.claude}"
+    ],
+    "coordinates": [
+     48.86608,
+     -123.353692
+    ],
+    "coordinateUncertaintyInMeters": 4.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-5938510708.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938510708",
+   "kind": "environment",
+   "value": 5.8,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938510708",
+     "iri": "https://www.gbif.org/occurrence/5938510708"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-122.325592&lat=48.711253&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5938510708",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}"
+    ],
+    "coordinates": [
+     48.711253,
+     -122.325592
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-5938519310.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938519310",
+   "kind": "environment",
+   "value": 5.7,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938519310",
+     "iri": "https://www.gbif.org/occurrence/5938519310"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-122.453214&lat=48.698428&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "5938519310",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}",
+     "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
+    ],
+    "coordinates": [
+     48.698428,
+     -122.453214
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6130159328.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6130159328",
+   "kind": "environment",
+   "value": 5.6,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6130159328",
+     "iri": "https://www.gbif.org/occurrence/6130159328"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-122.653408&lat=48.967289&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6130159328",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
+    ],
+    "coordinates": [
+     48.967289,
+     -122.653408
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6131093810.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6131093810",
+   "kind": "environment",
+   "value": 6.0,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6131093810",
+     "iri": "https://www.gbif.org/occurrence/6131093810"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-123.900445&lat=40.290853&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6131093810",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-605796894.claude}"
+    ],
+    "coordinates": [
+     40.290853,
+     -123.900445
+    ],
+    "coordinateUncertaintyInMeters": 4.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6133197057.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6133197057",
+   "kind": "environment",
+   "value": 5.0,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6133197057",
+     "iri": "https://www.gbif.org/occurrence/6133197057"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-123.019989&lat=49.344455&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6133197057",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-611217163.claude}"
+    ],
+    "coordinates": [
+     49.344455,
+     -123.019989
+    ],
+    "coordinateUncertaintyInMeters": 4.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6179153374.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6179153374",
+   "kind": "environment",
+   "value": 5.9,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6179153374",
+     "iri": "https://www.gbif.org/occurrence/6179153374"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-117.44355&lat=49.493758&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6179153374",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-620085390.claude}"
+    ],
+    "coordinates": [
+     49.493758,
+     -117.44355
+    ],
+    "coordinateUncertaintyInMeters": 14.0,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6179290104.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6179290104",
+   "kind": "environment",
+   "value": 5.8,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6179290104",
+     "iri": "https://www.gbif.org/occurrence/6179290104"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-123.275803&lat=45.246128&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6179290104",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-621935164.claude}"
+    ],
+    "coordinates": [
+     45.246128,
+     -123.275803
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6520295696.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6520295696",
+   "kind": "environment",
+   "value": 6.1,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6520295696",
+     "iri": "https://www.gbif.org/occurrence/6520295696"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-118.040745&lat=45.975321&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6520295696",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-720773489.claude}"
+    ],
+    "coordinates": [
+     45.975321,
+     -118.040745
+    ],
+    "coordinateUncertaintyInMeters": null,
+    "depth": "0-30 cm"
+   }
+  },
+  {
+   "id": "environment.gbif-6552118325.soil-ph-0-30cm",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6552118325",
+   "kind": "environment",
+   "value": 5.5,
+   "type": "number",
+   "definition": "SoilGrids mean pH in water, thickness-weighted over the 0-5, 5-15 and 15-30 cm layers, in the 250 m cell holding the occurrence. Missing where SoilGrids has no value (e.g. urban or water cells).",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6552118325",
+     "iri": "https://www.gbif.org/occurrence/6552118325"
+    },
+    {
+     "system": "SoilGrids",
+     "id": "soil-ph-0-30cm",
+     "iri": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-128.570286&lat=54.518098&property=phh2o&value=mean&depth=0-5cm&depth=5-15cm&depth=15-30cm"
+    }
+   ],
+   "provenance": {
+    "iss": "ISRIC - World Soil Information",
+    "iat": "2.0",
+    "retrieved": "2026-12-12T16:26:06Z"
+   },
+   "status": "active",
+   "context": {
+    "variable": "soil-ph-0-30cm",
+    "unit": "pH",
+    "dataset": "SoilGrids",
+    "resolution": "250 m",
+    "scope": "grid-cell",
+    "licence": "CC BY 4.0",
+    "gbifOccurrence": "6552118325",
+    "measurements": [
+     "{measurement.polystichum-munitum.frond-spread.inat-727495988.claude}"
+    ],
+    "coordinates": [
+     54.518098,
+     -128.570286
+    ],
+    "coordinateUncertaintyInMeters": 6.0,
+    "depth": "0-30 cm"
+   }
+  }
+ ]
+}

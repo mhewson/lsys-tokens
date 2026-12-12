@@ -91,6 +91,15 @@ def check(records):
                 errs.append(f"{r['id']}: measurement needs context.uncertainty {{value, unit (the record's), method: {angles.UNCERTAINTY}}}")
             elif u["value"] != angles.uncertainty(got["parts"]):
                 errs.append(f"{r['id']}: uncertainty does not match its parts (recomputed {angles.uncertainty(got['parts'])})")
+    for r in records:  # an environment value is a grid-cell value, never a site measurement (#33, DECISIONS 0033)
+        if r["kind"] != "environment": continue
+        c = r["context"]
+        if c.get("scope") != "grid-cell" or not all(c.get(k) for k in ("dataset", "resolution", "licence", "unit")):
+            errs.append(f"{r['id']}: environment value needs scope grid-cell, dataset, resolution, licence and unit")
+        ms = [ids.get(t) for t in REF.findall(json.dumps(c.get("measurements", [])))]
+        gbif = lambda m: next((s["id"] for s in m["sources"] if s["system"] == "GBIF"), None)  # None: nothing to compare
+        if not ms or any(m is None or m["kind"] != "measurement" or gbif(m) not in (None, c.get("gbifOccurrence")) for m in ms):
+            errs.append(f"{r['id']}: context.measurements must be measurement records of occurrence {c.get('gbifOccurrence')}")
     return errs + descriptors(records, ids)
 
 

@@ -1,0 +1,5 @@
+{
+  "about": "A grid value presented as a site measurement.",
+  "patch": [{"op": "set", "id": "environment.gbif-1801068395.annual-mean-temperature", "path": "context.scope", "value": "site"}],
+  "error": "environment value needs scope grid-cell"
+}

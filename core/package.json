@@ -1,6 +1,6 @@
 {
   "name": "@lsys-tokens/core",
-  "version": "0.6.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Data platform: sources -> canonical -> dist. Consumers depend on the contract (dist/ + canonical/schema.json), never on this code.",
   "type": "module",
@@ -20,11 +20,13 @@
     "validate": "python3 -m intake validate",
     "build": "node build/build.mjs",
     "all": "npm run normalize && npm run build && npm run check",
-    "check": "python3 -m check.test_angles && python3 -m check.dwca_roundtrip && python3 -m check.conformance && python3 -m check.grammar_conformance",
+    "check": "python3 -m check.test_angles && python3 -m check.dwca_roundtrip && python3 -m check.conformance && python3 -m check.grammar_conformance && npm run linked-data-check",
     "conformance": "python3 -m check.conformance",
-    "grammar-conformance": "python3 -m check.grammar_conformance"
+    "grammar-conformance": "python3 -m check.grammar_conformance",
+    "linked-data-check": "node check/linked_data.mjs"
   },
   "devDependencies": {
+    "jsonld": "^9.0.0",
     "style-dictionary": "^5.8.0"
   }
 }

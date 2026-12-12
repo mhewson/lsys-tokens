@@ -7,14 +7,15 @@ Tests, not a stage: nothing here writes `canonical/` or `dist/`. All run in `npm
 | `dwca_roundtrip.py` | `npm run check` | our Darwin Core archive carries the outside archive's rows (in `sources/dwca/`) without loss |
 | `conformance.py` + `fixtures/` | `npm run conformance` (also in `check`) | every validator rule still catches what it should and passes what it should (#65) |
 | `grammar_conformance.py` + `grammar/` | `npm run grammar-conformance` (also in `check`) | the reference grammar evaluator and the L-Py export expand the shared conformance grammar (`grammar/conformance.json`, exported to consumers) to its expected module strings; the viewer runs the same file (#28, docs/GRAMMAR.md) |
+| `linked_data.mjs` | `npm run linked-data-check` (also in `check`) | `dist/linked-data/lsys.jsonld` loads as RDF with a real JSON-LD processor (jsonld.js, dev dependency, safe mode, offline): nothing dropped, triple count equals what the JSON implies, predicates only from declared namespaces, every SKOS match and `dct:source` an http(s) IRI (#9) |
 | `test_angles.py` | `npm run check` | `intake/angles.py` and `intake/landmarks.py` give known angles on synthetic shapes, and TPS round-trips (#22) |
 | `context_check.py` | `npm run context-check` (root) | context files, the `CLAUDE.md` router and the docs index still match the repo (#64) |
 
 ## Conformance fixtures
-`fixtures/<rule>/{pass,fail}/<name>.json`: `{"about", "patch", "error"}`. The patch is applied in memory to the committed canonical records; a fail fixture must produce an error containing `error`. Patch ops (`set`, `unset`, `copy`) are documented at the top of `conformance.py`. Every rule folder needs at least one pass and one fail. A new validator rule (in `intake/validate.py`) comes with its folder; the 31 rule names are the folder names. Fixtures whose `about` starts "#55" are the eight wrong claims from that issue.
+`fixtures/<rule>/{pass,fail}/<name>.json`: `{"about", "patch", "error"}`. The patch is applied in memory to the committed canonical records; a fail fixture must produce an error containing `error`. Patch ops (`set`, `unset`, `copy`) are documented at the top of `conformance.py`. Every rule folder needs at least one pass and one fail. A new validator rule (in `intake/validate.py`) comes with its folder; the 33 rule names are the folder names. Fixtures whose `about` starts "#55" are the eight wrong claims from that issue.
 
 ## Contract with neighbours
-Reads `canonical/`, `dist/` and `sources/dwca/`; imports `intake.validate.check`. Context check reads only markdown and file sizes.
+Reads `canonical/`, `dist/` and `sources/dwca/`; imports `intake.validate.check`. Python checks use the standard library only; `linked_data.mjs` uses the `jsonld` dev dependency (installed by `npm install`/`npm ci`), so intake stays dependency-free. Context check reads only markdown and file sizes.
 
 ## Before changing
 `docs/SCHEMA.md` (rules and their checks) and `intake/validate.py`.

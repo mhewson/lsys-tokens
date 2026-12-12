@@ -1,0 +1,12 @@
+{
+  "about": "A max that isn't the largest per-image median (#40).",
+  "error": "context n, min, max, q1, q3, iqr do not match",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.max",
+      "value": 99.0
+    }
+  ]
+}

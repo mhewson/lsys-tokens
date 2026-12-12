@@ -143,12 +143,22 @@ def normalize():
                      "protocol": a["protocol"], "image": a["image"], "rendition": a["rendition"],
                      "landmarks": {"landmarks": [None if p is None else list(p) for p in lm["landmarks"]],
                                    "curves": [[list(p) for p in cv] for cv in lm["curves"]]},
-                     "parts": got["parts"], "counted": (a["quantity"], a["image"]) in counted,
+                     "parts": got["parts"], "uncertainty": uncertainty(a, got["parts"]), "counted": (a["quantity"], a["image"]) in counted,
                      "licence": c["licence"], "rightsHolder": media.get("rightsHolder") or media.get("creator") or "",
                      "basisOfRecord": o.get("basisOfRecord", ""), "note": a.get("note", "")})
         out.append(r)
         if r["context"]["counted"]: by_param.setdefault(param, []).append(r)
     return out, by_param
+
+
+def uncertainty(a, parts):
+    """context.uncertainty of a measurement: value, unit, method (angles.UNCERTAINTY), and for protocol 1, whose
+    annotators recorded no uncertainty, a note that it was estimated afterwards from the stored landmarks."""
+    u = {"value": angles.uncertainty(parts), "unit": "deg", "method": angles.UNCERTAINTY}
+    if str(a["protocol"]) == "1":
+        u["note"] = ("estimated after the fact (#40) from the stored landmarks: half the interquartile range of "
+                     "context.parts; protocol 1 annotations recorded no uncertainty")
+    return u
 
 
 def summary(ms):
@@ -166,7 +176,7 @@ def derive(params, by_param):
         if not ms: continue
         s = summary(ms)
         ctx = {"measurements": sorted(ref(r["id"]) for r in ms), "aggregate": "per-image median, then median across images",
-               "minimumImages": MIN_IMAGES} | {k: s[k] for k in ("n", "q1", "q3", "iqr")} | (
+               "minimumImages": MIN_IMAGES} | {k: s[k] for k in angles.SPREAD if k in s} | (
                {"agreement": s["agreement"]} if "agreement" in s else {})
         if s["n"] < MIN_IMAGES:
             p["context"] = p["context"] | ctx | {"measuredMedian": s["value"]}

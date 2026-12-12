@@ -16,7 +16,7 @@ FILE = "dwca-uwb.zip"
 NS = {"t": "http://rs.tdwg.org/dwc/text/"}
 # Terms in the archive we do not carry, by local name. Decided per term; see docs/DECISIONS.md 0013.
 NOT_CARRIED = [
-    "type", "modified", "language", "license", "rightsHolder", "institutionID", "collectionID",
+    "type", "modified", "language", "institutionID", "collectionID",
     "collectionCode", "ownerInstitutionCode", "informationWithheld", "dataGeneralizations",
     "dynamicProperties", "catalogNumber", "recordNumber", "recordedBy", "reproductiveCondition",
     "establishmentMeans", "otherCatalogNumbers", "occurrenceRemarks", "fieldNumber",

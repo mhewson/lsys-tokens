@@ -181,6 +181,33 @@
     },
     "key": "{field.dwc.basisOfRecord}"
    },
+   "bibliographicCitation": {
+    "$value": "http://purl.org/dc/terms/bibliographicCitation",
+    "$description": "A bibliographic reference for the resource.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "iri",
+      "kind": "field",
+      "sources": [
+       {
+        "system": "DwC",
+        "id": "bibliographicCitation",
+        "iri": "http://purl.org/dc/terms/bibliographicCitation"
+       }
+      ],
+      "provenance": {
+       "iss": "tdwg/dwc",
+       "iat": "2008-01-14",
+       "retrieved": null
+      },
+      "status": "active",
+      "context": {
+       "column": 16
+      }
+     }
+    },
+    "key": "{field.dwc.bibliographicCitation}"
+   },
    "countryCode": {
     "$value": "http://rs.tdwg.org/dwc/terms/countryCode",
     "$description": "The standard code for the country in which the dcterms:Location occurs.",
@@ -397,6 +424,33 @@
     },
     "key": "{field.dwc.kingdom}"
    },
+   "license": {
+    "$value": "http://purl.org/dc/terms/license",
+    "$description": "A legal document giving official permission to do something with the resource.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "iri",
+      "kind": "field",
+      "sources": [
+       {
+        "system": "DwC",
+        "id": "license",
+        "iri": "http://purl.org/dc/terms/license"
+       }
+      ],
+      "provenance": {
+       "iss": "tdwg/dwc",
+       "iat": "2008-01-14",
+       "retrieved": null
+      },
+      "status": "active",
+      "context": {
+       "column": 14
+      }
+     }
+    },
+    "key": "{field.dwc.license}"
+   },
    "occurrenceID": {
     "$value": "http://rs.tdwg.org/dwc/terms/occurrenceID",
     "$description": "An identifier for a dwc:Occurrence (as opposed to a particular digital record of a dwc:Occurrence).",
@@ -423,6 +477,33 @@
      }
     },
     "key": "{field.dwc.occurrenceID}"
+   },
+   "rightsHolder": {
+    "$value": "http://purl.org/dc/terms/rightsHolder",
+    "$description": "A person or organization owning or managing rights over the resource.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "iri",
+      "kind": "field",
+      "sources": [
+       {
+        "system": "DwC",
+        "id": "rightsHolder",
+        "iri": "http://purl.org/dc/terms/rightsHolder"
+       }
+      ],
+      "provenance": {
+       "iss": "tdwg/dwc",
+       "iat": "2008-01-14",
+       "retrieved": null
+      },
+      "status": "active",
+      "context": {
+       "column": 15
+      }
+     }
+    },
+    "key": "{field.dwc.rightsHolder}"
    },
    "scientificName": {
     "$value": "http://rs.tdwg.org/dwc/terms/scientificName",

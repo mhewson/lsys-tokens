@@ -22,7 +22,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `alias` | PO synonym or `sources/hand/aliases.json` | `{structure.…}` | `match` (SKOS), `via`, `target` |
 | `field` | Darwin Core term list | term IRI | `column` (export order) |
 | `taxon` | GBIF | GBIF taxon key | `family`, `rank`, `occurrencesInWashington` |
-| `occurrence` | GBIF, or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field) |
+| `occurrence` | GBIF, or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field, including `license`, `rightsHolder`, `bibliographicCitation` as the source gave them, `""` when absent) |
 | `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number, grammar, or `{state.…}` (descriptors) | `taxon`, `quality` `{quality.…}`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `min`, `max`, `q1`/`q3`/`iqr` (from 5 images), `handEstimate`; descriptors: see below |
 | `quality` | `sources/hand/qualities.json` | main ontology term (PATO, TO, FLOPO) or null | `unit`, `scale` (continuous, ordinal, nominal, constants, model parameter), `note`; each source keeps its own `match` |
 | `state` | `sources/hand/qualities.json` `states` | what the validator checks: pinnation degree, laterals per node, apex continues (boolean), or degrees for a constant | `quality` `{quality.…}`, `scale`, `minimum` (value is a lower bound), `citation` (literature, not a SKOS match) |

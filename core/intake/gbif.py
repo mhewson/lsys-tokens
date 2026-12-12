@@ -41,7 +41,8 @@ def normalize():
             context={"family": match.get("family"), "rank": match.get("rank"),
                      "occurrencesInWashington": count["count"]}))
         for o in occ["results"]:
-            dwc = {k: o.get(k, "") for k in DWC_USED} | {"taxonID": str(key)}
+            # Values as GBIF serves them, licence and rights included (#36); a missing term is "".
+            dwc = {k: o.get(k) or "" for k in DWC_USED} | {"taxonID": str(key)}
             out.append(record(f"occurrence.gbif-{o['key']}", f"{match['canonicalName']} {o.get('eventDate', '')[:10]}".strip(),
                 "occurrence", value=dwc["occurrenceID"] or str(o["key"]), vtype="dwc-occurrence",
                 sources=[{"system": "GBIF", "id": str(o["key"]), "iri": f"https://www.gbif.org/occurrence/{o['key']}"}],

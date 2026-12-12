@@ -17,5 +17,8 @@
   <field index="11" term="http://rs.tdwg.org/dwc/terms/decimalLongitude"/>
   <field index="12" term="http://rs.tdwg.org/dwc/terms/eventDate"/>
   <field index="13" term="http://rs.tdwg.org/dwc/terms/institutionCode"/>
+  <field index="14" term="http://purl.org/dc/terms/license"/>
+  <field index="15" term="http://purl.org/dc/terms/rightsHolder"/>
+  <field index="16" term="http://purl.org/dc/terms/bibliographicCitation"/>
  </core>
 </archive>

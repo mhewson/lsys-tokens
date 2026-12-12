@@ -1,6 +1,6 @@
 # Measurement protocol
 
-How a measured angle is made, from a GBIF query to a canonical parameter (#22). Only screening and landmark placement are human (or model) work; selection, computation and aggregation are code in `core/intake/` and are re-run by `npm run all`. Why it is built this way: [DECISIONS.md](DECISIONS.md) 0011 and 0021.
+How a measured angle is made, from a GBIF query to a canonical parameter (#22). Only screening and landmark placement are human (or model) work; selection, computation and aggregation are code in `core/intake/` and are re-run by `npm run all`. Why it is built this way: [DECISIONS.md](DECISIONS.md) 0011 and 0022.
 
 Protocol version: **1**. An annotation names the version it followed (`annotations.json`, `protocol`); a change to what is placed or where gets a new version.
 

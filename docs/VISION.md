@@ -18,7 +18,7 @@ Measurement still matters, as the check on the model rather than the goal. When 
 Botany has described plants in Latin for centuries (diagnoses of new names could be in English only from 2012), while this project's working vocabulary is English. Neither should be the key: ontology IDs and record ids are the language-neutral anchors, and every label, in any language, points at one. Mapping one vocabulary onto another loses meaning, so the project never pretends it doesn't. Aliases state how close a match is (exact, close, broad), a stand-in says what it stands in for, and a 2D drawing is recorded as "drawn as" rather than claimed as the plant. The goal is not one truth but one place where different descriptions are linked, with how well each link holds.
 
 ## What would test this, small first
-- One process model for one quality, such as insertion angle as a function of a growth rate and a light input, stored beside the measured values, so model and observation can be compared.
+- One process model for one quality, such as insertion angle as a function of a growth rate and a light input, stored beside the measured values, so model and observation can be compared. First attempt (#72, decision 0021): no published model gives a fern pinna insertion angle; tropism models give an angle to gravity and light, so the test moves to Douglas-fir branches once they are measured.
 - More than one species per genus, measured on the same quality, to see whether lineage shows (the taxonomic-defaults work in decision 0017).
 - The same quality measured in unrelated plants with similar forms, to separate shared function from shared ancestry.
 

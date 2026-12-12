@@ -1,5 +1,5 @@
 """Measurements adapter: openly licensed GBIF images -> landmarks -> computed angles -> measurement records,
-and the canonical parameters derived from them (docs/MEASUREMENT.md, #22; docs/DECISIONS.md 0011, 0021).
+and the canonical parameters derived from them (docs/MEASUREMENT.md, #22; docs/DECISIONS.md 0011, 0022).
 
 Files in sources/measurements/:
 - candidates_<basis>.json: GBIF occurrence-search responses (media metadata only, no images), saved by fetch().

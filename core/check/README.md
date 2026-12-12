@@ -1,6 +1,6 @@
 # core/check/
 
-Tests, not a stage: nothing here writes `canonical/` or `dist/`. All run in `npm run all` and CI.
+Tests, not a stage: nothing here writes `canonical/` or `dist/`. All but `lpy_run.py` run in `npm run all` and CI.
 
 | File | Run | What it proves |
 |---|---|---|
@@ -8,6 +8,7 @@ Tests, not a stage: nothing here writes `canonical/` or `dist/`. All run in `npm
 | `conformance.py` + `fixtures/` | `npm run conformance` (also in `check`) | every validator rule still catches what it should and passes what it should (#65) |
 | `grammar_conformance.py` + `grammar/` | `npm run grammar-conformance` (also in `check`) | the reference grammar evaluator and the L-Py export expand the shared conformance grammar (`grammar/conformance.json`, exported to consumers) to its expected module strings; the viewer runs the same file (#28, docs/GRAMMAR.md) |
 | `test_angles.py` | `npm run check` | `intake/angles.py` and `intake/landmarks.py` give known angles on synthetic shapes, and TPS round-trips (#22) |
+| `lpy_run.py` | `npm run check:lpy` (root), with `openalea.lpy` installed from conda-forge (install line at the top of the file); **not** in `npm run all` or CI; without L-Py it says so and exits 2 | real L-Py derives the conformance grammar to `expected` at n=1..4, and every `dist/plant-modelling/*.lpy` to its derivation length module for module, parameters included, as the small reader in `grammar_conformance.py` does (#43) |
 | `context_check.py` | `npm run context-check` (root) | context files, the `CLAUDE.md` router and the docs index still match the repo (#64) |
 
 ## Conformance fixtures

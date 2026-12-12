@@ -21,6 +21,7 @@
     "build": "node build/build.mjs",
     "all": "npm run normalize && npm run build && npm run check",
     "check": "python3 -m check.test_angles && python3 -m check.dwca_roundtrip && python3 -m check.conformance && python3 -m check.grammar_conformance",
+    "check:lpy": "python3 -m check.lpy_run",
     "conformance": "python3 -m check.conformance",
     "grammar-conformance": "python3 -m check.grammar_conformance"
   },

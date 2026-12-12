@@ -24,6 +24,7 @@
     "viewer:build": "npm run build -w apps/viewer",
     "context-check": "python3 core/check/context_check.py",
     "check:contract": "node scripts/check-contract.mjs",
+    "check:lpy": "npm run check:lpy -w core",
     "check:schema-version": "node scripts/check-schema-version.mjs"
   }
 }

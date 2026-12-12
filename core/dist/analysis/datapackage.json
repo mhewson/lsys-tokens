@@ -1,0 +1,233 @@
+{
+ "profile": "tabular-data-package",
+ "name": "lsys-tokens-observations",
+ "title": "lsys-tokens: plant measurements joined with occurrence, environment and parameter",
+ "description": "One row per landmark measurement of an openly licensed specimen or field image, joined with its GBIF occurrence, taxon, environment covariates (grid-cell values, not site measurements) and the L-system parameter it informs. Generated from lsys-tokens canonical schema 0.10; see docs/TARGETS.md. Cite the image rights holders (image_rights_holder) and the sources listed here.",
+ "version": "0.10",
+ "homepage": "https://github.com/mhewson/lsys-tokens",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0: the terms of the most restrictive inputs (CC BY 4.0 images, SoilGrids, Open-Meteo CMIP6 data). The project's own data licence is not yet set (issue #42)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "GBIF occurrences and media (measured images)",
+   "path": "https://www.gbif.org/"
+  },
+  {
+   "title": "GBIF Backbone Taxonomy",
+   "path": "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+  },
+  {
+   "title": "Plant Ontology",
+   "path": "http://purl.obolibrary.org/obo/po.owl"
+  },
+  {
+   "title": "Environment covariates: SoilGrids 2.0; Open-Meteo climate API MRI_AGCM3_2_S 1991-01-01/2020-12-31",
+   "path": "https://rest.isric.org/soilgrids/v2.0/properties/query",
+   "description": "Poggio, L. et al. (2021) SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty. SOIL 7, 217-240. https://doi.org/10.5194/soil-7-217-2021 | Open-Meteo (https://open-meteo.com/), CMIP6 HighResMIP MRI-AGCM3-2-S (Mizuta, R. et al., MRI MRI-AGCM3-2-S model output prepared for CMIP6 HighResMIP, Earth System Grid Federation, https://doi.org/10.22033/ESGF/CMIP6.6942). Modelled climate, not station observations."
+  }
+ ],
+ "resources": [
+  {
+   "name": "observations",
+   "path": "observations.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "measurement_id",
+      "type": "string",
+      "description": "Canonical id of the measurement record (primary key).",
+      "sourceKind": "measurement",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "quantity",
+      "type": "string",
+      "description": "What was measured (docs/MEASUREMENT.md), e.g. frond-spread.",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "value",
+      "type": "number",
+      "description": "The measured angle, computed from landmarks under the protocol.",
+      "unit": "deg",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "counted",
+      "type": "boolean",
+      "description": "Whether this measurement counts toward its parameter's aggregate (screening order, one image per occurrence).",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "protocol",
+      "type": "string",
+      "description": "Measurement protocol version (docs/MEASUREMENT.md).",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "annotator",
+      "type": "string",
+      "description": "Who placed the landmarks (provenance iss).",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "annotated_on",
+      "type": "date",
+      "description": "When the landmarks were placed (provenance iat).",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "image",
+      "type": "string",
+      "description": "IRI of the measured image.",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "image_licence",
+      "type": "string",
+      "description": "Licence of the measured image (CC0 or CC BY 4.0).",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "image_rights_holder",
+      "type": "string",
+      "description": "Rights holder to credit for the image.",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "basis_of_record",
+      "type": "string",
+      "description": "Darwin Core basisOfRecord of the occurrence, as GBIF gives it.",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "gbif_occurrence",
+      "type": "string",
+      "description": "GBIF occurrence key of the photographed or pressed plant.",
+      "sourceKind": "measurement"
+     },
+     {
+      "name": "taxon",
+      "type": "string",
+      "description": "Scientific name with authorship, from the GBIF backbone.",
+      "sourceKind": "taxon"
+     },
+     {
+      "name": "taxon_gbif_key",
+      "type": "string",
+      "description": "GBIF backbone taxon key.",
+      "sourceKind": "taxon"
+     },
+     {
+      "name": "decimal_latitude",
+      "type": "number",
+      "description": "Occurrence latitude (WGS84), from its occurrence record, else from its environment records' query point.",
+      "unit": "deg",
+      "sourceKind": "occurrence"
+     },
+     {
+      "name": "decimal_longitude",
+      "type": "number",
+      "description": "Occurrence longitude (WGS84), as for decimal_latitude.",
+      "unit": "deg",
+      "sourceKind": "occurrence"
+     },
+     {
+      "name": "coordinate_uncertainty_m",
+      "type": "number",
+      "description": "Coordinate uncertainty in metres, where the occurrence gives one.",
+      "unit": "m",
+      "sourceKind": "occurrence"
+     },
+     {
+      "name": "event_date",
+      "type": "string",
+      "description": "Darwin Core eventDate as published (may be a year, month or day); empty while the occurrence has no canonical occurrence record.",
+      "sourceKind": "occurrence"
+     },
+     {
+      "name": "annual_mean_temperature_c",
+      "type": "number",
+      "description": "Annual mean air temperature 1991-2020 in the 10 km model cell (CMIP6 MRI-AGCM3-2-S via Open-Meteo). A grid-cell value, not a site measurement.",
+      "unit": "Cel",
+      "sourceKind": "environment"
+     },
+     {
+      "name": "annual_precipitation_mm",
+      "type": "number",
+      "description": "Annual precipitation 1991-2020 in the 10 km model cell (CMIP6 MRI-AGCM3-2-S via Open-Meteo). A grid-cell value, not a site measurement.",
+      "unit": "mm",
+      "sourceKind": "environment"
+     },
+     {
+      "name": "soil_ph_0_30cm",
+      "type": "number",
+      "description": "Soil pH in water, 0-30 cm thickness-weighted mean, SoilGrids 2.0 250 m cell. A grid-cell value, not a site measurement.",
+      "unit": "pH",
+      "sourceKind": "environment"
+     },
+     {
+      "name": "parameter_id",
+      "type": "string",
+      "description": "Canonical id of the L-system parameter this measurement informs.",
+      "sourceKind": "parameter"
+     },
+     {
+      "name": "structure_term",
+      "type": "string",
+      "description": "Plant Ontology term of the structure the parameter is about.",
+      "sourceKind": "structure"
+     },
+     {
+      "name": "structure_label",
+      "type": "string",
+      "description": "Name of that structure.",
+      "sourceKind": "structure"
+     },
+     {
+      "name": "parameter_value",
+      "type": "number",
+      "description": "The parameter's current value: the measured median when active, else the hand estimate.",
+      "unit": "deg",
+      "sourceKind": "parameter"
+     },
+     {
+      "name": "parameter_status",
+      "type": "string",
+      "description": "active (from at least 5 counted images) or unverified (hand estimate).",
+      "sourceKind": "parameter"
+     },
+     {
+      "name": "parameter_measured_median",
+      "type": "number",
+      "description": "Median of per-image medians of the counted measurements (equals parameter_value when active).",
+      "unit": "deg",
+      "sourceKind": "parameter"
+     },
+     {
+      "name": "parameter_n",
+      "type": "integer",
+      "description": "Number of counted images behind the parameter's median.",
+      "sourceKind": "parameter"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": "measurement_id"
+   }
+  }
+ ]
+}

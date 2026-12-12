@@ -1,6 +1,6 @@
 {
   "name": "@lsys-tokens/core",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "private": true,
   "description": "Data platform: sources -> canonical -> dist. Consumers depend on the contract (dist/ + canonical/schema.json), never on this code.",
   "type": "module",

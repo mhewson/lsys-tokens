@@ -2,6 +2,201 @@
  "kind": "measurement",
  "records": [
   {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "label": "frond-spread inat-518979056.claude",
+   "kind": "measurement",
+   "value": 33.1,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5205833622",
+     "iri": "https://www.gbif.org/occurrence/5205833622"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       210.0,
+       220.0
+      ],
+      [
+       190.0,
+       310.0
+      ],
+      [
+       215.0,
+       325.0
+      ],
+      [
+       250.0,
+       290.0
+      ],
+      [
+       270.0,
+       250.0
+      ],
+      [
+       140.0,
+       265.0
+      ],
+      [
+       135.0,
+       240.0
+      ],
+      [
+       165.0,
+       190.0
+      ],
+      [
+       180.0,
+       150.0
+      ],
+      [
+       210.0,
+       140.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     33.7,
+     27.0,
+     15.3,
+     44.7,
+     17.8,
+     48.6,
+     33.1,
+     23.2,
+     116.6
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Alex Melnychuk",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen from above; lower fronds partly withered but followable"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604571451.claude",
+   "label": "frond-spread inat-604571451.claude",
+   "kind": "measurement",
+   "value": 34.3,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938450382",
+     "iri": "https://www.gbif.org/occurrence/5938450382"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       225.0,
+       210.0
+      ],
+      [
+       165.0,
+       290.0
+      ],
+      [
+       195.0,
+       300.0
+      ],
+      [
+       235.0,
+       300.0
+      ],
+      [
+       270.0,
+       285.0
+      ],
+      [
+       280.0,
+       175.0
+      ],
+      [
+       245.0,
+       150.0
+      ],
+      [
+       210.0,
+       150.0
+      ],
+      [
+       165.0,
+       160.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     24.6,
+     24.8,
+     18.4,
+     92.9,
+     36.2,
+     32.5,
+     39.1,
+     91.5
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "rightsHolder": "Ethan Schovanek",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen from above"
+   }
+  },
+  {
    "id": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
    "label": "frond-spread inat-604712150.claude",
    "kind": "measurement",
@@ -23,7 +218,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -123,7 +318,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -238,7 +433,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -322,6 +517,306 @@
    }
   },
   {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604910220.claude",
+   "label": "frond-spread inat-604910220.claude",
+   "kind": "measurement",
+   "value": 30.5,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938032963",
+     "iri": "https://www.gbif.org/occurrence/5938032963"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       245.0,
+       215.0
+      ],
+      [
+       220.0,
+       300.0
+      ],
+      [
+       165.0,
+       290.0
+      ],
+      [
+       150.0,
+       270.0
+      ],
+      [
+       165.0,
+       235.0
+      ],
+      [
+       185.0,
+       190.0
+      ],
+      [
+       200.0,
+       180.0
+      ],
+      [
+       295.0,
+       210.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     30.5,
+     13.1,
+     16.0,
+     36.7,
+     15.3,
+     136.4,
+     112.1
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "rightsHolder": "Ethan Schovanek",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "small plant on moss seen from above; fronds lie flat"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604920255.claude",
+   "label": "frond-spread inat-604920255.claude",
+   "kind": "measurement",
+   "value": 46.8,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938043898",
+     "iri": "https://www.gbif.org/occurrence/5938043898"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       190.0,
+       260.0
+      ],
+      [
+       195.0,
+       180.0
+      ],
+      [
+       250.0,
+       240.0
+      ],
+      [
+       260.0,
+       280.0
+      ],
+      [
+       235.0,
+       310.0
+      ],
+      [
+       215.0,
+       325.0
+      ],
+      [
+       145.0,
+       315.0
+      ],
+      [
+       145.0,
+       260.0
+      ],
+      [
+       150.0,
+       220.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     32.1,
+     20.9,
+     60.3,
+     50.7,
+     45.0,
+     48.6,
+     68.0,
+     34.4
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Thomas Koffel",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen obliquely from above at the foot of a trunk; crown centre visible"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-605796894.claude",
+   "label": "frond-spread inat-605796894.claude",
+   "kind": "measurement",
+   "value": 30.0,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6131093810",
+     "iri": "https://www.gbif.org/occurrence/6131093810"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       200.0,
+       270.0
+      ],
+      [
+       125.0,
+       290.0
+      ],
+      [
+       130.0,
+       310.0
+      ],
+      [
+       175.0,
+       335.0
+      ],
+      [
+       225.0,
+       335.0
+      ],
+      [
+       240.0,
+       325.0
+      ],
+      [
+       260.0,
+       280.0
+      ],
+      [
+       250.0,
+       250.0
+      ],
+      [
+       235.0,
+       220.0
+      ],
+      [
+       210.0,
+       210.0
+      ],
+      [
+       180.0,
+       205.0
+      ],
+      [
+       160.0,
+       220.0
+      ],
+      [
+       140.0,
+       245.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     44.5,
+     15.0,
+     42.1,
+     39.2,
+     14.8,
+     37.6,
+     28.7,
+     21.6,
+     26.6,
+     25.5,
+     33.2,
+     31.3
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Nathan Odgers",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen obliquely from above"
+   }
+  },
+  {
    "id": "measurement.polystichum-munitum.frond-spread.inat-607874746.claude",
    "label": "frond-spread inat-607874746.claude",
    "kind": "measurement",
@@ -343,7 +838,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -427,6 +922,736 @@
    }
   },
   {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-610992519.claude",
+   "label": "frond-spread inat-610992519.claude",
+   "kind": "measurement",
+   "value": 27.3,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6131663792",
+     "iri": "https://www.gbif.org/occurrence/6131663792"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       125.0,
+       220.0
+      ],
+      [
+       135.0,
+       285.0
+      ],
+      [
+       165.0,
+       275.0
+      ],
+      [
+       185.0,
+       265.0
+      ],
+      [
+       190.0,
+       240.0
+      ],
+      [
+       180.0,
+       205.0
+      ],
+      [
+       160.0,
+       195.0
+      ],
+      [
+       135.0,
+       190.0
+      ],
+      [
+       90.0,
+       250.0
+      ],
+      [
+       105.0,
+       265.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     19.8,
+     17.1,
+     27.3,
+     32.7,
+     25.4,
+     149.0,
+     36.0,
+     20.3,
+     32.4
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Caleb Catto",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen from above in ivy; crown centre partly hidden, placed where the rachises converge"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-611217163.claude",
+   "label": "frond-spread inat-611217163.claude",
+   "kind": "measurement",
+   "value": 35.9,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6133197057",
+     "iri": "https://www.gbif.org/occurrence/6133197057"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 500,
+     "height": 375
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       240.0,
+       210.0
+      ],
+      [
+       215.0,
+       275.0
+      ],
+      [
+       280.0,
+       260.0
+      ],
+      [
+       320.0,
+       225.0
+      ],
+      [
+       340.0,
+       185.0
+      ],
+      [
+       310.0,
+       155.0
+      ],
+      [
+       260.0,
+       150.0
+      ],
+      [
+       220.0,
+       155.0
+      ],
+      [
+       180.0,
+       165.0
+      ],
+      [
+       165.0,
+       215.0
+      ],
+      [
+       170.0,
+       250.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     40.7,
+     59.7,
+     39.2,
+     25.9,
+     40.7,
+     33.1,
+     38.4,
+     33.4,
+     24.1,
+     24.7
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Caleb Catto",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen obliquely from above; crown centre visible"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-620085390.claude",
+   "label": "frond-spread inat-620085390.claude",
+   "kind": "measurement",
+   "value": 60.5,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6179153374",
+     "iri": "https://www.gbif.org/occurrence/6179153374"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       165.0,
+       265.0
+      ],
+      [
+       130.0,
+       310.0
+      ],
+      [
+       200.0,
+       315.0
+      ],
+      [
+       115.0,
+       250.0
+      ],
+      [
+       140.0,
+       200.0
+      ],
+      [
+       180.0,
+       200.0
+      ],
+      [
+       225.0,
+       230.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     72.9,
+     68.8,
+     52.3,
+     34.0,
+     46.7,
+     85.3
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Caleb Catto",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "small plant on a slope, seen from above"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-621935164.claude",
+   "label": "frond-spread inat-621935164.claude",
+   "kind": "measurement",
+   "value": 24.6,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6179290104",
+     "iri": "https://www.gbif.org/occurrence/6179290104"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 376,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       215.0,
+       290.0
+      ],
+      [
+       165.0,
+       350.0
+      ],
+      [
+       185.0,
+       355.0
+      ],
+      [
+       210.0,
+       355.0
+      ],
+      [
+       250.0,
+       355.0
+      ],
+      [
+       280.0,
+       330.0
+      ],
+      [
+       290.0,
+       285.0
+      ],
+      [
+       285.0,
+       240.0
+      ],
+      [
+       265.0,
+       210.0
+      ],
+      [
+       230.0,
+       200.0
+      ],
+      [
+       190.0,
+       200.0
+      ],
+      [
+       150.0,
+       230.0
+      ],
+      [
+       140.0,
+       265.0
+      ],
+      [
+       140.0,
+       290.0
+      ],
+      [
+       150.0,
+       315.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     30.1,
+     32.7,
+     20.4,
+     15.0,
+     29.2,
+     21.0,
+     18.4,
+     24.3,
+     31.8,
+     25.0,
+     22.5,
+     22.5,
+     31.7,
+     35.4
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Tom and T Herman",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "large crown seen from above; frond tips run out of frame"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-674258530.claude",
+   "label": "frond-spread inat-674258530.claude",
+   "kind": "measurement",
+   "value": 18.7,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6400384681",
+     "iri": "https://www.gbif.org/occurrence/6400384681"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258530/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258530/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 500,
+     "height": 375
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       240.0,
+       175.0
+      ],
+      [
+       215.0,
+       225.0
+      ],
+      [
+       230.0,
+       230.0
+      ],
+      [
+       255.0,
+       230.0
+      ],
+      [
+       285.0,
+       220.0
+      ],
+      [
+       310.0,
+       210.0
+      ],
+      [
+       320.0,
+       200.0
+      ],
+      [
+       325.0,
+       183.0
+      ],
+      [
+       320.0,
+       165.0
+      ],
+      [
+       310.0,
+       155.0
+      ],
+      [
+       310.0,
+       140.0
+      ],
+      [
+       280.0,
+       125.0
+      ],
+      [
+       260.0,
+       120.0
+      ],
+      [
+       240.0,
+       120.0
+      ],
+      [
+       215.0,
+       130.0
+      ],
+      [
+       195.0,
+       155.0
+      ],
+      [
+       185.0,
+       165.0
+      ],
+      [
+       180.0,
+       185.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     12.0,
+     9.2,
+     18.4,
+     29.7,
+     25.6,
+     16.3,
+     54.0,
+     19.8,
+     13.7,
+     37.0,
+     29.1,
+     20.0,
+     18.7,
+     24.8,
+     10.6,
+     8.8,
+     12.5
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Caleb Catto",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "large crown seen obliquely from above; fronds crowded on the far side"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-720773489.claude",
+   "label": "frond-spread inat-720773489.claude",
+   "kind": "measurement",
+   "value": 53.7,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6520295696",
+     "iri": "https://www.gbif.org/occurrence/6520295696"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 500,
+     "height": 400
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       260.0,
+       220.0
+      ],
+      [
+       210.0,
+       250.0
+      ],
+      [
+       258.0,
+       275.0
+      ],
+      [
+       305.0,
+       260.0
+      ],
+      [
+       320.0,
+       240.0
+      ],
+      [
+       325.0,
+       215.0
+      ],
+      [
+       285.0,
+       165.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     23.2,
+     50.4,
+     57.0,
+     145.4,
+     61.2,
+     22.8
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Casey H. Richart",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "small plant at the foot of a trunk, seen from above; old fronds lie under it"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-727495988.claude",
+   "label": "frond-spread inat-727495988.claude",
+   "kind": "measurement",
+   "value": 53.1,
+   "type": "number",
+   "definition": "frond-spread, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6552118325",
+     "iri": "https://www.gbif.org/occurrence/6552118325"
+    },
+    {
+     "system": "image",
+     "id": "original.jpg",
+     "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/original.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "frond-spread",
+    "protocol": "1",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/original.jpg",
+    "rendition": {
+     "name": "iNaturalist medium",
+     "width": 375,
+     "height": 500
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       165.0,
+       220.0
+      ],
+      [
+       175.0,
+       290.0
+      ],
+      [
+       210.0,
+       280.0
+      ],
+      [
+       115.0,
+       240.0
+      ],
+      [
+       240.0,
+       220.0
+      ],
+      [
+       120.0,
+       175.0
+      ],
+      [
+       175.0,
+       150.0
+      ],
+      [
+       150.0,
+       140.0
+      ]
+     ],
+     "curves": []
+    },
+    "parts": [
+     53.1,
+     28.7,
+     76.3,
+     66.8,
+     34.4,
+     18.7,
+     81.9
+    ],
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Peter L Achuff",
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "note": "seen from above; a dead brown frond is not counted"
+   }
+  },
+  {
    "id": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
    "label": "pinna-insertion brit-552018.claude",
    "kind": "measurement",
@@ -448,7 +1673,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-12",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -621,7 +1846,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -792,6 +2017,176 @@
    }
   },
   {
+   "id": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "label": "pinna-insertion mw-0570202.claude",
+   "kind": "measurement",
+   "value": 70.3,
+   "type": "number",
+   "definition": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1801068395",
+     "iri": "https://www.gbif.org/occurrence/1801068395"
+    },
+    {
+     "system": "image",
+     "id": "0.jpg?gbif",
+     "iri": "https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "pinna-insertion",
+    "protocol": "1",
+    "image": "https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif",
+    "rendition": {
+     "name": "original scan",
+     "width": 3626,
+     "height": 5243
+    },
+    "landmarks": {
+     "landmarks": [
+      null,
+      null,
+      null,
+      null,
+      [
+       1232.0,
+       1160.0
+      ],
+      [
+       1118.0,
+       1212.0
+      ],
+      [
+       1245.0,
+       1178.0
+      ],
+      [
+       1358.0,
+       1231.0
+      ],
+      [
+       1290.0,
+       1465.0
+      ],
+      [
+       1150.0,
+       1485.0
+      ],
+      [
+       1295.0,
+       1480.0
+      ],
+      [
+       1430.0,
+       1520.0
+      ],
+      [
+       1310.0,
+       1775.0
+      ],
+      [
+       1180.0,
+       1820.0
+      ],
+      [
+       1318.0,
+       1790.0
+      ],
+      [
+       1440.0,
+       1835.0
+      ],
+      [
+       1255.0,
+       2085.0
+      ],
+      [
+       1215.0,
+       2105.0
+      ],
+      [
+       1262.0,
+       2095.0
+      ],
+      [
+       1305.0,
+       2115.0
+      ]
+     ],
+     "curves": [
+      [
+       [
+        1077.0,
+        723.0
+       ],
+       [
+        1141.0,
+        905.0
+       ],
+       [
+        1195.0,
+        1068.0
+       ],
+       [
+        1241.0,
+        1250.0
+       ],
+       [
+        1286.0,
+        1432.0
+       ],
+       [
+        1314.0,
+        1614.0
+       ],
+       [
+        1314.0,
+        1795.0
+       ],
+       [
+        1286.0,
+        1977.0
+       ],
+       [
+        1250.0,
+        2123.0
+       ],
+       [
+        1195.0,
+        2232.0
+       ]
+      ]
+     ]
+    },
+    "parts": {
+     "0.3a": 79.7,
+     "0.3b": 50.7,
+     "0.5a": 90.6,
+     "0.5b": 64.7,
+     "0.7a": 70.9,
+     "0.7b": 69.8,
+     "0.9a": 49.6,
+     "0.9b": 78.9
+    },
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "Moscow State University (copyright is managed by Dr. Alexey P. Seregin)",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
+   }
+  },
+  {
    "id": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
    "label": "pinna-insertion tex-6720311825843632888.claude",
    "kind": "measurement",
@@ -813,7 +2208,7 @@
    "provenance": {
     "iss": "Claude (AI assistant), for mhewson",
     "iat": "2026-12-12",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "retrieved": "2026-12-12T01:18:26Z"
    },
    "status": "active",
    "context": {
@@ -974,6 +2369,190 @@
     "rightsHolder": "The University of Texas at Austin",
     "basisOfRecord": "PRESERVED_SPECIMEN",
     "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "label": "pinna-insertion ucsb-067270.claude",
+   "kind": "measurement",
+   "value": 93.6,
+   "type": "number",
+   "definition": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "4608088692",
+     "iri": "https://www.gbif.org/occurrence/4608088692"
+    },
+    {
+     "system": "image",
+     "id": "UCSB067270.jpg",
+     "iri": "https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-12",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "pinna-insertion",
+    "protocol": "1",
+    "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg",
+    "rendition": {
+     "name": "original scan",
+     "width": 3648,
+     "height": 5472
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       975.0,
+       1880.0
+      ],
+      [
+       720.0,
+       1935.0
+      ],
+      [
+       1000.0,
+       1860.0
+      ],
+      [
+       1160.0,
+       1650.0
+      ],
+      [
+       1300.0,
+       2590.0
+      ],
+      [
+       1050.0,
+       2680.0
+      ],
+      [
+       1320.0,
+       2620.0
+      ],
+      [
+       1500.0,
+       2430.0
+      ],
+      [
+       1630.0,
+       3300.0
+      ],
+      [
+       1400.0,
+       3410.0
+      ],
+      [
+       1660.0,
+       3290.0
+      ],
+      [
+       1870.0,
+       3170.0
+      ],
+      [
+       1940.0,
+       4020.0
+      ],
+      [
+       1720.0,
+       4120.0
+      ],
+      [
+       1960.0,
+       4040.0
+      ],
+      [
+       2170.0,
+       3950.0
+      ],
+      [
+       2220.0,
+       4740.0
+      ],
+      [
+       2160.0,
+       4790.0
+      ],
+      [
+       2240.0,
+       4760.0
+      ],
+      [
+       2320.0,
+       4730.0
+      ]
+     ],
+     "curves": [
+      [
+       [
+        807.0,
+        1533.0
+       ],
+       [
+        993.0,
+        1941.0
+       ],
+       [
+        1196.0,
+        2385.0
+       ],
+       [
+        1381.0,
+        2793.0
+       ],
+       [
+        1585.0,
+        3200.0
+       ],
+       [
+        1789.0,
+        3644.0
+       ],
+       [
+        1956.0,
+        4089.0
+       ],
+       [
+        2141.0,
+        4570.0
+       ],
+       [
+        2289.0,
+        4867.0
+       ],
+       [
+        2419.0,
+        5089.0
+       ]
+      ]
+     ]
+    },
+    "parts": {
+     "0.1a": 102.3,
+     "0.1b": 118.2,
+     "0.3a": 94.6,
+     "0.3b": 112.2,
+     "0.5a": 89.1,
+     "0.5b": 95.1,
+     "0.7a": 86.1,
+     "0.7b": 92.6,
+     "0.9a": 76.7,
+     "0.9b": 84.1
+    },
+    "counted": true,
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "rightsHolder": "UCSB - University of California Santa Barbara Herbarium",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "note": "leftmost of two whole fronds on the sheet; pinna midpoints estimated where pinnae run past the crop"
    }
   }
  ]

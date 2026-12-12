@@ -1,0 +1,1461 @@
+{
+ "about": "Edited by people (#22, #39; docs/MEASUREMENT.md). Every image a screener rejected for a quantity, with the written criterion (selection.json -> criteria) it fails, who rejected it and when. Moved out of selection.json in #39 so the protocol's must-read set stays small.",
+ "rejected": [
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780971/original.jpg",
+   "reason": "a single frond held in a hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604933931/original.jpg",
+   "reason": "oblique view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg",
+   "reason": "close view of one frond; the crown is not in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874754/original.jpg",
+   "reason": "oblique view from the side of the clump; the crown is not visible",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874758/original.jpg",
+   "reason": "close-up of part of one frond; no crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650709/original.jpg",
+   "reason": "close-up of part of one frond; no crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891241/original.jpg",
+   "reason": "close-up of the underside of one frond; no crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781016/original.jpg",
+   "reason": "one hanging frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781032/original.jpg",
+   "reason": "one hanging frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650695/original.jpg",
+   "reason": "oblique view of fronds beside a wall; the crown is not visible",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606726766/original.jpg",
+   "reason": "several clumps; fronds cannot be followed back to one crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650723/original.jpg",
+   "reason": "part of one frond held in a hand; no crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780998/original.jpg",
+   "reason": "side view of a clump; the crown is not seen from above",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606724975/original.jpg",
+   "reason": "side view of a clump at a distance; the crown is not seen from above",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891241/original.jpg",
+   "reason": "close-up of the middle of one frond; its lowest pinnae and apex are not in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg",
+   "reason": "fronds arch up toward the camera from the crown; none lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893167/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781032/original.jpg",
+   "reason": "the frond runs out of the top of the image; its lowest pinnae are not in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg",
+   "reason": "fronds arch up toward the camera from the crown; none lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650723/original.jpg",
+   "reason": "part of one frond held in a hand",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780971/original.jpg",
+   "reason": "the hand covers the lower frond, which runs out of the image; the lowest pinnae are not in view (#20 measured only the upper part)",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_lg.jpg",
+   "reason": "a middle section of one frond split over two sheets (SHEET 2 OF 2): neither the lowest pinnae nor the apex is on this sheet (#20 measured it)",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606726766/original.jpg",
+   "reason": "several clumps seen from above; no single frond lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780998/original.jpg",
+   "reason": "side view of a clump; no frond is seen flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874758/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893152/original.jpg",
+   "reason": "clump seen from above; fronds arch up toward the camera, none lies flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg",
+   "reason": "fronds arch up toward the camera from the crown; none lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781016/original.jpg",
+   "reason": "one hanging frond running out of the image; its lowest pinnae are not in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874754/original.jpg",
+   "reason": "oblique view of a clump; no frond is seen flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650709/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604933931/original.jpg",
+   "reason": "oblique view of arching fronds; none lies flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606724975/original.jpg",
+   "reason": "side view of a clump at a distance",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891225/original.jpg",
+   "reason": "fronds arch up toward the camera from the crown; none lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650695/original.jpg",
+   "reason": "oblique view of fronds beside a wall; none is seen flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874767/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp69903025642047402236.att.JPG",
+   "reason": "the leftmost frond is twisted and folded, and the second frond's lowest pinnae lie under it",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893181/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/647107094/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645900977/original.jpg",
+   "reason": "oblique view of a sprawling plant; the crown centre is not visible",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/614915208/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610303340/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616660139/original.jpg",
+   "reason": "close-up of pinnae; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786664/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/617948833/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786614/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518981981/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645947774/original.jpg",
+   "reason": "a single frond held in a hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610556810/original.jpg",
+   "reason": "the crown centre is out of frame; fronds cannot be followed back to it",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/625243151/original.jpg",
+   "reason": "fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616660141/original.jpg",
+   "reason": "distant side view; fronds cannot be told apart",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616663161/original.jpg",
+   "reason": "oblique view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/614911238/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608710509/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/630235128/original.jpg",
+   "reason": "fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518982039/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935189/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/647105416/original.jpg",
+   "reason": "a single frond against a trunk; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518981862/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607791175/original.jpg",
+   "reason": "close-up of pinnae; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608090468/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/673146599/original.jpg",
+   "reason": "side view of a small plant among other plants; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611327258/original.jpg",
+   "reason": "distant view; fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/627938543/original.jpg",
+   "reason": "the crown centre is out of frame; fronds cannot be followed back to it",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/599838673/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979274/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621633974/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607791140/original.jpg",
+   "reason": "the crown centre is out of frame; fronds of neighbouring plants cannot be told apart",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620335337/original.jpg",
+   "reason": "withered fronds lying in leaf litter; the crown cannot be found",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935205/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/673145480/original.jpg",
+   "reason": "a young frond among other plants; fewer than 6 fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610305032/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571447/original.jpg",
+   "reason": "close-up of fronds; the crown centre is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664787008/original.jpg",
+   "reason": "side view among other plants; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609823081/original.jpg",
+   "reason": "oblique view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/618279754/original.jpg",
+   "reason": "distant view; fronds of neighbouring plants cannot be told apart",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/652622180/original.jpg",
+   "reason": "fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607791160/original.jpg",
+   "reason": "close-up of pinnae; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645880101/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/618279775/original.jpg",
+   "reason": "crown base with stipes only; fronds cannot be followed out",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645947768/original.jpg",
+   "reason": "fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/617950674/original.jpg",
+   "reason": "side view across a log; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609823094/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/618279725/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620016331/original.jpg",
+   "reason": "oblique view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/667862388/original.jpg",
+   "reason": "side view on a bank; fewer than 6 fronds can be followed",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606809276/original.jpg",
+   "reason": "close-up of pinnae; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606809285/original.jpg",
+   "reason": "close-up of pinnae; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611218024/original.jpg",
+   "reason": "distant view; fronds of neighbouring plants cannot be told apart",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616657797/original.jpg",
+   "reason": "close-up of fronds; the crown centre is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616663162/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609823109/original.jpg",
+   "reason": "a stem in front of fronds; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664787074/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606809280/original.jpg",
+   "reason": "close-up of fronds; the crown centre is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/571018481/original.jpg",
+   "reason": "close-up of fronds; the crown centre is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/617950668/original.jpg",
+   "reason": "side view across a log; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610303337/original.jpg",
+   "reason": "close-up of fronds against the sky; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616657796/original.jpg",
+   "reason": "side view on a bank; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609861040/original.jpg",
+   "reason": "fronds of neighbouring plants cannot be told apart; the crown centre is unclear",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/652622170/original.jpg",
+   "reason": "a single frond held in a hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610308889/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604611135/original.jpg",
+   "reason": "oblique view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610310770/original.jpg",
+   "reason": "side view on a bank; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/673146585/original.jpg",
+   "reason": "close-up of pinnae held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645880199/original.jpg",
+   "reason": "distant view; fronds cannot be told apart",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609861059/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/662088764/original.jpg",
+   "reason": "fronds among other plants cannot be told apart; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935224/original.jpg",
+   "reason": "a single frond held in a hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610997190/original.jpg",
+   "reason": "a single frond held in a hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645927361/original.jpg",
+   "reason": "side view on a bank; fewer than 6 fronds can be followed",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645927340/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645948936/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606809277/original.jpg",
+   "reason": "close-up of fronds; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518981621/original.jpg",
+   "reason": "close-up of fronds among other plants; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645900962/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616657794/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/662088739/original.jpg",
+   "reason": "unrolling croziers only; no spread fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604636422/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/617948834/original.jpg",
+   "reason": "close-up of pinnae; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616663163/original.jpg",
+   "reason": "close-up of a frond apex; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645927322/original.jpg",
+   "reason": "fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610301157/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786698/original.jpg",
+   "reason": "oblique view; fronds of neighbouring plants cannot be told apart",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604636474/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/618279697/original.jpg",
+   "reason": "a withered frond against the sky; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611141030/original.jpg",
+   "reason": "side view; the crown is hidden under fronds",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/667862403/original.jpg",
+   "reason": "close-up of fronds; the crown centre is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645953635/original.jpg",
+   "reason": "fewer than 6 fronds can be followed back to the crown",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621633942/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786648/original.jpg",
+   "reason": "fronds among other plants cannot be told apart; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/673145476/original.jpg",
+   "reason": "close-up of one frond held by hand; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645880050/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664787048/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616660140/original.jpg",
+   "reason": "close-up of one frond; no crown in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608090483/original.jpg",
+   "reason": "fronds among other plants cannot be told apart; the crown is hidden",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/647107848/original.jpg",
+   "reason": "side view at a trunk; fewer than 6 fronds can be followed",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00247/UTC00247687.jpg",
+   "reason": "two fronds overlap and the right frond's apex is folded back; no frond whose pinnae can be told apart at three positions",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616663161/original.jpg",
+   "reason": "living plant seen obliquely; no single frond from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/original.jpg",
+   "reason": "fronds lie flat but overlap at the crown; the lowest pinna pair of a frond cannot be found",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT201/UVMVT201023_lg.jpg",
+   "reason": "frond folded back on itself on the sheet",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/673146599/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611141030/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786698/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/614911238/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/627938543/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935189/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604636422/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621633974/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645948936/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609823081/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645880199/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620335337/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/652622170/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664787074/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616657794/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609861059/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610303337/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616660139/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786664/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606809276/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/647107094/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607791175/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/617948834/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712164/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910213/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979274/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979147/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608710509/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609823109/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664787048/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT201/UVMVT201032_lg.jpg",
+   "reason": "frond folded back on itself on the sheet",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285955_lg.jpg",
+   "reason": "sheet 1 of 2: the frond is split across two sheets",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258525/original.jpg",
+   "reason": "fronds' apices and bases out of frame; no whole frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/618279775/original.jpg",
+   "reason": "crown base with stipes only; no frond blade",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285957_lg.jpg",
+   "reason": "sheet 2 of 2: the frond is split across two sheets",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645947768/original.jpg",
+   "reason": "fronds small and overlapping; no frond can be followed from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518981981/original.jpg",
+   "reason": "the frond's base is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552017.jpg",
+   "reason": "fragments of fronds; no whole frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/original.jpg",
+   "reason": "fronds seen obliquely and overlapping at the crown; no single frond flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/609861040/original.jpg",
+   "reason": "fronds overlap at their apices; no frond can be followed from its lowest pinna pair to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT201/UVMVT201034_lg.jpg",
+   "reason": "frond folded back on itself on the sheet",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571447/original.jpg",
+   "reason": "fronds overlap and their apices are out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200979_lg.jpg",
+   "reason": "frond folded back on itself on the sheet",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285963_lg.jpg",
+   "reason": "sheet 2 of 2: the frond is split across two sheets",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285954_lg.jpg",
+   "reason": "sheet 1 of 2: the frond is split across two sheets",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920223/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/664786648/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/599838673/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/614915208/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/630235128/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610303340/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/645927322/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/616663162/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085373/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604636474/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796899/original.jpg",
+   "reason": "close-up of part of a frond; the lowest pinna pair or the apex is out of frame",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552019.jpg",
+   "reason": "one frond cut in two pieces laid side by side (lower part right, apex part left); no piece runs from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285953_lg.jpg",
+   "reason": "sheet 1 of 3, and the frond's upper part is folded back; the frond is split across sheets",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT201/UVMVT201036_lg.jpg",
+   "reason": "frond folded back on itself on the sheet",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT201/UVMVT201030_lg.jpg",
+   "reason": "frond folded back on itself on the sheet",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200953_lg.jpg",
+   "reason": "determination annotated 'somewhat atypical'; fronds twisted and overlapping",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620016331/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610301157/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610556810/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/618279754/original.jpg",
+   "reason": "living plant; no single frond seen flat from lowest pinna pair to apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  }
+ ]
+}

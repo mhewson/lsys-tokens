@@ -3,17 +3,30 @@
  "url": "https://api.gbif.org/v1/",
  "iss": "GBIF (media metadata); landmarks placed by the annotators named in annotations.json",
  "version": "GBIF occurrence index",
- "retrieved": "2026-12-11T01:29:32Z",
+ "retrieved": "2026-12-12T01:18:26Z",
  "files": [
   "candidates_preserved_specimen.json",
   "candidates_human_observation.json",
+  "candidates_preserved_specimen_coast-30-40.json",
+  "candidates_preserved_specimen_coast-40-46.json",
+  "candidates_preserved_specimen_coast-46-49.json",
+  "candidates_preserved_specimen_coast-49-54.json",
+  "candidates_preserved_specimen_coast-54-62.json",
+  "candidates_preserved_specimen_inland.json",
+  "candidates_human_observation_coast-30-40.json",
+  "candidates_human_observation_coast-40-46.json",
+  "candidates_human_observation_coast-46-49.json",
+  "candidates_human_observation_coast-49-54.json",
+  "candidates_human_observation_coast-54-62.json",
+  "candidates_human_observation_inland.json",
   "selection.json",
+  "rejections.json",
   "annotations.json"
  ],
  "query": {
   "species": "Polystichum munitum",
-  "stateProvince": "Washington",
   "mediaType": "StillImage",
+  "hasCoordinate": true,
   "license": [
    "CC0_1_0",
    "CC_BY_4_0"
@@ -22,6 +35,47 @@
    "PRESERVED_SPECIMEN",
    "HUMAN_OBSERVATION"
   ],
-  "sample": 10
+  "sample": 15,
+  "cells": [
+   {
+    "cell": "coast-30-40",
+    "decimalLatitude": "30,40",
+    "decimalLongitude": "-170,-119.5"
+   },
+   {
+    "cell": "coast-40-46",
+    "decimalLatitude": "40,46",
+    "decimalLongitude": "-170,-119.5"
+   },
+   {
+    "cell": "coast-46-49",
+    "decimalLatitude": "46,49",
+    "decimalLongitude": "-170,-119.5"
+   },
+   {
+    "cell": "coast-49-54",
+    "decimalLatitude": "49,54",
+    "decimalLongitude": "-170,-119.5"
+   },
+   {
+    "cell": "coast-54-62",
+    "decimalLatitude": "54,62",
+    "decimalLongitude": "-170,-119.5"
+   },
+   {
+    "cell": "inland",
+    "decimalLatitude": "30,62",
+    "decimalLongitude": "-119.5,-110"
+   }
+  ],
+  "earlier": {
+   "files": [
+    "candidates_preserved_specimen.json",
+    "candidates_human_observation.json"
+   ],
+   "stateProvince": "Washington",
+   "sample": 10,
+   "retrieved": "2026-12-11T01:29:32Z"
+  }
  }
 }

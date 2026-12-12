@@ -1,12 +1,76 @@
 {
   "about": "An unverified parameter whose measuredMedian is stale.",
+  "error": "value is not the median of its per-image medians",
   "patch": [
     {
       "op": "set",
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "status",
+      "value": "unverified"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "value",
+      "value": 14
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "provenance.iss",
+      "value": "hand (fixture: back to the hand estimate)"
+    },
+    {
+      "op": "unset",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.handEstimate"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.measurements",
+      "value": [
+        "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}",
+        "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}",
+        "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}",
+        "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+      ]
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.measuredMedian",
+      "value": 74.9
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.n",
+      "value": 4
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.q1",
+      "value": 72.9
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.q3",
+      "value": 76.9
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.iqr",
+      "value": 4.0
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
       "path": "context.measuredMedian",
       "value": 22.0
     }
-  ],
-  "error": "value is not the median of its per-image medians"
+  ]
 }

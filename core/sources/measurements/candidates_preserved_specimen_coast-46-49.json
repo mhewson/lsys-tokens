@@ -1,0 +1,4859 @@
+{
+ "offset": 0,
+ "limit": 15,
+ "endOfRecords": false,
+ "count": 94,
+ "results": [
+  {
+   "key": 6341111378,
+   "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+   "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+   ],
+   "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+   "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+   "lastParsed": "2026-12-02T12:05:43.474+00:00",
+   "crawlId": 535,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Botany",
+      "http://purl.org/dc/elements/1.1/creator": "Ingrid P. Lin",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "http://ns.adobe.com/exif/1.0/PixelXDimension": "7669",
+      "http://purl.org/dc/terms/rights": "CC0",
+      "http://purl.org/dc/elements/1.1/type": "image",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000",
+      "http://ns.adobe.com/exif/1.0/PixelYDimension": "10303",
+      "http://purl.org/dc/terms/title": "04095713.tif",
+      "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m321d507fd-0e2b-4604-bafd-34559aa75b00",
+      "http://purl.org/dc/elements/1.1/rights": "CC0",
+      "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+      "http://purl.org/dc/terms/description": "Barcode 04095713",
+      "http://purl.org/dc/elements/1.1/source": "US National Herbarium, Department of Botany, NMNH, Smithsonian Institution",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "individualCount": 1,
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": []
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 46.0678,
+   "decimalLongitude": -123.263,
+   "elevation": 385.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Oregon",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.38_1",
+     "name": "Oregon"
+    },
+    "level2": {
+     "gid": "USA.38.5_1",
+     "name": "Columbia"
+    }
+   },
+   "higherGeography": "North America, United States, Oregon",
+   "year": 2024,
+   "month": 7,
+   "day": 18,
+   "eventDate": "2024-07-18",
+   "startDayOfYear": 200,
+   "endDayOfYear": 200,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+   ],
+   "modified": "2026-07-09T14:36:00.000+00:00",
+   "lastInterpreted": "2026-12-02T12:05:43.474+00:00",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "http://n2t.net/ark:/65665/37c319d5d-385c-44ad-b4cd-c338038c292f"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "title": "04095713.tif",
+     "description": "Barcode 04095713",
+     "source": "US National Herbarium, Department of Botany, NMNH, Smithsonian Institution",
+     "creator": "Ingrid P. Lin",
+     "publisher": "Smithsonian Institution, NMNH, Botany",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "identifier": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "be5b9c72-e499-42b8-a5dc-c27505cf232e",
+   "collectionKey": "151c91ba-a521-4735-8c11-5abf8db7fb67",
+   "isInCluster": true,
+   "datasetName": "NMNH Extant Biology",
+   "recordedBy": "R. Halse",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "11737",
+   "identifier": "http://n2t.net/ark:/65665/37c319d5d-385c-44ad-b4cd-c338038c292f",
+   "institutionID": "urn:lsid:biocol.org:col:15463",
+   "http://unknown.org/crawl_attempt": "535",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Columbia Co., Oregon: Along State Hwy. 47, ca. 6.1miles north of Mist and junction with State Hwy. 202.",
+   "collectionCode": "US",
+   "gbifID": "6341111378",
+   "occurrenceID": "http://n2t.net/ark:/65665/37c319d5d-385c-44ad-b4cd-c338038c292f",
+   "catalogNumber": "US 3772293",
+   "institutionCode": "US",
+   "higherClassification": "Plantae, Pteridophyte, Polypodiales, Dryopteridaceae",
+   "collectionID": "urn:uuid:60e28f81-e634-4869-aa3e-732caed713c8"
+  },
+  {
+   "key": 5028841535,
+   "datasetKey": "9ed207ca-4994-4a15-9994-66b19bffb3ee",
+   "publishingOrgKey": "efcf5460-a06a-11d9-8ec2-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T22:52:50.228+00:00",
+   "lastParsed": "2026-12-02T22:53:45.850+00:00",
+   "crawlId": 101,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://sernecportal.org/portal/collections/individual/index.php?occid=32071429",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046//mnt/storage/image_processing/cron/UCHT/UCHT_vascularplants/UCHT046509.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:1b4e6c69-8101-4db4-a164-13964cbc6463",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046/UCHT046509_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046//mnt/storage/image_processing/cron/UCHT/UCHT_vascularplants/UCHT046509.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Tennessee, Chattanooga",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2024-02-01 08:17:03",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046/UCHT046509_med.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC0 1.0 (Public-domain)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "c132868b-3ae4-4c20-a7fc-0572a34c4656",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2024-01-31 11:51:10",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d."
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "individualCount": 50,
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.32,
+   "decimalLongitude": -122.4131,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2023,
+   "month": 5,
+   "eventDate": "2023-05",
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2025-06-28T00:20:08.000+00:00",
+   "lastInterpreted": "2026-12-02T22:53:45.850+00:00",
+   "references": "https://sernecportal.org/portal/collections/individual/index.php?occid=32071429",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "32071429"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Tennessee, Chattanooga",
+     "identifier": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046//mnt/storage/image_processing/cron/UCHT/UCHT_vascularplants/UCHT046509.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "97397e16-cb30-436e-9cd0-1928e36fa6b0",
+   "collectionKey": "39643149-fdb6-4941-8e4a-5acc6579ae5b",
+   "isInCluster": false,
+   "recordedBy": "John Shelton-Sarabia; Grace Shelton-Sarabia",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "1-21",
+   "identifier": "32071429",
+   "habitat": "Dry forested slope on a rocky hillside.",
+   "verbatimEventDate": "2023.05.30",
+   "http://unknown.org/crawl_attempt": "101",
+   "dataGeneralizations": "Dash Point State Park approximately 0.25 miles form parking lot north towards beach, along trail leading up hill with a southwestern facing slope.",
+   "http://unknown.org/recordID": "97ee1ef5-ae80-4eaf-87f8-5d49951f07ac",
+   "associatedTaxa": "Acer macrophyllum, Corylus colurna, Crataegus monogyna, Equisetum telmateia, Holodiscus discolor, Lonicera ciliosa, Rubus parviflorus, Tellima grandiflora, Tolmiea menziesii",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "US, Washington, King County, Federal Way",
+   "county": "King County",
+   "municipality": "Federal Way",
+   "collectionCode": "UCHT",
+   "gbifID": "5028841535",
+   "occurrenceID": "97ee1ef5-ae80-4eaf-87f8-5d49951f07ac",
+   "taxonID": "96491",
+   "catalogNumber": "UCHT046509",
+   "locationRemarks": "Above Dash Point Beach along unnamed trail behind north of public bathroom, approximately 0.1 km off of Dash Point State Park Road.",
+   "institutionCode": "UTC",
+   "locationID": "unnamed hiking trail",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "occurrenceRemarks": "Abundant",
+   "collectionID": "d77760fa-0a9d-469a-a49f-6c8d519dadc6"
+  },
+  {
+   "key": 5028841550,
+   "datasetKey": "9ed207ca-4994-4a15-9994-66b19bffb3ee",
+   "publishingOrgKey": "efcf5460-a06a-11d9-8ec2-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T22:52:50.228+00:00",
+   "lastParsed": "2026-12-02T22:53:45.857+00:00",
+   "crawlId": 101,
+   "extensions": {
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://sernecportal.org/portal/collections/individual/index.php?occid=32071428",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046//mnt/storage/image_processing/cron/UCHT/UCHT_vascularplants/UCHT046510.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:c60e6ae5-c0ee-4a75-aade-8b02fd054646",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046/UCHT046510_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046//mnt/storage/image_processing/cron/UCHT/UCHT_vascularplants/UCHT046510.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Tennessee, Chattanooga",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2024-02-01 08:17:05",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046/UCHT046510_med.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC0 1.0 (Public-domain)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "34ce5dfd-6866-47a7-9050-d056e0b494e2",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2024-01-31 11:51:10",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d."
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "individualCount": 50,
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.32,
+   "decimalLongitude": -122.4131,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2023,
+   "month": 5,
+   "eventDate": "2023-05",
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2025-06-28T00:20:08.000+00:00",
+   "lastInterpreted": "2026-12-02T22:53:45.857+00:00",
+   "references": "https://sernecportal.org/portal/collections/individual/index.php?occid=32071428",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "32071428"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Tennessee, Chattanooga",
+     "identifier": "https://media01.symbiota.org/media/seinet/sernec/UCHT/UCHT046//mnt/storage/image_processing/cron/UCHT/UCHT_vascularplants/UCHT046510.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "97397e16-cb30-436e-9cd0-1928e36fa6b0",
+   "collectionKey": "39643149-fdb6-4941-8e4a-5acc6579ae5b",
+   "isInCluster": false,
+   "recordedBy": "John Shelton-Sarabia; Grace Shelton-Sarabia",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "recordNumber": "1-20",
+   "identifier": "32071428",
+   "habitat": "Dry forested slope on a rocky hillside.",
+   "verbatimEventDate": "2023.05.30",
+   "http://unknown.org/crawl_attempt": "101",
+   "dataGeneralizations": "Dash Point State Park approximately 0.25 miles form parking lot north towards beach, along trail leading up hill with a southwestern facing slope.",
+   "http://unknown.org/recordID": "bb77d2be-5dda-408c-adb8-9a61b3e118ff",
+   "associatedTaxa": "Acer macrophyllum, Corylus colurna, Crataegus monogyna, Equisetum telmateia, Holodiscus discolor, Lonicera ciliosa, Rubus parviflorus, Tellima grandiflora, Tolmiea menziesii",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "US, Washington, King County, Federal Way",
+   "county": "King County",
+   "municipality": "Federal Way",
+   "collectionCode": "UCHT",
+   "gbifID": "5028841550",
+   "occurrenceID": "bb77d2be-5dda-408c-adb8-9a61b3e118ff",
+   "taxonID": "96491",
+   "catalogNumber": "UCHT046510",
+   "locationRemarks": "Above Dash Point Beach along unnamed trail behind north of public bathroom, approximately 0.1 km off of Dash Point State Park Road.",
+   "institutionCode": "UTC",
+   "locationID": "unnamed hiking trail",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "occurrenceRemarks": "Abundant",
+   "collectionID": "d77760fa-0a9d-469a-a49f-6c8d519dadc6"
+  },
+  {
+   "key": 3969638424,
+   "datasetKey": "defb9a47-c1a7-4fb2-9a0b-2da7c5260cad",
+   "publishingOrgKey": "c4cbb860-e9c7-11da-8113-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-03T14:26:21.467+00:00",
+   "lastParsed": "2026-12-03T14:34:26.867+00:00",
+   "crawlId": 253,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2020-01-03 11:38:34",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "2618f91b-96f3-496c-98fe-a7ac9360711e",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://portal.torcherbaria.org/portal/collections/individual/index.php?guid=683c5fa4-2dba-448f-9755-995a349455c1",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "UCR-BPS-266951"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2022-11-17 13:42:30",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "2618f91b-96f3-496c-98fe-a7ac9360711e",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://portal.torcherbaria.org/portal/collections/individual/index.php?guid=7a46a2c4-04a9-4d32-938b-cde8f43b41a3",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "http://arctos.database.museum/guid/UTEP:Herb:88621?seid=4162080"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://portal.torcherbaria.org/portal/collections/individual/index.php?occid=24357444",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:ede092c3-ef5e-470e-b30a-b3805cf350e2",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018_thumb.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "http://purl.org/dc/terms/identifier": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "Botanical Research Institute of Texas",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2021-05-03 09:44:41",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018_med.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC0 1.0 (Public-domain)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "ada83208-b378-4c74-aa75-16e40bf2ae93",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "environments": [],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.419,
+   "decimalLongitude": -121.423,
+   "elevation": 1050.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.19_1",
+     "name": "Kittitas"
+    }
+   },
+   "year": 2015,
+   "month": 7,
+   "day": 21,
+   "eventDate": "2015-07-21",
+   "startDayOfYear": 202,
+   "endDayOfYear": 202,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2025-06-28T00:20:08.000+00:00",
+   "lastInterpreted": "2026-12-03T14:34:26.867+00:00",
+   "references": "https://portal.torcherbaria.org/portal/collections/individual/index.php?occid=24357444",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "24357444"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "Botanical Research Institute of Texas",
+     "identifier": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "a68aaf8c-9bfe-4bec-bab9-70cf5d6cde4a",
+   "collectionKey": "5a7702f8-a46a-40a0-9eef-26d97ea45b5c",
+   "isInCluster": true,
+   "recordedBy": "Peter F. Zika",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Botanical Research Institute of Texas",
+   "recordNumber": "27130",
+   "identifier": "24357444",
+   "habitat": "East aspect, above ski slope, with lichens, Lycopodium clavatum, L. sitchense, Polystichum munitum, Gymnocarpium disjunctum, Tsuga mertensianus.",
+   "verbatimEventDate": "2015-7-21",
+   "http://unknown.org/recordID": "2618f91b-96f3-496c-98fe-a7ac9360711e",
+   "locality": "south side of Snoqualmie Pass, 1 air km north-northeast of Lodge Lake",
+   "county": "Kittitas",
+   "collectionCode": "BRIT",
+   "gbifID": "3969638424",
+   "occurrenceID": "2618f91b-96f3-496c-98fe-a7ac9360711e",
+   "taxonID": "96491",
+   "catalogNumber": "BRIT552018",
+   "institutionCode": "BRIT",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "occurrenceRemarks": "Cespitose, evergreen, full sun.",
+   "http://unknown.org/recordEnteredBy": "sjackson86",
+   "collectionID": "fea81a47-2365-45cc-bef9-b6bbff7457e6",
+   "georeferenceSources": "Collector GPS"
+  },
+  {
+   "key": 6250089459,
+   "datasetKey": "7bd65a7a-f762-11e1-a439-00145eb45e9a",
+   "publishingOrgKey": "90fd6680-349f-11d8-aa2d-b8a03c50a862",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973"
+   ],
+   "installationKey": "c4e134d3-c68f-406d-a116-6a37895602e0",
+   "hostingOrganizationKey": "90fd6680-349f-11d8-aa2d-b8a03c50a862",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-12-02T22:54:38.747+00:00",
+   "lastParsed": "2026-12-02T23:09:56.922+00:00",
+   "crawlId": 464,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/title": "Zika - 27147 - United States",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://purl.org/dc/terms/identifier": "https://images.mobot.org/RISScanning03/detailimages/RISScanning03/103440000/EDD87F53-E8CE-42A1-9E2F-65D7C55A8D56.jpg",
+      "http://purl.org/dc/terms/references": "https://www.tropicos.org/ImageFullView.aspx?imageid=103440396",
+      "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "http://purl.org/dc/terms/rightsHolder": "MBG",
+      "http://purl.org/dc/terms/creator": "MBG"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.375,
+   "decimalLongitude": -120.877,
+   "elevation": 955.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.19_1",
+     "name": "Kittitas"
+    }
+   },
+   "year": 2015,
+   "month": 7,
+   "day": 23,
+   "eventDate": "2015-07-23",
+   "startDayOfYear": 204,
+   "endDayOfYear": 204,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "TAXON_ID_NOT_FOUND",
+    "COLLECTION_MATCH_NONE",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2026-05-06T15:58:00.000+00:00",
+   "lastInterpreted": "2026-12-02T23:09:56.922+00:00",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "urn:catalog:MO:Tropicos:105185192"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.tropicos.org/ImageFullView.aspx?imageid=103440396",
+     "title": "Zika - 27147 - United States",
+     "creator": "MBG",
+     "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+     "rightsHolder": "MBG",
+     "identifier": "https://images.mobot.org/RISScanning03/detailimages/RISScanning03/103440000/EDD87F53-E8CE-42A1-9E2F-65D7C55A8D56.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "1be3aa67-8f90-4309-92f4-bd55426a8c09",
+   "isInCluster": false,
+   "datasetName": "Tropicos",
+   "recordedBy": "Peter F. Zika",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Missouri Botanical Garden",
+   "nomenclaturalStatus": "No opinion",
+   "recordNumber": "27147",
+   "identifier": "urn:catalog:MO:Tropicos:105185192",
+   "http://unknown.org/dateLastUpdated": "2016-01-28T15:41:27.000Z",
+   "nomenclaturalCode": "ICNafp",
+   "http://unknown.org/crawl_attempt": "464",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "N side of bridge over mouth of Beverly Creek, 5.4 air km E of Malcolm Mountain",
+   "county": "Kittitas",
+   "collectionCode": "Tropicos",
+   "gbifID": "6250089459",
+   "occurrenceID": "urn:catalog:MO:Tropicos:105185192",
+   "type": "PhysicalObject",
+   "taxonID": "26602438",
+   "http://unknown.org/code": "MOBOT",
+   "http://unknown.org/conceptualSchema": "http://digir.net/schema/conceptual/darwin/2003/1.0/darwin2.xsd",
+   "catalogNumber": "105185192",
+   "institutionCode": "MO",
+   "http://unknown.org/maxSearchResponseRecords": "15000",
+   "ownerInstitutionCode": "MOBOT",
+   "bibliographicCitation": "http://www.tropicos.org/Specimen/105185192",
+   "collectionID": "http://biocol.org/urn:lsid:biocol.org:col:15859"
+  },
+  {
+   "key": 2573043383,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:06.393+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "ed4b1bb1-cc9c-44c1-9ba2-e9aed8ffeb89",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=21753c0c-c396-413c-8e25-06d45e30939c",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "21753c0c-c396-413c-8e25-06d45e30939c"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494703",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:968ffa43-8f85-4cef-bb45-42546503b703",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:00:14",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "73e38251-6ae3-42d9-a170-f7bab611173a",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 48.074,
+   "decimalLongitude": -123.674,
+   "elevation": 155.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.5_1",
+     "name": "Clallam"
+    }
+   },
+   "year": 2015,
+   "month": 8,
+   "day": 27,
+   "eventDate": "2015-08-27",
+   "startDayOfYear": 239,
+   "endDayOfYear": 239,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-03T15:13:59.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:06.393+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494703",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494703"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27266",
+   "identifier": "19494703",
+   "verbatimEventDate": "27 Aug 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "ed4b1bb1-cc9c-44c1-9ba2-e9aed8ffeb89",
+   "associatedTaxa": "Acer macrophyllum, Acer circinatum, Rubus spectabilis",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "1 air km E of Lake Sutherland, S of and above Route 101, Elwha River drainage, Olympic Peninsula",
+   "county": "Clallam",
+   "gbifID": "2573043383",
+   "occurrenceID": "ed4b1bb1-cc9c-44c1-9ba2-e9aed8ffeb89",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285972",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "Cespitose, common in full or partial shade at forest edge",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573044389,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:05.427+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "21753c0c-c396-413c-8e25-06d45e30939c",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=ed4b1bb1-cc9c-44c1-9ba2-e9aed8ffeb89",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "ed4b1bb1-cc9c-44c1-9ba2-e9aed8ffeb89"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494702",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285971_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:f2ad7127-3e9c-4e5d-9a62-0110f5e4dea0",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285971_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285971_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:28:34",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285971.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "4ade0399-c6f0-4884-a109-7e9471dcd8ce",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 48.074,
+   "decimalLongitude": -123.674,
+   "elevation": 155.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.5_1",
+     "name": "Clallam"
+    }
+   },
+   "year": 2015,
+   "month": 8,
+   "day": 27,
+   "eventDate": "2015-08-27",
+   "startDayOfYear": 239,
+   "endDayOfYear": 239,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-01-24T22:26:54.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:05.427+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494702",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494702"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285971_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27266",
+   "identifier": "19494702",
+   "habitat": "Forest edge",
+   "verbatimEventDate": "27 Aug 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "21753c0c-c396-413c-8e25-06d45e30939c",
+   "associatedTaxa": "Acer macrophyllum, Acer circinatum, Rubus spectabilis",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Olympic Peninsula; 1 air km E of Lake Sutherland, S of and above Route 101, Elwha River drainage.",
+   "county": "Clallam",
+   "gbifID": "2573044389",
+   "occurrenceID": "21753c0c-c396-413c-8e25-06d45e30939c",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285971",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "Sheet 1 of 2; Cespitose, common in full or partial shade",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573042603,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:06.163+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=569e44e4-a01b-46d7-84df-b6554167f564",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "569e44e4-a01b-46d7-84df-b6554167f564"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494687",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285955_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:7f9ef299-b353-4a5e-9c75-b884296fceb9",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285955_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285955_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:24:40",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285955.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "55acaee8-3aa2-4cb5-b26a-b9fbbee0da28",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.6,
+   "decimalLongitude": -122.291,
+   "elevation": 60.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 18,
+   "eventDate": "2015-10-18",
+   "startDayOfYear": 291,
+   "endDayOfYear": 291,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-22T12:15:51.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:06.163+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494687",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494687"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285955_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27584",
+   "identifier": "19494687",
+   "habitat": "shade of deciduous forest, gentle E slope",
+   "verbatimEventDate": "18 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "c9909ff3-8db6-412a-920e-6ba07b872dbd",
+   "associatedTaxa": "Corylus cornuta, Oemleria cerasiformis, Acer macrophyllum",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "near S end of 32nd Avenue, Leschi, Seattle",
+   "county": "King",
+   "gbifID": "2573042603",
+   "occurrenceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285955",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "cespitose, evergreen, common",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573044043,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:05.613+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "b4f64467-e2b6-4bc2-9def-711137143804",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=584329ce-8017-4ba8-acf6-6b0cebff511e",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "584329ce-8017-4ba8-acf6-6b0cebff511e"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "b4f64467-e2b6-4bc2-9def-711137143804",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=aca1cc4b-b15b-4598-be37-ee5cdf893d2b",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "aca1cc4b-b15b-4598-be37-ee5cdf893d2b"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "b4f64467-e2b6-4bc2-9def-711137143804",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=af3e641f-8ec1-49ae-a20c-3ceddc0be682",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "af3e641f-8ec1-49ae-a20c-3ceddc0be682"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494697",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285965_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:dafc455d-8697-4b60-87ee-9b3b8c8ea5bd",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285965_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285965_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:12:11",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285965.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "b7c2f76d-8049-421d-8971-2799ed2eeb80",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 48.4317,
+   "decimalLongitude": -122.6553,
+   "elevation": 105.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.29_1",
+     "name": "Skagit"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 17,
+   "eventDate": "2015-10-17",
+   "startDayOfYear": 290,
+   "endDayOfYear": 290,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-22T12:01:07.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:05.613+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494697",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494697"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285965_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27576",
+   "identifier": "19494697",
+   "verbatimEventDate": "17 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "b4f64467-e2b6-4bc2-9def-711137143804",
+   "associatedTaxa": "Rubus parviflorus, Sambucus racemosa, Alnus rubra, Thuja plicata",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Thunder Lane, 0.1 road miles E of junction with Cottage Lane, 1.2 air km SW of Ginnett Hill, Fidalgo Island",
+   "county": "Skagit",
+   "gbifID": "2573044043",
+   "occurrenceID": "b4f64467-e2b6-4bc2-9def-711137143804",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285965",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "cespitose, evergreen, common in partly shaded thickets",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573044221,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:17.349+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "aca1cc4b-b15b-4598-be37-ee5cdf893d2b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=b4f64467-e2b6-4bc2-9def-711137143804",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "b4f64467-e2b6-4bc2-9def-711137143804"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "aca1cc4b-b15b-4598-be37-ee5cdf893d2b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=584329ce-8017-4ba8-acf6-6b0cebff511e",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "584329ce-8017-4ba8-acf6-6b0cebff511e"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "aca1cc4b-b15b-4598-be37-ee5cdf893d2b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=af3e641f-8ec1-49ae-a20c-3ceddc0be682",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "af3e641f-8ec1-49ae-a20c-3ceddc0be682"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494699",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285967_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:b11fbf6c-0d5f-4c13-8683-3264a47ecac0",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285967_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285967_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:25:34",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285967.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "fa86062c-f1b1-4ceb-a04b-7928acb5d82d",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 48.4317,
+   "decimalLongitude": -122.6553,
+   "elevation": 105.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.29_1",
+     "name": "Skagit"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 17,
+   "eventDate": "2015-10-17",
+   "startDayOfYear": 290,
+   "endDayOfYear": 290,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-03T15:25:00.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:17.349+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494699",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494699"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285967_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27576",
+   "identifier": "19494699",
+   "verbatimEventDate": "17 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "aca1cc4b-b15b-4598-be37-ee5cdf893d2b",
+   "associatedTaxa": "Rubus parviflorus, Sambuscus racemosa, Alnus rubra, Thuja plicata",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Thunder Lane, 0.1 road miles E of junction with Cottage Lane, 1.2 air km SW of Ginnett Hill, Fidalgo Island",
+   "county": "Skagit",
+   "gbifID": "2573044221",
+   "occurrenceID": "aca1cc4b-b15b-4598-be37-ee5cdf893d2b",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285967",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "Cespitose, evergreen, common in partly shaded thickets",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573044375,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:06.011+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=569e44e4-a01b-46d7-84df-b6554167f564",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "569e44e4-a01b-46d7-84df-b6554167f564"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494685",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285953_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:91cc76a8-728c-4c16-8e74-abbc9c62ba69",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285953_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285953_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:17:18",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285953.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "fa922da1-4f3d-4279-89cc-e672ae93f4ae",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.6,
+   "decimalLongitude": -122.291,
+   "elevation": 60.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 18,
+   "eventDate": "2015-10-18",
+   "startDayOfYear": 291,
+   "endDayOfYear": 291,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-22T12:22:14.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:06.011+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494685",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494685"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285953_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27584",
+   "identifier": "19494685",
+   "habitat": "shade of deciduous forest, gentle E slope",
+   "verbatimEventDate": "18 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+   "associatedTaxa": "Corylus cornuta, Oemleria cerasiformis, Acer macrophyllum",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "near S end of 32nd Avenue, Leschi, Seattle; 47.6 -122.291",
+   "county": "King",
+   "gbifID": "2573044375",
+   "occurrenceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285953",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "cespitose, evergreen, common",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573044959,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:05.453+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:48:58",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5e726584-37a0-48bd-a6b1-a532177ff659",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:48:58",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5e726584-37a0-48bd-a6b1-a532177ff659",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=4668a8e7-abbe-41c0-99ab-13374c3c60ca",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "4668a8e7-abbe-41c0-99ab-13374c3c60ca"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5e726584-37a0-48bd-a6b1-a532177ff659",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=9e3b839e-1668-4465-a77e-e44c0d173fb8",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "9e3b839e-1668-4465-a77e-e44c0d173fb8"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494695",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285963_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:cfbe220b-80c6-4547-9f1b-522b57261300",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285963_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285963_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:04:58",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285963.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "5d5dd0a3-2ca3-4111-b6eb-d9cfe7e713a4",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 48.3764,
+   "decimalLongitude": -122.6254,
+   "elevation": 80.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.15_1",
+     "name": "Island"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 17,
+   "eventDate": "2015-10-17",
+   "startDayOfYear": 290,
+   "endDayOfYear": 290,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-01-24T22:26:54.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:05.453+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494695",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494695"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285963_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27583",
+   "identifier": "19494695",
+   "habitat": "Shaded edge of conifer forest, in dense understory.",
+   "verbatimEventDate": "17 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "5e726584-37a0-48bd-a6b1-a532177ff659",
+   "associatedTaxa": "Gaultheria shallon, Vacci parvifolia, Rubus spectabilis, Holodiscus discolor, Tsuga heterophylla, Pseudotsuga menziesii",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Whidbey Island; W Troxell Road, 0.5 road miles E of junction with Monkey Hill Road, 3.2 air km SW of Hoypus Hill.",
+   "county": "Island",
+   "gbifID": "2573044959",
+   "occurrenceID": "5e726584-37a0-48bd-a6b1-a532177ff659",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285963",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "Sheet 2 of 2; Cespitose, evergreen, common.",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573045094,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:05.482+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=569e44e4-a01b-46d7-84df-b6554167f564",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "569e44e4-a01b-46d7-84df-b6554167f564"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494686",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285954_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:f269eee4-1bcf-4580-8244-82351524a000",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285954_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285954_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:18:00",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285954.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "07610c08-b07a-4225-8d10-f76b2ce9b825",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.6,
+   "decimalLongitude": -122.291,
+   "elevation": 60.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 18,
+   "eventDate": "2015-10-18",
+   "startDayOfYear": 291,
+   "endDayOfYear": 291,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-22T12:23:49.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:05.482+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494686",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494686"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285954_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27584",
+   "identifier": "19494686",
+   "habitat": "shade of deciduous forest, gentle E slope",
+   "verbatimEventDate": "18 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+   "associatedTaxa": "Corylus cornuta, Oemleria cerasiformis, Acer macrophyllum",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "near S end of 32nd Avenue, Leschi, Seattle",
+   "county": "King",
+   "gbifID": "2573045094",
+   "occurrenceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285954",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "cespitose, evergreen, common",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573045148,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:06.108+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=10798b76-4ea7-4a3b-91fb-99b958e9c77b",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "10798b76-4ea7-4a3b-91fb-99b958e9c77b"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "5da0f9a6-8db6-4c96-b2ef-c772e82ff9d8"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=c9909ff3-8db6-412a-920e-6ba07b872dbd",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "c9909ff3-8db6-412a-920e-6ba07b872dbd"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:42:22",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=569e44e4-a01b-46d7-84df-b6554167f564",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "569e44e4-a01b-46d7-84df-b6554167f564"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494684",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285952_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:231f0e9b-084c-4d79-aa4a-3d2ebcfc7b72",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285952_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285952_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:24:58",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285952.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "1e01f31f-2d50-418b-b1b6-a7d3fad1ebd7",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 47.6,
+   "decimalLongitude": -122.291,
+   "elevation": 60.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.17_1",
+     "name": "King"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 18,
+   "eventDate": "2015-10-18",
+   "startDayOfYear": 291,
+   "endDayOfYear": 291,
+   "issues": [
+    "GEODETIC_DATUM_ASSUMED_WGS84",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-01-24T22:26:54.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:06.108+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494684",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494684"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285952_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27584",
+   "identifier": "19494684",
+   "habitat": "Shade of deciduous forest, gentle E slope",
+   "verbatimEventDate": "18 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+   "associatedTaxa": "Corylus cornuta, Oemleria cerasiformis, Acer macrophyllum",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "Leschi, near S end of 32nd Avenue",
+   "county": "King",
+   "municipality": "Seattle",
+   "gbifID": "2573045148",
+   "occurrenceID": "94d327ff-93c6-4284-8c7a-fd7bc10f78ab",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285952",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "Common. Sheet 2 of 3.; Cespitose, evergreen",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  },
+  {
+   "key": 2573045156,
+   "datasetKey": "e42c4be9-dc6d-466b-8df2-60ac8c47fadd",
+   "publishingOrgKey": "fee1eb85-53bb-4edb-91cc-de55f11b3cee",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+   ],
+   "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+   "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-12-02T16:12:26.706+00:00",
+   "lastParsed": "2026-12-02T16:19:05.551+00:00",
+   "crawlId": 345,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:48:58",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=4668a8e7-abbe-41c0-99ab-13374c3c60ca",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "4668a8e7-abbe-41c0-99ab-13374c3c60ca"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2018-10-22 14:50:44",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=5e726584-37a0-48bd-a6b1-a532177ff659",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "5e726584-37a0-48bd-a6b1-a532177ff659"
+     },
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipRemarks": "Specimen Duplicate",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://rs.tdwg.org/dwc/terms/relationshipEstablishedDate": "2023-09-21 13:17:20",
+      "http://rs.tdwg.org/dwc/terms/resourceID": "9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3",
+      "http://rs.tdwg.org/dwc/terms/basisOfRecord": "PreservedSpecimen",
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "Duplicate of",
+      "http://purl.org/dc/terms/references": "https://nansh.org/portal/collections/individual/index.php?guid=9e3b839e-1668-4465-a77e-e44c0d173fb8",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "9e3b839e-1668-4465-a77e-e44c0d173fb8"
+     }
+    ],
+    "http://rs.tdwg.org/ac/terms/Multimedia": [
+     {
+      "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+      "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://nansh.org/portal/collections/individual/index.php?occid=19494689",
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://rs.tdwg.org/ac/terms/accessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285957_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:02b7def9-4989-409d-93b6-1040866a9705",
+      "http://purl.org/dc/terms/format": "image/jpeg",
+      "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285957_tn.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "http://purl.org/dc/terms/identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285957_lg.jpg",
+      "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+      "http://ns.adobe.com/xap/1.0/rights/Owner": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+      "http://ns.adobe.com/xap/1.0/MetadataDate": "2018-04-16 13:13:23",
+      "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285957.jpg",
+      "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)"
+     }
+    ],
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+     {
+      "http://portal.idigbio.org/terms/recordID": "b14db23f-3e16-4e0a-99a8-ceec6801014f",
+      "http://rs.tdwg.org/dwc/terms/scientificName": "Polystichum munitum",
+      "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+      "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+      "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Kaulf.) C. Presl",
+      "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+      "http://rs.tdwg.org/dwc/terms/genus": "Polystichum",
+      "http://rs.tdwg.org/dwc/terms/specificEpithet": "munitum"
+     }
+    ]
+   },
+   "basisOfRecord": "PRESERVED_SPECIMEN",
+   "occurrenceStatus": "DETECTED",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "4LN37",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "P",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "CMQ8S",
+       "name": "Pteridobiotina",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "TP",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "GV",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "3VL",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "9H9",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "JGY",
+       "name": "Dryopteridoideae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "63P6K",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "4LN37",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "acceptedUsage": {
+      "key": "2651122",
+      "name": "Polystichum munitum (Kaulf.) C.Presl",
+      "rank": "SPECIES",
+      "code": "BOTANICAL",
+      "authorship": "(Kaulf.) C.Presl",
+      "genericName": "Polystichum",
+      "specificEpithet": "munitum",
+      "formattedName": "<i>Polystichum</i> <i>munitum</i> (Kaulf.) C.Presl"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "6",
+       "name": "Plantae",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "7707728",
+       "name": "Tracheophyta",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7228684",
+       "name": "Polypodiopsida",
+       "rank": "CLASS"
+      },
+      {
+       "key": "392",
+       "name": "Polypodiales",
+       "rank": "ORDER"
+      },
+      {
+       "key": "2373",
+       "name": "Dryopteridaceae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "2651085",
+       "name": "Polystichum",
+       "rank": "GENUS"
+      },
+      {
+       "key": "2651122",
+       "name": "Polystichum munitum",
+       "rank": "SPECIES"
+      }
+     ],
+     "iucnRedListCategoryCode": "NE",
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 2651122,
+   "kingdomKey": 6,
+   "phylumKey": 7707728,
+   "classKey": 7228684,
+   "orderKey": 392,
+   "familyKey": 2373,
+   "genusKey": 2651085,
+   "speciesKey": 2651122,
+   "acceptedTaxonKey": 2651122,
+   "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "scientificNameAuthorship": "(Kaulf.) C.Presl",
+   "acceptedScientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "kingdom": "Plantae",
+   "phylum": "Tracheophyta",
+   "order": "Polypodiales",
+   "family": "Dryopteridaceae",
+   "genus": "Polystichum",
+   "species": "Polystichum munitum",
+   "genericName": "Polystichum",
+   "specificEpithet": "munitum",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "iucnRedListCategory": "NE",
+   "decimalLatitude": 48.3764,
+   "decimalLongitude": -122.6254,
+   "elevation": 80.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Washington",
+   "gadm": {
+    "level0": {
+     "gid": "USA",
+     "name": "United States"
+    },
+    "level1": {
+     "gid": "USA.48_1",
+     "name": "Washington"
+    },
+    "level2": {
+     "gid": "USA.48.15_1",
+     "name": "Island"
+    }
+   },
+   "year": 2015,
+   "month": 10,
+   "day": 17,
+   "eventDate": "2015-10-17",
+   "startDayOfYear": 290,
+   "endDayOfYear": 290,
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND",
+    "INSTITUTION_MATCH_FUZZY"
+   ],
+   "modified": "2019-08-22T12:18:24.000+00:00",
+   "lastInterpreted": "2026-12-02T16:19:05.551+00:00",
+   "references": "https://nansh.org/portal/collections/individual/index.php?occid=19494689",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "19494689"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+     "identifier": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285957_lg.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "institutionKey": "5c317c20-a640-4f0d-853c-ce104d3241df",
+   "collectionKey": "fdc6f4b1-6ba7-4e70-aa42-6c48df77790e",
+   "isInCluster": true,
+   "recordedBy": "Zika, P.F.",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Polypodiopsida",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "University of Vermont",
+   "recordNumber": "27583",
+   "identifier": "19494689",
+   "habitat": "partly shaded edge of conifer forest, in dense understory",
+   "verbatimEventDate": "17 Oct 2015",
+   "http://unknown.org/crawl_attempt": "345",
+   "http://unknown.org/recordID": "9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3",
+   "associatedTaxa": "Gaultheria shallon, Vaccinium parvifolium, Rubus spectabilis, Holodiscus discolor, Tsuga heterophylla, Pseudotsuga menziesii",
+   "http://unknown.org/allowCoordinatesFlipping": "true",
+   "locality": "W Troxell Road, 0.5 road miles E of junction with Monkey Hill Road, 3.2 air km SW of Hoypus Hill, Whidbey Island",
+   "county": "Island",
+   "gbifID": "2573045156",
+   "occurrenceID": "9c815716-8fa6-4ebf-8a3d-4b72d9e3c6c3",
+   "taxonID": "96491",
+   "catalogNumber": "UVMVT285957",
+   "institutionCode": "VT",
+   "rights": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "occurrenceRemarks": "Cespitose, evergreen, common",
+   "http://unknown.org/recordEnteredBy": "Schilling, J.",
+   "collectionID": "58ab88f3-0034-461c-9c44-9e525c4d360f"
+  }
+ ],
+ "facets": []
+}

@@ -1,0 +1,22 @@
+LM=18
+240 175
+215 225
+230 230
+255 230
+285 220
+310 210
+320 200
+325 183
+320 165
+310 155
+310 140
+280 125
+260 120
+240 120
+215 130
+195 155
+185 165
+180 185
+IMAGE=674258530/medium.jpg
+ID=inat-674258530.claude
+COMMENT=frond-spread protocol 1: crown centre, then one rachis point per frond

@@ -98,6 +98,202 @@
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
    "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-611217163.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 500,
+    "height": 375
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen obliquely from above; crown centre visible"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-604920255.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen obliquely from above at the foot of a trunk; crown centre visible"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-604910220.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "small plant on moss seen from above; fronds lie flat"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-720773489.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 500,
+    "height": 400
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "small plant at the foot of a trunk, seen from above; old fronds lie under it"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-674258530.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258530/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 500,
+    "height": 375
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "large crown seen obliquely from above; fronds crowded on the far side"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-727495988.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen from above; a dead brown frond is not counted"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-620085390.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "small plant on a slope, seen from above"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-518979056.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen from above; lower fronds partly withered but followable"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-605796894.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen obliquely from above"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-604571451.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen from above"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-610992519.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 375,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "seen from above in ivy; crown centre partly hidden, placed where the rachises converge"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-621935164.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 376,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "large crown seen from above; frond tips run out of frame"
+  },
+  {
+   "file": "landmarks/pinna-insertion/ucsb-067270.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "width": 3648,
+    "height": 5472
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "leftmost of two whole fronds on the sheet; pinna midpoints estimated where pinnae run past the crop"
+  },
+  {
+   "file": "landmarks/pinna-insertion/mw-0570202.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "width": 3626,
+    "height": 5243
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
   }
  ]
 }

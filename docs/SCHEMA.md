@@ -22,11 +22,11 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `alias` | PO synonym or `sources/hand/aliases.json` | `{structure.…}` | `match` (SKOS), `via`, `target` |
 | `field` | Darwin Core term list | term IRI | `column` (export order) |
 | `taxon` | GBIF | GBIF taxon key | `family`, `rank`, `occurrencesInWashington` |
-| `occurrence` | GBIF, or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field) |
+| `occurrence` | GBIF (a sample per taxon, plus every occurrence a measured image belongs to, from the measurement snapshots, #32), or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field) |
 | `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number, grammar, or `{state.…}` (descriptors) | `taxon`, `quality` `{quality.…}`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `handEstimate`; descriptors: see below |
 | `quality` | `sources/hand/qualities.json` | main ontology term (PATO, TO, FLOPO) or null | `unit`, `scale` (continuous, ordinal, nominal, constants, model parameter), `note`; each source keeps its own `match` |
 | `state` | `sources/hand/qualities.json` `states` | what the validator checks: pinnation degree, laterals per node, apex continues (boolean), or degrees for a constant | `quality` `{quality.…}`, `scale`, `minimum` (value is a lower bound), `citation` (literature, not a SKOS match) |
-| `measurement` | `sources/measurements/landmarks/` (one per image per annotator per quantity; docs/MEASUREMENT.md) | degrees, computed from the landmarks | `parameter` `{lsystem.…}`, `taxon`, `unit`, `quantity`, `protocol`, `image`, `rendition`, `landmarks`, `parts`, `counted`, `licence`, `rightsHolder`, `basisOfRecord`, `note`; `sources` = GBIF occurrence + image IRI; `iss` = who measured, `iat` = when |
+| `measurement` | `sources/measurements/landmarks/` (one per image per annotator per quantity; docs/MEASUREMENT.md) | degrees, computed from the landmarks | `parameter` `{lsystem.…}`, `taxon`, `unit`, `quantity`, `protocol`, `image`, `rendition`, `landmarks`, `parts`, `counted`, `licence`, `rightsHolder`, `basisOfRecord`, `note`; `sources` = GBIF occurrence (its record is `occurrence.gbif-<key>`) + image IRI; `iss` = who measured, `iat` = when |
 
 ## L-system parameters
 Per species: `axiom`, `rules`, `iterations`, `shrink`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:

@@ -2,7 +2,8 @@
 and the canonical parameters derived from them (docs/MEASUREMENT.md, #22; docs/DECISIONS.md 0011, 0022).
 
 Files in sources/measurements/:
-- candidates_<basis>.json: GBIF occurrence-search responses (media metadata only, no images), saved by fetch().
+- candidates_<basis>.json: GBIF occurrence-search responses (occurrence fields and media metadata, no images), saved by
+  fetch(). A measured image's occurrence also becomes an occurrence record (#32).
 - selection.json: edited by people. The seed, hosts that refuse downloads, the written exclusion criteria.
 - rejections.json: edited by people. Every screening rejection, with the criterion it fails (#39).
 - annotations.json: edited by people. One entry per landmark file: which image, quantity, annotator, rendition.
@@ -10,7 +11,7 @@ Files in sources/measurements/:
 
 Only landmark placement and screening are human (or model) work; select, compute and aggregate are code."""
 import hashlib, json, statistics, urllib.parse
-from . import angles, landmarks
+from . import angles, gbif, landmarks
 from .common import SOURCES, http_get, manifest, now, record, ref, write_manifest
 
 NAME, API = "measurements", "https://api.gbif.org/v1/"
@@ -148,6 +149,9 @@ def normalize():
                      "basisOfRecord": o.get("basisOfRecord", ""), "note": a.get("note", "")})
         out.append(r)
         if r["context"]["counted"]: by_param.setdefault(param, []).append(r)
+        # the measured occurrence itself, from the same snapshot, so the Darwin Core MeasurementOrFact rows have a core row
+        if not any(x["id"] == f"occurrence.gbif-{o['key']}" for x in out):
+            out.append(gbif.occurrence(o, "taxon." + sp, o.get("species") or SPECIES, o["speciesKey"], m["retrieved"]))
     return out, by_param
 
 

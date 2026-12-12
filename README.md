@@ -23,7 +23,8 @@ flowchart LR
   B --> T4["dist/tables (CSV)"]
   B --> T6["dist/glossary (markdown + JSON)"]
   B --> T7["dist/typescript (typed angle constants)"]
-  B --> T8["dist/analysis (joined CSV + Frictionless Data Package)"]
+  B --> T8["dist/credits (image attribution)"]
+  B --> T9["dist/analysis (joined CSV + Frictionless Data Package)"]
   T1 -.-> E["apps/viewer (React + shadcn/ui)"]
 ```
 
@@ -35,6 +36,8 @@ flowchart LR
 | only check canonical | `npm run validate` |
 | only re-run the checks (outside-archive round trip, validator conformance fixtures) | `npm run check` |
 | check that context files and the router match the repo | `npm run context-check` |
+| run the L-Py export in real L-Py (needs `openalea.lpy` from conda-forge; see `core/check/lpy_run.py`) | `npm run check:lpy` |
+| check that every measured image is still the file that was measured (downloads them all; ask the owner) | `npm run check:images` |
 | see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
 
 Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).
@@ -64,4 +67,4 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
-See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.19** (2026-12), the architecture vision.
+See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.22** (2026-12), credits for every measured image.

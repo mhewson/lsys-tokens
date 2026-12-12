@@ -1,5 +1,5 @@
 {
-  "about": "Unverified with four images: measuredMedian and spread match.",
+  "about": "Unverified with four images: measuredMedian, n, min and max match; no quartiles below five images (#40).",
   "patch": [
     {
       "op": "set",
@@ -50,20 +50,29 @@
     {
       "op": "set",
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
-      "path": "context.q1",
-      "value": 72.9
+      "path": "context.min",
+      "value": 70.3
     },
     {
       "op": "set",
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
-      "path": "context.q3",
-      "value": 76.9
+      "path": "context.max",
+      "value": 79.7
     },
     {
-      "op": "set",
+      "op": "unset",
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
-      "path": "context.iqr",
-      "value": 4.0
+      "path": "context.q1"
+    },
+    {
+      "op": "unset",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.q3"
+    },
+    {
+      "op": "unset",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.iqr"
     }
   ]
 }

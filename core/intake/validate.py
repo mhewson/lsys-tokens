@@ -6,6 +6,7 @@ from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
+SHA256 = re.compile(r"[0-9a-f]{64}")
 GRAMMAR_SAFE = set("[]'")  # non-letter symbols that are not turns
 
 
@@ -56,21 +57,40 @@ def check(records):
         agg, c = angles.aggregate(by_image), r["context"]
         if (r["value"] if r["status"] == "active" else c.get("measuredMedian")) != agg["value"]:
             errs.append(f"{r['id']}: value is not the median of its per-image medians")
-        if any(c.get(k) != agg[k] for k in ("n", "q1", "q3", "iqr")):
-            errs.append(f"{r['id']}: context n, q1, q3, iqr do not match its measurements")
+        if any(c.get(k) != agg.get(k) for k in angles.SPREAD):
+            errs.append(f"{r['id']}: context n, min, max, q1, q3, iqr do not match its measurements"
+                        f" (quartiles only from {angles.IQR_MIN} images)")
         if r["status"] == "active" and agg["n"] < MIN_IMAGES:
             errs.append(f"{r['id']}: active needs at least {MIN_IMAGES} counted images, has {agg['n']}")
     for r in records:
         if r["kind"] == "measurement":
             if not any(o in r["context"].get("licence", "") for o in OPEN):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
+            c = r["context"]  # #48: every image is credited, so its rights holder and licence IRI must be there
+            if not isinstance(c.get("rightsHolder"), str) or not c["rightsHolder"].strip() \
+                    or (c["rightsHolder"] == "unknown" and not c.get("note", "").strip()):
+                errs.append(f"{r['id']}: measurement needs a rightsHolder (or \"unknown\" with a note)")
+            if not re.match(r"https?://\S+$", c.get("licence") or ""):
+                errs.append(f"{r['id']}: measurement licence must be an IRI")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
+            rd = r["context"].get("rendition") or {}  # image fingerprint (#49, docs/MEASUREMENT.md)
+            printed = (isinstance(rd.get("sha256"), str) and SHA256.fullmatch(rd["sha256"])
+                       and isinstance(rd.get("bytes"), int) and rd["bytes"] > 0 and rd.get("url") and rd.get("fingerprinted"))
+            if not printed and not (isinstance(rd.get("unfingerprinted"), str) and rd["unfingerprinted"].strip()):
+                errs.append(f"{r['id']}: measurement needs an image fingerprint (rendition url, bytes, sha256, "
+                            "fingerprinted) or rendition.unfingerprinted saying why not")
             try: got = angles.compute(r["context"].get("quantity"), r["context"].get("landmarks") or {"landmarks": [], "curves": []})
             except (angles.ProtocolError, IndexError, TypeError) as e:
                 errs.append(f"{r['id']}: landmarks do not follow the protocol: {e}"); continue
             if got["value"] != r["value"] or got["parts"] != r["context"].get("parts"):
-                errs.append(f"{r['id']}: value does not match its landmarks (recomputed {got['value']})")
+                errs.append(f"{r['id']}: value does not match its landmarks (recomputed {got['value']})"); continue
+            u = r["context"].get("uncertainty")  # #40: value, unit, method; the method's value is recomputed
+            if not isinstance(u, dict) or not isinstance(u.get("value"), (int, float)) or u.get("unit") != r["context"].get("unit") \
+                    or u.get("method") != angles.UNCERTAINTY:
+                errs.append(f"{r['id']}: measurement needs context.uncertainty {{value, unit (the record's), method: {angles.UNCERTAINTY}}}")
+            elif u["value"] != angles.uncertainty(got["parts"]):
+                errs.append(f"{r['id']}: uncertainty does not match its parts (recomputed {angles.uncertainty(got['parts'])})")
     for r in records:  # an environment value is a grid-cell value, never a site measurement (#33, DECISIONS 0033)
         if r["kind"] != "environment": continue
         c = r["context"]

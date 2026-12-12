@@ -13,7 +13,10 @@ SCHEMA_VERSION = "0.10"
 def normalize():
     h = hand.load()
     measured, by_param = measurements.normalize()
-    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + dwca.normalize() + measurements.derive(hand.normalize(h), by_param) + measured + environment.normalize(measured)
+    records = po.normalize(h) + dwc.normalize() + gbif.normalize() + dwca.normalize() + measurements.derive(hand.normalize(h), by_param)
+    have = {r["id"] for r in records}
+    records += [r for r in measured if r["id"] not in have]  # a measured occurrence may already be in GBIF's sample
+    records += environment.normalize([r for r in measured if r["kind"] == "measurement"])
     by_kind = {}
     for r in records: by_kind.setdefault(r["kind"], []).append(r)
     for f in CANON.glob("*.json"):

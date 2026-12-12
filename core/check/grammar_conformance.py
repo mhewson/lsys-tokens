@@ -45,6 +45,17 @@ def lpy_words(text, env):
 
 
 def lpy_expand(src, n):
+    return lpy_show(lpy_derive(src, n))
+
+
+def lpy_show(word):
+    """[(symbol, args)] -> module string without lengths and turn angles (see the docstring at the top)."""
+    show = lambda s, a: "L" if s == "~l" else s if s in "F+-[]" else s + (f"({','.join(fmt(v) for v in a[1:])})" if a[1:] else "")
+    return "".join(show(s, a) for s, a in word)
+
+
+def lpy_derive(src, n):
+    """The reader's derivation of L-Py source src, n steps -> [(symbol, args)]. Also used by check.lpy_run."""
     env = {"min": min, "max": max}
     lines = src.splitlines()
     rules = {}  # sym -> (param names, [(condition or None, successor)])
@@ -78,8 +89,7 @@ def lpy_expand(src, n):
                     nxt += lpy_words(succ, local); break
             else: nxt.append((sym, args))
         word = nxt
-    show = lambda s, a: "L" if s == "~l" else s if s in "F+-[]" else s + (f"({','.join(fmt(v) for v in a[1:])})" if a[1:] else "")
-    return "".join(show(s, a) for s, a in word)
+    return word
 
 
 def main():

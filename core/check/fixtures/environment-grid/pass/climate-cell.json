@@ -1,0 +1,4 @@
+{
+  "about": "A climate normal that names its dataset, resolution, licence, unit and grid-cell scope.",
+  "patch": [{"op": "set", "id": "environment.gbif-1801068395.annual-mean-temperature", "path": "context.resolution", "value": "10 km"}]
+}

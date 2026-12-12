@@ -1,0 +1,5 @@
+{
+  "about": "Covariates of one occurrence attached to another occurrence's measurement.",
+  "patch": [{"op": "set", "id": "environment.gbif-1801068395.annual-mean-temperature", "path": "context.measurements", "value": ["{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"]}],
+  "error": "context.measurements must be measurement records of occurrence 1801068395"
+}

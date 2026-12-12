@@ -1,4 +1,4 @@
-# Canonical schema (v0.6)
+# Canonical schema (v0.9)
 
 Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
 
@@ -6,7 +6,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 |---|---|
 | `id` | Dotted path, unique across canonical (`structure.leaf-rachis`). Also its address for references. |
 | `label` | Human name. |
-| `kind` | `structure`, `alias`, `field`, `taxon`, `occurrence`, `parameter`, `measurement`, `quality`, `state`. Decides which file it lives in. |
+| `kind` | `structure`, `alias`, `field`, `taxon`, `occurrence`, `parameter`, `measurement`, `quality`, `state`, `environment`. Decides which file it lives in. |
 | `value` | The value. A string `{id}` is a **reference** to another record (DTCG reference syntax). |
 | `type` | Value type: `ontology-term`, `alias`, `iri`, `gbif-taxon-key`, `dwc-occurrence`, `number`, `boolean`, `grammar`, `state` (a reference to a state record). |
 | `definition` | Text definition, from the source where there is one. |
@@ -27,6 +27,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `quality` | `sources/hand/qualities.json` | main ontology term (PATO, TO, FLOPO) or null | `unit`, `scale` (continuous, ordinal, nominal, constants, model parameter), `note`; each source keeps its own `match` |
 | `state` | `sources/hand/qualities.json` `states` | what the validator checks: pinnation degree, laterals per node, apex continues (boolean), or degrees for a constant | `quality` `{quality.…}`, `scale`, `minimum` (value is a lower bound), `citation` (literature, not a SKOS match) |
 | `measurement` | `sources/measurements/landmarks/` (one per image per annotator per quantity; docs/MEASUREMENT.md) | degrees, computed from the landmarks | `parameter` `{lsystem.…}`, `taxon`, `unit`, `quantity`, `protocol`, `image`, `rendition`, `landmarks`, `parts`, `counted`, `licence`, `rightsHolder`, `basisOfRecord`, `note`; `sources` = GBIF occurrence + image IRI; `iss` = who measured, `iat` = when |
+| `environment` | `sources/environment/` (point queries to SoilGrids 2.0 and Open-Meteo's CMIP6 climate API at each measured occurrence's coordinates, #33) | number: a grid-cell value (30-year normal, or a soil layer mean) | `variable`, `unit`, `dataset`, `resolution`, `scope` (always `grid-cell`), `licence`, `gbifOccurrence`, `measurements` `[{measurement.…}]` (the measurements of that occurrence), `coordinates`, `coordinateUncertaintyInMeters`; climate adds `model`, `period`, `cell` (lat, lon of the model cell), `cellElevation`; soil adds `depth`. `sources` = GBIF occurrence + the query URL; `iss` = the dataset's issuer, `iat` = its version |
 
 ## L-system parameters
 Per species: `axiom`, `rules`, `iterations`, `shrink`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:
@@ -56,6 +57,9 @@ A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose valu
 | divergence 180° (distichous) | successive laterals turn to alternating sides; any other constant needs a `note`, since 2D can't draw it |
 | branching mode | each listed rule ends by rewriting its own apex (monopodial) or doesn't (sympodial) |
 | any | `drawnAs` differing from the claim needs `context.note`; a state must belong to the descriptor's quality |
+
+## Environment covariates (#33)
+One `environment` record per measured occurrence × variable: annual mean temperature and annual precipitation (1991–2020 normals of one CMIP6 model, downscaled by Open-Meteo to 10 km) and soil pH in water, 0–30 cm (SoilGrids 2.0, 250 m). They describe the grid cell the occurrence falls in, not the site: the validator requires `scope: grid-cell`, `dataset`, `resolution`, `licence` and `unit`, and that `context.measurements` are measurement records of the same GBIF occurrence. A variable a dataset has no value for (SoilGrids masks urban and water cells) has no record; nothing is filled in. Why one model and modelled rather than station climate: docs/DECISIONS.md 0033.
 
 ## Conformance fixtures (#65)
 Every validator rule, here and in the record rules above, has committed fixtures in `core/check/fixtures/<rule>/{pass,fail}/*.json`: a small patch to the canonical records, plus, for a fail, the expected error substring. `npm run conformance` (also part of `npm run check`, `npm run all` and CI) applies each patch in memory and runs `intake.validate.check`; it fails if a pass fixture errors, a fail fixture passes, or a rule folder lacks either kind. The eight wrong claims from #55 are the fixtures whose `about` starts with "#55". A new rule needs its folder in the same change; the patch ops are documented at the top of `core/check/conformance.py`.

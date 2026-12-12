@@ -1,6 +1,6 @@
 # lsys-tokens glossary
 
-Generated from `canonical/` (schema 0.6) by the `glossary` target. Do not edit; change the sources and rebuild.
+Generated from `canonical/` (schema 0.9) by the `glossary` target. Do not edit; change the sources and rebuild.
 
 30 terms and 5 aliases. Status `unverified` means a hand estimate or judgement call; `active` means taken from a public source or measured. Quoted source definitions keep their ontology's wording and licence.
 

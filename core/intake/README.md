@@ -4,7 +4,7 @@ Python (standard library only): one adapter per source, plus the validator. Run 
 
 | File | What |
 |---|---|
-| `<name>.py` (`po`, `dwc`, `gbif`, `measurements`, `dwca`) | `fetch()` saves a snapshot to `sources/<name>/` (the only network code); `normalize()` turns the snapshot into records, offline and deterministic |
+| `<name>.py` (`po`, `dwc`, `gbif`, `measurements`, `dwca`, `environment`) | `fetch()` saves a snapshot to `sources/<name>/` (the only network code); `normalize()` turns the snapshot into records, offline and deterministic |
 | `hand.py` | `sources/hand/` → records, all `unverified` |
 | `__main__.py` | the `ADAPTERS` registry and `normalize()`, which writes `canonical/` then validates |
 | `validate.py` | every validator rule. `check(records)` returns errors; `run()` loads `canonical/` and exits 1 on any |

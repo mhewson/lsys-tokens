@@ -10,6 +10,7 @@ Inputs, one folder per source. Each external source's folder holds the files exa
 | `gbif/` | GBIF match, count and occurrence responses for our three taxa | small JSON |
 | `measurements/` | GBIF media candidates, `selection.json` (seed, refusing hosts, criteria), `rejections.json` (screening log), `annotations.json` and `landmarks/<quantity>/*.tps` (raw landmarks; docs/MEASUREMENT.md) | small JSON and text |
 | `dwca/` | an outside Darwin Core archive (UW Bothell herbarium), byte for byte | 161 KB zip |
+| `environment/` | `points.json` (each measured occurrence's coordinates), and per point the SoilGrids response (`soilgrids/<gbif key>.json`) and the Open-Meteo 1991–2020 daily series (`climate/<gbif key>.json.gz`, gzipped as received); `source.json` lists datasets, versions, model, resolution, licence and any points still `pending` (#33) | ~1 KB per soil point, ~60 KB per climate point |
 
 ## Contract with neighbours
 Only `intake/<name>.py` reads a folder here; `intake/hand.py` reads `hand/`. Everything from `hand/` becomes `status: unverified` and can't be made `active` (the validator refuses).

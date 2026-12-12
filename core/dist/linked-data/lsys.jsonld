@@ -13,7 +13,7 @@
    "@id": "lsys:scheme",
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": "lsys-tokens vocabulary",
-   "lsys:schemaVersion": "0.6"
+   "lsys:schemaVersion": "0.9"
   },
   {
    "@id": "lsys:alias.frond",

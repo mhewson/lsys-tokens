@@ -1,0 +1,17 @@
+{
+  "about": "An image whose rights holder can't be found: \"unknown\" with a note saying so.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.rightsHolder",
+      "value": "unknown"
+    },
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.note",
+      "value": "GBIF media record names no creator or rights holder"
+    }
+  ]
+}

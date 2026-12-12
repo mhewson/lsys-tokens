@@ -13,7 +13,7 @@
    "@id": "lsys:scheme",
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": "lsys-tokens vocabulary",
-   "lsys:schemaVersion": "0.6"
+   "lsys:schemaVersion": "0.8"
   },
   {
    "@id": "lsys:alias.frond",
@@ -160,6 +160,8 @@
    "dwc:decimalLongitude": "-122.221683",
    "dwc:eventDate": "2009-06-07",
    "dwc:institutionCode": "UWB",
+   "dwc:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dwc:rightsHolder": "University of Washington Bothell",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },
@@ -185,6 +187,8 @@
    "dwc:decimalLongitude": "-122.19017",
    "dwc:eventDate": "2019-02-02",
    "dwc:institutionCode": "UWB",
+   "dwc:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dwc:rightsHolder": "University of Washington Bothell",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -210,6 +214,8 @@
    "dwc:decimalLongitude": "-122.190194",
    "dwc:eventDate": "2015-05-09",
    "dwc:institutionCode": "UWB",
+   "dwc:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dwc:rightsHolder": "University of Washington Bothell",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -235,6 +241,8 @@
    "dwc:decimalLongitude": "-122.193117",
    "dwc:eventDate": "2009-09-28",
    "dwc:institutionCode": "UWB",
+   "dwc:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dwc:rightsHolder": "University of Washington Bothell",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -260,6 +268,8 @@
    "dwc:decimalLongitude": "-122.191111",
    "dwc:eventDate": "2010-05-20",
    "dwc:institutionCode": "UWB",
+   "dwc:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dwc:rightsHolder": "University of Washington Bothell",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -285,6 +295,8 @@
    "dwc:decimalLongitude": "-122.090025",
    "dwc:eventDate": "2016-03-05",
    "dwc:institutionCode": "UWB",
+   "dwc:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dwc:rightsHolder": "University of Washington Bothell",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },
@@ -312,6 +324,7 @@
    "dwc:decimalLongitude": -122.330485,
    "dwc:eventDate": "2021-06-09",
    "dwc:institutionCode": "NEON",
+   "dwc:license": "http://creativecommons.org/licenses/by/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -338,6 +351,9 @@
    "dwc:decimalLatitude": 46.695556,
    "dwc:decimalLongitude": -121.111667,
    "dwc:eventDate": "2022-08-08",
+   "dwc:license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "dwc:rightsHolder": "Missouri Botanical Garden",
+   "dwc:bibliographicCitation": "http://www.tropicos.org/Specimen/103253532",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -363,6 +379,7 @@
    "dwc:stateProvince": "Washington",
    "dwc:eventDate": "2023-06-09",
    "dwc:institutionCode": "MSC",
+   "dwc:license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -390,6 +407,8 @@
    "dwc:decimalLongitude": -121.084192,
    "dwc:eventDate": "2024-06-26",
    "dwc:institutionCode": "WTU",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "University of Washington",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -417,6 +436,8 @@
    "dwc:decimalLongitude": -121.25879,
    "dwc:eventDate": "2024-07-15",
    "dwc:institutionCode": "WTU",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "University of Washington",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -444,6 +465,8 @@
    "dwc:decimalLongitude": -120.96522,
    "dwc:eventDate": "2024-07-10",
    "dwc:institutionCode": "WTU",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "University of Washington",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -471,6 +494,8 @@
    "dwc:decimalLongitude": -122.31,
    "dwc:eventDate": "2025-03-31",
    "dwc:institutionCode": "WTU",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "University of Washington",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },
@@ -498,6 +523,8 @@
    "dwc:decimalLongitude": -121.16667,
    "dwc:eventDate": "2025-05-13",
    "dwc:institutionCode": "WTU",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "University of Washington",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },
@@ -525,6 +552,8 @@
    "dwc:decimalLongitude": -121.8377,
    "dwc:eventDate": "2025-03-19",
    "dwc:institutionCode": "SRP",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "Boise State University, Snake River Plains Herbarium",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },
@@ -552,6 +581,8 @@
    "dwc:decimalLongitude": -117.150925,
    "dwc:eventDate": "2024-03-23",
    "dwc:institutionCode": "ID",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "Stillinger Herbarium, University of Idaho",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },
@@ -579,6 +610,7 @@
    "dwc:decimalLongitude": -117.51048,
    "dwc:eventDate": "2025-07-27",
    "dwc:institutionCode": "WS",
+   "dwc:license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -606,6 +638,7 @@
    "dwc:decimalLongitude": -117.793663,
    "dwc:eventDate": "2025-08-31",
    "dwc:institutionCode": "WS",
+   "dwc:license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -633,6 +666,7 @@
    "dwc:decimalLongitude": -117.66084,
    "dwc:eventDate": "2025-07-06",
    "dwc:institutionCode": "WS",
+   "dwc:license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.pteridium-aquilinum"
    },
@@ -660,6 +694,7 @@
    "dwc:decimalLongitude": -117.50885,
    "dwc:eventDate": "2025-07-27",
    "dwc:institutionCode": "WS",
+   "dwc:license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.pseudotsuga-menziesii"
    },
@@ -687,6 +722,7 @@
    "dwc:decimalLongitude": -117.148496,
    "dwc:eventDate": "2026-07-12",
    "dwc:institutionCode": "WS",
+   "dwc:license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
    "lsys:taxon": {
     "@id": "lsys:taxon.polystichum-munitum"
    },

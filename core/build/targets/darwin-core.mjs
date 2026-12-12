@@ -24,7 +24,7 @@ ${party('metadataProvider')}
    <para>${rows.length} occurrence records of ${taxa.length} taxa, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source.</para>
   </abstract>
   <intellectualRights>
-   <para>Each record keeps the licence and citation requirements of the dataset it came from; see the sources listed under methods.</para>
+   <para>Each record carries its own licence, rights holder and citation (columns license, rightsHolder, bibliographicCitation) exactly as its source gave them, and keeps the citation requirements of the dataset it came from; see the sources listed under methods. Where a row and its dataset disagree, the row value is exported as received.</para>
   </intellectualRights>
   <taxonomicCoverage>
 ${taxa.map(t => `   <taxonomicClassification>

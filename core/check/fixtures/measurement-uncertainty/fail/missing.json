@@ -1,0 +1,11 @@
+{
+  "about": "A measurement with no uncertainty.",
+  "error": "measurement needs context.uncertainty",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.uncertainty"
+    }
+  ]
+}

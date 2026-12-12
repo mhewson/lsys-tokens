@@ -23,6 +23,7 @@ flowchart LR
   B --> T4["dist/tables (CSV)"]
   B --> T6["dist/glossary (markdown + JSON)"]
   B --> T7["dist/typescript (typed angle constants)"]
+  B --> T8["dist/credits (image attribution)"]
   T1 -.-> E["apps/viewer (React + shadcn/ui)"]
 ```
 
@@ -62,4 +63,4 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
-See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.19** (2026-12), the architecture vision.
+See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.22** (2026-12), credits for every measured image.

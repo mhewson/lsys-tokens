@@ -97,14 +97,32 @@ def quartiles(xs):
     return (q[0], q[2])
 
 
+IQR_MIN = 5  # quartiles of fewer images say little, so the IQR is reported only from this many (#40)
+UNCERTAINTY = "half-iqr-of-parts"  # the only method so far for a measurement's uncertainty (#40)
+
+
+def uncertainty(parts):
+    """A measurement's within-image uncertainty: half the interquartile range of the angles it is the median of
+    (context.parts: frond gaps, or pinna angles), in the measurement's unit. Robust to an occluded frond's wide gap."""
+    xs = sorted(parts.values() if isinstance(parts, dict) else parts)
+    q1, q3 = quartiles(xs)
+    return round((q3 - q1) / 2, 1)
+
+
 def aggregate(by_image):
-    """{image: [annotation values]} -> per-image median, then median across images, with spread.
-    The one aggregation rule (docs/MEASUREMENT.md); rounding to one decimal happens only at the end."""
+    """{image: [annotation values]} -> per-image median, then median across images, with spread: n, min, max,
+    and from IQR_MIN images q1, q3, iqr. The one aggregation rule (docs/MEASUREMENT.md); rounding to one
+    decimal happens only at the end."""
     per = {k: statistics.median(v) for k, v in by_image.items() if v}
     xs = sorted(per.values())
-    q1, q3 = quartiles(xs)
-    return {"value": round(statistics.median(xs), 1), "n": len(xs), "q1": round(q1, 1), "q3": round(q3, 1),
-            "iqr": round(q3 - q1, 1)}
+    out = {"value": round(statistics.median(xs), 1), "n": len(xs), "min": round(xs[0], 1), "max": round(xs[-1], 1)}
+    if len(xs) >= IQR_MIN:
+        q1, q3 = quartiles(xs)
+        out |= {"q1": round(q1, 1), "q3": round(q3, 1), "iqr": round(q3 - q1, 1)}
+    return out
+
+
+SPREAD = ("n", "min", "max", "q1", "q3", "iqr")  # the aggregate's spread keys, as a parameter's context carries them
 
 
 def agreement(by_image):

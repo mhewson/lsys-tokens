@@ -1,0 +1,18 @@
+{
+  "about": "\"unknown\" without a note saying why.",
+  "error": "measurement needs a rightsHolder",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.rightsHolder",
+      "value": "unknown"
+    },
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.note",
+      "value": ""
+    }
+  ]
+}

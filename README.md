@@ -54,7 +54,7 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 
 ## Honest status
 - Structure terms, Darwin Core fields, taxa and occurrences come from public sources (`status: active`).
-- Sword fern's two angles are measured from four openly licensed images (`active`, see v0.6). All other L-system grammars, angles, iterations and the hand aliases (rachis, frond, pinna, pinnule, needle) are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`; a value turns `active` only as the median of measurement records (`core/sources/measurements/`).
+- Sword fern's two angles are being measured under a written protocol ([MEASUREMENT](docs/MEASUREMENT.md)): frond-spread from 4 images, pinna-insertion from 3, so both stay `unverified` until 5 images count. All L-system grammars, angles, iterations and the hand aliases (rachis, frond, pinna, pinnule, needle) are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`; a value turns `active` only as the aggregate of at least 5 images' computed measurements (`core/sources/measurements/`).
 - Qualities, named states and plant descriptors are hand judgement (`unverified`), each state citing an ontology term; the validator checks every grammar against the states its plant claims.
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 

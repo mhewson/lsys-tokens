@@ -1,0 +1,15 @@
+{
+  "about": "A landmark moved after the value was computed.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.landmarks.landmarks.3",
+      "value": [
+        300,
+        150
+      ]
+    }
+  ],
+  "error": "value does not match its landmarks"
+}

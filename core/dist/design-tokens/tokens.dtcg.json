@@ -537,453 +537,1024 @@
  "measurement": {
   "polystichum-munitum": {
    "frond-spread": {
-    "inat-604891196": {
-     "$value": 22,
-     "$description": "Top-down photo of one clump. Crown centre and one point along each clearly visible frond placed by eye on a gridded copy of iNaturalist's 'medium' rendition (points are in that rendition's pixels). Angle of each frond from the centre, sorted around the crown; value = median gap between neighbouring ",
-     "$type": "number",
-     "$extensions": {
-      "org.lsys": {
-       "type": "number",
-       "kind": "measurement",
-       "sources": [
-        {
-         "system": "GBIF",
-         "id": "5938076002",
-         "iri": "https://www.gbif.org/occurrence/5938076002"
+    "inat-604712150": {
+     "claude": {
+      "$value": 42.4,
+      "$description": "frond-spread, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "5938519310",
+          "iri": "https://www.gbif.org/occurrence/5938519310"
+         },
+         {
+          "system": "image",
+          "id": "original.jpg",
+          "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/original.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-11",
+         "retrieved": "2026-12-11T01:29:32Z"
         },
-        {
-         "system": "image",
-         "id": "original.jpg",
-         "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg"
-        }
-       ],
-       "provenance": {
-        "iss": "Claude (AI assistant), for mhewson",
-        "iat": "2026-12-11",
-        "retrieved": "2026-12-11T01:29:32Z"
-       },
-       "status": "active",
-       "context": {
-        "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
-        "taxon": "{taxon.polystichum-munitum}",
-        "unit": "deg",
-        "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
-        "rightsHolder": "Timothy McNitt",
-        "basisOfRecord": "HUMAN_OBSERVATION",
-        "points": {
-         "rendition": "medium (~375x500 px)",
-         "centre": [
-          180,
-          215
-         ],
-         "fronds": [
-          [
-           140,
-           370
-          ],
-          [
-           215,
-           450
-          ],
-          [
-           300,
-           430
-          ],
-          [
-           350,
-           370
-          ],
-          [
-           360,
-           285
-          ],
-          [
-           360,
-           240
-          ],
-          [
-           360,
-           210
-          ],
-          [
-           360,
-           170
-          ],
-          [
-           300,
-           60
-          ],
-          [
-           185,
-           40
-          ],
-          [
-           140,
-           40
-          ],
-          [
-           40,
-           60
-          ],
-          [
-           20,
-           170
-          ],
-          [
-           30,
-           330
-          ]
-         ]
-        },
-        "note": "14 fronds marked"
-       }
-      }
-     },
-     "key": "{measurement.polystichum-munitum.frond-spread.inat-604891196}"
-    },
-    "inat-607874746": {
-     "$value": 28.6,
-     "$description": "Top-down photo of one clump. Crown centre and one point along each clearly visible frond placed by eye on a gridded copy of iNaturalist's 'medium' rendition (points are in that rendition's pixels). Angle of each frond from the centre, sorted around the crown; value = median gap between neighbouring ",
-     "$type": "number",
-     "$extensions": {
-      "org.lsys": {
-       "type": "number",
-       "kind": "measurement",
-       "sources": [
-        {
-         "system": "GBIF",
-         "id": "6130159328",
-         "iri": "https://www.gbif.org/occurrence/6130159328"
-        },
-        {
-         "system": "image",
-         "id": "original.jpg",
-         "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg"
-        }
-       ],
-       "provenance": {
-        "iss": "Claude (AI assistant), for mhewson",
-        "iat": "2026-12-11",
-        "retrieved": "2026-12-11T01:29:32Z"
-       },
-       "status": "active",
-       "context": {
-        "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
-        "taxon": "{taxon.polystichum-munitum}",
-        "unit": "deg",
-        "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
-        "rightsHolder": "Timothy McNitt",
-        "basisOfRecord": "HUMAN_OBSERVATION",
-        "points": {
-         "rendition": "medium (~375x500 px)",
-         "centre": [
-          205,
-          195
-         ],
-         "fronds": [
-          [
-           185,
-           30
-          ],
-          [
-           260,
-           60
-          ],
-          [
-           340,
-           90
-          ],
-          [
-           370,
-           130
-          ],
-          [
-           370,
-           200
-          ],
-          [
-           370,
-           290
-          ],
-          [
-           230,
-           390
-          ],
-          [
-           100,
-           420
-          ],
-          [
-           40,
-           330
-          ],
-          [
-           0,
-           290
-          ],
-          [
-           10,
-           175
-          ],
-          [
-           100,
-           120
-          ],
-          [
-           130,
-           40
-          ]
-         ]
-        },
-        "note": "13 fronds marked"
-       }
-      }
-     },
-     "key": "{measurement.polystichum-munitum.frond-spread.inat-607874746}"
-    }
-   },
-   "pinna-insertion": {
-    "inat-608780971": {
-     "$value": 68.2,
-     "$description": "Rachis polyline and, for each clearly separated pinna, its base and a point about a third of the way along it, placed by eye on a gridded copy. Angle between the pinna and the rachis direction toward the frond apex at that point; value = median over the pinnae.",
-     "$type": "number",
-     "$extensions": {
-      "org.lsys": {
-       "type": "number",
-       "kind": "measurement",
-       "sources": [
-        {
-         "system": "GBIF",
-         "id": "6130758607",
-         "iri": "https://www.gbif.org/occurrence/6130758607"
-        },
-        {
-         "system": "image",
-         "id": "original.jpg",
-         "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780971/original.jpg"
-        }
-       ],
-       "provenance": {
-        "iss": "Claude (AI assistant), for mhewson",
-        "iat": "2026-12-11",
-        "retrieved": "2026-12-11T01:29:32Z"
-       },
-       "status": "active",
-       "context": {
-        "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
-        "taxon": "{taxon.polystichum-munitum}",
-        "unit": "deg",
-        "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
-        "rightsHolder": "Michelle Moyer",
-        "basisOfRecord": "HUMAN_OBSERVATION",
-        "points": {
-         "rendition": "medium (281x500 px)",
-         "rachis": [
-          [
-           152,
-           80
-          ],
-          [
-           146,
-           200
-          ],
-          [
-           138,
-           300
-          ],
-          [
-           128,
-           395
-          ]
-         ],
-         "pinnae": [
-          [
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "frond-spread",
+         "protocol": "1",
+         "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/original.jpg",
+         "rendition": {
+          "name": "iNaturalist medium",
+          "width": 376,
+          "height": 500
+         },
+         "landmarks": {
+          "landmarks": [
            [
-            142,
-            205
+            181,
+            306
            ],
            [
-            187,
-            170
-           ]
-          ],
-          [
-           [
-            135,
-            300
+            131,
+            238
            ],
            [
             200,
-            262
-           ]
-          ],
-          [
-           [
-            130,
-            385
+            188
            ],
            [
-            210,
-            370
+            275,
+            238
+           ],
+           [
+            269,
+            288
+           ],
+           [
+            250,
+            381
+           ],
+           [
+            206,
+            375
+           ],
+           [
+            150,
+            381
+           ],
+           [
+            81,
+            356
+           ],
+           [
+            100,
+            295
            ]
           ],
-          [
+          "curves": []
+         },
+         "parts": [
+          22.7,
+          42.4,
+          41,
+          34.3,
+          45.9,
+          45.5,
+          45,
+          24.3,
+          58.9
+         ],
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "Timothy McNitt",
+         "basisOfRecord": "HUMAN_OBSERVATION",
+         "note": "crown partly hidden; centre placed where the rachises converge"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}"
+     }
+    },
+    "inat-604891196": {
+     "claude": {
+      "$value": 27.6,
+      "$description": "frond-spread, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "5938076002",
+          "iri": "https://www.gbif.org/occurrence/5938076002"
+         },
+         {
+          "system": "image",
+          "id": "original.jpg",
+          "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-11",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "frond-spread",
+         "protocol": "1",
+         "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg",
+         "rendition": {
+          "name": "iNaturalist medium",
+          "width": 376,
+          "height": 500
+         },
+         "landmarks": {
+          "landmarks": [
+           [
+            182,
+            278
+           ],
+           [
+            205,
+            170
+           ],
+           [
+            150,
+            180
+           ],
+           [
+            110,
+            220
+           ],
+           [
+            110,
+            250
+           ],
+           [
+            120,
+            330
+           ],
+           [
+            160,
+            360
+           ],
+           [
+            230,
+            360
+           ],
+           [
+            260,
+            330
+           ],
+           [
+            270,
+            285
+           ],
+           [
+            270,
+            250
+           ],
+           [
+            265,
+            210
+           ],
+           [
+            250,
+            170
+           ]
+          ],
+          "curves": []
+         },
+         "parts": [
+          29.1,
+          26,
+          45.4,
+          35,
+          61.2,
+          17.6,
+          33.1,
+          30.1,
+          20.2,
+          18.5,
+          21.7,
+          22.2
+         ],
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "Timothy McNitt",
+         "basisOfRecord": "HUMAN_OBSERVATION",
+         "note": "#20 image, re-annotated under protocol 1"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}"
+     }
+    },
+    "inat-604893131": {
+     "claude": {
+      "$value": 32.4,
+      "$description": "frond-spread, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "5938510708",
+          "iri": "https://www.gbif.org/occurrence/5938510708"
+         },
+         {
+          "system": "image",
+          "id": "original.jpg",
+          "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-11",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "frond-spread",
+         "protocol": "1",
+         "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg",
+         "rendition": {
+          "name": "iNaturalist medium",
+          "width": 376,
+          "height": 500
+         },
+         "landmarks": {
+          "landmarks": [
+           [
+            180,
+            265
+           ],
+           [
+            165,
+            370
+           ],
+           [
+            220,
+            350
+           ],
+           [
+            260,
+            315
+           ],
+           [
+            270,
+            260
+           ],
+           [
+            260,
+            210
+           ],
+           [
+            230,
+            180
+           ],
+           [
+            190,
+            175
+           ],
            [
             140,
-            270
+            180
            ],
            [
-            70,
-            230
-           ]
-          ],
-          [
-           [
-            135,
-            320
+            110,
+            220
            ],
            [
-            62,
-            300
+            100,
+            290
            ]
           ],
-          [
-           [
-            132,
-            370
-           ],
-           [
-            55,
-            335
-           ]
-          ]
-         ]
-        },
-        "note": "Frond held flat by hand; upper part of the frond only, where pinnae angle more steeply toward the apex"
-       }
-      }
-     },
-     "key": "{measurement.polystichum-munitum.pinna-insertion.inat-608780971}"
-    },
-    "vt-285972": {
-     "$value": 93.6,
-     "$description": "Rachis polyline and, for each clearly separated pinna, its base and a point about a third of the way along it, placed by eye on a gridded copy. Angle between the pinna and the rachis direction toward the frond apex at that point; value = median over the pinnae.",
-     "$type": "number",
-     "$extensions": {
-      "org.lsys": {
-       "type": "number",
-       "kind": "measurement",
-       "sources": [
-        {
-         "system": "GBIF",
-         "id": "2573043383",
-         "iri": "https://www.gbif.org/occurrence/2573043383"
-        },
-        {
-         "system": "image",
-         "id": "UVMVT285972_lg.jpg",
-         "iri": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT285/UVMVT285972_lg.jpg"
-        }
-       ],
-       "provenance": {
-        "iss": "Claude (AI assistant), for mhewson",
-        "iat": "2026-12-11",
-        "retrieved": "2026-12-11T01:29:32Z"
-       },
-       "status": "active",
-       "context": {
-        "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
-        "taxon": "{taxon.polystichum-munitum}",
-        "unit": "deg",
-        "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
-        "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
-        "basisOfRecord": "PRESERVED_SPECIMEN",
-        "points": {
-         "rendition": "original _lg image (3600x5400 px)",
-         "rachis": [
-          [
-           2433,
-           733
-          ],
-          [
-           2317,
-           1400
-          ],
-          [
-           2133,
-           2000
-          ],
-          [
-           1967,
-           2467
-          ],
-          [
-           1833,
-           2933
-          ],
-          [
-           1717,
-           3367
-          ]
+          "curves": []
+         },
+         "parts": [
+          32.8,
+          33.3,
+          64.5,
+          50.1,
+          32.1,
+          31.5,
+          24.1,
+          25,
+          31.3,
+          35.2
          ],
-         "pinnae": [
-          [
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "Timothy McNitt",
+         "basisOfRecord": "HUMAN_OBSERVATION",
+         "note": ""
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}"
+     }
+    },
+    "inat-607874746": {
+     "claude": {
+      "$value": 35.9,
+      "$description": "frond-spread, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "6130159328",
+          "iri": "https://www.gbif.org/occurrence/6130159328"
+         },
+         {
+          "system": "image",
+          "id": "original.jpg",
+          "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-11",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "frond-spread",
+         "protocol": "1",
+         "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg",
+         "rendition": {
+          "name": "iNaturalist medium",
+          "width": 376,
+          "height": 500
+         },
+         "landmarks": {
+          "landmarks": [
            [
-            2217,
-            1600
+            200,
+            302
            ],
            [
-            2600,
-            1573
+            181,
+            406
+           ],
+           [
+            250,
+            381
+           ],
+           [
+            281,
+            350
+           ],
+           [
+            281,
+            294
+           ],
+           [
+            281,
+            238
+           ],
+           [
+            231,
+            206
+           ],
+           [
+            150,
+            206
+           ],
+           [
+            112,
+            250
+           ],
+           [
+            106,
+            312
+           ],
+           [
+            137,
+            363
            ]
           ],
-          [
+          "curves": []
+         },
+         "parts": [
+          27,
+          42.7,
+          35.6,
+          38,
+          36.7,
+          31.9,
+          45.4,
+          33.8,
+          32.7,
+          36.3
+         ],
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "Timothy McNitt",
+         "basisOfRecord": "HUMAN_OBSERVATION",
+         "note": "#20 image, re-annotated under protocol 1"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
+     }
+    }
+   },
+   "pinna-insertion": {
+    "brit-552018": {
+     "claude": {
+      "$value": 79.7,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "3969638424",
+          "iri": "https://www.gbif.org/occurrence/3969638424"
+         },
+         {
+          "system": "image",
+          "id": "BRIT552018.jpg",
+          "iri": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-12",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
+         "rendition": {
+          "name": "original scan",
+          "width": 3840,
+          "height": 5760
+         },
+         "landmarks": {
+          "landmarks": [
+           null,
+           null,
            [
-            2067,
-            2117
-           ],
-           [
-            2500,
+            830,
             2140
-           ]
-          ],
-          [
-           [
-            1883,
-            2733
            ],
            [
-            2300,
-            2900
+            965,
+            2090
+           ],
+           [
+            810,
+            2655
+           ],
+           [
+            560,
+            2640
+           ],
+           [
+            835,
+            2660
+           ],
+           [
+            1010,
+            2700
+           ],
+           [
+            812,
+            3235
+           ],
+           [
+            640,
+            3260
+           ],
+           [
+            830,
+            3240
+           ],
+           [
+            1005,
+            3285
+           ],
+           [
+            790,
+            3810
+           ],
+           [
+            635,
+            3835
+           ],
+           [
+            810,
+            3820
+           ],
+           [
+            945,
+            3855
+           ],
+           [
+            715,
+            4400
+           ],
+           [
+            650,
+            4420
+           ],
+           [
+            725,
+            4410
+           ],
+           [
+            800,
+            4435
            ]
           ],
-          [
+          "curves": [
            [
-            1800,
-            2933
+            [
+             785,
+             1765
+            ],
+            [
+             815,
+             2010
+            ],
+            [
+             812,
+             2310
+            ],
+            [
+             812,
+             2785
+            ],
+            [
+             820,
+             3279
+            ],
+            [
+             800,
+             3731
+            ],
+            [
+             758,
+             4143
+            ],
+            [
+             717,
+             4431
+            ],
+            [
+             676,
+             4686
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1b": 110.9,
+          "0.3a": 93.4,
+          "0.3b": 77.1,
+          "0.5a": 82.7,
+          "0.5b": 74.7,
+          "0.7a": 75,
+          "0.7b": 81.3,
+          "0.9a": 64.8,
+          "0.9b": 79.7
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+         "rightsHolder": "Botanical Research Institute of Texas",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "leftmost of three whole fronds on the sheet; at 0.1 the left-side pinnae are folded, so left missing; pressing can change angles"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
+     }
+    },
+    "inat-604712152": {
+     "claude": {
+      "$value": 76,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "5938519310",
+          "iri": "https://www.gbif.org/occurrence/5938519310"
+         },
+         {
+          "system": "image",
+          "id": "original.jpg",
+          "iri": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-11",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg",
+         "rendition": {
+          "name": "iNaturalist large",
+          "width": 771,
+          "height": 1024
+         },
+         "landmarks": {
+          "landmarks": [
+           [
+            383,
+            814
+           ],
+           [
+            327,
+            831
+           ],
+           [
+            393,
+            827
+           ],
+           [
+            440,
+            817
+           ],
+           [
+            343,
+            677
+           ],
+           [
+            293,
+            684
+           ],
+           [
+            350,
+            684
+           ],
+           [
+            395,
+            664
+           ],
+           [
+            325,
+            514
+           ],
+           [
+            287,
+            505
+           ],
+           [
+            330,
+            517
+           ],
+           [
+            368,
+            507
+           ],
+           [
+            333,
+            357
+           ],
+           [
+            297,
+            341
+           ],
+           [
+            339,
+            364
+           ],
+           [
+            377,
+            354
+           ],
+           [
+            359,
+            201
+           ],
+           [
+            339,
+            187
+           ],
+           [
+            364,
+            207
+           ],
+           [
+            383,
+            203
+           ]
+          ],
+          "curves": [
+           [
+            [
+             415,
+             914
+            ],
+            [
+             407,
+             871
+            ],
+            [
+             387,
+             824
+            ],
+            [
+             363,
+             747
+            ],
+            [
+             347,
+             687
+            ],
+            [
+             333,
+             621
+            ],
+            [
+             327,
+             547
+            ],
+            [
+             330,
+             411
+            ],
+            [
+             340,
+             311
+            ],
+            [
+             357,
+             224
+            ],
+            [
+             370,
+             144
+            ],
+            [
+             377,
+             124
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1a": 89.6,
+          "0.1b": 101,
+          "0.3a": 86,
+          "0.3b": 78,
+          "0.5a": 77.9,
+          "0.5b": 74,
+          "0.7a": 71.7,
+          "0.7b": 69.5,
+          "0.9a": 64.2,
+          "0.9b": 68.9
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "Timothy McNitt",
+         "basisOfRecord": "HUMAN_OBSERVATION",
+         "note": "frond lying on the ground, seen from above; its base meets the crown at the top of the image, where the lowest pinnae are partly covered"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
+     }
+    },
+    "tex-6720311825843632888": {
+     "claude": {
+      "$value": 73.8,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "2807596884",
+          "iri": "https://www.gbif.org/occurrence/2807596884"
+         },
+         {
+          "system": "image",
+          "id": "fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
+          "iri": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-12",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
+         "rendition": {
+          "name": "original scan",
+          "width": 3744,
+          "height": 5616
+         },
+         "landmarks": {
+          "landmarks": [
+           null,
+           null,
+           [
+            1130,
+            2761
+           ],
+           [
+            1260,
+            2791
+           ],
+           [
+            1095,
+            3386
+           ],
+           [
+            875,
+            3431
+           ],
+           [
+            1110,
+            3401
+           ],
+           [
+            1335,
+            3456
+           ],
+           [
+            1190,
+            4016
+           ],
+           [
+            980,
+            4061
+           ],
+           [
+            1205,
+            4031
+           ],
+           [
+            1440,
+            4046
+           ],
+           [
+            1580,
+            4516
+           ],
+           [
+            1585,
+            4661
+           ],
+           [
+            1585,
+            4501
+           ],
+           [
+            1705,
+            4376
            ],
            [
             2200,
-            3067
-           ]
-          ],
-          [
-           [
-            1750,
-            3133
+            4626
            ],
            [
-            2183,
-            3283
+            2240,
+            4721
+           ],
+           [
+            2205,
+            4616
+           ],
+           [
+            2265,
+            4541
+           ]
+          ],
+          "curves": [
+           [
+            [
+             1183,
+             2433
+            ],
+            [
+             1133,
+             2783
+            ],
+            [
+             1100,
+             3249
+            ],
+            [
+             1117,
+             3649
+            ],
+            [
+             1183,
+             3983
+            ],
+            [
+             1267,
+             4216
+            ],
+            [
+             1400,
+             4416
+            ],
+            [
+             1633,
+             4533
+            ],
+            [
+             1900,
+             4599
+            ],
+            [
+             2167,
+             4599
+            ],
+            [
+             2417,
+             4549
+            ],
+            [
+             2500,
+             4483
+            ]
            ]
           ]
-         ]
-        },
-        "note": "Pressed herbarium sheet (VT, coll. P. F. Zika); middle and lower frond. Pressing can change angles"
+         },
+         "parts": {
+          "0.1b": 85.1,
+          "0.3a": 80.9,
+          "0.3b": 73.8,
+          "0.5a": 97.7,
+          "0.5b": 66.5,
+          "0.7a": 61.4,
+          "0.7b": 72.8,
+          "0.9a": 78.5,
+          "0.9b": 40
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "The University of Texas at Austin",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
+        }
        }
-      }
-     },
-     "key": "{measurement.polystichum-munitum.pinna-insertion.vt-285972}"
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+     }
     }
    }
   }
@@ -992,7 +1563,7 @@
   "polystichum-munitum": {
    "angle": {
     "frond-spread": {
-     "$value": 25.3,
+     "$value": 14,
      "$description": "Angle between neighbouring fronds as they fan out from the rhizome",
      "$type": "number",
      "$extensions": {
@@ -1001,30 +1572,36 @@
        "kind": "parameter",
        "sources": [],
        "provenance": {
-        "iss": "lsys-tokens measurements (median)",
-        "iat": "2026-12-11",
-        "retrieved": "2026-12-11T01:29:32Z"
+        "iss": "hand-estimate",
+        "iat": "2026-12-10",
+        "retrieved": null
        },
-       "status": "active",
+       "status": "unverified",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
         "quality": "{quality.crown-azimuth}",
         "unit": "deg",
         "structure": "{structure.leaf}",
         "measurements": [
-         "{measurement.polystichum-munitum.frond-spread.inat-604891196}",
-         "{measurement.polystichum-munitum.frond-spread.inat-607874746}"
+         "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}",
+         "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}",
+         "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}",
+         "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
         ],
-        "aggregate": "median",
-        "n": 2,
-        "handEstimate": 14
+        "aggregate": "per-image median, then median across images",
+        "minimumImages": 5,
+        "n": 4,
+        "q1": 31.2,
+        "q3": 37.5,
+        "iqr": 6.3,
+        "measuredMedian": 34.1
        }
       }
      },
      "key": "{lsystem.polystichum-munitum.angle.frond-spread}"
     },
     "pinna-insertion": {
-     "$value": 80.9,
+     "$value": 14,
      "$description": "Angle between a pinna and the rachis it grows from",
      "$type": "number",
      "$extensions": {
@@ -1033,23 +1610,28 @@
        "kind": "parameter",
        "sources": [],
        "provenance": {
-        "iss": "lsys-tokens measurements (median)",
-        "iat": "2026-12-11",
-        "retrieved": "2026-12-11T01:29:32Z"
+        "iss": "hand-estimate",
+        "iat": "2026-12-10",
+        "retrieved": null
        },
-       "status": "active",
+       "status": "unverified",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
         "quality": "{quality.insertion-angle}",
         "unit": "deg",
         "structure": "{structure.leaf-rachis}",
         "measurements": [
-         "{measurement.polystichum-munitum.pinna-insertion.inat-608780971}",
-         "{measurement.polystichum-munitum.pinna-insertion.vt-285972}"
+         "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
         ],
-        "aggregate": "median",
-        "n": 2,
-        "handEstimate": 14
+        "aggregate": "per-image median, then median across images",
+        "minimumImages": 5,
+        "n": 3,
+        "q1": 74.9,
+        "q3": 77.8,
+        "iqr": 2.9,
+        "measuredMedian": 76
        }
       }
      },

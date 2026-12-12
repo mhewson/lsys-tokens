@@ -1,0 +1,12 @@
+{
+  "about": "A typed-in value that is not what the landmarks give.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "value",
+      "value": 22.0
+    }
+  ],
+  "error": "value does not match its landmarks"
+}

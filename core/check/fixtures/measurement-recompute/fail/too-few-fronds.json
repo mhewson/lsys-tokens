@@ -1,0 +1,25 @@
+{
+  "about": "Fewer fronds than the protocol needs.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.landmarks.landmarks",
+      "value": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "error": "landmarks do not follow the protocol"
+}

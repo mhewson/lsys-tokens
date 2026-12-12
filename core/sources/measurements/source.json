@@ -1,13 +1,14 @@
 {
  "name": "measurements",
  "url": "https://api.gbif.org/v1/",
- "iss": "GBIF (media metadata); measured by the people named in measurements.json",
+ "iss": "GBIF (media metadata); landmarks placed by the annotators named in annotations.json",
  "version": "GBIF occurrence index",
  "retrieved": "2026-12-11T01:29:32Z",
  "files": [
   "candidates_preserved_specimen.json",
   "candidates_human_observation.json",
-  "measurements.json"
+  "selection.json",
+  "annotations.json"
  ],
  "query": {
   "species": "Polystichum munitum",

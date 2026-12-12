@@ -1,0 +1,72 @@
+{
+  "about": "Five counted images may make a parameter active.",
+  "patch": [
+    {
+      "op": "copy",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
+      "as": "measurement.polystichum-munitum.frond-spread.inat-604650695.claude",
+      "set": {
+        "context.image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650695/original.jpg"
+      }
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "status",
+      "value": "active"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "value",
+      "value": 35.9
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "provenance.iss",
+      "value": "lsys-tokens measurements (aggregate)"
+    },
+    {
+      "op": "unset",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.measuredMedian"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.measurements",
+      "value": [
+        "{measurement.polystichum-munitum.frond-spread.inat-604650695.claude}",
+        "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}",
+        "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}",
+        "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}",
+        "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
+      ]
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.n",
+      "value": 5
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.q1",
+      "value": 32.4
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.q3",
+      "value": 42.4
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.iqr",
+      "value": 10.0
+    }
+  ]
+}

@@ -14,6 +14,7 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 | Record shape or a new kind | `docs/SCHEMA.md`, `core/canonical/README.md`, `core/canonical/schema.json` |
 | New or changed source | `docs/ARCHITECTURE.md`, `core/intake/README.md`, `core/intake/<name>.py` |
 | New or changed output target | `docs/TARGETS.md`, `docs/SCHEMA.md` (where a record keeps its unit, status, provenance), `core/build/README.md` (lists the `lib.mjs` helpers), `core/build/build.mjs`, `core/build/targets/<name>.mjs` (one, as a model) |
+| Measurement protocol, landmarks, computed angles | `docs/MEASUREMENT.md`, `core/intake/measurements.py`, `core/intake/angles.py`, `core/sources/measurements/selection.json` |
 | Validator rule or its fixtures | `core/check/README.md`, `core/intake/validate.py`, `docs/SCHEMA.md` (grammar rules: also `docs/GRAMMAR.md`) |
 | L-system values or aliases | `core/sources/README.md`, `core/sources/hand/*.json` (data, not code), `docs/GRAMMAR.md` (rule shape and expressions) |
 | The viewer app | `apps/viewer/README.md`, `docs/ARCHITECTURE.md` (the contract) |
@@ -46,5 +47,5 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 A session's shell reaches only hosts on the owner's claude.ai allowed-domains list. If a host is refused, ask the owner to add it (the setting wants the bare host name, e.g. `ipt.pnwherbaria.org`, no `https://` or path); don't hunt for another host serving the same thing.
 - Used by adapters: `api.gbif.org` (gbif, measurements metadata), `ipt.pnwherbaria.org` (dwca archive), `purl.obolibrary.org` (po, ask first), `raw.githubusercontent.com` (dwc terms, ask first).
 - Lookups: `www.ebi.ac.uk` (OLS ontology search, `/ols4/api/search`; worked 2026-12-11, can return 403 on bursts, so pause between calls).
-- Measurement images: `inaturalist-open-data.s3.amazonaws.com` (iNaturalist), `media01.symbiota.org` (VT and other SEINet herbaria). Use smaller renditions (iNat `medium`, herbarium `_lg`).
-- Known to refuse direct downloads with HTTP 403 (2026-12): `biorepo.neonscience.org` (NEON), UCHT images under symbiota's sernec path. Skip these when selecting images rather than retrying.
+- Measurement images: `inaturalist-open-data.s3.amazonaws.com` (iNaturalist), `media01.symbiota.org` (VT and other SEINet herbaria), `was.tacc.utexas.edu` (TEX) and `web.corral.tacc.utexas.edu` (BRIT); allowed 2026-12-12. TACC serves only full scans (9–13 MB each). Use smaller renditions (iNat `medium`, herbarium `_lg`).
+- Known to refuse direct downloads with HTTP 403 (2026-12): `biorepo.neonscience.org` (NEON), UCHT images under symbiota's sernec path, `sweetgum.nybg.org` (NYBG; allowed, but its server answers 403 over HTTPS and times out over HTTP). Skip these when selecting images rather than retrying.

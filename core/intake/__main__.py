@@ -1,6 +1,7 @@
 """python3 -m intake fetch [po dwc gbif measurements dwca]   refresh source snapshots (network)
 python3 -m intake normalize             snapshots + hand values -> canonical/ (offline), then validate
-python3 -m intake validate              check canonical/ only"""
+python3 -m intake validate              check canonical/ only
+python3 -m intake select                the measurement screening queue (docs/MEASUREMENT.md)"""
 import sys
 from . import dwc, dwca, gbif, hand, measurements, po, validate
 from .common import CANON, manifest, write_json
@@ -34,6 +35,7 @@ def main(argv):
             print("fetch", n); ADAPTERS[n].fetch()
     elif cmd == "normalize": normalize()
     elif cmd == "validate": validate.run()
+    elif cmd == "select": measurements.report()
     else: sys.exit(__doc__)
 
 

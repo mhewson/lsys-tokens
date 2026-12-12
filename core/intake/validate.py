@@ -1,7 +1,8 @@
 """Check canonical/ against canonical/schema.json plus cross-record rules. Exit 1 on any error."""
 import json, re, statistics, sys
 from .common import CANON
-from .measurements import OPEN
+from . import angles
+from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
@@ -43,19 +44,33 @@ def check(records):
         for target in REF.findall(json.dumps([r["value"], r["context"]])):
             if target not in ids: errs.append(f"{r['id']}: reference to missing {{{target}}}")
     errs += grammars(records, ids)
-    for r in records:  # an active parameter must be the median of measurement records that point back at it
-        if r["kind"] == "parameter" and r["status"] == "active":
-            ms = [ids.get(t) for t in REF.findall(json.dumps(r["context"].get("measurements", [])))]
-            if not ms: errs.append(f"{r['id']}: active parameter needs context.measurements"); continue
-            if any(m is None or m["kind"] != "measurement" or m["context"].get("parameter") != "{" + r["id"] + "}" for m in ms):
-                errs.append(f"{r['id']}: context.measurements must be measurement records of this parameter"); continue
-            if r["value"] != round(statistics.median(m["value"] for m in ms), 1):
-                errs.append(f"{r['id']}: value is not the median of its measurements")
+    for r in records:  # a measured parameter is the aggregate of its counted measurements (docs/MEASUREMENT.md)
+        if r["kind"] != "parameter" or (r["status"] != "active" and "measurements" not in r["context"]): continue
+        ms = [ids.get(t) for t in REF.findall(json.dumps(r["context"].get("measurements", [])))]
+        if not ms: errs.append(f"{r['id']}: active parameter needs context.measurements"); continue
+        if any(m is None or m["kind"] != "measurement" or m["context"].get("parameter") != "{" + r["id"] + "}"
+               or not m["context"].get("counted") for m in ms):
+            errs.append(f"{r['id']}: context.measurements must be counted measurement records of this parameter"); continue
+        by_image = {}
+        for m in ms: by_image.setdefault(m["context"]["image"], []).append(m["value"])
+        agg, c = angles.aggregate(by_image), r["context"]
+        if (r["value"] if r["status"] == "active" else c.get("measuredMedian")) != agg["value"]:
+            errs.append(f"{r['id']}: value is not the median of its per-image medians")
+        if any(c.get(k) != agg[k] for k in ("n", "q1", "q3", "iqr")):
+            errs.append(f"{r['id']}: context n, q1, q3, iqr do not match its measurements")
+        if r["status"] == "active" and agg["n"] < MIN_IMAGES:
+            errs.append(f"{r['id']}: active needs at least {MIN_IMAGES} counted images, has {agg['n']}")
+    for r in records:
         if r["kind"] == "measurement":
             if not any(o in r["context"].get("licence", "") for o in OPEN):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
+            try: got = angles.compute(r["context"].get("quantity"), r["context"].get("landmarks") or {"landmarks": [], "curves": []})
+            except (angles.ProtocolError, IndexError, TypeError) as e:
+                errs.append(f"{r['id']}: landmarks do not follow the protocol: {e}"); continue
+            if got["value"] != r["value"] or got["parts"] != r["context"].get("parts"):
+                errs.append(f"{r['id']}: value does not match its landmarks (recomputed {got['value']})")
     return errs + descriptors(records, ids)
 
 

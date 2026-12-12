@@ -1,0 +1,24 @@
+{
+  "about": "Four images are not enough to turn active.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "status",
+      "value": "active"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "value",
+      "value": 34.1
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "provenance.iss",
+      "value": "lsys-tokens measurements (aggregate)"
+    }
+  ],
+  "error": "active needs at least 5 counted images, has 4"
+}

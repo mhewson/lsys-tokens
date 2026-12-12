@@ -55,14 +55,16 @@
     "unit": "deg",
     "structure": "{structure.leaf-rachis}",
     "measurements": [
-     "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
+     "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}",
+     "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}",
+     "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
     ],
     "aggregate": "per-image median, then median across images",
     "minimumImages": 5,
-    "n": 1,
-    "q1": 76.0,
-    "q3": 76.0,
-    "iqr": 0.0,
+    "n": 3,
+    "q1": 74.9,
+    "q3": 77.8,
+    "iqr": 2.9,
     "measuredMedian": 76.0
    }
   },

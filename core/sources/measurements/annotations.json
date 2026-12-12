@@ -70,6 +70,34 @@
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11",
    "note": "frond lying on the ground, seen from above; its base meets the crown at the top of the image, where the lowest pinnae are partly covered"
+  },
+  {
+   "file": "landmarks/pinna-insertion/brit-552018.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "width": 3840,
+    "height": 5760
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "leftmost of three whole fronds on the sheet; at 0.1 the left-side pinnae are folded, so left missing; pressing can change angles"
+  },
+  {
+   "file": "landmarks/pinna-insertion/tex-6720311825843632888.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "width": 3744,
+    "height": 5616
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12",
+   "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
   }
  ]
 }

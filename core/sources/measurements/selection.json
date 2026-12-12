@@ -3,7 +3,8 @@
  "seed": "lsys-tokens #22",
  "refuses": [
   "biorepo.neonscience.org",
-  "/sernec/"
+  "/sernec/",
+  "sweetgum.nybg.org"
  ],
  "criteria": {
   "all": [
@@ -21,7 +22,8 @@
   "pinna-insertion": [
    "one frond seen from its lowest pinna pair to its apex",
    "frond flat to the camera: the rachis is not strongly foreshortened and pinnae on both sides lie in the image plane",
-   "the rachis can be traced, and pinnae near at least three of the five protocol positions can be told apart"
+   "the rachis can be traced, and pinnae near at least three of the five protocol positions can be told apart",
+   "several qualifying fronds in one image: annotate the leftmost (by where its base is); one frond per image"
   ]
  },
  "rejected": [
@@ -178,6 +180,111 @@
    "reason": "a middle section of one frond split over two sheets (SHEET 2 OF 2): neither the lowest pinnae nor the apex is on this sheet (#20 measured it)",
    "by": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606726766/original.jpg",
+   "reason": "several clumps seen from above; no single frond lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608780998/original.jpg",
+   "reason": "side view of a clump; no frond is seen flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874758/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893152/original.jpg",
+   "reason": "clump seen from above; fronds arch up toward the camera, none lies flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg",
+   "reason": "fronds arch up toward the camera from the crown; none lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/608781016/original.jpg",
+   "reason": "one hanging frond running out of the image; its lowest pinnae are not in view",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874754/original.jpg",
+   "reason": "oblique view of a clump; no frond is seen flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650709/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604933931/original.jpg",
+   "reason": "oblique view of arching fronds; none lies flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/606724975/original.jpg",
+   "reason": "side view of a clump at a distance",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891225/original.jpg",
+   "reason": "fronds arch up toward the camera from the crown; none lies flat from its lowest pinnae to its apex",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604650695/original.jpg",
+   "reason": "oblique view of fronds beside a wall; none is seen flat and whole",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874767/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp69903025642047402236.att.JPG",
+   "reason": "the leftmost frond is twisted and folded, and the second frond's lowest pinnae lie under it",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
+  },
+  {
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893181/original.jpg",
+   "reason": "close-up of part of one frond",
+   "by": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-12"
   }
  ]
 }

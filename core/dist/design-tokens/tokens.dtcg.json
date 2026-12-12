@@ -988,6 +988,185 @@
     }
    },
    "pinna-insertion": {
+    "brit-552018": {
+     "claude": {
+      "$value": 79.7,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "3969638424",
+          "iri": "https://www.gbif.org/occurrence/3969638424"
+         },
+         {
+          "system": "image",
+          "id": "BRIT552018.jpg",
+          "iri": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-12",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
+         "rendition": {
+          "name": "original scan",
+          "width": 3840,
+          "height": 5760
+         },
+         "landmarks": {
+          "landmarks": [
+           null,
+           null,
+           [
+            830,
+            2140
+           ],
+           [
+            965,
+            2090
+           ],
+           [
+            810,
+            2655
+           ],
+           [
+            560,
+            2640
+           ],
+           [
+            835,
+            2660
+           ],
+           [
+            1010,
+            2700
+           ],
+           [
+            812,
+            3235
+           ],
+           [
+            640,
+            3260
+           ],
+           [
+            830,
+            3240
+           ],
+           [
+            1005,
+            3285
+           ],
+           [
+            790,
+            3810
+           ],
+           [
+            635,
+            3835
+           ],
+           [
+            810,
+            3820
+           ],
+           [
+            945,
+            3855
+           ],
+           [
+            715,
+            4400
+           ],
+           [
+            650,
+            4420
+           ],
+           [
+            725,
+            4410
+           ],
+           [
+            800,
+            4435
+           ]
+          ],
+          "curves": [
+           [
+            [
+             785,
+             1765
+            ],
+            [
+             815,
+             2010
+            ],
+            [
+             812,
+             2310
+            ],
+            [
+             812,
+             2785
+            ],
+            [
+             820,
+             3279
+            ],
+            [
+             800,
+             3731
+            ],
+            [
+             758,
+             4143
+            ],
+            [
+             717,
+             4431
+            ],
+            [
+             676,
+             4686
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1b": 110.9,
+          "0.3a": 93.4,
+          "0.3b": 77.1,
+          "0.5a": 82.7,
+          "0.5b": 74.7,
+          "0.7a": 75,
+          "0.7b": 81.3,
+          "0.9a": 64.8,
+          "0.9b": 79.7
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+         "rightsHolder": "Botanical Research Institute of Texas",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "leftmost of three whole fronds on the sheet; at 0.1 the left-side pinnae are folded, so left missing; pressing can change angles"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
+     }
+    },
     "inat-604712152": {
      "claude": {
       "$value": 76,
@@ -1185,6 +1364,197 @@
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
      }
+    },
+    "tex-6720311825843632888": {
+     "claude": {
+      "$value": 73.8,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "2807596884",
+          "iri": "https://www.gbif.org/occurrence/2807596884"
+         },
+         {
+          "system": "image",
+          "id": "fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
+          "iri": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-12",
+         "retrieved": "2026-12-11T01:29:32Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
+         "rendition": {
+          "name": "original scan",
+          "width": 3744,
+          "height": 5616
+         },
+         "landmarks": {
+          "landmarks": [
+           null,
+           null,
+           [
+            1130,
+            2761
+           ],
+           [
+            1260,
+            2791
+           ],
+           [
+            1095,
+            3386
+           ],
+           [
+            875,
+            3431
+           ],
+           [
+            1110,
+            3401
+           ],
+           [
+            1335,
+            3456
+           ],
+           [
+            1190,
+            4016
+           ],
+           [
+            980,
+            4061
+           ],
+           [
+            1205,
+            4031
+           ],
+           [
+            1440,
+            4046
+           ],
+           [
+            1580,
+            4516
+           ],
+           [
+            1585,
+            4661
+           ],
+           [
+            1585,
+            4501
+           ],
+           [
+            1705,
+            4376
+           ],
+           [
+            2200,
+            4626
+           ],
+           [
+            2240,
+            4721
+           ],
+           [
+            2205,
+            4616
+           ],
+           [
+            2265,
+            4541
+           ]
+          ],
+          "curves": [
+           [
+            [
+             1183,
+             2433
+            ],
+            [
+             1133,
+             2783
+            ],
+            [
+             1100,
+             3249
+            ],
+            [
+             1117,
+             3649
+            ],
+            [
+             1183,
+             3983
+            ],
+            [
+             1267,
+             4216
+            ],
+            [
+             1400,
+             4416
+            ],
+            [
+             1633,
+             4533
+            ],
+            [
+             1900,
+             4599
+            ],
+            [
+             2167,
+             4599
+            ],
+            [
+             2417,
+             4549
+            ],
+            [
+             2500,
+             4483
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1b": 85.1,
+          "0.3a": 80.9,
+          "0.3b": 73.8,
+          "0.5a": 97.7,
+          "0.5b": 66.5,
+          "0.7a": 61.4,
+          "0.7b": 72.8,
+          "0.9a": 78.5,
+          "0.9b": 40
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/licenses/by/4.0/",
+         "rightsHolder": "The University of Texas at Austin",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
+        }
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+     }
     }
    }
   }
@@ -1251,14 +1621,16 @@
         "unit": "deg",
         "structure": "{structure.leaf-rachis}",
         "measurements": [
-         "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
+         "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
         ],
         "aggregate": "per-image median, then median across images",
         "minimumImages": 5,
-        "n": 1,
-        "q1": 76,
-        "q3": 76,
-        "iqr": 0,
+        "n": 3,
+        "q1": 74.9,
+        "q3": 77.8,
+        "iqr": 2.9,
         "measuredMedian": 76
        }
       }

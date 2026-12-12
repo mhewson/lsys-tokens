@@ -1,5 +1,5 @@
 {
- "about": "Edited by people (#22, docs/MEASUREMENT.md). One entry per landmark file. file: path under sources/measurements/; quantity; image: the media identifier IRI as GBIF gives it; protocol: the docs/MEASUREMENT.md version followed; rendition: what was annotated (name, width, height in pixels; TPS y counts up from the bottom of it); annotator; on: date; note.",
+ "about": "Edited by people (#22, docs/MEASUREMENT.md). One entry per landmark file. file: path under sources/measurements/; quantity; image: the media identifier IRI as GBIF gives it; protocol: the docs/MEASUREMENT.md version followed; rendition: what was annotated (name; url of that rendition; width, height in pixels, TPS y counts up from the bottom of it; bytes and sha256 of the file; fingerprinted: the date those were taken, #49. Instead of bytes and sha256, unfingerprinted: why not); annotator; on: date; note.",
  "annotations": [
   {
    "file": "landmarks/frond-spread/inat-604893131.claude.tps",
@@ -8,8 +8,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/medium.jpg",
     "width": 376,
-    "height": 500
+    "height": 500,
+    "bytes": 223203,
+    "sha256": "d0ed6e96b4dec145f7e23a6ed5c927ab6c5724ff1ca26e07abcedec726db84b6",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11",
@@ -22,8 +26,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/medium.jpg",
     "width": 376,
-    "height": 500
+    "height": 500,
+    "bytes": 221405,
+    "sha256": "db6f9b1393e61c12ed55a0efb943375aac0c83bb2494e01ec8638cbec8070a51",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11",
@@ -36,8 +44,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/medium.jpg",
     "width": 376,
-    "height": 500
+    "height": 500,
+    "bytes": 149285,
+    "sha256": "dbc28bac1ca2ca528eaa5778d146318c29cccd491fc580842df1b862374fcda5",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11",
@@ -50,8 +62,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/medium.jpg",
     "width": 376,
-    "height": 500
+    "height": 500,
+    "bytes": 149039,
+    "sha256": "dcc8e9a1ea4671be579673aa1760fc956b2647dc9a944d6ced9eba2c72b5dc35",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11",
@@ -64,8 +80,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist large",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/large.jpg",
     "width": 771,
-    "height": 1024
+    "height": 1024,
+    "bytes": 382342,
+    "sha256": "3bca5bdfb79611b932ce79b34a917a5e1e3e0f547b8e8523035bd34fc6d54870",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-11",
@@ -78,8 +98,12 @@
    "protocol": "1",
    "rendition": {
     "name": "original scan",
+    "url": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
     "width": 3840,
-    "height": 5760
+    "height": 5760,
+    "bytes": 4679245,
+    "sha256": "ee7b125c5a2b2e212d2a4dbb090763406dc9344d127b11088312d35fe3053d0d",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -92,8 +116,12 @@
    "protocol": "1",
    "rendition": {
     "name": "original scan",
+    "url": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
     "width": 3744,
-    "height": 5616
+    "height": 5616,
+    "bytes": 9466640,
+    "sha256": "d9cfddd8a2a7f4da13b67cfbd053bf5c34a30f371307ca71432ea42907db2a81",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -106,8 +134,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/medium.jpg",
     "width": 500,
-    "height": 375
+    "height": 375,
+    "bytes": 369041,
+    "sha256": "4b4da020a85b35ceaa32143d6409267325f8dcc9c477211a69c316a03f060d19",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -120,8 +152,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 207613,
+    "sha256": "28af596eea48ddeae58d62c99246c6fc255a666609d2d10468ca827f045861cc",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -134,8 +170,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 382042,
+    "sha256": "e44ec183ecdaee1e45c7c1e2791d747840cd3ca05a4c5c1b949f23f8977847ea",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -148,8 +188,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/medium.jpg",
     "width": 500,
-    "height": 400
+    "height": 400,
+    "bytes": 399153,
+    "sha256": "800850dc994086212bd32ce3d2740aad4d89c42614799b9ce7afef091d355ad7",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -162,8 +206,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258530/medium.jpg",
     "width": 500,
-    "height": 375
+    "height": 375,
+    "bytes": 355573,
+    "sha256": "d35da3e635424db6b3581d64998471befacb2568182e98981b9e507309f57e0c",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -176,8 +224,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 226086,
+    "sha256": "42020f11463d63df02b7658d32f62f040be3f1bb97bac579af320f0cd58d71d7",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -190,8 +242,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 357694,
+    "sha256": "aac8aea6d7880f54d76693b0c1bfcc05a635cc81f502dab38db60286b3038da6",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -204,8 +260,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 225872,
+    "sha256": "22654c5eb2f33d89f3ac74e49119e867f3ee440f718c826855dbedd885f9a459",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -218,8 +278,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 367761,
+    "sha256": "ca53e99887f8a6a42aa73c8c6b4bfd625d98307e880cce8530449eb7b7a48435",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -232,8 +296,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 375049,
+    "sha256": "1e6812b017eff9a9c665c81f75041ee1951f911c79f16e9d48cb8c9d6afa3086",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -246,8 +314,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/medium.jpg",
     "width": 375,
-    "height": 500
+    "height": 500,
+    "bytes": 356899,
+    "sha256": "1797f5257ba8b11a79a8b4a8c5be3503e59b9f9cfad7db2c0b73897b66f0b741",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -260,8 +332,12 @@
    "protocol": "1",
    "rendition": {
     "name": "iNaturalist medium",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/medium.jpg",
     "width": 376,
-    "height": 500
+    "height": 500,
+    "bytes": 229307,
+    "sha256": "68d0e5d677c8b3e4f9bee5a9ff80197739c6752bf1451251d7103fd11532e10d",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -274,8 +350,12 @@
    "protocol": "1",
    "rendition": {
     "name": "original scan",
+    "url": "https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg",
     "width": 3648,
-    "height": 5472
+    "height": 5472,
+    "bytes": 8024337,
+    "sha256": "a9131093be596d519a52d7bde8afa0b2f0ee166b3859520fc685bc9566d0d91b",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
@@ -288,8 +368,12 @@
    "protocol": "1",
    "rendition": {
     "name": "original scan",
+    "url": "https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif",
     "width": 3626,
-    "height": 5243
+    "height": 5243,
+    "bytes": 2541316,
+    "sha256": "22f00442a234a7e97dafcb7574db05f56cebb9ef4b89ad6cba53878d0a2a51d3",
+    "fingerprinted": "2026-12-12"
    },
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",

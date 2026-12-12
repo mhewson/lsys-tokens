@@ -35,6 +35,7 @@ flowchart LR
 | only check canonical | `npm run validate` |
 | only re-run the checks (outside-archive round trip, validator conformance fixtures) | `npm run check` |
 | check that context files and the router match the repo | `npm run context-check` |
+| check that every measured image is still the file that was measured (downloads them all; ask the owner) | `npm run check:images` |
 | see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
 
 Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).

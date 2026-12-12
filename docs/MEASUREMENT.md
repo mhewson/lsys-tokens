@@ -11,7 +11,9 @@ Protocol version: **1**. An annotation names the version it followed (`annotatio
 - **Walk:** an image counts only if every image before it in the order is counted or rejected. The first unscreened image stops the walk: annotations after it are kept and computed but do not count. An image on a host this session may not reach stays unscreened, so the walk waits for it rather than skipping it.
 
 ## 2. Landmarks, per quantity
-Coordinates are pixels of the rendition named in `annotations.json` (`rendition`: name, width, height).
+Coordinates are pixels of the rendition named in `annotations.json` (`rendition`: name, url, width, height).
+
+**Fingerprint (#49).** Images are not committed, and remote images change (iNaturalist photos are deleted or replaced, herbaria re-host). So each `rendition` also records the file measured: `bytes`, `sha256` and the date they were taken (`fingerprinted`), or, if that is impossible, `unfingerprinted` with the reason; the validator requires one or the other. After annotating a new image, `npm run check:images -- --record` fills in its fingerprint; without `--record` it re-downloads every image and reports any that changed or went missing. It needs the network and downloads every measured image, so it is not part of `npm run all`; ask the owner first. A changed image means its landmarks no longer belong to the file a re-measurer would get: re-annotate it or record the change.
 
 ### frond-spread
 Angle between neighbouring fronds around the crown, seen from above.

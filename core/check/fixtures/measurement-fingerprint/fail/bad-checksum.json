@@ -1,0 +1,7 @@
+{
+  "about": "A checksum that isn't 64 lowercase hex digits.",
+  "patch": [
+    {"op": "set", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.sha256", "value": "D0ED6E96"}
+  ],
+  "error": "measurement needs an image fingerprint"
+}

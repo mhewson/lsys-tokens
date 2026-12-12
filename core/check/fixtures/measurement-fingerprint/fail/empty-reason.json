@@ -1,0 +1,8 @@
+{
+  "about": "unfingerprinted must say why, not be blank.",
+  "patch": [
+    {"op": "unset", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.sha256"},
+    {"op": "set", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.unfingerprinted", "value": " "}
+  ],
+  "error": "measurement needs an image fingerprint"
+}

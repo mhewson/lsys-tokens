@@ -6,6 +6,7 @@ from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
+SHA256 = re.compile(r"[0-9a-f]{64}")
 GRAMMAR_SAFE = set("[]'")  # non-letter symbols that are not turns
 
 
@@ -66,6 +67,12 @@ def check(records):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
+            rd = r["context"].get("rendition") or {}  # image fingerprint (#49, docs/MEASUREMENT.md)
+            printed = (isinstance(rd.get("sha256"), str) and SHA256.fullmatch(rd["sha256"])
+                       and isinstance(rd.get("bytes"), int) and rd["bytes"] > 0 and rd.get("url") and rd.get("fingerprinted"))
+            if not printed and not (isinstance(rd.get("unfingerprinted"), str) and rd["unfingerprinted"].strip()):
+                errs.append(f"{r['id']}: measurement needs an image fingerprint (rendition url, bytes, sha256, "
+                            "fingerprinted) or rendition.unfingerprinted saying why not")
             try: got = angles.compute(r["context"].get("quantity"), r["context"].get("landmarks") or {"landmarks": [], "curves": []})
             except (angles.ProtocolError, IndexError, TypeError) as e:
                 errs.append(f"{r['id']}: landmarks do not follow the protocol: {e}"); continue

@@ -31,10 +31,12 @@ flowchart LR
 | I want to… | Run |
 |---|---|
 | rebuild everything from the committed snapshots (offline) | `npm run all` |
-| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`, `measurements`, `dwca`), then `npm run all` |
+| refresh a source from the internet | `npm run fetch -- gbif` (or `po`, `dwc`, `measurements`, `dwca`, `environment`), then `npm run all` |
 | only check canonical | `npm run validate` |
 | only re-run the checks (outside-archive round trip, validator conformance fixtures) | `npm run check` |
 | check that context files and the router match the repo | `npm run context-check` |
+| run the L-Py export in real L-Py (needs `openalea.lpy` from conda-forge; see `core/check/lpy_run.py`) | `npm run check:lpy` |
+| check that every measured image is still the file that was measured (downloads them all; ask the owner) | `npm run check:images` |
 | see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
 
 Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).
@@ -56,6 +58,7 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 ## Honest status
 - Structure terms, Darwin Core fields, taxa and occurrences come from public sources (`status: active`).
 - Sword fern's two angles are being measured under a written protocol ([MEASUREMENT](docs/MEASUREMENT.md)): frond-spread from 4 images, pinna-insertion from 3, so both stay `unverified` until 5 images count. All L-system grammars, angles, iterations and the hand aliases (rachis, frond, pinna, pinnule, needle) are hand estimates or judgement calls (`status: unverified`). They are not measured data. The validator refuses to mark a hand value `active`; a value turns `active` only as the aggregate of at least 5 images' computed measurements (`core/sources/measurements/`).
+- Environment covariates (annual mean temperature, annual precipitation, soil pH) for each measured occurrence are grid-cell values from SoilGrids 2.0 (250 m) and one CMIP6 model via Open-Meteo (10 km, modelled 1991–2020 normals), not site measurements (`environment` records, `dist/tables/covariates.csv`).
 - Qualities, named states and plant descriptors are hand judgement (`unverified`), each state citing an ontology term; the validator checks every grammar against the states its plant claims.
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 

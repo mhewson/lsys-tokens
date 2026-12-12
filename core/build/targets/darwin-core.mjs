@@ -1,12 +1,49 @@
-// Darwin Core archive: occurrence.csv + meta.xml + eml.xml, as a folder and as archive.zip.
+// Darwin Core archive: occurrence.csv (core) + measurementorfact.csv (extension, #32) + meta.xml + eml.xml,
+// as a folder and as archive.zip.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { parseCSV, toCSV, xmlEsc, zipStore } from '../lib.mjs';
+import { parseCSV, refId, toCSV, xmlEsc, zipStore } from '../lib.mjs';
 
 const REPO = 'https://github.com/mhewson/lsys-tokens';
+const DWC = 'http://rs.tdwg.org/dwc/terms/';
+// MeasurementOrFact columns after coreid; all are Darwin Core terms (http://rs.tdwg.org/dwc/terms/<name>).
+const MOF = ['measurementID', 'measurementType', 'measurementTypeID', 'measurementValue', 'measurementAccuracy', 'measurementUnit',
+  'measurementDeterminedBy', 'measurementDeterminedDate', 'measurementMethod', 'measurementRemarks'];
+// A quality's ontology term goes into measurementTypeID only when it names the same quantity (docs/DECISIONS.md 0029).
+const SAME = new Set(['skos:exactMatch', 'skos:closeMatch']);
+
+/** One MeasurementOrFact row per `measurement` record, linked to its occurrence by the GBIF key in its sources. */
+function measurementRows({ ofKind, byId }, occurrenceByKey) {
+  return ofKind('measurement').map(m => {
+    const gbif = m.sources.find(s => s.system === 'GBIF');
+    const occ = gbif && occurrenceByKey.get(gbif.id);
+    if (!occ) throw new Error(`darwin-core: ${m.id} has no occurrence record (GBIF ${gbif?.id})`);
+    const c = m.context, param = byId.get(refId(c.parameter)), quality = param && byId.get(refId(param.context.quality));
+    const typeId = quality?.sources.find(s => SAME.has(s.match))?.iri ?? '';
+    const name = param.label.startsWith('angle.') ? `${param.label.slice(6).replace(/-/g, ' ')} angle` : param.label;
+    const u = c.uncertainty;
+    return {
+      coreid: occ.context.dwc.occurrenceID,
+      measurementID: m.id,
+      measurementType: name,
+      measurementTypeID: typeId,
+      measurementValue: m.value,
+      measurementAccuracy: u ? u.value : '',
+      measurementUnit: c.unit,
+      measurementDeterminedBy: m.provenance.iss,
+      measurementDeterminedDate: m.provenance.iat,
+      measurementMethod: [`${m.definition}: angles computed from TPS landmarks, value is the median of the parts (${REPO}/blob/main/docs/MEASUREMENT.md)`,
+        u ? `accuracy: ${u.method}${u.note ? ` (${u.note})` : ''}` : ''].filter(Boolean).join('; '),
+      measurementRemarks: [`image ${c.image}`, c.rendition ? `measured on ${c.rendition.name} ${c.rendition.width}x${c.rendition.height}` : '',
+        `licence ${c.licence}`, c.rightsHolder ? `rights holder ${c.rightsHolder}` : '', `status ${m.status}`,
+        c.counted ? 'counted' : 'not counted', quality ? `quality ${quality.id} (${quality.label})` : '', c.note ? `note: ${c.note}` : '']
+        .filter(Boolean).join('; '),
+    };
+  });
+}
 
 /** Dataset metadata (EML 2.1.1, GBIF profile). Only canonical data, no timestamps. */
-function eml({ manifest, ofKind, rows }) {
+function eml({ manifest, ofKind, rows, mof }) {
   const taxa = ofKind('taxon');
   const party = tag => `  <${tag}>
    <organizationName>lsys-tokens</organizationName>
@@ -21,10 +58,10 @@ ${party('creator')}
 ${party('metadataProvider')}
   <language>en</language>
   <abstract>
-   <para>${rows.length} occurrence records of ${taxa.length} taxa, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source.</para>
+   <para>${rows.length} occurrence records of ${taxa.length} taxa, and ${mof.length} measurements of them in the MeasurementOrFact extension, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source; measurements are computed from landmarks placed on openly licensed images (docs/MEASUREMENT.md).</para>
   </abstract>
   <intellectualRights>
-   <para>Each record keeps the licence and citation requirements of the dataset it came from; see the sources listed under methods.</para>
+   <para>Each record carries its own licence, rights holder and citation (columns license, rightsHolder, bibliographicCitation) exactly as its source gave them, and keeps the citation requirements of the dataset it came from; see the sources listed under methods. Where a row and its dataset disagree, the row value is exported as received.</para>
   </intellectualRights>
   <taxonomicCoverage>
 ${taxa.map(t => `   <taxonomicClassification>
@@ -48,13 +85,20 @@ ${sources.map(([name, s]) => `   <methodStep>
 export default {
   id: 'darwin-core',
   audience: 'Biodiversity tools (GBIF IPT, R rgbif/finch, OpenRefine, any DwC-A reader)',
-  formats: ['occurrence.csv', 'meta.xml (DwC-A descriptor)', 'eml.xml (dataset metadata)', 'archive.zip (the three files as a DwC-A; fixed timestamps)'],
-  run({ ofKind, manifest, out }) {
+  formats: ['occurrence.csv', 'measurementorfact.csv (MeasurementOrFact extension: one row per measurement record, linked by occurrenceID)',
+    'meta.xml (DwC-A descriptor)', 'eml.xml (dataset metadata)', 'archive.zip (the four files as a DwC-A; fixed timestamps)'],
+  run({ ofKind, byId, manifest, out }) {
     const fields = ofKind('field').sort((a, b) => a.context.column - b.context.column);
     const cols = fields.map(f => f.sources[0].id);
-    const rows = ofKind('occurrence').map(o => o.context.dwc);
+    if (cols[0] !== 'occurrenceID') throw new Error('darwin-core: occurrenceID must be the first column (the core id)');
+    const occs = ofKind('occurrence');
+    const rows = occs.map(o => o.context.dwc);
+    const occurrenceByKey = new Map(occs.flatMap(o => o.sources.filter(s => s.system === 'GBIF').map(s => [s.id, o])));
+    const mof = measurementRows({ ofKind, byId }, occurrenceByKey);
+    const mofCols = ['coreid', ...MOF];
     const files = {
       'occurrence.csv': toCSV(cols, rows),
+      'measurementorfact.csv': toCSV(mofCols, mof),
       'meta.xml': `<?xml version="1.0" encoding="UTF-8"?>
 <archive xmlns="http://rs.tdwg.org/dwc/text/" metadata="eml.xml">
  <core encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="1" rowType="http://rs.tdwg.org/dwc/terms/Occurrence">
@@ -62,9 +106,14 @@ export default {
   <id index="0"/>
 ${fields.map((f, i) => `  <field index="${i}" term="${f.value}"/>`).join('\n')}
  </core>
+ <extension encoding="UTF-8" fieldsTerminatedBy="," linesTerminatedBy="\\n" fieldsEnclosedBy="&quot;" ignoreHeaderLines="1" rowType="${DWC}MeasurementOrFact">
+  <files><location>measurementorfact.csv</location></files>
+  <coreid index="0"/>
+${MOF.map((t, i) => `  <field index="${i + 1}" term="${DWC}${t}"/>`).join('\n')}
+ </extension>
 </archive>
 `,
-      'eml.xml': eml({ manifest, ofKind, rows }),
+      'eml.xml': eml({ manifest, ofKind, rows, mof }),
     };
     for (const [name, text] of Object.entries(files)) writeFileSync(join(out, name), text);
     writeFileSync(join(out, 'archive.zip'), zipStore(Object.entries(files)));
@@ -72,6 +121,14 @@ ${fields.map((f, i) => `  <field index="${i}" term="${f.value}"/>`).join('\n')}
     const back = parseCSV(readFileSync(join(out, 'occurrence.csv'), 'utf8'));
     const same = back.length === rows.length && rows.every((r, i) => cols.every(c => String(r[c] ?? '') === back[i][c]));
     if (!same) throw new Error('darwin-core: occurrence.csv does not round-trip');
-    return [...Object.keys(files), 'archive.zip', `round-trip ok (${rows.length} rows)`];
+    // the extension reads back identically, and every row links to exactly one core row
+    const ids = back.map(r => r.occurrenceID);
+    if (ids.some(id => !id) || new Set(ids).size !== ids.length) throw new Error('darwin-core: occurrenceID is empty or repeated');
+    const backM = parseCSV(readFileSync(join(out, 'measurementorfact.csv'), 'utf8'));
+    const sameM = backM.length === mof.length && mof.every((r, i) => mofCols.every(c => String(r[c] ?? '') === backM[i][c]));
+    if (!sameM) throw new Error('darwin-core: measurementorfact.csv does not round-trip');
+    const core = new Set(ids), orphan = backM.find(r => !core.has(r.coreid));
+    if (orphan) throw new Error(`darwin-core: ${orphan.measurementID} links to no occurrence (${orphan.coreid})`);
+    return [...Object.keys(files), 'archive.zip', `round-trip ok (${rows.length} rows; ${mof.length} measurements, all linked)`];
   },
 };

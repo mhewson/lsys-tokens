@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.8",
+ "schemaVersion": "0.9",
  "sources": {
   "po": {
    "url": "http://purl.obolibrary.org/obo/po.obo",
@@ -28,6 +28,13 @@
    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
    "citation": "Verlinde S (2026). University of Washington, Bothell Vascular Plant Herbarium. Version 1.44. Consortium of Pacific Northwest Herbaria. Occurrence dataset. https://ipt.pnwherbaria.org/resource?r=uwb&v=1.44"
   },
+  "environment": {
+   "url": "https://rest.isric.org/soilgrids/v2.0/properties/query ; https://climate-api.open-meteo.com/v1/climate",
+   "version": "SoilGrids 2.0; Open-Meteo climate API MRI_AGCM3_2_S 1991-01-01/2020-12-31",
+   "retrieved": "2026-12-12T16:26:06Z",
+   "license": "CC BY 4.0 (both datasets)",
+   "citation": "Poggio, L. et al. (2021) SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty. SOIL 7, 217-240. https://doi.org/10.5194/soil-7-217-2021 | Open-Meteo (https://open-meteo.com/), CMIP6 HighResMIP MRI-AGCM3-2-S (Mizuta, R. et al., MRI MRI-AGCM3-2-S model output prepared for CMIP6 HighResMIP, Earth System Grid Federation, https://doi.org/10.22033/ESGF/CMIP6.6942). Modelled climate, not station observations."
+  },
   "hand": {
    "url": null,
    "version": "edited in place",
@@ -36,6 +43,7 @@
  },
  "files": [
   "alias.json",
+  "environment.json",
   "field.json",
   "measurement.json",
   "occurrence.json",

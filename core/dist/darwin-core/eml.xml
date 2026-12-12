@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" packageId="lsys-tokens/darwin-core/schema-0.8" system="https://github.com/mhewson/lsys-tokens" scope="system" xml:lang="en">
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" packageId="lsys-tokens/darwin-core/schema-0.9" system="https://github.com/mhewson/lsys-tokens" scope="system" xml:lang="en">
  <dataset>
   <title xml:lang="en">lsys-tokens: occurrences of the modelled plant taxa</title>
   <creator>
@@ -12,10 +12,10 @@
   </metadataProvider>
   <language>en</language>
   <abstract>
-   <para>21 occurrence records of 3 taxa, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source.</para>
+   <para>41 occurrence records of 3 taxa, and 21 measurements of them in the MeasurementOrFact extension, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source; measurements are computed from landmarks placed on openly licensed images (docs/MEASUREMENT.md).</para>
   </abstract>
   <intellectualRights>
-   <para>Each record keeps the licence and citation requirements of the dataset it came from; see the sources listed under methods.</para>
+   <para>Each record carries its own licence, rights holder and citation (columns license, rightsHolder, bibliographicCitation) exactly as its source gave them, and keeps the citation requirements of the dataset it came from; see the sources listed under methods. Where a row and its dataset disagree, the row value is exported as received.</para>
   </intellectualRights>
   <taxonomicCoverage>
    <taxonomicClassification>
@@ -59,6 +59,11 @@
    <methodStep>
     <description>
      <para>Source dwca: https://ipt.pnwherbaria.org/archive.do?r=uwb (uwb v1.44), licence http://creativecommons.org/licenses/by/4.0/legalcode. Cite as: Verlinde S (2026). University of Washington, Bothell Vascular Plant Herbarium. Version 1.44. Consortium of Pacific Northwest Herbaria. Occurrence dataset. https://ipt.pnwherbaria.org/resource?r=uwb&amp;v=1.44</para>
+    </description>
+   </methodStep>
+   <methodStep>
+    <description>
+     <para>Source environment: https://rest.isric.org/soilgrids/v2.0/properties/query ; https://climate-api.open-meteo.com/v1/climate (SoilGrids 2.0; Open-Meteo climate API MRI_AGCM3_2_S 1991-01-01/2020-12-31), licence CC BY 4.0 (both datasets). Cite as: Poggio, L. et al. (2021) SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty. SOIL 7, 217-240. https://doi.org/10.5194/soil-7-217-2021 | Open-Meteo (https://open-meteo.com/), CMIP6 HighResMIP MRI-AGCM3-2-S (Mizuta, R. et al., MRI MRI-AGCM3-2-S model output prepared for CMIP6 HighResMIP, Earth System Grid Federation, https://doi.org/10.22033/ESGF/CMIP6.6942). Modelled climate, not station observations.</para>
     </description>
    </methodStep>
   </methods>

@@ -8,7 +8,9 @@ ISS = "tdwg/dwc"
 # Terms our occurrence records carry, in export column order (occurrenceID first: it is the row id).
 USED = ["occurrenceID", "basisOfRecord", "scientificName", "taxonID", "taxonRank", "kingdom",
         "family", "genus", "countryCode", "stateProvince", "decimalLatitude",
-        "decimalLongitude", "eventDate", "institutionCode"]
+        "decimalLongitude", "eventDate", "institutionCode",
+        # Rights travel with each record (#36): dcterms terms, in the DwC term list as recommended.
+        "license", "rightsHolder", "bibliographicCitation"]
 
 
 def fetch():

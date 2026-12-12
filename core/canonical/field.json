@@ -26,6 +26,30 @@
    }
   },
   {
+   "id": "field.dwc.bibliographicCitation",
+   "label": "Bibliographic Citation",
+   "kind": "field",
+   "value": "http://purl.org/dc/terms/bibliographicCitation",
+   "type": "iri",
+   "definition": "A bibliographic reference for the resource.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "bibliographicCitation",
+     "iri": "http://purl.org/dc/terms/bibliographicCitation"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2008-01-14",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 16
+   }
+  },
+  {
    "id": "field.dwc.countryCode",
    "label": "Country Code",
    "kind": "field",
@@ -218,6 +242,30 @@
    }
   },
   {
+   "id": "field.dwc.license",
+   "label": "License",
+   "kind": "field",
+   "value": "http://purl.org/dc/terms/license",
+   "type": "iri",
+   "definition": "A legal document giving official permission to do something with the resource.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "license",
+     "iri": "http://purl.org/dc/terms/license"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2008-01-14",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 14
+   }
+  },
+  {
    "id": "field.dwc.occurrenceID",
    "label": "Occurrence ID",
    "kind": "field",
@@ -239,6 +287,30 @@
    "status": "active",
    "context": {
     "column": 0
+   }
+  },
+  {
+   "id": "field.dwc.rightsHolder",
+   "label": "Rights Holder",
+   "kind": "field",
+   "value": "http://purl.org/dc/terms/rightsHolder",
+   "type": "iri",
+   "definition": "A person or organization owning or managing rights over the resource.",
+   "sources": [
+    {
+     "system": "DwC",
+     "id": "rightsHolder",
+     "iri": "http://purl.org/dc/terms/rightsHolder"
+    }
+   ],
+   "provenance": {
+    "iss": "tdwg/dwc",
+    "iat": "2008-01-14",
+    "retrieved": null
+   },
+   "status": "active",
+   "context": {
+    "column": 15
    }
   },
   {

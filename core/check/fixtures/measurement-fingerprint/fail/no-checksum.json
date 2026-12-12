@@ -1,0 +1,7 @@
+{
+  "about": "A measurement whose image has no checksum and no reason for it.",
+  "patch": [
+    {"op": "unset", "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude", "path": "context.rendition.sha256"}
+  ],
+  "error": "measurement needs an image fingerprint"
+}

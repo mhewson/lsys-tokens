@@ -181,6 +181,33 @@
     },
     "key": "{field.dwc.basisOfRecord}"
    },
+   "bibliographicCitation": {
+    "$value": "http://purl.org/dc/terms/bibliographicCitation",
+    "$description": "A bibliographic reference for the resource.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "iri",
+      "kind": "field",
+      "sources": [
+       {
+        "system": "DwC",
+        "id": "bibliographicCitation",
+        "iri": "http://purl.org/dc/terms/bibliographicCitation"
+       }
+      ],
+      "provenance": {
+       "iss": "tdwg/dwc",
+       "iat": "2008-01-14",
+       "retrieved": null
+      },
+      "status": "active",
+      "context": {
+       "column": 16
+      }
+     }
+    },
+    "key": "{field.dwc.bibliographicCitation}"
+   },
    "countryCode": {
     "$value": "http://rs.tdwg.org/dwc/terms/countryCode",
     "$description": "The standard code for the country in which the dcterms:Location occurs.",
@@ -397,6 +424,33 @@
     },
     "key": "{field.dwc.kingdom}"
    },
+   "license": {
+    "$value": "http://purl.org/dc/terms/license",
+    "$description": "A legal document giving official permission to do something with the resource.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "iri",
+      "kind": "field",
+      "sources": [
+       {
+        "system": "DwC",
+        "id": "license",
+        "iri": "http://purl.org/dc/terms/license"
+       }
+      ],
+      "provenance": {
+       "iss": "tdwg/dwc",
+       "iat": "2008-01-14",
+       "retrieved": null
+      },
+      "status": "active",
+      "context": {
+       "column": 14
+      }
+     }
+    },
+    "key": "{field.dwc.license}"
+   },
    "occurrenceID": {
     "$value": "http://rs.tdwg.org/dwc/terms/occurrenceID",
     "$description": "An identifier for a dwc:Occurrence (as opposed to a particular digital record of a dwc:Occurrence).",
@@ -423,6 +477,33 @@
      }
     },
     "key": "{field.dwc.occurrenceID}"
+   },
+   "rightsHolder": {
+    "$value": "http://purl.org/dc/terms/rightsHolder",
+    "$description": "A person or organization owning or managing rights over the resource.",
+    "$extensions": {
+     "org.lsys": {
+      "type": "iri",
+      "kind": "field",
+      "sources": [
+       {
+        "system": "DwC",
+        "id": "rightsHolder",
+        "iri": "http://purl.org/dc/terms/rightsHolder"
+       }
+      ],
+      "provenance": {
+       "iss": "tdwg/dwc",
+       "iat": "2008-01-14",
+       "retrieved": null
+      },
+      "status": "active",
+      "context": {
+       "column": 15
+      }
+     }
+    },
+    "key": "{field.dwc.rightsHolder}"
    },
    "scientificName": {
     "$value": "http://rs.tdwg.org/dwc/terms/scientificName",
@@ -573,8 +654,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 225872,
+          "sha256": "22654c5eb2f33d89f3ac74e49119e867f3ee440f718c826855dbedd885f9a459",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -632,12 +717,19 @@
           23.2,
           116.6
          ],
+         "uncertainty": {
+          "value": 10.8,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Alex Melnychuk",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above; lower fronds partly withered but followable"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
@@ -679,8 +771,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 375049,
+          "sha256": "1e6812b017eff9a9c665c81f75041ee1951f911c79f16e9d48cb8c9d6afa3086",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -733,12 +829,19 @@
           39.1,
           91.5
          ],
+         "uncertainty": {
+          "value": 13.7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
          "rightsHolder": "Ethan Schovanek",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604571451.claude}"
@@ -780,8 +883,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/medium.jpg",
           "width": 376,
-          "height": 500
+          "height": 500,
+          "bytes": 149285,
+          "sha256": "dbc28bac1ca2ca528eaa5778d146318c29cccd491fc580842df1b862374fcda5",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -839,12 +946,19 @@
           24.3,
           58.9
          ],
+         "uncertainty": {
+          "value": 5.6,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "crown partly hidden; centre placed where the rachises converge"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}"
@@ -886,8 +1000,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/medium.jpg",
           "width": 376,
-          "height": 500
+          "height": 500,
+          "bytes": 221405,
+          "sha256": "db6f9b1393e61c12ed55a0efb943375aac0c83bb2494e01ec8638cbec8070a51",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -960,12 +1078,19 @@
           21.7,
           22.2
          ],
+         "uncertainty": {
+          "value": 6.1,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "#20 image, re-annotated under protocol 1"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}"
@@ -1007,8 +1132,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/medium.jpg",
           "width": 376,
-          "height": 500
+          "height": 500,
+          "bytes": 223203,
+          "sha256": "d0ed6e96b4dec145f7e23a6ed5c927ab6c5724ff1ca26e07abcedec726db84b6",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1071,12 +1200,19 @@
           31.3,
           35.2
          ],
+         "uncertainty": {
+          "value": 1.7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": ""
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}"
@@ -1118,8 +1254,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 382042,
+          "sha256": "e44ec183ecdaee1e45c7c1e2791d747840cd3ca05a4c5c1b949f23f8977847ea",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1167,12 +1307,19 @@
           136.4,
           112.1
          ],
+         "uncertainty": {
+          "value": 29.4,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
          "rightsHolder": "Ethan Schovanek",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant on moss seen from above; fronds lie flat"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604910220.claude}"
@@ -1214,8 +1361,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604920255/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 207613,
+          "sha256": "28af596eea48ddeae58d62c99246c6fc255a666609d2d10468ca827f045861cc",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1268,12 +1419,19 @@
           68,
           34.4
          ],
+         "uncertainty": {
+          "value": 9.6,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Thomas Koffel",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above at the foot of a trunk; crown centre visible"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-604920255.claude}"
@@ -1315,8 +1473,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 367761,
+          "sha256": "ca53e99887f8a6a42aa73c8c6b4bfd625d98307e880cce8530449eb7b7a48435",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1389,12 +1551,19 @@
           33.2,
           31.3
          ],
+         "uncertainty": {
+          "value": 6.7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Nathan Odgers",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-605796894.claude}"
@@ -1436,8 +1605,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/medium.jpg",
           "width": 376,
-          "height": 500
+          "height": 500,
+          "bytes": 149039,
+          "sha256": "dcc8e9a1ea4671be579673aa1760fc956b2647dc9a944d6ced9eba2c72b5dc35",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1500,12 +1673,19 @@
           32.7,
           36.3
          ],
+         "uncertainty": {
+          "value": 2.3,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "#20 image, re-annotated under protocol 1"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
@@ -1547,8 +1727,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 356899,
+          "sha256": "1797f5257ba8b11a79a8b4a8c5be3503e59b9f9cfad7db2c0b73897b66f0b741",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1606,12 +1790,19 @@
           20.3,
           32.4
          ],
+         "uncertainty": {
+          "value": 6.2,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above in ivy; crown centre partly hidden, placed where the rachises converge"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-610992519.claude}"
@@ -1653,8 +1844,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/medium.jpg",
           "width": 500,
-          "height": 375
+          "height": 375,
+          "bytes": 369041,
+          "sha256": "4b4da020a85b35ceaa32143d6409267325f8dcc9c477211a69c316a03f060d19",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1717,12 +1912,19 @@
           24.1,
           24.7
          ],
+         "uncertainty": {
+          "value": 6.3,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above; crown centre visible"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-611217163.claude}"
@@ -1764,8 +1966,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 357694,
+          "sha256": "aac8aea6d7880f54d76693b0c1bfcc05a635cc81f502dab38db60286b3038da6",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1808,12 +2014,19 @@
           46.7,
           85.3
          ],
+         "uncertainty": {
+          "value": 11.9,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant on a slope, seen from above"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-620085390.claude}"
@@ -1855,8 +2068,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/medium.jpg",
           "width": 376,
-          "height": 500
+          "height": 500,
+          "bytes": 229307,
+          "sha256": "68d0e5d677c8b3e4f9bee5a9ff80197739c6752bf1451251d7103fd11532e10d",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -1939,12 +2156,19 @@
           31.7,
           35.4
          ],
+         "uncertainty": {
+          "value": 5,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Tom and T Herman",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "large crown seen from above; frond tips run out of frame"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-621935164.claude}"
@@ -1986,8 +2210,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258530/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674258530/medium.jpg",
           "width": 500,
-          "height": 375
+          "height": 375,
+          "bytes": 355573,
+          "sha256": "d35da3e635424db6b3581d64998471befacb2568182e98981b9e507309f57e0c",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -2085,12 +2313,19 @@
           8.8,
           12.5
          ],
+         "uncertainty": {
+          "value": 6.6,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "large crown seen obliquely from above; fronds crowded on the far side"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-674258530.claude}"
@@ -2132,8 +2367,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/medium.jpg",
           "width": 500,
-          "height": 400
+          "height": 400,
+          "bytes": 399153,
+          "sha256": "800850dc994086212bd32ce3d2740aad4d89c42614799b9ce7afef091d355ad7",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -2176,12 +2415,19 @@
           61.2,
           22.8
          ],
+         "uncertainty": {
+          "value": 15.1,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Casey H. Richart",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant at the foot of a trunk, seen from above; old fronds lie under it"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-720773489.claude}"
@@ -2223,8 +2469,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/original.jpg",
          "rendition": {
           "name": "iNaturalist medium",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/medium.jpg",
           "width": 375,
-          "height": 500
+          "height": 500,
+          "bytes": 226086,
+          "sha256": "42020f11463d63df02b7658d32f62f040be3f1bb97bac579af320f0cd58d71d7",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -2272,12 +2522,19 @@
           18.7,
           81.9
          ],
+         "uncertainty": {
+          "value": 20,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Peter L Achuff",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above; a dead brown frond is not counted"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.frond-spread.inat-727495988.claude}"
@@ -2321,8 +2578,12 @@
          "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
          "rendition": {
           "name": "original scan",
+          "url": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg",
           "width": 3840,
-          "height": 5760
+          "height": 5760,
+          "bytes": 4679245,
+          "sha256": "ee7b125c5a2b2e212d2a4dbb090763406dc9344d127b11088312d35fe3053d0d",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -2453,12 +2714,19 @@
           "0.9a": 64.8,
           "0.9b": 79.7
          },
+         "uncertainty": {
+          "value": 3.9,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
          "rightsHolder": "Botanical Research Institute of Texas",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "leftmost of three whole fronds on the sheet; at 0.1 the left-side pinnae are folded, so left missing; pressing can change angles"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
@@ -2500,8 +2768,12 @@
          "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg",
          "rendition": {
           "name": "iNaturalist large",
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/large.jpg",
           "width": 771,
-          "height": 1024
+          "height": 1024,
+          "bytes": 382342,
+          "sha256": "3bca5bdfb79611b932ce79b34a917a5e1e3e0f547b8e8523035bd34fc6d54870",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -2651,12 +2923,19 @@
           "0.9a": 64.2,
           "0.9b": 68.9
          },
+         "uncertainty": {
+          "value": 7,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "frond lying on the ground, seen from above; its base meets the crown at the top of the image, where the lowest pinnae are partly covered"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
@@ -2698,8 +2977,12 @@
          "image": "https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif",
          "rendition": {
           "name": "original scan",
+          "url": "https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif",
           "width": 3626,
-          "height": 5243
+          "height": 5243,
+          "bytes": 2541316,
+          "sha256": "22f00442a234a7e97dafcb7574db05f56cebb9ef4b89ad6cba53878d0a2a51d3",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -2827,12 +3110,19 @@
           "0.9a": 49.6,
           "0.9b": 78.9
          },
+         "uncertainty": {
+          "value": 9,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Moscow State University (copyright is managed by Dr. Alexey P. Seregin)",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
@@ -2874,8 +3164,12 @@
          "image": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
          "rendition": {
           "name": "original scan",
+          "url": "http://was.tacc.utexas.edu/fileget?coll=TEX-LL&type=O&filename=sp6720311825843632888.att.jpg",
           "width": 3744,
-          "height": 5616
+          "height": 5616,
+          "bytes": 9466640,
+          "sha256": "d9cfddd8a2a7f4da13b67cfbd053bf5c34a30f371307ca71432ea42907db2a81",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -3018,12 +3312,19 @@
           "0.9a": 78.5,
           "0.9b": 40
          },
+         "uncertainty": {
+          "value": 7.2,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "The University of Texas at Austin",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
@@ -3065,8 +3366,12 @@
          "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg",
          "rendition": {
           "name": "original scan",
+          "url": "https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg",
           "width": 3648,
-          "height": 5472
+          "height": 5472,
+          "bytes": 8024337,
+          "sha256": "a9131093be596d519a52d7bde8afa0b2f0ee166b3859520fc685bc9566d0d91b",
+          "fingerprinted": "2026-12-12"
          },
          "landmarks": {
           "landmarks": [
@@ -3208,12 +3513,19 @@
           "0.9a": 76.7,
           "0.9b": 84.1
          },
+         "uncertainty": {
+          "value": 6.8,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
          "rightsHolder": "UCSB - University of California Santa Barbara Herbarium",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "leftmost of two whole fronds on the sheet; pinna midpoints estimated where pinnae run past the crop"
-        }
+        },
+        "credits": "../credits/CREDITS.md"
        }
       },
       "key": "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
@@ -3266,11 +3578,14 @@
         "aggregate": "per-image median, then median across images",
         "minimumImages": 5,
         "n": 16,
+        "min": 18.7,
+        "max": 60.5,
         "q1": 29.4,
         "q3": 43.5,
         "iqr": 14.1,
         "handEstimate": 14
-       }
+       },
+       "credits": "../credits/CREDITS.md"
       }
      },
      "key": "{lsystem.polystichum-munitum.angle.frond-spread}"
@@ -3305,11 +3620,14 @@
         "aggregate": "per-image median, then median across images",
         "minimumImages": 5,
         "n": 5,
+        "min": 70.3,
+        "max": 93.6,
         "q1": 73.8,
         "q3": 79.7,
         "iqr": 5.9,
         "handEstimate": 14
-       }
+       },
+       "credits": "../credits/CREDITS.md"
       }
      },
      "key": "{lsystem.polystichum-munitum.angle.pinna-insertion}"

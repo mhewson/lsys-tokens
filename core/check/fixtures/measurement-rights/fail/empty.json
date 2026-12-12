@@ -1,0 +1,12 @@
+{
+  "about": "No rights holder, so the image can't be credited.",
+  "error": "measurement needs a rightsHolder",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.rightsHolder",
+      "value": ""
+    }
+  ]
+}

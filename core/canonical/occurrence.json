@@ -37,7 +37,10 @@
      "decimalLatitude": "47.862967",
      "decimalLongitude": "-122.221683",
      "eventDate": "2009-06-07",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -77,7 +80,10 @@
      "decimalLatitude": "47.76224",
      "decimalLongitude": "-122.19017",
      "eventDate": "2019-02-02",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -117,7 +123,10 @@
      "decimalLatitude": "47.759111",
      "decimalLongitude": "-122.190194",
      "eventDate": "2015-05-09",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -157,7 +166,10 @@
      "decimalLatitude": "47.760863",
      "decimalLongitude": "-122.193117",
      "eventDate": "2009-09-28",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -197,7 +209,10 @@
      "decimalLatitude": "47.759444",
      "decimalLongitude": "-122.191111",
      "eventDate": "2010-05-20",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -237,7 +252,10 @@
      "decimalLatitude": "47.786664",
      "decimalLongitude": "-122.090025",
      "eventDate": "2016-03-05",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -277,7 +295,10 @@
      "decimalLatitude": 52.757038,
      "decimalLongitude": -132.040532,
      "eventDate": "1957-08",
-     "institutionCode": "Moscow State University"
+     "institutionCode": "Moscow State University",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Moscow State University",
+     "bibliographicCitation": "Seregin A. P. (Ed.). 2026. Specimen MW0570202 from the collection \"Moscow University Herbarium\" // Depository of Live Systems (branch \"Plants\"): Electronic resource. – Moscow State University, Moscow. – Available at: https://plant.depo.mitotech.ru/open/public/item/MW0570202 (indicate access date)."
     }
    }
   },
@@ -317,7 +338,10 @@
      "decimalLatitude": 47.59787,
      "decimalLongitude": -117.04413,
      "eventDate": "2017-07-30",
-     "institutionCode": "TEX"
+     "institutionCode": "TEX",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -357,7 +381,10 @@
      "decimalLatitude": 45.763636,
      "decimalLongitude": -122.330485,
      "eventDate": "2021-06-09",
-     "institutionCode": "NEON"
+     "institutionCode": "NEON",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -397,7 +424,10 @@
      "decimalLatitude": 47.419,
      "decimalLongitude": -121.423,
      "eventDate": "2015-07-21",
-     "institutionCode": "BRIT"
+     "institutionCode": "BRIT",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Botanical Research Institute of Texas",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -437,7 +467,10 @@
      "decimalLatitude": 46.695556,
      "decimalLongitude": -121.111667,
      "eventDate": "2022-08-08",
-     "institutionCode": ""
+     "institutionCode": "",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Missouri Botanical Garden",
+     "bibliographicCitation": "http://www.tropicos.org/Specimen/103253532"
     }
    }
   },
@@ -477,7 +510,10 @@
      "decimalLatitude": 49.87759,
      "decimalLongitude": -125.14458,
      "eventDate": "1961-07-18",
-     "institutionCode": "UCSB"
+     "institutionCode": "UCSB",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -517,7 +553,10 @@
      "decimalLatitude": "",
      "decimalLongitude": "",
      "eventDate": "2023-06-09",
-     "institutionCode": "MSC"
+     "institutionCode": "MSC",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -557,7 +596,10 @@
      "decimalLatitude": 54.30081,
      "decimalLongitude": -130.341363,
      "eventDate": "2025-06-10T14:32:30",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Alex Melnychuk",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -597,7 +639,10 @@
      "decimalLatitude": 46.496912,
      "decimalLongitude": -121.084192,
      "eventDate": "2024-06-26",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -637,7 +682,10 @@
      "decimalLatitude": 46.85445,
      "decimalLongitude": -121.25879,
      "eventDate": "2024-07-15",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -677,7 +725,10 @@
      "decimalLatitude": 47.46345,
      "decimalLongitude": -120.96522,
      "eventDate": "2024-07-10",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -717,7 +768,10 @@
      "decimalLatitude": 47.652,
      "decimalLongitude": -122.31,
      "eventDate": "2025-03-31",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -757,7 +811,10 @@
      "decimalLatitude": 47.26725,
      "decimalLongitude": -121.16667,
      "eventDate": "2025-05-13",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -797,7 +854,10 @@
      "decimalLatitude": 48.933155,
      "decimalLongitude": -123.476928,
      "eventDate": "2026-01-01T15:13:25",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Ethan Schovanek",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -837,7 +897,10 @@
      "decimalLatitude": 38.532739,
      "decimalLongitude": -123.00392,
      "eventDate": "2026-01-02T14:26:14",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Thomas Koffel",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -877,7 +940,10 @@
      "decimalLatitude": 48.706775,
      "decimalLongitude": -122.328944,
      "eventDate": "2026-01-02T13:48:54",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -917,7 +983,10 @@
      "decimalLatitude": 48.86608,
      "decimalLongitude": -123.353692,
      "eventDate": "2026-01-01T09:55:19",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Ethan Schovanek",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -957,7 +1026,10 @@
      "decimalLatitude": 48.711253,
      "decimalLongitude": -122.325592,
      "eventDate": "2026-01-02T13:19:50",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -997,7 +1069,10 @@
      "decimalLatitude": 48.698428,
      "decimalLongitude": -122.453214,
      "eventDate": "2026-01-01T15:08",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1037,7 +1112,10 @@
      "decimalLatitude": 48.967289,
      "decimalLongitude": -122.653408,
      "eventDate": "2026-01-13T13:57",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1077,7 +1155,10 @@
      "decimalLatitude": 40.290853,
      "decimalLongitude": -123.900445,
      "eventDate": "2026-01-05T16:26:34",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Nathan Odgers",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1117,7 +1198,10 @@
      "decimalLatitude": 49.045733,
      "decimalLongitude": -122.883483,
      "eventDate": "2026-01-25T08:02:42",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1157,7 +1241,10 @@
      "decimalLatitude": 49.344455,
      "decimalLongitude": -123.019989,
      "eventDate": "2026-01-25T11:22:47",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1197,7 +1284,10 @@
      "decimalLatitude": 47.5436,
      "decimalLongitude": -121.8377,
      "eventDate": "2025-03-19",
-     "institutionCode": "SRP"
+     "institutionCode": "SRP",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Boise State University, Snake River Plains Herbarium",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1237,7 +1327,10 @@
      "decimalLatitude": 46.868771,
      "decimalLongitude": -117.150925,
      "eventDate": "2024-03-23",
-     "institutionCode": "ID"
+     "institutionCode": "ID",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Stillinger Herbarium, University of Idaho",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1277,7 +1370,10 @@
      "decimalLatitude": 49.493758,
      "decimalLongitude": -117.44355,
      "eventDate": "2026-02-28T16:23:01",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1317,7 +1413,10 @@
      "decimalLatitude": 45.246128,
      "decimalLongitude": -123.275803,
      "eventDate": "2026-03-06T11:01:26",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Tom and T Herman",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1357,7 +1456,10 @@
      "decimalLatitude": 49.311358,
      "decimalLongitude": -117.649942,
      "eventDate": "2026-06-06T08:31:36",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1397,7 +1499,10 @@
      "decimalLatitude": 46.11948,
      "decimalLongitude": -117.51048,
      "eventDate": "2025-07-27",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1437,7 +1542,10 @@
      "decimalLatitude": 46.082744,
      "decimalLongitude": -117.793663,
      "eventDate": "2025-08-31",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1477,7 +1585,10 @@
      "decimalLatitude": 46.19485,
      "decimalLongitude": -117.66084,
      "eventDate": "2025-07-06",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1517,7 +1628,10 @@
      "decimalLatitude": 46.122142,
      "decimalLongitude": -117.50885,
      "eventDate": "2025-07-27",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1557,7 +1671,10 @@
      "decimalLatitude": 45.975321,
      "decimalLongitude": -118.040745,
      "eventDate": "2026-04-25T11:17",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Casey H. Richart",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1597,7 +1714,10 @@
      "decimalLatitude": 54.518098,
      "decimalLongitude": -128.570286,
      "eventDate": "2026-09-02T09:52:20",
-     "institutionCode": "iNaturalist"
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Peter L Achuff",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -1637,7 +1757,10 @@
      "decimalLatitude": 46.871044,
      "decimalLongitude": -117.148496,
      "eventDate": "2026-07-12",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   }

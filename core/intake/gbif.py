@@ -46,7 +46,8 @@ def normalize():
 
 def occurrence(o, tid, name, taxon_key, retrieved):
     """One GBIF occurrence-search result -> an occurrence record. Also used by measurements.py for measured images."""
-    dwc = {k: o.get(k, "") for k in DWC_USED} | {"taxonID": str(taxon_key)}
+    # Values as GBIF serves them, licence and rights included (#36); a missing term is "".
+    dwc = {k: o.get(k) or "" for k in DWC_USED} | {"taxonID": str(taxon_key)}
     return record(f"occurrence.gbif-{o['key']}", f"{name} {o.get('eventDate', '')[:10]}".strip(),
         "occurrence", value=dwc["occurrenceID"] or str(o["key"]), vtype="dwc-occurrence",
         sources=[{"system": "GBIF", "id": str(o["key"]), "iri": f"https://www.gbif.org/occurrence/{o['key']}"}],

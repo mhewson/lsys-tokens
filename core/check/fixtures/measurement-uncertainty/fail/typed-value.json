@@ -1,0 +1,12 @@
+{
+  "about": "A typed-in uncertainty that is not half the IQR of the parts.",
+  "error": "uncertainty does not match its parts",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.uncertainty.value",
+      "value": 1.0
+    }
+  ]
+}

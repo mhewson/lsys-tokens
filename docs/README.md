@@ -17,7 +17,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, the landmark protocol, TPS files, how values are computed and aggregated | ~5 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
 | [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~14 KB |
-| [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~11 KB |
+| [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~17 KB |
 
 ## Conventions
 - Decisions are append-only and numbered in order. A decision that is replaced stays, with a line "Superseded by NNNN" under its title.

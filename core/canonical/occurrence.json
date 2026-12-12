@@ -23,6 +23,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "gbifTaxonKey": "2651122",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Polystichum munitum"
+    },
     "dwc": {
      "occurrenceID": "016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0",
      "basisOfRecord": "PreservedSpecimen",
@@ -63,6 +68,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
+    "gbifTaxonKey": "2685796",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pseudotsuga menziesii"
+    },
     "dwc": {
      "occurrenceID": "67d7a3f3-1315-4116-a177-98373b48b43a",
      "basisOfRecord": "PreservedSpecimen",
@@ -103,6 +113,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
+    "gbifTaxonKey": "2685796",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pseudotsuga menziesii"
+    },
     "dwc": {
      "occurrenceID": "6baf3cb3-2818-469e-a13a-7f2cdef4e03d",
      "basisOfRecord": "PreservedSpecimen",
@@ -143,6 +158,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
+    "gbifTaxonKey": "5275012",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pteridium aquilinum"
+    },
     "dwc": {
      "occurrenceID": "85ec0532-bfb9-4363-8ada-210450d4f817",
      "basisOfRecord": "PreservedSpecimen",
@@ -183,6 +203,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
+    "gbifTaxonKey": "5275012",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pteridium aquilinum"
+    },
     "dwc": {
      "occurrenceID": "b6b52d07-f596-40ca-8cae-e70f18850fc6",
      "basisOfRecord": "PreservedSpecimen",
@@ -223,6 +248,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "gbifTaxonKey": "2651122",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Polystichum munitum"
+    },
     "dwc": {
      "occurrenceID": "ca66df92-3429-4e14-bb2f-8a47d76743a2",
      "basisOfRecord": "PreservedSpecimen",

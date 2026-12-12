@@ -40,12 +40,16 @@ def normalize():
             iss="GBIF Backbone Taxonomy", iat=m["retrieved"][:10], retrieved=m["retrieved"],
             context={"family": match.get("family"), "rank": match.get("rank"),
                      "occurrencesInWashington": count["count"]}))
-        for o in occ["results"]:
-            # Values as GBIF serves them, licence and rights included (#36); a missing term is "".
-            dwc = {k: o.get(k) or "" for k in DWC_USED} | {"taxonID": str(key)}
-            out.append(record(f"occurrence.gbif-{o['key']}", f"{match['canonicalName']} {o.get('eventDate', '')[:10]}".strip(),
-                "occurrence", value=dwc["occurrenceID"] or str(o["key"]), vtype="dwc-occurrence",
-                sources=[{"system": "GBIF", "id": str(o["key"]), "iri": f"https://www.gbif.org/occurrence/{o['key']}"}],
-                iss=o.get("institutionCode") or "GBIF", iat=(o.get("lastInterpreted") or m["retrieved"])[:10],
-                retrieved=m["retrieved"], context={"taxon": ref(tid), "dwc": dwc}))
+        out += [occurrence(o, tid, match["canonicalName"], key, m["retrieved"]) for o in occ["results"]]
     return out
+
+
+def occurrence(o, tid, name, taxon_key, retrieved):
+    """One GBIF occurrence-search result -> an occurrence record. Also used by measurements.py for measured images."""
+    # Values as GBIF serves them, licence and rights included (#36); a missing term is "".
+    dwc = {k: o.get(k) or "" for k in DWC_USED} | {"taxonID": str(taxon_key)}
+    return record(f"occurrence.gbif-{o['key']}", f"{name} {o.get('eventDate', '')[:10]}".strip(),
+        "occurrence", value=dwc["occurrenceID"] or str(o["key"]), vtype="dwc-occurrence",
+        sources=[{"system": "GBIF", "id": str(o["key"]), "iri": f"https://www.gbif.org/occurrence/{o['key']}"}],
+        iss=o.get("institutionCode") or "GBIF", iat=(o.get("lastInterpreted") or retrieved)[:10],
+        retrieved=retrieved, context={"taxon": ref(tid), "dwc": dwc})

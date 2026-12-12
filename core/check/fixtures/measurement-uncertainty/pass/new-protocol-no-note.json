@@ -1,0 +1,10 @@
+{
+  "about": "A measurement whose annotator followed a later protocol needs no after-the-fact note, only value, unit and method.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.uncertainty.note"
+    }
+  ]
+}

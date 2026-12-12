@@ -10,13 +10,13 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 
 | Doc | Read it when | Size |
 |---|---|---|
-| [VISION.md](VISION.md) | starting cold, or weighing whether a change moves the project toward its aims; hypotheses, not claims | ~4 KB |
+| [VISION.md](VISION.md) | starting cold, or weighing whether a change moves the project toward its aims; hypotheses, not claims: the process-model aim, and the cross-field thesis "unify the architecture, not the vocabulary" with its axes, patterns and roadmap | ~12 KB |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | changing a stage, a source, the contract with consumers, or the run order | ~5 KB |
 | [SCHEMA.md](SCHEMA.md) | changing the record shape, a kind, a validator rule, or descriptors | ~8 KB |
 | [GRAMMAR.md](GRAMMAR.md) | writing or changing an L-system grammar, the expression language, or a grammar evaluator (viewer, L-Py export) | ~6 KB |
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, the landmark protocol, TPS files, how values are computed and aggregated | ~5 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
-| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~14 KB |
+| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~20 KB |
 | [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~17 KB |
 
 ## Conventions

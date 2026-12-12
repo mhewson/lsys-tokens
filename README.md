@@ -2,7 +2,7 @@
 
 Public plant vocabularies → **one canonical schema** → outputs for whatever tools a consumer already uses.
 
-It applies design-system practice (semantic tokens, references, provenance, one source of truth) to research vocabularies: the Plant Ontology, Darwin Core and GBIF, plus hand-set L-system grammars that grow plants from the data.
+It applies design-system practice (semantic tokens, references, provenance, one source of truth) to research vocabularies: the Plant Ontology, Darwin Core and GBIF, plus hand-set L-system grammars that grow plants from the data. Where it is heading: [unify the architecture, not the vocabulary](docs/VISION.md#across-fields-unify-the-architecture-not-the-vocabulary), with botany as the first field.
 
 ```mermaid
 flowchart LR
@@ -62,4 +62,4 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
-See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.16** (2026-12), parametric L-systems with a shared expression language.
+See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.19** (2026-12), the architecture vision.

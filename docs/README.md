@@ -16,7 +16,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [GRAMMAR.md](GRAMMAR.md) | writing or changing an L-system grammar, the expression language, or a grammar evaluator (viewer, L-Py export) | ~6 KB |
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, the landmark protocol, TPS files, how values are computed and aggregated | ~5 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
-| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~20 KB |
+| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~31 KB |
 | [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~26 KB |
 
 ## Conventions

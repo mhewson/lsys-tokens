@@ -21,6 +21,7 @@
     "build": "node build/build.mjs",
     "all": "npm run normalize && npm run build && npm run check",
     "check": "python3 -m check.test_angles && python3 -m check.dwca_roundtrip && python3 -m check.conformance && python3 -m check.grammar_conformance && npm run linked-data-check",
+    "check:images": "python3 -m check.images",
     "conformance": "python3 -m check.conformance",
     "grammar-conformance": "python3 -m check.grammar_conformance",
     "linked-data-check": "node check/linked_data.mjs"

@@ -18,7 +18,9 @@
 //   conditions    -> `X(l, t) :` then `if cond: produce ...` / `elif` / `else`; no case holds -> no
 //                    produce, which L-Py treats as the rule not applying (the module stays), as ours.
 // check/grammar_conformance.py expands the shared conformance grammar from this translation.
-import { writeFileSync } from 'node:fs';
+// After writing each file, drawnCheck() derives it and the canonical grammar (viewer semantics) and
+// compares every drawn command (F and leaf lengths, turn angles); a mismatch fails the build (#45).
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { refId } from '../lib.mjs';
 
@@ -35,7 +37,7 @@ function words(text) {
   for (let i = 0; i < text.length; i++) {
     const c = text[i];
     if (/\s/.test(c)) continue;
-    const w = { sym: c, args: [] };
+    const w = { sym: c === '~' ? c + text[++i] : c, args: [] }; // ~l: L-Py's leaf, read back by drawnCheck
     if (text[i + 1] === '(') {
       let depth = 0, j = i + 1, cur = '';
       for (; j < text.length; j++) {
@@ -103,6 +105,119 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
   return L.join('\n') + '\n';
 }
 
+// ---- drawn-lengths check (#45): canonical grammar (viewer semantics) vs the generated L-Py file ----
+
+/** Evaluate an expression of docs/GRAMMAR.md's language, or its L-Py form (`**`, named constants). No eval. */
+function evaluate(text, scope) {
+  const toks = text.match(/\d+(?:\.\d+)?|\{[^}]+\}|[A-Za-z_][A-Za-z0-9_]*|\*\*|[<>=!]=|\S/g) ?? [];
+  let i = 0;
+  const peek = () => toks[i], eat = t => (toks[i] === t ? (i++, true) : false);
+  const need = t => { if (!eat(t)) throw new Error(`plant-modelling: expected '${t}' in "${text}"`); };
+  const FN = { min: Math.min, max: Math.max, clamp: (x, lo, hi) => Math.min(Math.max(x, lo), hi) };
+  const or = () => { let v = and(); while (eat('or')) { const r = and(); v = v || r; } return v; };
+  const and = () => { let v = not(); while (eat('and')) { const r = not(); v = v && r; } return v; };
+  const not = () => (eat('not') ? !not() : cmp());
+  const cmp = () => {
+    const a = sum(), op = peek();
+    if (!['<', '<=', '>', '>=', '==', '!='].includes(op)) return a;
+    i++; const b = sum();
+    return { '<': a < b, '<=': a <= b, '>': a > b, '>=': a >= b, '==': a === b, '!=': a !== b }[op];
+  };
+  const sum = () => { let v = prod(); for (;;) { if (eat('+')) v += prod(); else if (eat('-')) v -= prod(); else return v; } };
+  const prod = () => { let v = unary(); for (;;) { if (eat('*')) v *= unary(); else if (eat('/')) v /= unary(); else return v; } };
+  const unary = () => (eat('-') ? -unary() : pow());
+  const pow = () => { const b = atom(); return eat('^') || eat('**') ? b ** unary() : b; };
+  const atom = () => {
+    const t = toks[i++];
+    if (t === '(') { const v = or(); need(')'); return v; }
+    if (/^\d/.test(t)) return Number(t);
+    if (FN[t]) { need('('); const a = [or()]; while (eat(',')) a.push(or()); need(')'); return FN[t](...a); }
+    const v = scope(t);
+    if (typeof v !== 'number') throw new Error(`plant-modelling: unknown name '${t}' in "${text}"`);
+    return v;
+  };
+  const v = or();
+  if (i !== toks.length || (typeof v === 'number' && !Number.isFinite(v))) throw new Error(`plant-modelling: cannot evaluate "${text}"`);
+  return v;
+}
+
+/** Rewrite a word list `steps` times. rules: sym -> {params, cases: [{test(scope), successor(scope)}]}. */
+function derive(word, rules, steps) {
+  for (let n = 0; n < steps; n++) {
+    word = word.flatMap(m => {
+      const r = rules[m.sym];
+      if (!r) return [m];
+      const env = Object.fromEntries(r.params.map((p, j) => [p, m.args[j]]));
+      const c = r.cases.find(c => c.test(env));
+      return c ? c.successor(env) : [m];
+    });
+  }
+  return word;
+}
+
+/** Canonical grammar -> drawn commands, as the web viewer draws them: ' multiplies length by shrink, [ ] scope it. */
+function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens) {
+  const R = normalizeRules(rules);
+  const ev = (e, env) => evaluate(e.replace(TOKEN, (_, id) => `T${Object.keys(tokens).indexOf(id)}`),
+    n => (n in env ? env[n] : /^T\d+$/.test(n) ? Object.values(tokens)[+n.slice(1)] : undefined));
+  const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.args.map(a => ev(a, env)) }));
+  const compiled = Object.fromEntries(Object.entries(R).map(([sym, { params, cases }]) => [sym, {
+    params, cases: cases.map(c => ({ test: env => !c.condition || ev(c.condition, env) === true, successor: env => mods(c.successor, env) })),
+  }]));
+  const out = []; const stack = []; let len = 1;
+  for (const { sym } of derive(mods(axiom, {}), compiled, steps)) {
+    if (sym === '[') stack.push(len); else if (sym === ']') len = stack.pop();
+    else if (sym === "'") len *= shrink;
+    else if (sym === 'F' || sym === 'L') out.push([sym, len]);
+    else if (turns[sym]) out.push(['turn', turns[sym].sign * turns[sym].value]);
+  }
+  return out;
+}
+
+/** Generated L-Py text -> drawn commands, read back from the file (its constants, axiom and productions). */
+function lpyDrawn(text, steps) {
+  const consts = Object.fromEntries([...text.matchAll(/^([A-Z][A-Z0-9_]*) = (-?[\d.]+)/gm)].map(([, n, v]) => [n, Number(v)]));
+  const ev = (e, env) => evaluate(e, n => (n in env ? env[n] : consts[n]));
+  const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.sym === '+' || w.sym === '-' ? w.args : w.args.map(a => ev(a, env)) }));
+  const lines = text.split('\n');
+  const prod = lines.slice(lines.indexOf('production:') + 1, lines.indexOf('endlsystem'));
+  const rules = {};
+  for (let i = 0; i < prod.length; i++) {
+    const m = prod[i].match(/^(\S)\(([^)]*)\)\s*(-->\s*(.*)|:)$/);
+    if (!m) continue;
+    const r = rules[m[1]] = { params: m[2].split(',').map(p => p.trim()), cases: [] };
+    if (m[4] !== undefined) { const s = m[4]; r.cases.push({ test: () => true, successor: env => mods(s, env) }); continue; }
+    for (let cond = null; i + 1 < prod.length && /^\s/.test(prod[i + 1]); i++) {
+      const l = prod[i + 1].trim(); let k;
+      if ((k = l.match(/^(?:if|elif) (.*):$/))) cond = k[1];
+      else if (l === 'else:') cond = null;
+      else if ((k = l.match(/^produce (.*)$/))) {
+        const c = cond, s = k[1];
+        r.cases.push({ test: env => c === null || ev(c, env) === true, successor: env => mods(s, env) });
+      }
+    }
+  }
+  const axiom = mods(text.match(/^Axiom: (.*)$/m)[1], {});
+  const out = [];
+  for (const { sym, args } of derive(axiom, rules, steps)) {
+    if (sym === 'F' || sym === '~l') out.push([sym === 'F' ? 'F' : 'L', args[0]]);
+    else if (sym === '+' || sym === '-') out.push(['turn', (sym === '+' ? 1 : -1) * consts[args[0]]]);
+  }
+  return out;
+}
+
+/** Derive both forms the full derivation length and compare every drawn command; throws on a mismatch. */
+export function drawnCheck(species, grammar, lpyText, tokens) {
+  const a = canonicalDrawn(grammar, grammar.iterations, tokens), b = lpyDrawn(lpyText, grammar.iterations);
+  const close = (x, y) => Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(x));
+  const bad = a.length !== b.length ? a.length : a.findIndex(([s, v], i) => s !== b[i][0] || !close(v, b[i][1]));
+  if (bad !== -1) {
+    throw new Error(`plant-modelling: ${species}.lpy draws differently from canonical at command ${bad} ` +
+      `(canonical ${JSON.stringify(a[bad] ?? 'end')}, L-Py ${JSON.stringify(b[bad] ?? 'end')}; ${a.length} vs ${b.length} commands)`);
+  }
+  return a.length;
+}
+
 function grammarFile(species, p, byId) {
   const get = name => p.get(`lsystem.${species}.${name}`);
   const [axiom, rules, iterations, shrink, turnsRec] = ['axiom', 'rules', 'iterations', 'shrink', 'turns'].map(get);
@@ -140,7 +255,13 @@ function grammarFile(species, p, byId) {
     L.push('# Measured values credit the images they come from: dist/credits/CREDITS.md (CC BY 4.0 asks for attribution).');
   L.push('# Notes: turns are in one plane (around U), as in the web viewer; branch width is not exported.');
   L.push('');
-  return L.join('\n') + '\n' + constLines.join('\n') + '\n' + body;
+  const text = L.join('\n') + '\n' + constLines.join('\n') + '\n' + body;
+  const grammar = {
+    axiom: axiom.value, rules: rules.value, iterations: iterations.value, shrink: shrink.value,
+    turns: Object.fromEntries(Object.entries(turnsRec.value).map(([s, { angle, sign }]) => [s, { sign, value: byId.get(refId(angle)).value }])),
+  };
+  const tokens = Object.fromEntries([...names].map(([, id]) => [id, byId.get(id).value]));
+  return { text, grammar, tokens };
 }
 
 export default {
@@ -151,7 +272,13 @@ export default {
     const params = ofKind('parameter').filter(r => r.id.startsWith('lsystem.'));
     const p = new Map(params.map(r => [r.id, r]));
     const species = [...new Set(params.map(r => r.id.split('.')[1]))].sort();
-    for (const s of species) writeFileSync(join(out, `${s}.lpy`), grammarFile(s, p, byId));
-    return species.map(s => `${s}.lpy`);
+    const checked = [];
+    for (const s of species) {
+      const { text, grammar, tokens } = grammarFile(s, p, byId);
+      const file = join(out, `${s}.lpy`);
+      writeFileSync(file, text);
+      checked.push(`${s} ${drawnCheck(s, grammar, readFileSync(file, 'utf8'), tokens)} commands`);
+    }
+    return [...species.map(s => `${s}.lpy`), `drawn lengths and turns match canonical (${checked.join('; ')})`];
   },
 };

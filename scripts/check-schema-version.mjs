@@ -1,8 +1,11 @@
 #!/usr/bin/env node
-// Version-bump check: if core/canonical/schema.json changed, or the set of file
-// paths under core/dist/ changed, versus a base ref, then SCHEMA_VERSION in
+// Version-bump check: if core/canonical/schema.json changed, the set of file
+// paths under core/dist/ changed, or core/package.json "exports" changed (an
+// entry added, removed or retargeted), versus a base ref, then SCHEMA_VERSION in
 // core/intake/__main__.py must have changed too. Value changes inside existing
-// dist files don't count. Compares the base ref with the working tree.
+// dist files don't count. And if SCHEMA_VERSION changed, core's package version
+// must have changed in its major part (major.minor while 0.x), as the contract in
+// docs/ARCHITECTURE.md promises. Compares the base ref with the working tree.
 // Node standard library + git. Usage: node scripts/check-schema-version.mjs <base-ref>
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -36,15 +39,39 @@ const added = [...headDist].filter((p) => !baseDist.has(p)).sort();
 const removed = [...baseDist].filter((p) => !headDist.has(p)).sort();
 const distLayoutChanged = added.length + removed.length > 0;
 
+const PKG_FILE = 'core/package.json';
+const basePkg = JSON.parse(git('show', `${base}:${PKG_FILE}`));
+const headPkg = JSON.parse(readFileSync(join(ROOT, PKG_FILE), 'utf8'));
+// Exports are the paths consumers import the contract by (decision 0027).
+const exportsOf = (pkg) => Object.entries(pkg.exports ?? {}).map(([k, v]) => `${k} -> ${JSON.stringify(v)}`);
+const baseExports = new Set(exportsOf(basePkg));
+const headExports = new Set(exportsOf(headPkg));
+const exportsAdded = [...headExports].filter((e) => !baseExports.has(e)).sort();
+const exportsRemoved = [...baseExports].filter((e) => !headExports.has(e)).sort();
+const exportsChanged = exportsAdded.length + exportsRemoved.length > 0;
+
 const before = versionOf(git('show', `${base}:${VERSION_FILE}`));
 const after = versionOf(readFileSync(join(ROOT, VERSION_FILE), 'utf8'));
 
-if ((schemaChanged || distLayoutChanged) && before === after) {
+if ((schemaChanged || distLayoutChanged || exportsChanged) && before === after) {
   const why = [];
   if (schemaChanged) why.push('core/canonical/schema.json changed');
   if (added.length) why.push(`files added under core/dist/: ${added.join(', ')}`);
   if (removed.length) why.push(`files removed under core/dist/: ${removed.join(', ')}`);
+  if (exportsAdded.length) why.push(`exports added or retargeted in ${PKG_FILE}: ${exportsAdded.join(', ')}`);
+  if (exportsRemoved.length) why.push(`exports removed or retargeted in ${PKG_FILE}: ${exportsRemoved.join(', ')}`);
   console.error(`check-schema-version: SCHEMA_VERSION is still "${after}" (${VERSION_FILE}) but the contract changed versus ${base}:\n  - ${why.join('\n  - ')}\nBump SCHEMA_VERSION (and core's version), then npm run all.`);
   process.exit(1);
 }
-console.log(`check-schema-version: ok (schema ${schemaChanged ? 'changed' : 'unchanged'}, dist layout ${distLayoutChanged ? 'changed' : 'unchanged'}, SCHEMA_VERSION ${before} -> ${after}, base ${base})`);
+
+// The breaking part of a semver version: major, or major.minor while major is 0.
+const breakingPart = (v) => {
+  const [major, minor] = String(v).split('.');
+  return major === '0' ? `${major}.${minor}` : major;
+};
+if (before !== after && breakingPart(basePkg.version) === breakingPart(headPkg.version)) {
+  const part = headPkg.version.startsWith('0.') ? 'minor (core is 0.x)' : 'major';
+  console.error(`check-schema-version: SCHEMA_VERSION changed (${before} -> ${after}) but core's version in ${PKG_FILE} did not move its ${part} part (${basePkg.version} -> ${headPkg.version}) versus ${base}.\nA contract change bumps core's major version (minor while 0.x); see docs/ARCHITECTURE.md, "The contract". Bump "version" in ${PKG_FILE}, then npm run all.`);
+  process.exit(1);
+}
+console.log(`check-schema-version: ok (schema ${schemaChanged ? 'changed' : 'unchanged'}, dist layout ${distLayoutChanged ? 'changed' : 'unchanged'}, exports ${exportsChanged ? 'changed' : 'unchanged'}, SCHEMA_VERSION ${before} -> ${after}, core ${basePkg.version} -> ${headPkg.version}, base ${base})`);

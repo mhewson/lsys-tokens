@@ -23,6 +23,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "gbifTaxonKey": "2651122",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Polystichum munitum"
+    },
     "dwc": {
      "occurrenceID": "016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0",
      "basisOfRecord": "PreservedSpecimen",
@@ -37,7 +42,10 @@
      "decimalLatitude": "47.862967",
      "decimalLongitude": "-122.221683",
      "eventDate": "2009-06-07",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -63,6 +71,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
+    "gbifTaxonKey": "2685796",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pseudotsuga menziesii"
+    },
     "dwc": {
      "occurrenceID": "67d7a3f3-1315-4116-a177-98373b48b43a",
      "basisOfRecord": "PreservedSpecimen",
@@ -77,7 +90,10 @@
      "decimalLatitude": "47.76224",
      "decimalLongitude": "-122.19017",
      "eventDate": "2019-02-02",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -103,6 +119,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
+    "gbifTaxonKey": "2685796",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pseudotsuga menziesii"
+    },
     "dwc": {
      "occurrenceID": "6baf3cb3-2818-469e-a13a-7f2cdef4e03d",
      "basisOfRecord": "PreservedSpecimen",
@@ -117,7 +138,10 @@
      "decimalLatitude": "47.759111",
      "decimalLongitude": "-122.190194",
      "eventDate": "2015-05-09",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -143,6 +167,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
+    "gbifTaxonKey": "5275012",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pteridium aquilinum"
+    },
     "dwc": {
      "occurrenceID": "85ec0532-bfb9-4363-8ada-210450d4f817",
      "basisOfRecord": "PreservedSpecimen",
@@ -157,7 +186,10 @@
      "decimalLatitude": "47.760863",
      "decimalLongitude": "-122.193117",
      "eventDate": "2009-09-28",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -183,6 +215,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
+    "gbifTaxonKey": "5275012",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Pteridium aquilinum"
+    },
     "dwc": {
      "occurrenceID": "b6b52d07-f596-40ca-8cae-e70f18850fc6",
      "basisOfRecord": "PreservedSpecimen",
@@ -197,7 +234,10 @@
      "decimalLatitude": "47.759444",
      "decimalLongitude": "-122.191111",
      "eventDate": "2010-05-20",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -223,6 +263,11 @@
    "status": "active",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "gbifTaxonKey": "2651122",
+    "taxonMatch": {
+     "by": "acceptedNameUsage",
+     "name": "Polystichum munitum"
+    },
     "dwc": {
      "occurrenceID": "ca66df92-3429-4e14-bb2f-8a47d76743a2",
      "basisOfRecord": "PreservedSpecimen",
@@ -237,7 +282,96 @@
      "decimalLatitude": "47.786664",
      "decimalLongitude": "-122.090025",
      "eventDate": "2016-03-05",
-     "institutionCode": "UWB"
+     "institutionCode": "UWB",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rightsHolder": "University of Washington Bothell",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-1801068395",
+   "label": "Polystichum munitum 1957-08",
+   "kind": "occurrence",
+   "value": "MW0570202",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1801068395",
+     "iri": "https://www.gbif.org/occurrence/1801068395"
+    }
+   ],
+   "provenance": {
+    "iss": "Moscow State University",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "MW0570202",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "",
+     "decimalLatitude": 52.757038,
+     "decimalLongitude": -132.040532,
+     "eventDate": "1957-08",
+     "institutionCode": "Moscow State University",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Moscow State University",
+     "bibliographicCitation": "Seregin A. P. (Ed.). 2026. Specimen MW0570202 from the collection \"Moscow University Herbarium\" // Depository of Live Systems (branch \"Plants\"): Electronic resource. – Moscow State University, Moscow. – Available at: https://plant.depo.mitotech.ru/open/public/item/MW0570202 (indicate access date)."
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-2807596884",
+   "label": "Polystichum munitum 2017-07-30",
+   "kind": "occurrence",
+   "value": "c80ae98b-82e6-4469-932e-ac53934ece63",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2807596884",
+     "iri": "https://www.gbif.org/occurrence/2807596884"
+    }
+   ],
+   "provenance": {
+    "iss": "TEX",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "c80ae98b-82e6-4469-932e-ac53934ece63",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 47.59787,
+     "decimalLongitude": -117.04413,
+     "eventDate": "2017-07-30",
+     "institutionCode": "TEX",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -277,7 +411,53 @@
      "decimalLatitude": 45.763636,
      "decimalLongitude": -122.330485,
      "eventDate": "2021-06-09",
-     "institutionCode": "NEON"
+     "institutionCode": "NEON",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-3969638424",
+   "label": "Polystichum munitum 2015-07-21",
+   "kind": "occurrence",
+   "value": "2618f91b-96f3-496c-98fe-a7ac9360711e",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3969638424",
+     "iri": "https://www.gbif.org/occurrence/3969638424"
+    }
+   ],
+   "provenance": {
+    "iss": "BRIT",
+    "iat": "2026-12-03",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "2618f91b-96f3-496c-98fe-a7ac9360711e",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 47.419,
+     "decimalLongitude": -121.423,
+     "eventDate": "2015-07-21",
+     "institutionCode": "BRIT",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Botanical Research Institute of Texas",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -317,7 +497,53 @@
      "decimalLatitude": 46.695556,
      "decimalLongitude": -121.111667,
      "eventDate": "2022-08-08",
-     "institutionCode": ""
+     "institutionCode": "",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Missouri Botanical Garden",
+     "bibliographicCitation": "http://www.tropicos.org/Specimen/103253532"
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-4608088692",
+   "label": "Polystichum munitum 1961-07-18",
+   "kind": "occurrence",
+   "value": "547bb81b-d3bd-4434-b460-336423a29830",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "4608088692",
+     "iri": "https://www.gbif.org/occurrence/4608088692"
+    }
+   ],
+   "provenance": {
+    "iss": "UCSB",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "547bb81b-d3bd-4434-b460-336423a29830",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 49.87759,
+     "decimalLongitude": -125.14458,
+     "eventDate": "1961-07-18",
+     "institutionCode": "UCSB",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -357,7 +583,53 @@
      "decimalLatitude": "",
      "decimalLongitude": "",
      "eventDate": "2023-06-09",
-     "institutionCode": "MSC"
+     "institutionCode": "MSC",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5205833622",
+   "label": "Polystichum munitum 2025-06-10",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/288578713",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5205833622",
+     "iri": "https://www.gbif.org/occurrence/5205833622"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/288578713",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 54.30081,
+     "decimalLongitude": -130.341363,
+     "eventDate": "2025-06-10T14:32:30",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Alex Melnychuk",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -397,7 +669,10 @@
      "decimalLatitude": 46.496912,
      "decimalLongitude": -121.084192,
      "eventDate": "2024-06-26",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -437,7 +712,10 @@
      "decimalLatitude": 46.85445,
      "decimalLongitude": -121.25879,
      "eventDate": "2024-07-15",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -477,7 +755,10 @@
      "decimalLatitude": 47.46345,
      "decimalLongitude": -120.96522,
      "eventDate": "2024-07-10",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -517,7 +798,10 @@
      "decimalLatitude": 47.652,
      "decimalLongitude": -122.31,
      "eventDate": "2025-03-31",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -557,7 +841,440 @@
      "decimalLatitude": 47.26725,
      "decimalLongitude": -121.16667,
      "eventDate": "2025-05-13",
-     "institutionCode": "WTU"
+     "institutionCode": "WTU",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "University of Washington",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5938032963",
+   "label": "Polystichum munitum 2026-01-01",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333219506",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938032963",
+     "iri": "https://www.gbif.org/occurrence/5938032963"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333219506",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 48.933155,
+     "decimalLongitude": -123.476928,
+     "eventDate": "2026-01-01T15:13:25",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Ethan Schovanek",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5938043898",
+   "label": "Polystichum munitum 2026-01-02",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333223679",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938043898",
+     "iri": "https://www.gbif.org/occurrence/5938043898"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333223679",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "California",
+     "decimalLatitude": 38.532739,
+     "decimalLongitude": -123.00392,
+     "eventDate": "2026-01-02T14:26:14",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Thomas Koffel",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5938076002",
+   "label": "Polystichum munitum 2026-01-02",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333211159",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938076002",
+     "iri": "https://www.gbif.org/occurrence/5938076002"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333211159",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 48.706775,
+     "decimalLongitude": -122.328944,
+     "eventDate": "2026-01-02T13:48:54",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5938450382",
+   "label": "Polystichum munitum 2026-01-01",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333052058",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938450382",
+     "iri": "https://www.gbif.org/occurrence/5938450382"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333052058",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 48.86608,
+     "decimalLongitude": -123.353692,
+     "eventDate": "2026-01-01T09:55:19",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Ethan Schovanek",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5938510708",
+   "label": "Polystichum munitum 2026-01-02",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333211932",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938510708",
+     "iri": "https://www.gbif.org/occurrence/5938510708"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333211932",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 48.711253,
+     "decimalLongitude": -122.325592,
+     "eventDate": "2026-01-02T13:19:50",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-5938519310",
+   "label": "Polystichum munitum 2026-01-01",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333119938",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "5938519310",
+     "iri": "https://www.gbif.org/occurrence/5938519310"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333119938",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 48.698428,
+     "decimalLongitude": -122.453214,
+     "eventDate": "2026-01-01T15:08",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6130159328",
+   "label": "Polystichum munitum 2026-01-13",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/334702690",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6130159328",
+     "iri": "https://www.gbif.org/occurrence/6130159328"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/334702690",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Washington",
+     "decimalLatitude": 48.967289,
+     "decimalLongitude": -122.653408,
+     "eventDate": "2026-01-13T13:57",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Timothy McNitt",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6131093810",
+   "label": "Polystichum munitum 2026-01-05",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/333681171",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6131093810",
+     "iri": "https://www.gbif.org/occurrence/6131093810"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/333681171",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "California",
+     "decimalLatitude": 40.290853,
+     "decimalLongitude": -123.900445,
+     "eventDate": "2026-01-05T16:26:34",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Nathan Odgers",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6131663792",
+   "label": "Polystichum munitum 2026-01-25",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/336247169",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6131663792",
+     "iri": "https://www.gbif.org/occurrence/6131663792"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/336247169",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 49.045733,
+     "decimalLongitude": -122.883483,
+     "eventDate": "2026-01-25T08:02:42",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6133197057",
+   "label": "Polystichum munitum 2026-01-25",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/336358004",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6133197057",
+     "iri": "https://www.gbif.org/occurrence/6133197057"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/336358004",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 49.344455,
+     "decimalLongitude": -123.019989,
+     "eventDate": "2026-01-25T11:22:47",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -597,7 +1314,10 @@
      "decimalLatitude": 47.5436,
      "decimalLongitude": -121.8377,
      "eventDate": "2025-03-19",
-     "institutionCode": "SRP"
+     "institutionCode": "SRP",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Boise State University, Snake River Plains Herbarium",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -637,7 +1357,139 @@
      "decimalLatitude": 46.868771,
      "decimalLongitude": -117.150925,
      "eventDate": "2024-03-23",
-     "institutionCode": "ID"
+     "institutionCode": "ID",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "Stillinger Herbarium, University of Idaho",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6179153374",
+   "label": "Polystichum munitum 2026-02-28",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/340715585",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6179153374",
+     "iri": "https://www.gbif.org/occurrence/6179153374"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/340715585",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 49.493758,
+     "decimalLongitude": -117.44355,
+     "eventDate": "2026-02-28T16:23:01",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6179290104",
+   "label": "Polystichum munitum 2026-03-06",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/341615064",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6179290104",
+     "iri": "https://www.gbif.org/occurrence/6179290104"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/341615064",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Oregon",
+     "decimalLatitude": 45.246128,
+     "decimalLongitude": -123.275803,
+     "eventDate": "2026-03-06T11:01:26",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Tom and T Herman",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6400384681",
+   "label": "Polystichum munitum 2026-06-06",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/369136548",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6400384681",
+     "iri": "https://www.gbif.org/occurrence/6400384681"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/369136548",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 49.311358,
+     "decimalLongitude": -117.649942,
+     "eventDate": "2026-06-06T08:31:36",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Caleb Catto",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -677,7 +1529,10 @@
      "decimalLatitude": 46.11948,
      "decimalLongitude": -117.51048,
      "eventDate": "2025-07-27",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -717,7 +1572,10 @@
      "decimalLatitude": 46.082744,
      "decimalLongitude": -117.793663,
      "eventDate": "2025-08-31",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -757,7 +1615,10 @@
      "decimalLatitude": 46.19485,
      "decimalLongitude": -117.66084,
      "eventDate": "2025-07-06",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -797,7 +1658,96 @@
      "decimalLatitude": 46.122142,
      "decimalLongitude": -117.50885,
      "eventDate": "2025-07-27",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6520295696",
+   "label": "Polystichum munitum 2026-04-25",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/393253028",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6520295696",
+     "iri": "https://www.gbif.org/occurrence/6520295696"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/393253028",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "Oregon",
+     "decimalLatitude": 45.975321,
+     "decimalLongitude": -118.040745,
+     "eventDate": "2026-04-25T11:17",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Casey H. Richart",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-6552118325",
+   "label": "Polystichum munitum 2026-09-02",
+   "kind": "occurrence",
+   "value": "https://www.inaturalist.org/observations/396696937",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6552118325",
+     "iri": "https://www.gbif.org/occurrence/6552118325"
+    }
+   ],
+   "provenance": {
+    "iss": "iNaturalist",
+    "iat": "2026-12-11",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "https://www.inaturalist.org/observations/396696937",
+     "basisOfRecord": "HUMAN_OBSERVATION",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 54.518098,
+     "decimalLongitude": -128.570286,
+     "eventDate": "2026-09-02T09:52:20",
+     "institutionCode": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "Peter L Achuff",
+     "bibliographicCitation": ""
     }
    }
   },
@@ -837,7 +1787,10 @@
      "decimalLatitude": 46.871044,
      "decimalLongitude": -117.148496,
      "eventDate": "2026-07-12",
-     "institutionCode": "WS"
+     "institutionCode": "WS",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
     }
    }
   }

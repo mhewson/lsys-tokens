@@ -1,0 +1,5 @@
+{
+  "about": "A covariate tied to no measurement.",
+  "patch": [{"op": "set", "id": "environment.gbif-1801068395.annual-mean-temperature", "path": "context.measurements", "value": []}],
+  "error": "context.measurements must be measurement records"
+}

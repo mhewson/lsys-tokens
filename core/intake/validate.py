@@ -6,6 +6,7 @@ from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
+SHA256 = re.compile(r"[0-9a-f]{64}")
 GRAMMAR_SAFE = set("[]'")  # non-letter symbols that are not turns
 
 
@@ -73,6 +74,12 @@ def check(records):
                 errs.append(f"{r['id']}: measurement licence must be an IRI")
             if not any(s["system"] == "image" for s in r["sources"]):
                 errs.append(f"{r['id']}: measurement needs its image in sources")
+            rd = r["context"].get("rendition") or {}  # image fingerprint (#49, docs/MEASUREMENT.md)
+            printed = (isinstance(rd.get("sha256"), str) and SHA256.fullmatch(rd["sha256"])
+                       and isinstance(rd.get("bytes"), int) and rd["bytes"] > 0 and rd.get("url") and rd.get("fingerprinted"))
+            if not printed and not (isinstance(rd.get("unfingerprinted"), str) and rd["unfingerprinted"].strip()):
+                errs.append(f"{r['id']}: measurement needs an image fingerprint (rendition url, bytes, sha256, "
+                            "fingerprinted) or rendition.unfingerprinted saying why not")
             try: got = angles.compute(r["context"].get("quantity"), r["context"].get("landmarks") or {"landmarks": [], "curves": []})
             except (angles.ProtocolError, IndexError, TypeError) as e:
                 errs.append(f"{r['id']}: landmarks do not follow the protocol: {e}"); continue
@@ -84,6 +91,15 @@ def check(records):
                 errs.append(f"{r['id']}: measurement needs context.uncertainty {{value, unit (the record's), method: {angles.UNCERTAINTY}}}")
             elif u["value"] != angles.uncertainty(got["parts"]):
                 errs.append(f"{r['id']}: uncertainty does not match its parts (recomputed {angles.uncertainty(got['parts'])})")
+    for r in records:  # an environment value is a grid-cell value, never a site measurement (#33, DECISIONS 0033)
+        if r["kind"] != "environment": continue
+        c = r["context"]
+        if c.get("scope") != "grid-cell" or not all(c.get(k) for k in ("dataset", "resolution", "licence", "unit")):
+            errs.append(f"{r['id']}: environment value needs scope grid-cell, dataset, resolution, licence and unit")
+        ms = [ids.get(t) for t in REF.findall(json.dumps(c.get("measurements", [])))]
+        gbif = lambda m: next((s["id"] for s in m["sources"] if s["system"] == "GBIF"), None)  # None: nothing to compare
+        if not ms or any(m is None or m["kind"] != "measurement" or gbif(m) not in (None, c.get("gbifOccurrence")) for m in ms):
+            errs.append(f"{r['id']}: context.measurements must be measurement records of occurrence {c.get('gbifOccurrence')}")
     return errs + descriptors(records, ids)
 
 

@@ -1,0 +1,145 @@
+{
+ "from": "sources/measurements (every annotated image's GBIF occurrence)",
+ "points": [
+  {
+   "gbifKey": "1801068395",
+   "decimalLatitude": 52.757038,
+   "decimalLongitude": -132.040532,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 2500.0
+  },
+  {
+   "gbifKey": "2807596884",
+   "decimalLatitude": 47.59787,
+   "decimalLongitude": -117.04413,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "3969638424",
+   "decimalLatitude": 47.419,
+   "decimalLongitude": -121.423,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "4608088692",
+   "decimalLatitude": 49.87759,
+   "decimalLongitude": -125.14458,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 4000.0
+  },
+  {
+   "gbifKey": "5205833622",
+   "decimalLatitude": 54.30081,
+   "decimalLongitude": -130.341363,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 8.0
+  },
+  {
+   "gbifKey": "5938032963",
+   "decimalLatitude": 48.933155,
+   "decimalLongitude": -123.476928,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 3.0
+  },
+  {
+   "gbifKey": "5938043898",
+   "decimalLatitude": 38.532739,
+   "decimalLongitude": -123.00392,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "5938076002",
+   "decimalLatitude": 48.706775,
+   "decimalLongitude": -122.328944,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "5938450382",
+   "decimalLatitude": 48.86608,
+   "decimalLongitude": -123.353692,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 4.0
+  },
+  {
+   "gbifKey": "5938510708",
+   "decimalLatitude": 48.711253,
+   "decimalLongitude": -122.325592,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "5938519310",
+   "decimalLatitude": 48.698428,
+   "decimalLongitude": -122.453214,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "6130159328",
+   "decimalLatitude": 48.967289,
+   "decimalLongitude": -122.653408,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "6131093810",
+   "decimalLatitude": 40.290853,
+   "decimalLongitude": -123.900445,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 4.0
+  },
+  {
+   "gbifKey": "6131663792",
+   "decimalLatitude": 49.045733,
+   "decimalLongitude": -122.883483,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 3.0
+  },
+  {
+   "gbifKey": "6133197057",
+   "decimalLatitude": 49.344455,
+   "decimalLongitude": -123.019989,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 4.0
+  },
+  {
+   "gbifKey": "6179153374",
+   "decimalLatitude": 49.493758,
+   "decimalLongitude": -117.44355,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 14.0
+  },
+  {
+   "gbifKey": "6179290104",
+   "decimalLatitude": 45.246128,
+   "decimalLongitude": -123.275803,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "6400384681",
+   "decimalLatitude": 49.311358,
+   "decimalLongitude": -117.649942,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 4.0
+  },
+  {
+   "gbifKey": "6520295696",
+   "decimalLatitude": 45.975321,
+   "decimalLongitude": -118.040745,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": null
+  },
+  {
+   "gbifKey": "6552118325",
+   "decimalLatitude": 54.518098,
+   "decimalLongitude": -128.570286,
+   "geodeticDatum": "WGS84",
+   "coordinateUncertaintyInMeters": 6.0
+  }
+ ]
+}

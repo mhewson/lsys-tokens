@@ -5,9 +5,9 @@ How a measured angle is made, from a GBIF query to a canonical parameter (#22). 
 Protocol version: **1**. An annotation names the version it followed (`annotations.json`, `protocol`); a change to what is placed or where gets a new version.
 
 ## 1. Select
-- **Pool:** the still images in `core/sources/measurements/candidates_*.json`, a fixed GBIF query (`source.json` → `query`).
+- **Pool:** the still images in `core/sources/measurements/candidates_*.json`, a fixed GBIF query (`source.json` → `query`): georeferenced, openly licensed images from across the native range, sampled as a grid of coastal latitude bands plus the inland range so no one region fills the pool (#39), alongside the frozen Washington-only v0.6 pool.
 - **Order:** for each quantity, images are screened in the order of SHA-256 of `seed/quantity/IRI`, with `seed` from `selection.json`. `python3 -m intake select` (from `core/`) prints the queue. A later fetch that adds candidates slots them in without moving the images already screened.
-- **Exclusion criteria** are written in `selection.json` → `criteria`. Code applies the ones it can: licence (CC0 or CC BY 4.0), hosts that refuse downloads, pressed specimens for frond-spread, and one image per occurrence (later images of a counted occurrence are skipped). A screener applies the rest by eye and logs each rejection in `selection.json` → `rejected` with the criterion it fails.
+- **Exclusion criteria** are written in `selection.json` → `criteria`. Code applies the ones it can: licence (CC0 or CC BY 4.0), hosts that refuse downloads, pressed specimens for frond-spread, and one image per occurrence (later images of a counted occurrence are skipped). A screener applies the rest by eye and logs each rejection in `rejections.json` with the criterion it fails.
 - **Walk:** an image counts only if every image before it in the order is counted or rejected. The first unscreened image stops the walk: annotations after it are kept and computed but do not count. An image on a host this session may not reach stays unscreened, so the walk waits for it rather than skipping it.
 
 ## 2. Landmarks, per quantity

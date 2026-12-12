@@ -3,7 +3,8 @@ and the canonical parameters derived from them (docs/MEASUREMENT.md, #22; docs/D
 
 Files in sources/measurements/:
 - candidates_<basis>.json: GBIF occurrence-search responses (media metadata only, no images), saved by fetch().
-- selection.json: edited by people. The seed, the written exclusion criteria, and every screening rejection.
+- selection.json: edited by people. The seed, hosts that refuse downloads, the written exclusion criteria.
+- rejections.json: edited by people. Every screening rejection, with the criterion it fails (#39).
 - annotations.json: edited by people. One entry per landmark file: which image, quantity, annotator, rendition.
 - landmarks/<quantity>/<image>.<annotator>.tps: raw landmarks only, in TPS. No angle is typed in anywhere.
 
@@ -13,8 +14,18 @@ from . import angles, landmarks
 from .common import SOURCES, http_get, manifest, now, record, ref, write_manifest
 
 NAME, API = "measurements", "https://api.gbif.org/v1/"
-SPECIES, STATE = "Polystichum munitum", "Washington"
-BASES, LICENCES, SAMPLE = ("PRESERVED_SPECIMEN", "HUMAN_OBSERVATION"), ("CC0_1_0", "CC_BY_4_0"), 10
+SPECIES = "Polystichum munitum"
+BASES, LICENCES, SAMPLE = ("PRESERVED_SPECIMEN", "HUMAN_OBSERVATION"), ("CC0_1_0", "CC_BY_4_0"), 15
+# The native range, sampled as a grid so no one region fills the pool (#39): the coast split into latitude bands,
+# plus the inland (Idaho, Montana, interior BC wet belt) east of INLAND. Garden escapes elsewhere fall outside.
+# (cell, decimalLatitude range, decimalLongitude range); GBIF ranges are inclusive.
+INLAND = -119.5
+CELLS = (("coast-30-40", "30,40", f"-170,{INLAND}"), ("coast-40-46", "40,46", f"-170,{INLAND}"),
+         ("coast-46-49", "46,49", f"-170,{INLAND}"), ("coast-49-54", "49,54", f"-170,{INLAND}"),
+         ("coast-54-62", "54,62", f"-170,{INLAND}"), ("inland", "30,62", f"{INLAND},-110"))
+# The v0.6 pool (Washington only, 10 per basis, retrieved 2026-12-11) stays frozen: its screening and annotations
+# still stand, and the seeded order lets the range-wide candidates slot in around them.
+EARLIER = ("candidates_preserved_specimen.json", "candidates_human_observation.json")
 OPEN = ("creativecommons.org/publicdomain/zero/1.0", "creativecommons.org/licenses/by/4.0")
 QUANTITIES = ("frond-spread", "pinna-insertion")
 MIN_IMAGES = 5  # a measured parameter turns active only from this many counted images (owner's choice, #22)
@@ -26,20 +37,25 @@ def slug(s):
 
 def fetch():
     """Media metadata only. Images are downloaded by hand, with the owner's agreement, to annotate them."""
-    d, files = SOURCES / NAME, []
+    d, files = SOURCES / NAME, list(EARLIER)
     key = json.loads(http_get(API + "species/match?" + urllib.parse.urlencode({"name": SPECIES})))["usageKey"]
     for basis in BASES:
-        q = urllib.parse.urlencode([("taxonKey", key), ("mediaType", "StillImage"), ("stateProvince", STATE),
-                                    ("basisOfRecord", basis), ("limit", SAMPLE)] + [("license", l) for l in LICENCES])
-        f = f"candidates_{basis.lower()}.json"
-        (d / f).write_text(json.dumps(json.loads(http_get(API + "occurrence/search?" + q)), indent=1,
-                                      ensure_ascii=False) + "\n", encoding="utf-8")
-        files.append(f)
-    files += ["selection.json", "annotations.json"]
+        for cell, lat, lon in CELLS:
+            q = urllib.parse.urlencode([("taxonKey", key), ("mediaType", "StillImage"), ("hasCoordinate", "true"),
+                                        ("decimalLatitude", lat), ("decimalLongitude", lon), ("basisOfRecord", basis),
+                                        ("limit", SAMPLE)] + [("license", l) for l in LICENCES])
+            f = f"candidates_{basis.lower()}_{cell}.json"
+            (d / f).write_text(json.dumps(json.loads(http_get(API + "occurrence/search?" + q)), indent=1,
+                                          ensure_ascii=False) + "\n", encoding="utf-8")
+            files.append(f)
+    files += ["selection.json", "rejections.json", "annotations.json"]
     write_manifest(NAME, url=API, iss="GBIF (media metadata); landmarks placed by the annotators named in annotations.json",
                    version="GBIF occurrence index", retrieved=now(), files=files,
-                   query={"species": SPECIES, "stateProvince": STATE, "mediaType": "StillImage",
-                          "license": list(LICENCES), "basisOfRecord": list(BASES), "sample": SAMPLE})
+                   query={"species": SPECIES, "mediaType": "StillImage", "hasCoordinate": True,
+                          "license": list(LICENCES), "basisOfRecord": list(BASES), "sample": SAMPLE,
+                          "cells": [{"cell": c, "decimalLatitude": la, "decimalLongitude": lo} for c, la, lo in CELLS],
+                          "earlier": {"files": list(EARLIER), "stateProvince": "Washington", "sample": 10,
+                                      "retrieved": "2026-12-11T01:29:32Z"}})
 
 
 def load(f):
@@ -78,7 +94,7 @@ def select():
     """Walk each quantity's seeded order -> {quantity: [(image, status, reason)]}. status: counted, rejected
     (by code or by a screener, with the reason), unscreened (the walk stops here: nothing after it may count)."""
     sel, imgs = load("selection.json"), pool()
-    rejected = {(r["quantity"], r["image"]): r["reason"] for r in sel["rejected"]}
+    rejected = {(r["quantity"], r["image"]): r["reason"] for r in load("rejections.json")["rejected"]}
     annotated = {(a["quantity"], a["image"]) for a in load("annotations.json")["annotations"]}
     out = {}
     for q in QUANTITIES:

@@ -151,7 +151,7 @@
     "parameters": [
      {
       "id": "lsystem.polystichum-munitum.angle.frond-spread",
-      "status": "unverified",
+      "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      }
@@ -653,7 +653,7 @@
     "parameters": [
      {
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
-      "status": "unverified",
+      "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
@@ -738,7 +738,7 @@
     "parameters": [
      {
       "id": "lsystem.polystichum-munitum.angle.frond-spread",
-      "status": "unverified",
+      "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
@@ -855,7 +855,7 @@
     "parameters": [
      {
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
-      "status": "unverified",
+      "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
@@ -1046,7 +1046,7 @@
     "parameters": [
      {
       "id": "lsystem.polystichum-munitum.angle.frond-spread",
-      "status": "unverified",
+      "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },
@@ -1340,7 +1340,7 @@
     "parameters": [
      {
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
-      "status": "unverified",
+      "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
      },

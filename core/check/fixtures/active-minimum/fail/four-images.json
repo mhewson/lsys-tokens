@@ -1,24 +1,47 @@
 {
   "about": "Four images are not enough to turn active.",
+  "error": "active needs at least 5 counted images, has 4",
   "patch": [
     {
       "op": "set",
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
-      "path": "status",
-      "value": "active"
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.measurements",
+      "value": [
+        "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}",
+        "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}",
+        "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}",
+        "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
+      ]
     },
     {
       "op": "set",
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
       "path": "value",
-      "value": 34.1
+      "value": 74.9
     },
     {
       "op": "set",
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
-      "path": "provenance.iss",
-      "value": "lsys-tokens measurements (aggregate)"
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.n",
+      "value": 4
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.q1",
+      "value": 72.9
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.q3",
+      "value": 76.9
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.iqr",
+      "value": 4.0
     }
-  ],
-  "error": "active needs at least 5 counted images, has 4"
+  ]
 }

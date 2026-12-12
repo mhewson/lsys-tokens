@@ -9,7 +9,7 @@ export type AngleId =
   | "lsystem.pteridium-aquilinum.angle.pinna-insertion"
   | "lsystem.pteridium-aquilinum.angle.pinnule-insertion";
 
-export type AngleStatus = "unverified";
+export type AngleStatus = "active" | "unverified";
 
 export interface AngleParameter<Id extends AngleId = AngleId> {
   readonly id: Id;
@@ -24,19 +24,19 @@ export interface AngleParameter<Id extends AngleId = AngleId> {
 /** Angle between neighbouring fronds as they fan out from the rhizome */
 export const polystichumMunitumFrondSpread: AngleParameter<"lsystem.polystichum-munitum.angle.frond-spread"> = {
   id: "lsystem.polystichum-munitum.angle.frond-spread",
-  value: 14,
+  value: 33.7,
   unit: 'deg',
-  status: "unverified",
-  issuer: "hand-estimate",
+  status: "active",
+  issuer: "lsys-tokens measurements (aggregate)",
 };
 
 /** Angle between a pinna and the rachis it grows from */
 export const polystichumMunitumPinnaInsertion: AngleParameter<"lsystem.polystichum-munitum.angle.pinna-insertion"> = {
   id: "lsystem.polystichum-munitum.angle.pinna-insertion",
-  value: 14,
+  value: 76,
   unit: 'deg',
-  status: "unverified",
-  issuer: "hand-estimate",
+  status: "active",
+  issuer: "lsys-tokens measurements (aggregate)",
 };
 
 /** Angle between a lateral branch and the main stem */

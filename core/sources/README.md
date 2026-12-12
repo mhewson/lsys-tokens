@@ -8,7 +8,7 @@ Inputs, one folder per source. Each external source's folder holds the files exa
 | `po/` | Plant Ontology `po.obo` | 1.3 MB: grep, don't read |
 | `dwc/` | Darwin Core terms `dwc_terms.csv` | 1.3 MB: grep, don't read |
 | `gbif/` | GBIF match, count and occurrence responses for our three taxa | small JSON |
-| `measurements/` | GBIF media candidates, `selection.json` (seed, criteria, screening log), `annotations.json` and `landmarks/<quantity>/*.tps` (raw landmarks; docs/MEASUREMENT.md) | small JSON and text |
+| `measurements/` | GBIF media candidates, `selection.json` (seed, refusing hosts, criteria), `rejections.json` (screening log), `annotations.json` and `landmarks/<quantity>/*.tps` (raw landmarks; docs/MEASUREMENT.md) | small JSON and text |
 | `dwca/` | an outside Darwin Core archive (UW Bothell herbarium), byte for byte | 161 KB zip |
 
 ## Contract with neighbours

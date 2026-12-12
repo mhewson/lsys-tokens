@@ -24,6 +24,7 @@ flowchart LR
   B --> T6["dist/glossary (markdown + JSON)"]
   B --> T7["dist/typescript (typed angle constants)"]
   B --> T8["dist/credits (image attribution)"]
+  B --> T9["dist/analysis (joined CSV + Frictionless Data Package)"]
   T1 -.-> E["apps/viewer (React + shadcn/ui)"]
 ```
 

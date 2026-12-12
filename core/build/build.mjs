@@ -11,8 +11,9 @@ import plantModelling from './targets/plant-modelling.mjs';
 import glossary from './targets/glossary.mjs';
 import typescript from './targets/typescript.mjs';
 import credits from './targets/credits.mjs';
+import analysis from './targets/analysis.mjs';
 
-export const TARGETS = [designTokens, darwinCore, linkedData, tables, plantModelling, glossary, typescript, credits];
+export const TARGETS = [designTokens, darwinCore, linkedData, tables, plantModelling, glossary, typescript, credits, analysis];
 
 const canon = loadCanonical();
 const dist = join(ROOT, 'dist');

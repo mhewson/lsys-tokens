@@ -1,0 +1,38 @@
+LM=20
+383 814
+327 831
+393 827
+440 817
+343 677
+293 684
+350 684
+395 664
+325 514
+287 505
+330 517
+368 507
+333 357
+297 341
+339 364
+377 354
+359 201
+339 187
+364 207
+383 203
+CURVES=1
+POINTS=12
+415 914
+407 871
+387 824
+363 747
+347 687
+333 621
+327 547
+330 411
+340 311
+357 224
+370 144
+377 124
+IMAGE=604712152/large.jpg
+ID=inat-604712152.claude
+COMMENT=pinna-insertion protocol 1: rachis curve base to apex; per position 0.1-0.9, sides a, b: costa base, costa midpoint

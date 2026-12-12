@@ -5,56 +5,65 @@
    "id": "lsystem.polystichum-munitum.angle.frond-spread",
    "label": "angle.frond-spread",
    "kind": "parameter",
-   "value": 25.3,
+   "value": 14,
    "type": "number",
    "definition": "Angle between neighbouring fronds as they fan out from the rhizome",
    "sources": [],
    "provenance": {
-    "iss": "lsys-tokens measurements (median)",
-    "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
    },
-   "status": "active",
+   "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
     "quality": "{quality.crown-azimuth}",
     "unit": "deg",
     "structure": "{structure.leaf}",
     "measurements": [
-     "{measurement.polystichum-munitum.frond-spread.inat-604891196}",
-     "{measurement.polystichum-munitum.frond-spread.inat-607874746}"
+     "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}",
+     "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}",
+     "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}",
+     "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
     ],
-    "aggregate": "median",
-    "n": 2,
-    "handEstimate": 14
+    "aggregate": "per-image median, then median across images",
+    "minimumImages": 5,
+    "n": 4,
+    "q1": 31.2,
+    "q3": 37.5,
+    "iqr": 6.3,
+    "measuredMedian": 34.1
    }
   },
   {
    "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
    "label": "angle.pinna-insertion",
    "kind": "parameter",
-   "value": 80.9,
+   "value": 14,
    "type": "number",
    "definition": "Angle between a pinna and the rachis it grows from",
    "sources": [],
    "provenance": {
-    "iss": "lsys-tokens measurements (median)",
-    "iat": "2026-12-11",
-    "retrieved": "2026-12-11T01:29:32Z"
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
    },
-   "status": "active",
+   "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
     "quality": "{quality.insertion-angle}",
     "unit": "deg",
     "structure": "{structure.leaf-rachis}",
     "measurements": [
-     "{measurement.polystichum-munitum.pinna-insertion.inat-608780971}",
-     "{measurement.polystichum-munitum.pinna-insertion.vt-285972}"
+     "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
     ],
-    "aggregate": "median",
-    "n": 2,
-    "handEstimate": 14
+    "aggregate": "per-image median, then median across images",
+    "minimumImages": 5,
+    "n": 1,
+    "q1": 76.0,
+    "q3": 76.0,
+    "iqr": 0.0,
+    "measuredMedian": 76.0
    }
   },
   {

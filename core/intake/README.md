@@ -1,6 +1,6 @@
 # core/intake/
 
-Python (standard library only): one adapter per source, plus the validator. Run as `python3 -m intake fetch|normalize|validate` from `core/`, or via the root npm scripts. Not the output code (that's `build/`).
+Python (standard library only): one adapter per source, plus the validator. Run as `python3 -m intake fetch|normalize|validate|select` from `core/`, or via the root npm scripts. Not the output code (that's `build/`).
 
 | File | What |
 |---|---|
@@ -8,6 +8,8 @@ Python (standard library only): one adapter per source, plus the validator. Run 
 | `hand.py` | `sources/hand/` → records, all `unverified` |
 | `__main__.py` | the `ADAPTERS` registry and `normalize()`, which writes `canonical/` then validates |
 | `validate.py` | every validator rule. `check(records)` returns errors; `run()` loads `canonical/` and exits 1 on any |
+| `angles.py` | pure functions landmarks → angles, and the one aggregation rule (docs/MEASUREMENT.md); used by `measurements.py` and `validate.py` |
+| `landmarks.py` | reads and writes TPS landmark files |
 | `grammar.py` | reference parser and evaluator for parametric grammars and their expression language (docs/GRAMMAR.md); used by `validate.py` and `check/grammar_conformance.py` |
 | `common.py` | paths, JSON writing, source manifests |
 

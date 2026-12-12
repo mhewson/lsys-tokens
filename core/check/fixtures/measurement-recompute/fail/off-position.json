@@ -1,0 +1,15 @@
+{
+  "about": "A pinna base far from its protocol position.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
+      "path": "context.landmarks.landmarks.0",
+      "value": [
+        340,
+        520
+      ]
+    }
+  ],
+  "error": "landmarks do not follow the protocol"
+}

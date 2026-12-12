@@ -1,0 +1,11 @@
+{
+  "about": "Context other than landmarks can change without touching the value.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.note",
+      "value": "re-checked"
+    }
+  ]
+}

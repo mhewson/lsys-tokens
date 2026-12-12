@@ -1,0 +1,12 @@
+{
+  "about": "An unverified parameter whose measuredMedian is stale.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "path": "context.measuredMedian",
+      "value": 22.0
+    }
+  ],
+  "error": "value is not the median of its per-image medians"
+}

@@ -1,0 +1,75 @@
+{
+ "about": "Edited by people (#22, docs/MEASUREMENT.md). One entry per landmark file. file: path under sources/measurements/; quantity; image: the media identifier IRI as GBIF gives it; protocol: the docs/MEASUREMENT.md version followed; rendition: what was annotated (name, width, height in pixels; TPS y counts up from the bottom of it); annotator; on: date; note.",
+ "annotations": [
+  {
+   "file": "landmarks/frond-spread/inat-604893131.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604893131/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 376,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11",
+   "note": ""
+  },
+  {
+   "file": "landmarks/frond-spread/inat-604891196.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604891196/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 376,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11",
+   "note": "#20 image, re-annotated under protocol 1"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-604712150.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712150/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 376,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11",
+   "note": "crown partly hidden; centre placed where the rachises converge"
+  },
+  {
+   "file": "landmarks/frond-spread/inat-607874746.claude.tps",
+   "quantity": "frond-spread",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist medium",
+    "width": 376,
+    "height": 500
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11",
+   "note": "#20 image, re-annotated under protocol 1"
+  },
+  {
+   "file": "landmarks/pinna-insertion/inat-604712152.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/604712152/original.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "iNaturalist large",
+    "width": 771,
+    "height": 1024
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-11",
+   "note": "frond lying on the ground, seen from above; its base meets the crown at the top of the image, where the lowest pinnae are partly covered"
+  }
+ ]
+}

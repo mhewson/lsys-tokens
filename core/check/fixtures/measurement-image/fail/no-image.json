@@ -3,7 +3,7 @@
   "patch": [
     {
       "op": "unset",
-      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
       "path": "sources.1"
     }
   ],

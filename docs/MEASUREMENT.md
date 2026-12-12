@@ -37,8 +37,10 @@ Value: at each costa base, the angle between the costa (base → midpoint) and t
 ## 4. Compute
 `core/intake/angles.py`: pure functions, landmarks → value, unit-tested on synthetic shapes of known angle (`core/check/test_angles.py`). `normalize` computes every measurement record from its landmarks; the record keeps the landmarks (`context.landmarks`) and the per-part angles (`context.parts`), and the validator recomputes them and rejects a mismatch.
 
+Each measurement also gets an **uncertainty** (`context.uncertainty`, #40): half the interquartile range of its parts, in degrees, with `method: half-iqr-of-parts`. It is the within-image spread, robust to the one wide gap an occluded frond leaves; it does not include landmark placement error or perspective. Protocol 1 annotators recorded none, so for them it was estimated after the fact from the stored landmarks (`note`). Why: DECISIONS.md 0025.
+
 ## 5. Aggregate
-One rule, `angles.aggregate`: the median of each image's annotations, then the median across images, rounded to one decimal at the end. Spread is reported as `n`, `q1`, `q3` and `iqr` (inclusive quartiles) in the parameter's context. A parameter turns `active` only from **5** counted images (`MIN_IMAGES`); below that it stays `unverified` with its hand value, and the measured median sits in `context.measuredMedian`.
+One rule, `angles.aggregate`: the median of each image's annotations, then the median across images, rounded to one decimal at the end. Spread is reported in the parameter's context as `n`, `min` and `max` of the per-image medians and, from 5 images (`angles.IQR_MIN`), `q1`, `q3` and `iqr` (inclusive quartiles). A parameter turns `active` only from **5** counted images (`MIN_IMAGES`); below that it stays `unverified` with its hand value, and the measured median sits in `context.measuredMedian`.
 
 ## 6. Agreement
 An image may be annotated by more than one annotator (one file each). Where any image has more than one annotation, the parameter's `context.agreement` gives how many such images there are and the median and largest range between annotators.

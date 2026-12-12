@@ -15,12 +15,12 @@ Everything outside `core/` depends on **the contract**, never on core's code:
 - `core/dist/`: the generated outputs (layout described in `dist/README.md` and [TARGETS.md](TARGETS.md)).
 - `core/canonical/schema.json`: the record shape, with its version in `canonical/manifest.json` → `schemaVersion` (also printed in `dist/README.md`).
 
-Consumers declare a dependency on `@lsys-tokens/core` and read files through its package exports: `@lsys-tokens/core/dist/<target>/<file>`, `@lsys-tokens/core/schema.json`, `@lsys-tokens/core/manifest.json`. Nothing else is exported, so importing `intake/` or `build/` (or a relative path into `core/`) is not allowed. A breaking change to `dist/` layout or the schema bumps `schemaVersion` and core's major (minor while 0.x) version.
+Consumers declare a dependency on `@lsys-tokens/core` and read files through its package exports: `@lsys-tokens/core/dist/<target>/<file>`, `@lsys-tokens/core/schema.json`, `@lsys-tokens/core/manifest.json`, `@lsys-tokens/core/grammar-conformance.json` (the grammar every evaluator must reproduce) and `@lsys-tokens/core/package.json`. Nothing else is exported, so importing `intake/` or `build/` (or a relative path into `core/`) is not allowed. A breaking change to `dist/` layout or the schema bumps `schemaVersion` and core's major (minor while 0.x) version.
 
 CI enforces this (both run on every push and pull request; see `.github/workflows/build.yml`):
 
 - `npm run check:contract` (`scripts/check-contract.mjs`, also part of `npm run all`) fails if a file under `apps/` or `examples/` uses a relative path into `core/` or imports an `@lsys-tokens/core/...` path that core's `exports` doesn't list.
-- `npm run check:schema-version -- <base-ref>` (`scripts/check-schema-version.mjs`, pull requests only) fails if `canonical/schema.json` changed, or files were added to or removed from `dist/`, without a change to `SCHEMA_VERSION` in `intake/__main__.py`. Value changes inside existing dist files don't count.
+- `npm run check:schema-version -- <base-ref>` (`scripts/check-schema-version.mjs`, pull requests only) fails if `canonical/schema.json` changed, files were added to or removed from `dist/`, or an entry of core's `exports` was added, removed or retargeted (decision 0027), without a change to `SCHEMA_VERSION` in `intake/__main__.py`. Value changes inside existing dist files don't count. It also fails if `SCHEMA_VERSION` changed but `core/package.json` `version` did not move its major part (minor while 0.x): a patch bump is not enough.
 - Both `package.json` files declare `"engines": {"node": ">=20.6"}` (`import.meta.resolve` needs 20.6).
 
 ## Stages

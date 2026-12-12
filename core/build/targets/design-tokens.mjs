@@ -17,6 +17,8 @@ export default {
       if (r.type === 'number') leaf.$type = 'number';
       leaf.$extensions = { 'org.lsys': { type: r.type, kind: r.kind, sources: r.sources,
         provenance: r.provenance, status: r.status, context: r.context } };
+      // measured values point at the attribution their images' licences ask for (#48)
+      if (r.kind === 'measurement' || r.context?.measurements) leaf.$extensions['org.lsys'].credits = '../credits/CREDITS.md';
       put(tokens, r.id.split('.'), leaf);
     }
     const sd = new StyleDictionary({

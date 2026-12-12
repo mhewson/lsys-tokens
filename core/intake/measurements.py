@@ -2,7 +2,8 @@
 and the canonical parameters derived from them (docs/MEASUREMENT.md, #22; docs/DECISIONS.md 0011, 0022).
 
 Files in sources/measurements/:
-- candidates_<basis>.json: GBIF occurrence-search responses (media metadata only, no images), saved by fetch().
+- candidates_<basis>.json: GBIF occurrence-search responses (occurrence fields and media metadata, no images), saved by
+  fetch(). A measured image's occurrence also becomes an occurrence record (#32).
 - selection.json: edited by people. The seed, hosts that refuse downloads, the written exclusion criteria.
 - rejections.json: edited by people. Every screening rejection, with the criterion it fails (#39).
 - annotations.json: edited by people. One entry per landmark file: which image, quantity, annotator, rendition.
@@ -10,7 +11,7 @@ Files in sources/measurements/:
 
 Only landmark placement and screening are human (or model) work; select, compute and aggregate are code."""
 import hashlib, json, statistics, urllib.parse
-from . import angles, landmarks
+from . import angles, gbif, landmarks
 from .common import SOURCES, http_get, manifest, now, record, ref, write_manifest
 
 NAME, API = "measurements", "https://api.gbif.org/v1/"
@@ -143,12 +144,25 @@ def normalize():
                      "protocol": a["protocol"], "image": a["image"], "rendition": a["rendition"],
                      "landmarks": {"landmarks": [None if p is None else list(p) for p in lm["landmarks"]],
                                    "curves": [[list(p) for p in cv] for cv in lm["curves"]]},
-                     "parts": got["parts"], "counted": (a["quantity"], a["image"]) in counted,
+                     "parts": got["parts"], "uncertainty": uncertainty(a, got["parts"]), "counted": (a["quantity"], a["image"]) in counted,
                      "licence": c["licence"], "rightsHolder": media.get("rightsHolder") or media.get("creator") or "",
                      "basisOfRecord": o.get("basisOfRecord", ""), "note": a.get("note", "")})
         out.append(r)
         if r["context"]["counted"]: by_param.setdefault(param, []).append(r)
+        # the measured occurrence itself, from the same snapshot, so the Darwin Core MeasurementOrFact rows have a core row
+        if not any(x["id"] == f"occurrence.gbif-{o['key']}" for x in out):
+            out.append(gbif.occurrence(o, "taxon." + sp, o.get("species") or SPECIES, o["speciesKey"], m["retrieved"]))
     return out, by_param
+
+
+def uncertainty(a, parts):
+    """context.uncertainty of a measurement: value, unit, method (angles.UNCERTAINTY), and for protocol 1, whose
+    annotators recorded no uncertainty, a note that it was estimated afterwards from the stored landmarks."""
+    u = {"value": angles.uncertainty(parts), "unit": "deg", "method": angles.UNCERTAINTY}
+    if str(a["protocol"]) == "1":
+        u["note"] = ("estimated after the fact (#40) from the stored landmarks: half the interquartile range of "
+                     "context.parts; protocol 1 annotations recorded no uncertainty")
+    return u
 
 
 def summary(ms):
@@ -166,7 +180,7 @@ def derive(params, by_param):
         if not ms: continue
         s = summary(ms)
         ctx = {"measurements": sorted(ref(r["id"]) for r in ms), "aggregate": "per-image median, then median across images",
-               "minimumImages": MIN_IMAGES} | {k: s[k] for k in ("n", "q1", "q3", "iqr")} | (
+               "minimumImages": MIN_IMAGES} | {k: s[k] for k in angles.SPREAD if k in s} | (
                {"agreement": s["agreement"]} if "agreement" in s else {})
         if s["n"] < MIN_IMAGES:
             p["context"] = p["context"] | ctx | {"measuredMedian": s["value"]}

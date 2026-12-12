@@ -1,0 +1,12 @@
+{
+  "about": "An uncertainty in a unit other than the measurement's.",
+  "error": "measurement needs context.uncertainty",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.uncertainty.unit",
+      "value": "rad"
+    }
+  ]
+}

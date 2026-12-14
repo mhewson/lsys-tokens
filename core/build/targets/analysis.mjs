@@ -54,7 +54,7 @@ export default {
   run({ manifest, byId, ofKind, out }) {
     const env = new Map();  // gbif key -> environment records
     for (const r of ofKind('environment')) {
-      const k = r.context.gbifOccurrence;
+      const k = byId.get(refId(r.context.occurrence))?.sources.find(s => s.system === 'GBIF')?.id;
       env.set(k, [...(env.get(k) ?? []), r]);
     }
     const rows = ofKind('measurement').map(m => {

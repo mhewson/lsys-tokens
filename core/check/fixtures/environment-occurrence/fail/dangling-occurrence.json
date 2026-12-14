@@ -1,0 +1,5 @@
+{
+  "about": "A covariate whose occurrence reference resolves to no occurrence record.",
+  "patch": [{"op": "set", "id": "environment.gbif-1801068395.annual-mean-temperature", "path": "context.occurrence", "value": "{occurrence.gbif-0}"}],
+  "error": "context.occurrence must reference an occurrence record"
+}

@@ -160,7 +160,7 @@ def normalize(measured):
                          {"system": ds["dataset"], "id": var, "iri": url}],
                 iss=ds["issuer"], iat=ds["version"], retrieved=m["retrieved"],
                 context={"variable": var, "unit": unit, "dataset": ds["dataset"], "resolution": ds["resolution"],
-                         "scope": "grid-cell", "licence": ds["licence"], "gbifOccurrence": k,
+                         "scope": "grid-cell", "licence": ds["licence"], "occurrence": "{occurrence.gbif-%s}" % k,
                          "measurements": sorted(by_key.get(k, [])),
                          "coordinates": [p["decimalLatitude"], p["decimalLongitude"]],
                          "coordinateUncertaintyInMeters": p["coordinateUncertaintyInMeters"]} | extra))

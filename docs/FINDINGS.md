@@ -7,6 +7,7 @@ Entries below were seeded on 2026-12-14 from the merged PR descriptions and `doc
 ## Gaps
 Things the design-systems model had no place for, or that were missing and had to be added.
 
+- 2026-12-14 · #104 / this PR · Darwin Core has no way to mark a value as describing a grid cell rather than the specimen's site: the extension row looks like any other measurement. We put the caveat in free-text `measurementMethod` and `measurementRemarks` and keep the `environment.` id prefix as the only machine-readable split (decision 0039). A design-systems token would carry that as a typed `scope`; the target format cannot, so a consumer that ignores remarks could mistake a 10 km model value for a field measurement.
 - 2026-12-14 · #72 / PR 109 · Tokens have values; they have no concept of *a model's output with fit statistics*. Douglas-fir branch insertion has a hand estimate (72°, n=0) and a published regression (78.9°, R² 0.30, RSE 17°), and neither is a measurement. Fix: a `prediction` record kind (decision 0036). Open: a token system needs a uniform way to say "how much to trust this" (#116).
 - 2026-12-14 · #72 / PR 109 · No source gave a gravitropic set-point or sensitivity, only an empirical regression, so the plant-process model the vision wants was not available from literature. The paper does not state HT/DBH units (#110).
 - 2026-12-14 · #88 / PR 112 · One "rights" field with a fallback blurred the photographer and the rights holder. Credits could name the wrong party. Split into `creator` and `rightsHolder`, no fallback between them.

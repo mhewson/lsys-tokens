@@ -27,3 +27,53 @@ Measured values in lsys-tokens are computed from landmarks placed on 21 openly l
 | © Timothy McNitt; photo: Timothy McNitt | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg) | [6130159328](https://www.gbif.org/occurrence/6130159328) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Tom and T Herman; photo: Tom and T Herman | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg) | [6179290104](https://www.gbif.org/occurrence/6179290104) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © UCSB - University of California Santa Barbara Herbarium | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg) | [4608088692](https://www.gbif.org/occurrence/4608088692) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
+
+## Occurrence records
+
+The 41 occurrence records in `canonical/occurrence.json` carry the licence, rights holder and citation their source gave, copied unchanged. Reusing one under CC BY needs this attribution; CC BY-NC records are listed with their licence, and whether they stay in the export is a separate question (#42).
+
+| Occurrence | Licence | Rights holder | Citation |
+|---|---|---|---|
+| [https://doi.org/10.58052/NEON0514P](https://www.gbif.org/occurrence/3404203462) Pteridium aquilinum 2021-06-09 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | not given by source **(CC BY, no rights holder)** |  |
+| [https://www.inaturalist.org/observations/288578713](https://www.gbif.org/occurrence/5205833622) Polystichum munitum 2025-06-10 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Alex Melnychuk |  |
+| [https://www.inaturalist.org/observations/336247169](https://www.gbif.org/occurrence/6131663792) Polystichum munitum 2026-01-25 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Caleb Catto |  |
+| [https://www.inaturalist.org/observations/336358004](https://www.gbif.org/occurrence/6133197057) Polystichum munitum 2026-01-25 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Caleb Catto |  |
+| [https://www.inaturalist.org/observations/340715585](https://www.gbif.org/occurrence/6179153374) Polystichum munitum 2026-02-28 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Caleb Catto |  |
+| [https://www.inaturalist.org/observations/369136548](https://www.gbif.org/occurrence/6400384681) Polystichum munitum 2026-06-06 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Caleb Catto |  |
+| [https://www.inaturalist.org/observations/393253028](https://www.gbif.org/occurrence/6520295696) Polystichum munitum 2026-04-25 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Casey H. Richart |  |
+| [urn:catalog:MO:Tropicos:103253532](https://www.gbif.org/occurrence/4062226444) Pteridium aquilinum 2022-08-08 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Missouri Botanical Garden | http://www.tropicos.org/Specimen/103253532 |
+| [MW0570202](https://www.gbif.org/occurrence/1801068395) Polystichum munitum 1957-08 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Moscow State University | Seregin A. P. (Ed.). 2026. Specimen MW0570202 from the collection "Moscow University Herbarium" // Depository of Live Systems (branch "Plants"): Electronic resource. – Moscow State University, Moscow. – Available at: https://plant.depo.mitotech.ru/open/public/item/MW0570202 (indicate access date). |
+| [https://www.inaturalist.org/observations/396696937](https://www.gbif.org/occurrence/6552118325) Polystichum munitum 2026-09-02 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Peter L Achuff |  |
+| [https://www.inaturalist.org/observations/333223679](https://www.gbif.org/occurrence/5938043898) Polystichum munitum 2026-01-02 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Thomas Koffel |  |
+| [https://www.inaturalist.org/observations/333211159](https://www.gbif.org/occurrence/5938076002) Polystichum munitum 2026-01-02 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
+| [https://www.inaturalist.org/observations/333211932](https://www.gbif.org/occurrence/5938510708) Polystichum munitum 2026-01-02 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
+| [https://www.inaturalist.org/observations/333119938](https://www.gbif.org/occurrence/5938519310) Polystichum munitum 2026-01-01 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
+| [https://www.inaturalist.org/observations/334702690](https://www.gbif.org/occurrence/6130159328) Polystichum munitum 2026-01-13 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
+| [https://www.inaturalist.org/observations/341615064](https://www.gbif.org/occurrence/6179290104) Polystichum munitum 2026-03-06 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Tom and T Herman |  |
+| [a4f7f0b5-a1d7-4b06-b656-08801d83721a](https://www.gbif.org/occurrence/5052323515) Pseudotsuga menziesii 2023-06-09 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
+| [9468606f-091e-4094-ba72-4c24a81327da](https://www.gbif.org/occurrence/6490984875) Pteridium aquilinum 2025-07-27 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
+| [6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2](https://www.gbif.org/occurrence/6490986767) Pseudotsuga menziesii 2025-08-31 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
+| [067c8ed3-88de-47a4-a1b2-40a6a4cbded3](https://www.gbif.org/occurrence/6490987389) Pteridium aquilinum 2025-07-06 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
+| [3fa9b08a-0da2-486b-a2d8-0873d156f06d](https://www.gbif.org/occurrence/6490992748) Pseudotsuga menziesii 2025-07-27 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
+| [ea66ea47-dfd8-4a90-a43d-20684618535c](https://www.gbif.org/occurrence/6555640337) Polystichum munitum 2026-07-12 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
+| [c80ae98b-82e6-4469-932e-ac53934ece63](https://www.gbif.org/occurrence/2807596884) Polystichum munitum 2017-07-30 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
+| [547bb81b-d3bd-4434-b460-336423a29830](https://www.gbif.org/occurrence/4608088692) Polystichum munitum 1961-07-18 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
+| [5e93884f-f607-4f80-a2e6-0ec17047d042](https://www.gbif.org/occurrence/6176437144) Polystichum munitum 2025-03-19 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Boise State University, Snake River Plains Herbarium |  |
+| [2618f91b-96f3-496c-98fe-a7ac9360711e](https://www.gbif.org/occurrence/3969638424) Polystichum munitum 2015-07-21 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Botanical Research Institute of Texas |  |
+| [https://www.inaturalist.org/observations/333219506](https://www.gbif.org/occurrence/5938032963) Polystichum munitum 2026-01-01 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Ethan Schovanek |  |
+| [https://www.inaturalist.org/observations/333052058](https://www.gbif.org/occurrence/5938450382) Polystichum munitum 2026-01-01 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Ethan Schovanek |  |
+| [https://www.inaturalist.org/observations/333681171](https://www.gbif.org/occurrence/6131093810) Polystichum munitum 2026-01-05 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Nathan Odgers |  |
+| [ad53015a-b5d2-47e0-a533-a35a2f00d13c](https://www.gbif.org/occurrence/6176460438) Polystichum munitum 2024-03-23 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Stillinger Herbarium, University of Idaho |  |
+| [8ec8212d-8425-451c-ae2b-13f5c4ab724e](https://www.gbif.org/occurrence/5887265040) Pteridium aquilinum 2024-06-26 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington |  |
+| [63b48a3d-8b71-4631-aa03-d6f18ab75bb4](https://www.gbif.org/occurrence/5887301979) Pseudotsuga menziesii 2024-07-15 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington |  |
+| [0f6090c9-370d-456c-a551-650de3bb9993](https://www.gbif.org/occurrence/5887353422) Pseudotsuga menziesii 2024-07-10 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington |  |
+| [7f90ee34-ecdc-467a-981c-c0a576f106a7](https://www.gbif.org/occurrence/5887391524) Polystichum munitum 2025-03-31 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington |  |
+| [195bd1ca-228e-4e0e-9936-a1bcee463193](https://www.gbif.org/occurrence/5887450622) Polystichum munitum 2025-05-13 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington |  |
+| [016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0](https://ipt.pnwherbaria.org/archive.do?r=uwb) Polystichum munitum 2009-06-07 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+| [67d7a3f3-1315-4116-a177-98373b48b43a](https://ipt.pnwherbaria.org/archive.do?r=uwb) Pseudotsuga menziesii 2019-02-02 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+| [6baf3cb3-2818-469e-a13a-7f2cdef4e03d](https://ipt.pnwherbaria.org/archive.do?r=uwb) Pseudotsuga menziesii 2015-05-09 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+| [85ec0532-bfb9-4363-8ada-210450d4f817](https://ipt.pnwherbaria.org/archive.do?r=uwb) Pteridium aquilinum 2009-09-28 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+| [b6b52d07-f596-40ca-8cae-e70f18850fc6](https://ipt.pnwherbaria.org/archive.do?r=uwb) Pteridium aquilinum 2010-05-20 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+| [ca66df92-3429-4e14-bb2f-8a47d76743a2](https://ipt.pnwherbaria.org/archive.do?r=uwb) Polystichum munitum 2016-03-05 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+
+1 CC BY occurrence(s) name no rights holder: occurrence.gbif-3404203462. The source gave none, so none is shown.

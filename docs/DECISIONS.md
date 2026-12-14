@@ -126,3 +126,7 @@ Darwin Core has no field that says "this value describes the surrounding cell, n
 ## 0040: CC BY 4.0 is claimed for what the project contributes, third-party rows keep their own licence, and non-compatible rows are listed, not dropped (v0.39)
 
 The owner chose CC BY 4.0 for data and MIT for code. A single blanket licence over `dist/` would have been wrong for six CC BY-NC 4.0 occurrences, and dropping them silently would change record counts without anyone deciding to. So the data licence covers the project's own contribution, each passed-through row keeps the licence it came with (already carried in the row and in `credits/`), and the exceptions are named in `docs/LICENCES.md` for the owner. The full legal text is linked, not vendored. Superseded by nothing yet.
+
+## 0041: The landing page is a markdown file in the repo, not a hosted page (v0.40)
+
+The persona 7 page (#121) is `docs/START-HERE.md`, linked from the top of the README, and its downloads use `github.com/.../raw/main/...` links that save a file in one click. A hosted page would need a change to the Pages workflow, which is the owner's call, and GitHub already renders markdown to a browser with no login. The cost: the page still sits inside a developer site, its counts are typed by hand (a follow-up issue covers generating them), and there is no `.xlsx` or DOI yet.

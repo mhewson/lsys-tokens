@@ -26,6 +26,7 @@
     "check:contract": "node scripts/check-contract.mjs",
     "check:lpy": "npm run check:lpy -w core",
     "check:images": "npm run check:images -w core",
+    "check:datapackage": "npm run check:datapackage -w core",
     "check:schema-version": "node scripts/check-schema-version.mjs"
   }
 }

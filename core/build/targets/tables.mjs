@@ -32,7 +32,7 @@ export default {
     }
     const env = ofKind('environment');
     if (env.length) {
-      const rows = env.map(r => ({ gbif_occurrence: r.context.gbifOccurrence, variable: r.context.variable, value: r.value,
+      const rows = env.map(r => ({ gbif_occurrence: byId.get(refId(r.context.occurrence))?.sources.find(s => s.system === 'GBIF')?.id ?? '', occurrence: refId(r.context.occurrence), variable: r.context.variable, value: r.value,
         unit: r.context.unit, scope: r.context.scope, dataset: r.context.dataset, model: r.context.model ?? '',
         resolution: r.context.resolution, period: r.context.period ?? '', depth: r.context.depth ?? '',
         cell_latitude: r.context.cell?.[0] ?? '', cell_longitude: r.context.cell?.[1] ?? '',

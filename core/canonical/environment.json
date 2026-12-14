@@ -33,7 +33,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "1801068395",
+    "occurrence": "{occurrence.gbif-1801068395}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
     ],
@@ -83,7 +83,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "1801068395",
+    "occurrence": "{occurrence.gbif-1801068395}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
     ],
@@ -133,7 +133,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "1801068395",
+    "occurrence": "{occurrence.gbif-1801068395}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}"
     ],
@@ -177,7 +177,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "2807596884",
+    "occurrence": "{occurrence.gbif-2807596884}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
     ],
@@ -227,7 +227,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "2807596884",
+    "occurrence": "{occurrence.gbif-2807596884}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
     ],
@@ -277,7 +277,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "2807596884",
+    "occurrence": "{occurrence.gbif-2807596884}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
     ],
@@ -321,7 +321,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "3969638424",
+    "occurrence": "{occurrence.gbif-3969638424}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
     ],
@@ -371,7 +371,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "3969638424",
+    "occurrence": "{occurrence.gbif-3969638424}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
     ],
@@ -421,7 +421,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "3969638424",
+    "occurrence": "{occurrence.gbif-3969638424}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.brit-552018.claude}"
     ],
@@ -465,7 +465,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "4608088692",
+    "occurrence": "{occurrence.gbif-4608088692}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
     ],
@@ -515,7 +515,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "4608088692",
+    "occurrence": "{occurrence.gbif-4608088692}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
     ],
@@ -565,7 +565,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "4608088692",
+    "occurrence": "{occurrence.gbif-4608088692}",
     "measurements": [
      "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}"
     ],
@@ -609,7 +609,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5205833622",
+    "occurrence": "{occurrence.gbif-5205833622}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
     ],
@@ -659,7 +659,7 @@
     "resolution": "20 km model grid, downscaled by Open-Meteo to 10 km with linear bias correction against ERA5-Land",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5205833622",
+    "occurrence": "{occurrence.gbif-5205833622}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
     ],
@@ -709,7 +709,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5205833622",
+    "occurrence": "{occurrence.gbif-5205833622}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}"
     ],
@@ -753,7 +753,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5938043898",
+    "occurrence": "{occurrence.gbif-5938043898}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-604920255.claude}"
     ],
@@ -797,7 +797,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5938076002",
+    "occurrence": "{occurrence.gbif-5938076002}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-604891196.claude}"
     ],
@@ -841,7 +841,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5938450382",
+    "occurrence": "{occurrence.gbif-5938450382}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-604571451.claude}"
     ],
@@ -885,7 +885,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5938510708",
+    "occurrence": "{occurrence.gbif-5938510708}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-604893131.claude}"
     ],
@@ -929,7 +929,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "5938519310",
+    "occurrence": "{occurrence.gbif-5938519310}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-604712150.claude}",
      "{measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude}"
@@ -974,7 +974,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6130159328",
+    "occurrence": "{occurrence.gbif-6130159328}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-607874746.claude}"
     ],
@@ -1018,7 +1018,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6131093810",
+    "occurrence": "{occurrence.gbif-6131093810}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-605796894.claude}"
     ],
@@ -1062,7 +1062,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6133197057",
+    "occurrence": "{occurrence.gbif-6133197057}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-611217163.claude}"
     ],
@@ -1106,7 +1106,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6179153374",
+    "occurrence": "{occurrence.gbif-6179153374}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-620085390.claude}"
     ],
@@ -1150,7 +1150,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6179290104",
+    "occurrence": "{occurrence.gbif-6179290104}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-621935164.claude}"
     ],
@@ -1194,7 +1194,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6520295696",
+    "occurrence": "{occurrence.gbif-6520295696}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-720773489.claude}"
     ],
@@ -1238,7 +1238,7 @@
     "resolution": "250 m",
     "scope": "grid-cell",
     "licence": "CC BY 4.0",
-    "gbifOccurrence": "6552118325",
+    "occurrence": "{occurrence.gbif-6552118325}",
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-727495988.claude}"
     ],

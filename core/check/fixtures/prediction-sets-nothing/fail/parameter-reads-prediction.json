@@ -1,0 +1,12 @@
+{
+  "about": "A parameter whose value is a prediction.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+      "path": "value",
+      "value": "{prediction.pseudotsuga-menziesii.branch-insertion}"
+    }
+  ],
+  "error": "never takes its value from a prediction"
+}

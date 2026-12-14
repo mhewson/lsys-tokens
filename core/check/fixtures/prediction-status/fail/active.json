@@ -1,0 +1,12 @@
+{
+  "about": "A prediction cannot be active.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "status",
+      "value": "active"
+    }
+  ],
+  "error": "a prediction is always unverified"
+}

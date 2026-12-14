@@ -1,0 +1,17 @@
+{
+  "about": "Any numbers, if the value follows (prediction recomputed for DBH 30).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.inputs.DBH.value",
+      "value": 30
+    },
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "value",
+      "value": 79.4
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "about": "A model the validator cannot recompute.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.model.id",
+      "value": "made-up-model"
+    }
+  ],
+  "error": "must cite a known model"
+}

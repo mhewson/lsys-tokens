@@ -1,6 +1,7 @@
 """Hand-authored source: values we set ourselves. Always status=unverified."""
 import json
 from .common import SOURCES, record, ref
+from . import models
 
 NAME = "hand"
 OBO = "http://purl.obolibrary.org/obo/"
@@ -80,4 +81,22 @@ def normalize(hand):
                 context=ctx, iss=L["iss"], iat="2026-12-11", status="unverified"))
     missing = set(quality_of) - {r["id"] for r in out}
     if missing: raise SystemExit(f"hand: qualities.json usedBy names unknown parameters {sorted(missing)}")
-    return out + semantic(Q)
+    return out + semantic(Q) + predictions(hand["models"])
+
+
+def predictions(M):
+    """models.json -> prediction records: a published model's output for cited inputs, beside the parameter it
+    concerns. Always unverified; never read by a parameter (docs/DECISIONS.md 0036)."""
+    out = []
+    for pid, p in M["predictions"].items():
+        m = M["models"][p["model"]]
+        vals = {k: v["value"] for k, v in p["inputs"].items()}
+        out.append(record(f"prediction.{pid}", f"predicted {m['output']['quantity']}, {pid.split('.')[0].replace('-', ' ')}",
+            "prediction", value=models.predict(p["model"], vals), vtype="number",
+            definition=f"What {m['label']} gives for the inputs below. A published model's output, not a measurement and not an L-system value.",
+            sources=[{"system": "literature", "id": p["model"], "iri": m["iri"], "label": m["citation"]}],
+            context={"model": {"id": p["model"], "citation": m["citation"], "equation": m["equation"], "fit": m["fit"],
+                               "scope": m["scope"]},
+                     "inputs": p["inputs"], "unit": m["output"]["unit"], "parameter": ref(p["parameter"]), "note": p["note"]},
+            iss=M["iss"], iat=M["authored"], status="unverified"))
+    return out

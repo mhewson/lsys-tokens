@@ -1,0 +1,11 @@
+{
+  "about": "#72 the committed prediction cites its model.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.model.citation",
+      "value": "Weiskittel et al. 2007, Forest Ecology and Management 245: 96-109"
+    }
+  ]
+}

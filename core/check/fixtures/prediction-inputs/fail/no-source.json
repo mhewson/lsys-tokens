@@ -1,0 +1,12 @@
+{
+  "about": "An input with no cited source.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.inputs.HT.source",
+      "value": ""
+    }
+  ],
+  "error": "each a number with a unit and a cited source"
+}

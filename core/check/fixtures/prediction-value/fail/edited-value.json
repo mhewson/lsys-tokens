@@ -1,0 +1,12 @@
+{
+  "about": "A value that is not the model's output for its inputs.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "value",
+      "value": 72
+    }
+  ],
+  "error": "value is not what the model gives"
+}

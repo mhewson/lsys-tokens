@@ -1,0 +1,12 @@
+{
+  "about": "A model with no citation.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.model.citation",
+      "value": ""
+    }
+  ],
+  "error": "must cite a known model"
+}

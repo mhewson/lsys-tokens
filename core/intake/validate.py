@@ -2,6 +2,7 @@
 import json, re, statistics, sys
 from .common import CANON
 from . import angles
+from .predictions import predictions
 from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
@@ -66,7 +67,7 @@ def check(records):
         if r["kind"] == "measurement":
             if not any(o in r["context"].get("licence", "") for o in OPEN):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
-            c = r["context"]  # #48: every image is credited
+            c = r["context"]
             who = [c.get("rightsHolder"), c.get("creator")]
             if not all(isinstance(v, str) for v in who) or not (any(v.strip() not in ("", "unknown") for v in who)
                     or ("unknown" in who and c.get("note", "").strip())):
@@ -101,7 +102,7 @@ def check(records):
         gbif = lambda m: next((s["id"] for s in m["sources"] if s["system"] == "GBIF"), None)  # None: nothing to compare
         if not ms or any(m is None or m["kind"] != "measurement" or gbif(m) not in (None, c.get("gbifOccurrence")) for m in ms):
             errs.append(f"{r['id']}: context.measurements must be measurement records of occurrence {c.get('gbifOccurrence')}")
-    return errs + descriptors(records, ids)
+    return errs + predictions(records, ids) + descriptors(records, ids)
 
 
 # --- parametric grammars (#28, docs/GRAMMAR.md) ---

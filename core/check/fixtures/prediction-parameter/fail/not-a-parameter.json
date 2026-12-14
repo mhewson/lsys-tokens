@@ -1,0 +1,12 @@
+{
+  "about": "context.parameter must be a parameter record.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.parameter",
+      "value": "{taxon.pseudotsuga-menziesii}"
+    }
+  ],
+  "error": "must reference a parameter"
+}

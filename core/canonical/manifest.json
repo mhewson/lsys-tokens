@@ -48,6 +48,7 @@
   "measurement.json",
   "occurrence.json",
   "parameter.json",
+  "prediction.json",
   "quality.json",
   "state.json",
   "structure.json",

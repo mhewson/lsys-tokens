@@ -23,6 +23,7 @@
     "check": "python3 -m check.test_angles && python3 -m check.dwca_roundtrip && python3 -m check.conformance && python3 -m check.grammar_conformance && npm run linked-data-check",
     "check:lpy": "python3 -m check.lpy_run",
     "check:images": "python3 -m check.images",
+    "check:datapackage": "python3 -m check.datapackage",
     "conformance": "python3 -m check.conformance",
     "grammar-conformance": "python3 -m check.grammar_conformance",
     "linked-data-check": "node check/linked_data.mjs"

@@ -1,0 +1,17 @@
+{
+  "about": "GBIF names a creator but no rights holder: credited by the creator, no fallback copy into rightsHolder.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.rightsHolder",
+      "value": ""
+    },
+    {
+      "op": "set",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.creator",
+      "value": "A. Photographer"
+    }
+  ]
+}

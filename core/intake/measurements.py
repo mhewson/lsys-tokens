@@ -169,7 +169,7 @@ def normalize():
                      "landmarks": {"landmarks": [None if p is None else list(p) for p in lm["landmarks"]],
                                    "curves": [[list(p) for p in cv] for cv in lm["curves"]]},
                      "parts": got["parts"], "uncertainty": uncertainty(a, got["parts"]), "counted": (a["quantity"], a["image"]) in counted,
-                     "licence": c["licence"], "rightsHolder": media.get("rightsHolder") or media.get("creator") or "",
+                     "licence": c["licence"], "rightsHolder": media.get("rightsHolder") or "", "creator": media.get("creator") or "",
                      "basisOfRecord": o.get("basisOfRecord", ""), "note": a.get("note", "")})
         out.append(r)
         if r["context"]["counted"]: by_param.setdefault(param, []).append(r)

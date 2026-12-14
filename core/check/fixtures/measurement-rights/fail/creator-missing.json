@@ -1,0 +1,11 @@
+{
+  "about": "The creator field is absent (it is \"\" when GBIF gives none).",
+  "error": "measurement needs a rightsHolder or creator",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+      "path": "context.creator"
+    }
+  ]
+}

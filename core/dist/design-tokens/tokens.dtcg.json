@@ -2146,6 +2146,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Alex Melnychuk",
+         "creator": "Alex Melnychuk",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above; lower fronds partly withered but followable"
         },
@@ -2258,6 +2259,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
          "rightsHolder": "Ethan Schovanek",
+         "creator": "Ethan Schovanek",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above"
         },
@@ -2375,6 +2377,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
+         "creator": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "crown partly hidden; centre placed where the rachises converge"
         },
@@ -2507,6 +2510,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
+         "creator": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "#20 image, re-annotated under protocol 1"
         },
@@ -2629,6 +2633,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
+         "creator": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": ""
         },
@@ -2736,6 +2741,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
          "rightsHolder": "Ethan Schovanek",
+         "creator": "Ethan Schovanek",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant on moss seen from above; fronds lie flat"
         },
@@ -2848,6 +2854,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Thomas Koffel",
+         "creator": "Thomas Koffel",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above at the foot of a trunk; crown centre visible"
         },
@@ -2980,6 +2987,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Nathan Odgers",
+         "creator": "Nathan Odgers",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above"
         },
@@ -3102,6 +3110,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
+         "creator": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "#20 image, re-annotated under protocol 1"
         },
@@ -3219,6 +3228,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
+         "creator": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above in ivy; crown centre partly hidden, placed where the rachises converge"
         },
@@ -3341,6 +3351,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
+         "creator": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen obliquely from above; crown centre visible"
         },
@@ -3443,6 +3454,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
+         "creator": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant on a slope, seen from above"
         },
@@ -3585,6 +3597,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Tom and T Herman",
+         "creator": "Tom and T Herman",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "large crown seen from above; frond tips run out of frame"
         },
@@ -3742,6 +3755,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Caleb Catto",
+         "creator": "Caleb Catto",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "large crown seen obliquely from above; fronds crowded on the far side"
         },
@@ -3844,6 +3858,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Casey H. Richart",
+         "creator": "Casey H. Richart",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "small plant at the foot of a trunk, seen from above; old fronds lie under it"
         },
@@ -3951,6 +3966,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Peter L Achuff",
+         "creator": "Peter L Achuff",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "seen from above; a dead brown frond is not counted"
         },
@@ -4143,6 +4159,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
          "rightsHolder": "Botanical Research Institute of Texas",
+         "creator": "",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "leftmost of three whole fronds on the sheet; at 0.1 the left-side pinnae are folded, so left missing; pressing can change angles"
         },
@@ -4352,6 +4369,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Timothy McNitt",
+         "creator": "Timothy McNitt",
          "basisOfRecord": "HUMAN_OBSERVATION",
          "note": "frond lying on the ground, seen from above; its base meets the crown at the top of the image, where the lowest pinnae are partly covered"
         },
@@ -4539,6 +4557,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "Moscow State University (copyright is managed by Dr. Alexey P. Seregin)",
+         "creator": "ELAR corporation (Moscow, Russia)",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
         },
@@ -4741,6 +4760,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/licenses/by/4.0/",
          "rightsHolder": "The University of Texas at Austin",
+         "creator": "",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "left of two whole fronds; the upper frond bends to the right, so beyond 0.6 side a is the upper side; at 0.1 the left-side pinnae are twisted, so left missing; pressing can change angles"
         },
@@ -4942,6 +4962,7 @@
          "counted": true,
          "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
          "rightsHolder": "UCSB - University of California Santa Barbara Herbarium",
+         "creator": "",
          "basisOfRecord": "PRESERVED_SPECIMEN",
          "note": "leftmost of two whole fronds on the sheet; pinna midpoints estimated where pinnae run past the crop"
         },

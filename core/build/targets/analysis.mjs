@@ -69,7 +69,7 @@ export default {
       const row = {
         measurement_id: m.id, quantity: c.quantity, value: m.value, counted: c.counted, protocol: c.protocol,
         annotator: m.provenance.iss, annotated_on: m.provenance.iat, image: c.image, image_licence: c.licence,
-        image_rights_holder: c.rightsHolder, basis_of_record: c.basisOfRecord, gbif_occurrence: gbif,
+        image_rights_holder: c.rightsHolder, image_creator: c.creator, basis_of_record: c.basisOfRecord, gbif_occurrence: gbif,
         taxon: taxon?.label, taxon_gbif_key: taxon?.value,
         decimal_latitude: occ?.context.dwc?.decimalLatitude ?? e[0]?.context.coordinates?.[0],
         decimal_longitude: occ?.context.dwc?.decimalLongitude ?? e[0]?.context.coordinates?.[1],

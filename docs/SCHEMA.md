@@ -1,4 +1,4 @@
-# Canonical schema (v0.11)
+# Canonical schema (v0.13)
 
 Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
 

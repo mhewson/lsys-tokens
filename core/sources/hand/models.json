@@ -1,0 +1,31 @@
+{
+ "iss": "hand-estimate",
+ "authored": "2026-12-14",
+ "about": "Published process models and the predictions we compute from them (#72, docs/DECISIONS.md 0036). The model function lives in core/intake/models.py; here are its citation and each prediction's inputs, every one a cited constant. A prediction is never a parameter's value.",
+ "models": {
+  "weiskittel-2007-branch-angle": {
+   "label": "Branch insertion angle of coastal Douglas-fir (Weiskittel, Maguire & Monserud 2007, eq. 3)",
+   "citation": "Weiskittel, A.R., Maguire, D.A., Monserud, R.A. 2007. Modeling crown structural responses to competing vegetation control, thinning, fertilization, and Swiss needle cast in coastal Douglas-fir of the Pacific Northwest, USA. Forest Ecology and Management 245: 96-109.",
+   "iri": "https://research.fs.usda.gov/treesearch/29691",
+   "equation": "BA = (92.2171 - 7.2944 * HT/DBH) * (1 - exp(-0.1114 * BHT + 2.4781 * BHTrel - 0.0683 * SI)) ^ exp(0.0146 * BD)   (Table 5, model 3)",
+   "output": {"quantity": "branch angle of insertion, from vertical", "unit": "deg"},
+   "fit": {"R2": 0.30, "RSE": 16.98, "note": "The authors call it the poorest fit of their crown models: branch angle varies a lot that tree size, branch position and site do not explain."},
+   "scope": "Coastal Douglas-fir plantations of Oregon and Washington, trees 4-450 years at breast height, every live branch of at least 1 mm. An empirical regression on tree and branch size and position, not a mechanism (no gravitropic set-point or light term)."
+  }
+ },
+ "predictions": {
+  "pseudotsuga-menziesii.branch-insertion": {
+   "model": "weiskittel-2007-branch-angle",
+   "parameter": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "inputs": {
+    "HT": {"value": 20.06, "unit": "m", "source": "Table 3, ALL: mean total tree height of the 218 sample trees"},
+    "DBH": {"value": 26.9, "unit": "cm", "source": "Table 3, ALL: mean diameter at breast height of the 218 sample trees"},
+    "SI": {"value": 38.82, "unit": "m", "source": "Table 2, ALL: mean Bruce (1981) site index (height at 50 years breast height)"},
+    "BHT": {"value": 20.06, "unit": "m", "source": "a branch at the apex of the mean tree: its insertion height equals HT (our choice, to match the apical branches the measuring protocol uses; the data run down to the crown base)"},
+    "BHTrel": {"value": 1, "unit": "1", "source": "BHT / HT, which is 1 for a branch at the apex"},
+    "BD": {"value": 1, "unit": "mm", "source": "section 2.2: the smallest branch measured (at least 1 mm in diameter); the model is fitted from there up"}
+   },
+   "note": "A mean tree, not a measured one. HT/DBH is taken in m per cm (the paper does not state units for it; mean HT/DBH from Table 3 is 0.75 on that reading). Apical branches lie at the edge of the fitted range, where the paper's depth-into-crown trend is least certain."
+  }
+ }
+}

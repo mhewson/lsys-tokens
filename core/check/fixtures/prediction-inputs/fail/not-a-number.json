@@ -1,0 +1,12 @@
+{
+  "about": "An input that is not a number.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.inputs.BD.value",
+      "value": "1"
+    }
+  ],
+  "error": "each a number with a unit and a cited source"
+}

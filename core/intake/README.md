@@ -8,6 +8,7 @@ Python (standard library only): one adapter per source, plus the validator. Run 
 | `hand.py` | `sources/hand/` → records, all `unverified` |
 | `__main__.py` | the `ADAPTERS` registry and `normalize()`, which writes `canonical/` then validates |
 | `validate.py` | every validator rule. `check(records)` returns errors; `run()` loads `canonical/` and exits 1 on any |
+| `models.py`, `predictions.py` | published process models as pure functions; the validator rules for `prediction` records, which recompute a prediction with `models.py` (#72) |
 | `angles.py` | pure functions landmarks → angles, and the one aggregation rule (docs/MEASUREMENT.md); used by `measurements.py` and `validate.py` |
 | `landmarks.py` | reads and writes TPS landmark files |
 | `grammar.py` | reference parser and evaluator for parametric grammars and their expression language (docs/GRAMMAR.md); used by `validate.py` and `check/grammar_conformance.py` |

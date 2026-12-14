@@ -1,0 +1,11 @@
+{
+  "about": "An input the model needs is absent.",
+  "patch": [
+    {
+      "op": "unset",
+      "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+      "path": "context.inputs.SI"
+    }
+  ],
+  "error": "inputs must be exactly"
+}

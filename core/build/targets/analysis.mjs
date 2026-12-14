@@ -95,7 +95,7 @@ export default {
       version: manifest.schemaVersion,
       homepage: 'https://github.com/mhewson/lsys-tokens',
       licenses: [{ name: 'CC-BY-4.0', path: 'https://creativecommons.org/licenses/by/4.0/',
-        title: 'Creative Commons Attribution 4.0: the terms of the most restrictive inputs (CC BY 4.0 images, SoilGrids, Open-Meteo CMIP6 data). The project\'s own data licence is not yet set (issue #42).' }],
+        title: 'Creative Commons Attribution 4.0: the licence of the data lsys-tokens contributes (LICENSE-DATA.md). Every row here comes from CC0 or CC BY 4.0 inputs (images, SoilGrids, Open-Meteo CMIP6 data), so none is more restrictive; cite as in CITATION.cff and keep the image rights holders.' }],
       sources: [
         { title: 'GBIF occurrences and media (measured images)', path: 'https://www.gbif.org/' },
         { title: 'GBIF Backbone Taxonomy', path: 'https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c' },

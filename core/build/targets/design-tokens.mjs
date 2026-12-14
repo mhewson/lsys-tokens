@@ -28,7 +28,7 @@ export default {
       hooks: { formats: {
         // keep the original (unresolved) values so {references} survive, as DTCG intends
         'lsys/dtcg': ({ dictionary }) => {
-          const tree = { $description: 'lsys-tokens design tokens, built from canonical/ by Style Dictionary' };
+          const tree = { $description: 'lsys-tokens design tokens, built from canonical/ by Style Dictionary. Data CC BY 4.0 (LICENSE-DATA.md); cite as in CITATION.cff' };
           for (const t of dictionary.allTokens) put(tree, t.path, t.original);
           return JSON.stringify(tree, null, 1) + '\n';
         } } },

@@ -2,6 +2,7 @@
   "name": "lsys-tokens",
   "version": "0.6.0",
   "private": true,
+  "license": "MIT",
   "description": "Public plant vocabularies -> one canonical schema -> outputs for many kinds of tools",
   "type": "module",
   "engines": {

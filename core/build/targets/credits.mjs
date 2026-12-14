@@ -72,6 +72,7 @@ export default {
     const holders = [...new Set(rows.map(who))];
     const L = ['# Credits', '',
       'Generated from `canonical/measurement.json` by the `credits` target. Do not edit; change the sources and rebuild.', '',
+      'Cite the project as in `CITATION.cff`; the data it contributes is CC BY 4.0 (`LICENSE-DATA.md`). The licences below are the images\' and occurrences\' own, not ours.', '',
       `Measured values in lsys-tokens are computed from landmarks placed on ${rows.length} openly licensed images by ${holders.length} rights holders. ` +
       'CC BY 4.0 images require this attribution wherever the values are reused; CC0 images are credited as good practice. ' +
       'Each image was used unchanged except for placing landmarks on it (see docs/MEASUREMENT.md); no image is redistributed here.', '',

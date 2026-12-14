@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below, and keep the image and occurrence credits in core/dist/credits/CREDITS.md with any measured value you reuse. Data: CC BY 4.0 (LICENSE-DATA.md); code: MIT (LICENSE)."
+type: dataset
+title: "lsys-tokens: semantic design tokens for L-system plant models, built from plant vocabularies and measured specimens"
+abstract: "Public plant vocabularies (Plant Ontology, Darwin Core, GBIF) and measurements of openly licensed specimen images, normalized into one canonical schema with provenance, and built into outputs for design-token, Darwin Core, linked-data, table, L-Py and TypeScript tools."
+authors:
+  - family-names: Hewson
+    given-names: Michael
+    alias: mhewson
+repository-code: "https://github.com/mhewson/lsys-tokens"
+url: "https://github.com/mhewson/lsys-tokens"
+license: CC-BY-4.0
+version: 0.6.0
+date-released: "2026-12-14"
+keywords:
+  - L-systems
+  - plant morphology
+  - design tokens
+  - Darwin Core
+  - Plant Ontology

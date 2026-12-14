@@ -51,7 +51,7 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 - `core/build/`: one module per output target. Targets read only `canonical/`.
 - `core/dist/`: generated outputs, committed so consumers don't need to build. `core/dist/README.md` says what's there.
 - `apps/`: maintained consumers. `apps/viewer` is the GUI (React, Tailwind, shadcn/ui, Vite); see its [README](apps/viewer/README.md).
-- `examples/`: sample consumers of the contract, not part of the platform (empty since the old web viewer became `apps/viewer`).
+- `examples/`: sample consumers of the contract, not part of the platform (empty now).
 - `docs/`: [index](docs/README.md) of every doc with when to read it: [vision](docs/VISION.md), [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md), [changelog](docs/CHANGELOG.md).
 
 Each folder has a `README.md` saying what it is, its contract with its neighbours, and what not to read there. [`CLAUDE.md`](CLAUDE.md) routes a task to the few files it needs.
@@ -67,4 +67,7 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
 
 ## Changelog
-See [docs/CHANGELOG.md](docs/CHANGELOG.md). Latest: **v0.22** (2026-12), credits for every measured image.
+See [docs/CHANGELOG.md](docs/CHANGELOG.md).
+
+## Cite and licence
+[CITATION.cff](CITATION.cff). Data CC BY 4.0, code MIT; [exceptions](docs/LICENCES.md).

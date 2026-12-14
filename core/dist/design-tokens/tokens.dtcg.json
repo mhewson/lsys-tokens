@@ -1,5 +1,5 @@
 {
- "$description": "lsys-tokens design tokens, built from canonical/ by Style Dictionary",
+ "$description": "lsys-tokens design tokens, built from canonical/ by Style Dictionary. Data CC BY 4.0 (LICENSE-DATA.md); cite as in CITATION.cff",
  "alias": {
   "frond": {
    "$value": "{structure.compound-leaf}",

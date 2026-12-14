@@ -66,10 +66,11 @@ def check(records):
         if r["kind"] == "measurement":
             if not any(o in r["context"].get("licence", "") for o in OPEN):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")
-            c = r["context"]  # #48: every image is credited, so its rights holder and licence IRI must be there
-            if not isinstance(c.get("rightsHolder"), str) or not c["rightsHolder"].strip() \
-                    or (c["rightsHolder"] == "unknown" and not c.get("note", "").strip()):
-                errs.append(f"{r['id']}: measurement needs a rightsHolder (or \"unknown\" with a note)")
+            c = r["context"]  # #48: every image is credited
+            who = [c.get("rightsHolder"), c.get("creator")]
+            if not all(isinstance(v, str) for v in who) or not (any(v.strip() not in ("", "unknown") for v in who)
+                    or ("unknown" in who and c.get("note", "").strip())):
+                errs.append(f"{r['id']}: measurement needs a rightsHolder or creator (or \"unknown\" with a note)")
             if not re.match(r"https?://\S+$", c.get("licence") or ""):
                 errs.append(f"{r['id']}: measurement licence must be an IRI")
             if not any(s["system"] == "image" for s in r["sources"]):
@@ -85,7 +86,7 @@ def check(records):
                 errs.append(f"{r['id']}: landmarks do not follow the protocol: {e}"); continue
             if got["value"] != r["value"] or got["parts"] != r["context"].get("parts"):
                 errs.append(f"{r['id']}: value does not match its landmarks (recomputed {got['value']})"); continue
-            u = r["context"].get("uncertainty")  # #40: value, unit, method; the method's value is recomputed
+            u = r["context"].get("uncertainty")  # #40
             if not isinstance(u, dict) or not isinstance(u.get("value"), (int, float)) or u.get("unit") != r["context"].get("unit") \
                     or u.get("method") != angles.UNCERTAINTY:
                 errs.append(f"{r['id']}: measurement needs context.uncertainty {{value, unit (the record's), method: {angles.UNCERTAINTY}}}")

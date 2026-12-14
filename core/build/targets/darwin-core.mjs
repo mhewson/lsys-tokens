@@ -35,7 +35,7 @@ function measurementRows({ ofKind, byId }, occurrenceByKey) {
       measurementMethod: [`${m.definition}: angles computed from TPS landmarks, value is the median of the parts (${REPO}/blob/main/docs/MEASUREMENT.md)`,
         u ? `accuracy: ${u.method}${u.note ? ` (${u.note})` : ''}` : ''].filter(Boolean).join('; '),
       measurementRemarks: [`image ${c.image}`, c.rendition ? `measured on ${c.rendition.name} ${c.rendition.width}x${c.rendition.height}` : '',
-        `licence ${c.licence}`, c.rightsHolder ? `rights holder ${c.rightsHolder}` : '', `status ${m.status}`,
+        `licence ${c.licence}`, c.rightsHolder ? `rights holder ${c.rightsHolder}` : '', c.creator ? `creator ${c.creator}` : '', `status ${m.status}`,
         c.counted ? 'counted' : 'not counted', quality ? `quality ${quality.id} (${quality.label})` : '', c.note ? `note: ${c.note}` : '']
         .filter(Boolean).join('; '),
     };

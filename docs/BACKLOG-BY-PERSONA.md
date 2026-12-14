@@ -2,7 +2,7 @@
 
 The open `for-claude` issues ranked by which persona need they serve (personas: [PERSONAS.md](PERSONAS.md)). Snapshot of 2026-12-14; the live backlog is the GitHub issues. Regenerate by hand when a PR changes what is open.
 
-Keys: **DS** design-systems lead, **CO** design-systems consultant, **FB** field botanist, **SB** standards body, **PM** plant modeller, **FR** frontier researcher. First letter pair is the primary persona, the rest secondary. "Needs" is what blocks starting (from the 2026-12-14 backlog map).
+Keys: **DS** design-systems lead, **CO** design-systems consultant, **FB** field botanist, **SB** standards body, **PM** plant modeller, **FR** frontier researcher, **WS** working scientist (not a developer). First letter pair is the primary persona, the rest secondary. "Needs" is what blocks starting (from the 2026-12-14 backlog map).
 
 ## Who is served
 | Persona | Open issues serving it (primary) | Read |
@@ -12,9 +12,10 @@ Keys: **DS** design-systems lead, **CO** design-systems consultant, **FB** field
 | SB | #6, 10, 15, 16, 38, 42, 90, 94, 97, 115 (10) | Well covered in count; the missing piece is identifiers (#115) and the licence/citation step (#42). |
 | FR | #33, 72, 102, 103, 104, 117, 118, 23 (8) | Environment work is next in line (#103, #104). Genotype/trait linkage and what-if had no issue until #117 and #118. |
 | DS | #12, 54, 66, 67, 68, 114 (6) | Mostly "later" or multi-PR. Governance and deprecation had no issue until #114. |
+| WS | #121, 122, 123, 124 (4, all new) | **Unserved until now.** Nothing in the backlog let a non-developer find, download or cite the data; secondary on #42 and #14. |
 | CO | none primary before #114; secondary on #12, 14, 16, 42, 44, 84 | **Most underserved.** Nothing in the backlog asked for contributor guidance, adoption evidence or a version process before this PR. |
 
-Underserved, in order: **CO**, **DS** (the core/profile work is labelled later, so its guidance is not yet needed), **FB** (served but blocked on people), **FR** (new, depends on #103/#104 landing).
+Underserved, in order: **WS** (no issue before #121 to #124), **CO**, **DS** (the core/profile work is labelled later, so its guidance is not yet needed), **FB** (served but blocked on people), **FR** (new, depends on #103/#104 landing).
 
 ## Ranked list
 Rank = persona need first, then unblocked, then how much it unblocks. Tier 1 can start now with no owner approval.
@@ -39,6 +40,8 @@ Rank = persona need first, then unblocked, then how much it unblocks. Tier 1 can
 | 117, 118 | FR | Design notes only; no schema change. |
 | 44, 75, 83 | PM, CO | Viewer: show the evidence behind a parameter (also adoption evidence). |
 | 46, 38, 54 (part 1), 23, 6 | PM, SB, DS | Offline, no approvals. |
+
+Added with persona 7: #121 landing page, #124 R/Python example and #123 viewer downloads are unblocked (#123 touches the Pages workflow only if CI changes, which needs approval); #122 Zenodo needs the owner to connect the repo and follows #42.
 
 ### Tier 3: needs the owner, a person, or a download
 #102, #97, #94 (host), #39, #51, #10, #100/#43, #13, #81, #79, #53, #84, #21, #25.

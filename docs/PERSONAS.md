@@ -74,6 +74,18 @@ Someone who wants to design or construct a new plant, carry a plant finding towa
 - [ ] The limits of validity (species, range of inputs, environment) are stated, not implied.
 **Questions.** Under what conditions was this measured, and do mine fall inside them? Which genotype or accession is this taxon value for? What is the uncertainty, and does it propagate into the model? If I change light, temperature or soil pH, what changes, and is that effect measured or assumed? Can I cite the exact release?
 
+## 7. Working scientist (not a developer)
+Someone who studies plants, or uses plant data in another field, and has never used GitHub, a terminal or npm. They arrive from a citation, a colleague or a search, want numbers they can put in a paper, and will leave if the first step is "clone the repo".
+**Cares about.** Finding the data from a plain page; downloading it as CSV or Excel; knowing what each column means, its unit and whether it was measured or hand-set; a licence and a citation they can copy; a DOI; opening it in R, Python or a spreadsheet.
+**Tomorrow's work.** A plain-language landing page (#121); a Zenodo release with DOI (#122, with #42); download links on the hosted viewer (#123); a use-it example in R and Python (#124, with #14).
+**Acceptance test.** Without cloning anything or installing anything beyond R, Python or a spreadsheet, can they: (1) find the data from the front page, (2) download it as CSV or Excel, (3) cite it (copy-paste citation, DOI, licence), and (4) open it and tell measured from unverified values?
+**Acceptance checklist.**
+- [ ] The change is reachable from a plain page or download, not only from the repo.
+- [ ] Any new column or table is described in words, with unit and status.
+- [ ] Licence and citation travel with every download.
+- [ ] No step needs git, npm or a terminal.
+**Questions.** Could I do this from my phone's browser? What do I write in my methods section? What does "unverified" mean for my analysis?
+
 ## Using them
 - Primary persona per PR, plus one the PR neglects.
 - Tension between personas is normal (the modeller wants a new parameter now; the botanist wants n=20 first). Record the tension in FINDINGS.md and let the owner decide.

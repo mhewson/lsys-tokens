@@ -13,6 +13,8 @@ jobs:
       - run: npm ci
       - run: npm run check:contract # consumers read core only through its package exports
       - run: npm run all            # offline: committed snapshots -> core/canonical -> core/dist
+      - run: python3 -m pip install "frictionless>=5,<6"   # not in npm run all: intake and checks are standard-library Python
+      - run: npm run check:datapackage # dist/analysis is a valid Frictionless Data Package (#106)
       - run: npm run viewer:build   # apps/viewer typechecks and builds against the contract
       - run: git diff --exit-code   # canonical and dist must match what is committed
       - if: github.event_name == 'pull_request'

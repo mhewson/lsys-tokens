@@ -1,4 +1,4 @@
-// Darwin Core archive: occurrence.csv (core) + measurementorfact.csv (extension, #32) + meta.xml + eml.xml,
+// Darwin Core archive: occurrence.csv (core) + measurementorfact.csv (extension: measurements #32, environment covariates #104) + meta.xml + eml.xml,
 // as a folder and as archive.zip.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -42,6 +42,34 @@ function measurementRows({ ofKind, byId }, occurrenceByKey) {
   });
 }
 
+/** One MeasurementOrFact row per `environment` record (#104), linked through `context.occurrence`. The row says in
+ * measurementMethod which dataset, version and resolution the value comes from and in measurementRemarks that it is
+ * a grid-cell value, not a site measurement (docs/DECISIONS.md 0033, 0039). */
+function environmentRows({ ofKind, byId }) {
+  return ofKind('environment').map(e => {
+    const c = e.context, occ = byId.get(refId(c.occurrence));
+    if (!occ) throw new Error(`darwin-core: ${e.id} has no occurrence record (${c.occurrence})`);
+    const cell = c.cell ? `model cell at ${c.cell.join(', ')}${c.cellElevation != null ? ` (elevation ${c.cellElevation} m)` : ''}` : '';
+    return {
+      coreid: occ.context.dwc.occurrenceID,
+      measurementID: e.id,
+      measurementType: e.label.replace(/ at GBIF occurrence \d+$/, ''),
+      measurementTypeID: '',
+      measurementValue: e.value,
+      measurementAccuracy: '',
+      measurementUnit: c.unit,
+      measurementDeterminedBy: e.provenance.iss,
+      measurementDeterminedDate: e.provenance.retrieved,
+      measurementMethod: [`${c.dataset}, ${e.provenance.iat}`, `resolution: ${c.resolution}`, c.model ? `model ${c.model}` : '',
+        c.period ? `period ${c.period}` : '', c.depth ? `depth ${c.depth}` : '', `${e.definition} Queried at the occurrence's coordinates (${e.sources[1].iri})`]
+        .filter(Boolean).join('; '),
+      measurementRemarks: [`scope ${c.scope}: a value for the grid cell holding the occurrence, not a measurement at the site`, cell,
+        `coordinate uncertainty ${c.coordinateUncertaintyInMeters} m`, `licence ${c.licence}`, `status ${e.status}`,
+        `measured alongside ${c.measurements.map(refId).join(', ')}`].filter(Boolean).join('; '),
+    };
+  });
+}
+
 /** Dataset metadata (EML 2.1.1, GBIF profile). Only canonical data, no timestamps. */
 function eml({ manifest, ofKind, rows, mof }) {
   const taxa = ofKind('taxon');
@@ -58,7 +86,7 @@ ${party('creator')}
 ${party('metadataProvider')}
   <language>en</language>
   <abstract>
-   <para>${rows.length} occurrence records of ${taxa.length} taxa, and ${mof.length} measurements of them in the MeasurementOrFact extension, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source; measurements are computed from landmarks placed on openly licensed images (docs/MEASUREMENT.md).</para>
+   <para>${rows.length} occurrence records of ${taxa.length} taxa, and ${mof.length} measurement and environment-covariate rows (grid-cell values, not site measurements) in the MeasurementOrFact extension, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source; measurements are computed from landmarks placed on openly licensed images (docs/MEASUREMENT.md).</para>
   </abstract>
   <intellectualRights>
    <para>Each record carries its own licence, rights holder and citation (columns license, rightsHolder, bibliographicCitation) exactly as its source gave them, and keeps the citation requirements of the dataset it came from; see the sources listed under methods. Where a row and its dataset disagree, the row value is exported as received.</para>
@@ -85,7 +113,7 @@ ${sources.map(([name, s]) => `   <methodStep>
 export default {
   id: 'darwin-core',
   audience: 'Biodiversity tools (GBIF IPT, R rgbif/finch, OpenRefine, any DwC-A reader)',
-  formats: ['occurrence.csv', 'measurementorfact.csv (MeasurementOrFact extension: one row per measurement record, linked by occurrenceID)',
+  formats: ['occurrence.csv', 'measurementorfact.csv (MeasurementOrFact extension: one row per measurement and per environment covariate record, linked by occurrenceID)',
     'meta.xml (DwC-A descriptor)', 'eml.xml (dataset metadata)', 'archive.zip (the four files as a DwC-A; fixed timestamps)'],
   run({ ofKind, byId, manifest, out }) {
     const fields = ofKind('field').sort((a, b) => a.context.column - b.context.column);
@@ -94,7 +122,7 @@ export default {
     const occs = ofKind('occurrence');
     const rows = occs.map(o => o.context.dwc);
     const occurrenceByKey = new Map(occs.flatMap(o => o.sources.filter(s => s.system === 'GBIF').map(s => [s.id, o])));
-    const mof = measurementRows({ ofKind, byId }, occurrenceByKey);
+    const mof = [...measurementRows({ ofKind, byId }, occurrenceByKey), ...environmentRows({ ofKind, byId })];
     const mofCols = ['coreid', ...MOF];
     const files = {
       'occurrence.csv': toCSV(cols, rows),
@@ -129,6 +157,6 @@ ${MOF.map((t, i) => `  <field index="${i + 1}" term="${DWC}${t}"/>`).join('\n')}
     if (!sameM) throw new Error('darwin-core: measurementorfact.csv does not round-trip');
     const core = new Set(ids), orphan = backM.find(r => !core.has(r.coreid));
     if (orphan) throw new Error(`darwin-core: ${orphan.measurementID} links to no occurrence (${orphan.coreid})`);
-    return [...Object.keys(files), 'archive.zip', `round-trip ok (${rows.length} rows; ${mof.length} measurements, all linked)`];
+    return [...Object.keys(files), 'archive.zip', `round-trip ok (${rows.length} rows; ${mof.length} MoF rows, all linked)`];
   },
 };

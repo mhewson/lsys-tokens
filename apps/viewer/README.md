@@ -6,6 +6,7 @@ First-party GUI for lsys-tokens: pick a species, adjust its angle tokens, and wa
 - Data: `@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json` and `@lsys-tokens/core/manifest.json`, via package exports only. `src/lib/tokens.ts` resolves `{references}` and checks `schemaVersion` (built for `0.6`).
 - Renderer: `src/lib/lsystem.ts`, ported unchanged in behaviour from the old `examples/web-viewer`.
 - Grammar: `src/lib/grammar.ts` expands parametric grammars (docs/GRAMMAR.md). `npm run test -w apps/viewer` (also in the root `npm run all`) holds it to the shared conformance grammar, `@lsys-tokens/core/grammar-conformance.json`. A grammar whose rules stop by condition (sword fern) stops growing past its `iterations`, whatever the slider says.
+- Downloads: a Download section links every `dist/tables/*.csv`, `LICENCE-AND-CITATION.txt` and a client-side ZIP of all (`src/lib/downloads.ts`, `zip.ts`; decision 0043). Files come from the package exports via Vite `?url`, so a new table in `dist/tables` must be added to `downloads.ts` (`npm run test -w apps/viewer` fails otherwise).
 
 From the repo root:
 

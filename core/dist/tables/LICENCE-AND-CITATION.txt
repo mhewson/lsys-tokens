@@ -1,0 +1,17 @@
+lsys-tokens tables: licence and citation
+
+Licence
+  What this project contributes (the schema, computed measurements and parameters, grammars, hand estimates,
+  and the selection and arrangement of the data) is CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode
+  Third-party records passed through unchanged keep their own licence, rights holder and citation; every image
+  and occurrence is listed in core/dist/credits/CREDITS.md in the repository. Occurrence records under CC BY-NC are
+  left out. Details: https://github.com/mhewson/lsys-tokens/blob/main/LICENSE-DATA.md
+
+How to cite (there is no DOI yet, so cite the version you downloaded)
+  Hewson, M. (2026). lsys-tokens: semantic design tokens for L-system plant models, built from plant
+  vocabularies and measured specimens (version 0.6.0) [Data set]. https://github.com/mhewson/lsys-tokens
+  If you reuse a measurement, also credit the photographers listed in the credits file.
+
+Reading the tables
+  Values with status "unverified" are hand estimates, not measurements. Each row carries its provenance columns
+  (iss, iat, retrieved, source_system, source_id, source_iri).

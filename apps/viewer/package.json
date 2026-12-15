@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node test/conformance.mjs"
+    "test": "node test/conformance.mjs && node test/downloads.mjs"
   },
   "dependencies": {
     "@lsys-tokens/core": "*",

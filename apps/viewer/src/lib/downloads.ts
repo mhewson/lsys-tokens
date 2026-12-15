@@ -1,0 +1,45 @@
+// The tables output, offered as downloads (#123). URLs come from the package contract (`dist/tables/*`); Vite copies
+// each file into the build with a relative URL, so the links work on the hosted page and locally. test/downloads.mjs
+// fails if a table in dist/tables is missing here.
+import alias from '@lsys-tokens/core/dist/tables/alias.csv?url';
+import covariates from '@lsys-tokens/core/dist/tables/covariates.csv?url';
+import environment from '@lsys-tokens/core/dist/tables/environment.csv?url';
+import field from '@lsys-tokens/core/dist/tables/field.csv?url';
+import measurement from '@lsys-tokens/core/dist/tables/measurement.csv?url';
+import occurrence from '@lsys-tokens/core/dist/tables/occurrence.csv?url';
+import parameter from '@lsys-tokens/core/dist/tables/parameter.csv?url';
+import predictionComparison from '@lsys-tokens/core/dist/tables/prediction-comparison.csv?url';
+import prediction from '@lsys-tokens/core/dist/tables/prediction.csv?url';
+import quality from '@lsys-tokens/core/dist/tables/quality.csv?url';
+import state from '@lsys-tokens/core/dist/tables/state.csv?url';
+import structure from '@lsys-tokens/core/dist/tables/structure.csv?url';
+import taxon from '@lsys-tokens/core/dist/tables/taxon.csv?url';
+import licence from '@lsys-tokens/core/dist/tables/LICENCE-AND-CITATION.txt?url';
+import { zip } from '@/lib/zip';
+
+export const tables: { file: string; url: string; note: string }[] = [
+  { file: 'parameter.csv', url: parameter, note: 'measured and hand-set parameters, with spread' },
+  { file: 'measurement.csv', url: measurement, note: 'individual landmark measurements' },
+  { file: 'taxon.csv', url: taxon, note: 'species' },
+  { file: 'occurrence.csv', url: occurrence, note: 'GBIF occurrences used' },
+  { file: 'covariates.csv', url: covariates, note: 'environment values per occurrence' },
+  { file: 'environment.csv', url: environment, note: 'environment records' },
+  { file: 'prediction-comparison.csv', url: predictionComparison, note: 'model predictions beside parameters' },
+  { file: 'prediction.csv', url: prediction, note: 'model predictions' },
+  { file: 'structure.csv', url: structure, note: 'plant structures (Plant Ontology)' },
+  { file: 'state.csv', url: state, note: 'states' },
+  { file: 'field.csv', url: field, note: 'fields' },
+  { file: 'alias.csv', url: alias, note: 'our names mapped to source terms' },
+  { file: 'quality.csv', url: quality, note: 'quality records' },
+];
+export const licenceFile = { file: 'LICENCE-AND-CITATION.txt', url: licence };
+
+/** Every table plus the licence and citation file, as one ZIP blob. */
+export async function allAsZip(): Promise<Blob> {
+  const files = await Promise.all([...tables, licenceFile].map(async f => {
+    const r = await fetch(f.url);
+    if (!r.ok) throw new Error(`${f.file}: HTTP ${r.status}`);
+    return { name: f.file, data: new Uint8Array(await r.arrayBuffer()) };
+  }));
+  return new Blob([zip(files) as BlobPart], { type: 'application/zip' });
+}

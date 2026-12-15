@@ -142,3 +142,7 @@ Issue #123. Schema 0.15 -> 0.16 because a dist file was added (the CI version ch
 ## 0044: Zenodo metadata lives in .zenodo.json; the DOI is added only after the first release (v0.43)
 
 Issue #122. Zenodo prefers `.zenodo.json` over `CITATION.cff`, so both exist and must agree (stated in `docs/RELEASING.md`). Zenodo takes one licence field, so it gets the data licence (CC BY 4.0) and the MIT code licence is stated in `notes`. A DOI cannot be known before the first archive, so the DOI badge, `CITATION.cff` identifier and citation text are a documented follow-up PR rather than placeholders that could be mistaken for a real DOI.
+
+## 0045: JSON and Darwin Core downloads link the existing dist files unchanged (v0.44)
+
+Issue #133. The viewer links `tokens.dtcg.json` and the Darwin Core `archive.zip` straight from the package exports, each with a one-line purpose. They are not added to the tables ZIP: the Darwin Core archive is already a ZIP with its own `eml.xml` (licence, citation, per-source citations) and a nested ZIP or edited archive would break what GBIF tools expect; the tokens JSON has nowhere to hold a licence, so the page points to `LICENCE-AND-CITATION.txt`. `test/downloads.mjs` fails if either file is not offered or the archive's `eml.xml` loses its licence. No schema change.

@@ -8,7 +8,7 @@ import { Slider } from '@/components/ui/slider';
 import { Table, TableBody, TableCell, TableRow } from '@/components/ui/table';
 import { expand, interpret, render } from '@/lib/lsystem';
 import { ruleLines } from '@/lib/grammar';
-import { allAsZip, licenceFile, tables } from '@/lib/downloads';
+import { allAsZip, formats, licenceFile, tables } from '@/lib/downloads';
 import {
   BUILT_FOR_SCHEMA, T, isToken, meta, resolveRef, resolveValue, schemaMatches, schemaVersion, tokenNumber, turnBindings,
   type Status, type Token,
@@ -202,7 +202,7 @@ function Viewer() {
           </TableBody></Table>
         </Section>
 
-        <Section title="Download" description="the data tables, CC BY 4.0">
+        <Section title="Download" description="tables, tokens and Darwin Core, CC BY 4.0">
           <div className="space-y-2 text-xs">
             <button type="button" className="rounded border bg-card px-2 py-1 font-medium hover:bg-accent" onClick={async () => {
               const url = URL.createObjectURL(await allAsZip());
@@ -211,6 +211,7 @@ function Viewer() {
             }}>All tables + licence and citation (.zip)</button>
             <ul className="space-y-0.5">
               {tables.map(t => <li key={t.file}><a className="underline" href={t.url} download={t.file}>{t.file}</a> <span className="text-muted-foreground">{t.note}</span></li>)}
+              {formats.map(t => <li key={t.file}><a className="underline" href={t.url} download={t.file}>{t.file}</a> <span className="text-muted-foreground">{t.note}</span></li>)}
               <li><a className="underline" href={licenceFile.url} download={licenceFile.file}>{licenceFile.file}</a> <span className="text-muted-foreground">licence and how to cite</span></li>
             </ul>
             <p className="text-muted-foreground">A bare CSV cannot carry a header without breaking parsers, so the licence and citation come in the zip and as this file. Excel opens the CSVs directly (import as UTF-8); no .xlsx is offered, see decision 0043.</p>

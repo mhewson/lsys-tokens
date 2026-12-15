@@ -14,6 +14,8 @@ import quality from '@lsys-tokens/core/dist/tables/quality.csv?url';
 import state from '@lsys-tokens/core/dist/tables/state.csv?url';
 import structure from '@lsys-tokens/core/dist/tables/structure.csv?url';
 import taxon from '@lsys-tokens/core/dist/tables/taxon.csv?url';
+import tokensJson from '@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json?url';
+import dwcArchive from '@lsys-tokens/core/dist/darwin-core/archive.zip?url';
 import licence from '@lsys-tokens/core/dist/tables/LICENCE-AND-CITATION.txt?url';
 import { zip } from '@/lib/zip';
 
@@ -31,6 +33,11 @@ export const tables: { file: string; url: string; note: string }[] = [
   { file: 'field.csv', url: field, note: 'fields' },
   { file: 'alias.csv', url: alias, note: 'our names mapped to source terms' },
   { file: 'quality.csv', url: quality, note: 'quality records' },
+];
+/** Other formats of the same data, for tool users. Each says what it is for (docs/TARGETS.md). */
+export const formats: { file: string; url: string; note: string }[] = [
+  { file: 'tokens.dtcg.json', url: tokensJson, note: 'design tokens (W3C format) for design and build tools; licence in the zip below or the licence file' },
+  { file: 'darwin-core-archive.zip', url: dwcArchive, note: 'Darwin Core archive for GBIF IPT, R and OpenRefine; the licence and citation are in its eml.xml' },
 ];
 export const licenceFile = { file: 'LICENCE-AND-CITATION.txt', url: licence };
 

@@ -51,7 +51,7 @@ The data this project adds is **CC BY 4.0**: reuse it freely and credit it. Reco
 
 ## How to cite
 
-There is no DOI yet. Until then, cite the version you downloaded:
+There is no DOI yet (Zenodo archiving is set up; the first release will mint one). Until then, cite the version you downloaded:
 
 > Hewson, M. (2026). *lsys-tokens: semantic design tokens for L-system plant models, built from plant vocabularies and measured specimens* (version 0.6.0) [Data set]. https://github.com/mhewson/lsys-tokens
 

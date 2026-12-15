@@ -72,4 +72,4 @@ Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys
 See [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
 ## Cite and licence
-[CITATION.cff](CITATION.cff). Data CC BY 4.0, code MIT; [exceptions](docs/LICENCES.md).
+No DOI yet. [CITATION.cff](CITATION.cff). Data CC BY 4.0, code MIT; [exceptions](docs/LICENCES.md).

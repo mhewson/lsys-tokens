@@ -6,6 +6,11 @@ from .dwc import USED as DWC_USED
 NAME, API, ISS = "gbif", "https://api.gbif.org/v1/", "GBIF"
 SPECIES = ["Polystichum munitum", "Pteridium aquilinum", "Pseudotsuga menziesii"]
 STATE, SAMPLE = "Washington", 5
+NON_OPEN = "by-nc"  # a licence containing this (CC BY-NC) is not compatible with the CC BY 4.0 claim (decision 0042)
+
+
+def open_licence(o):
+    return NON_OPEN not in (o.get("license") or "").lower()
 
 
 def slug(name):
@@ -40,7 +45,7 @@ def normalize():
             iss="GBIF Backbone Taxonomy", iat=m["retrieved"][:10], retrieved=m["retrieved"],
             context={"family": match.get("family"), "rank": match.get("rank"),
                      "occurrencesInWashington": count["count"]}))
-        out += [occurrence(o, tid, match["canonicalName"], key, m["retrieved"]) for o in occ["results"]]
+        out += [occurrence(o, tid, match["canonicalName"], key, m["retrieved"]) for o in occ["results"] if open_licence(o)]
     return out
 
 

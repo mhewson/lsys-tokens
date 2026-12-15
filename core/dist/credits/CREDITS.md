@@ -32,7 +32,7 @@ Measured values in lsys-tokens are computed from landmarks placed on 21 openly l
 
 ## Occurrence records
 
-The 41 occurrence records in `canonical/occurrence.json` carry the licence, rights holder and citation their source gave, copied unchanged. Reusing one under CC BY needs this attribution; CC BY-NC records are listed with their licence, and whether they stay in the export is a separate question (#42).
+The 35 occurrence records in `canonical/occurrence.json` carry the licence, rights holder and citation their source gave, copied unchanged. Reusing one under CC BY needs this attribution; CC BY-NC records are not exported (docs/LICENCES.md).
 
 | Occurrence | Licence | Rights holder | Citation |
 |---|---|---|---|
@@ -52,12 +52,6 @@ The 41 occurrence records in `canonical/occurrence.json` carry the licence, righ
 | [https://www.inaturalist.org/observations/333119938](https://www.gbif.org/occurrence/5938519310) Polystichum munitum 2026-01-01 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
 | [https://www.inaturalist.org/observations/334702690](https://www.gbif.org/occurrence/6130159328) Polystichum munitum 2026-01-13 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
 | [https://www.inaturalist.org/observations/341615064](https://www.gbif.org/occurrence/6179290104) Polystichum munitum 2026-03-06 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Tom and T Herman |  |
-| [a4f7f0b5-a1d7-4b06-b656-08801d83721a](https://www.gbif.org/occurrence/5052323515) Pseudotsuga menziesii 2023-06-09 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
-| [9468606f-091e-4094-ba72-4c24a81327da](https://www.gbif.org/occurrence/6490984875) Pteridium aquilinum 2025-07-27 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
-| [6ac351e6-5cbc-4f8d-b4a9-2bf5394be2f2](https://www.gbif.org/occurrence/6490986767) Pseudotsuga menziesii 2025-08-31 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
-| [067c8ed3-88de-47a4-a1b2-40a6a4cbded3](https://www.gbif.org/occurrence/6490987389) Pteridium aquilinum 2025-07-06 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
-| [3fa9b08a-0da2-486b-a2d8-0873d156f06d](https://www.gbif.org/occurrence/6490992748) Pseudotsuga menziesii 2025-07-27 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
-| [ea66ea47-dfd8-4a90-a43d-20684618535c](https://www.gbif.org/occurrence/6555640337) Polystichum munitum 2026-07-12 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | not given by source |  |
 | [c80ae98b-82e6-4469-932e-ac53934ece63](https://www.gbif.org/occurrence/2807596884) Polystichum munitum 2017-07-30 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
 | [547bb81b-d3bd-4434-b460-336423a29830](https://www.gbif.org/occurrence/4608088692) Polystichum munitum 1961-07-18 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
 | [5e93884f-f607-4f80-a2e6-0ec17047d042](https://www.gbif.org/occurrence/6176437144) Polystichum munitum 2025-03-19 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Boise State University, Snake River Plains Herbarium |  |

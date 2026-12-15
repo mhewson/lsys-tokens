@@ -1,0 +1,11 @@
+{
+  "about": "CC BY is open.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "occurrence.gbif-1801068395",
+      "path": "context.dwc.license",
+      "value": "http://creativecommons.org/licenses/by/4.0/legalcode"
+    }
+  ]
+}

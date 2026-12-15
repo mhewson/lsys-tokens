@@ -130,3 +130,7 @@ The owner chose CC BY 4.0 for data and MIT for code. A single blanket licence ov
 ## 0041: The landing page is a markdown file in the repo, not a hosted page (v0.40)
 
 The persona 7 page (#121) is `docs/START-HERE.md`, linked from the top of the README, and its downloads use `github.com/.../raw/main/...` links that save a file in one click. A hosted page would need a change to the Pages workflow, which is the owner's call, and GitHub already renders markdown to a browser with no login. The cost: the page still sits inside a developer site, its counts are typed by hand (a follow-up issue covers generating them), and there is no `.xlsx` or DOI yet.
+
+## 0042: CC BY-NC occurrence records are dropped at intake (v0.41)
+
+Owner approved dropping them (#127). Decision 0040 kept the six CC BY-NC 4.0 records and flagged them, which left "CC BY 4.0" true only with exceptions. The filter is in `intake/gbif.py` (a licence containing `by-nc` is skipped), not in the build, so canonical and every target agree and no target needs its own rule; the saved GBIF responses are untouched, so the filter is reproducible. A validator rule (`occurrence-licence`) fails if a CC BY-NC occurrence reaches canonical. Cost: 41 occurrences became 35 (sword fern 26, bracken 5, Douglas-fir 4), and a future CC BY-NC record of a measured image's occurrence would fail validation rather than be silently dropped. Supersedes the "listed, not dropped" part of 0040.

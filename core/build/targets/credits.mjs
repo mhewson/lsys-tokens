@@ -83,7 +83,7 @@ export default {
       '',
       '## Occurrence records', '',
       `The ${occ.length} occurrence records in \`canonical/occurrence.json\` carry the licence, rights holder and citation their source gave, copied unchanged. ` +
-      'Reusing one under CC BY needs this attribution; CC BY-NC records are listed with their licence, and whether they stay in the export is a separate question (#42).', '',
+      'Reusing one under CC BY needs this attribution; CC BY-NC records are not exported (docs/LICENCES.md).', '',
       '| Occurrence | Licence | Rights holder | Citation |', '|---|---|---|---|',
       ...occ.map(r => `| [${md(r.occurrenceID || r.id)}](${r.link}) ${md(r.label)} | [${r.licence.name}](${r.licence.url}) | ` +
         `${r.rightsHolder ? md(r.rightsHolder) : NOT_GIVEN}${r.gap ? ' **(CC BY, no rights holder)**' : ''} | ${md(r.citation)} |`),

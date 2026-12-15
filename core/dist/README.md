@@ -18,4 +18,4 @@ Every record keeps its `status` (`active` = from a public source or measured, `u
 
 ## Cite and licence
 
-Cite as in [`CITATION.cff`](../../CITATION.cff). The data this project contributes is CC BY 4.0 ([`LICENSE-DATA.md`](../../LICENSE-DATA.md)); third-party records keep their own licence, rights holder and citation, and some (CC BY-NC 4.0 occurrences) are not covered by CC BY 4.0: see [`docs/LICENCES.md`](../../docs/LICENCES.md).
+Cite as in [`CITATION.cff`](../../CITATION.cff). The data this project contributes is CC BY 4.0 ([`LICENSE-DATA.md`](../../LICENSE-DATA.md)); third-party records keep their own licence, rights holder and citation (CC BY-NC 4.0 occurrences are left out, decision 0042): see [`docs/LICENCES.md`](../../docs/LICENCES.md).

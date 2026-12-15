@@ -1,5 +1,7 @@
 # lsys-tokens v0.5
 
+**Not a developer?** Start with [the plain-language page](docs/START-HERE.md).
+
 Public plant vocabularies → **one canonical schema** → outputs for whatever tools a consumer already uses.
 
 It applies design-system practice (semantic tokens, references, provenance, one source of truth) to research vocabularies: the Plant Ontology, Darwin Core and GBIF, plus hand-set L-system grammars that grow plants from the data. Where it is heading: [unify the architecture, not the vocabulary](docs/VISION.md#across-fields-unify-the-architecture-not-the-vocabulary), with botany as the first field.
@@ -54,7 +56,7 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 - `examples/`: sample consumers of the contract, not part of the platform (empty now).
 - `docs/`: [index](docs/README.md) of every doc with when to read it: [vision](docs/VISION.md), [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md), [changelog](docs/CHANGELOG.md).
 
-Each folder has a `README.md` saying what it is, its contract with its neighbours, and what not to read there. [`CLAUDE.md`](CLAUDE.md) routes a task to the few files it needs.
+Each folder has a `README.md` (what it is, its contract, what not to read). [`CLAUDE.md`](CLAUDE.md) routes a task to the files it needs.
 
 ## Honest status
 - Structure terms, Darwin Core fields, taxa and occurrences come from public sources (`status: active`).
@@ -64,7 +66,7 @@ Each folder has a `README.md` saying what it is, its contract with its neighbour
 - The PO and DwC snapshots predate v0.3, so their retrieval time is not recorded (`retrieved: null`) until they're next fetched.
 
 ## Backlog
-Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold. Labels: `data`, `target`, `quality`, `infra`, `example`. See the open issues for what's next.
+Tracked as [GitHub issues labelled `for-claude`](https://github.com/mhewson/lsys-tokens/issues?q=is%3Aopen+label%3Afor-claude), each written to be picked up cold.
 
 ## Changelog
 See [docs/CHANGELOG.md](docs/CHANGELOG.md).

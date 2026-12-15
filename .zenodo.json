@@ -1,0 +1,25 @@
+{
+  "title": "lsys-tokens: semantic design tokens for L-system plant models, built from plant vocabularies and measured specimens",
+  "upload_type": "dataset",
+  "description": "Public plant vocabularies (Plant Ontology, Darwin Core, GBIF) and measurements of openly licensed specimen images, normalized into one canonical schema with provenance, and built into outputs for design-token, Darwin Core, linked-data, table, L-Py and TypeScript tools. Hand-set values are marked unverified; measured values carry their photographers' credits (core/dist/credits/CREDITS.md).",
+  "creators": [
+    { "name": "Hewson, Michael" }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "L-systems",
+    "plant morphology",
+    "design tokens",
+    "Darwin Core",
+    "Plant Ontology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mhewson/lsys-tokens",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Data: CC BY 4.0 (LICENSE-DATA.md). Code: MIT (LICENSE). Third-party rows keep their own licence (docs/LICENCES.md). Zenodo takes one licence field, so the data licence is given here."
+}

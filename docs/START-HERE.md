@@ -9,7 +9,7 @@ A small, openly licensed set of plant measurements, with the plant descriptions 
 ## What is in it (December 2026)
 
 - **3 species:** sword fern (*Polystichum munitum*), Douglas-fir (*Pseudotsuga menziesii*) and bracken (*Pteridium aquilinum*).
-- **41 specimen and field records** from the public GBIF database (27 sword fern, 7 Douglas-fir, 7 bracken).
+- **35 specimen and field records** from the public GBIF database (26 sword fern, 4 Douglas-fir, 5 bracken).
 - **21 angle measurements, all sword fern**, taken from 21 openly licensed photographs: 16 of the angle between fronds (frond spread) and 5 of the angle at which leaflets join the frond (pinna insertion). Angles are in degrees.
 - **Environment for each measured record:** mean annual temperature, annual rainfall and soil pH. These are values for the surrounding map cell (about 250 m for soil, about 10 km for climate, 1991 to 2020 averages from a climate model). They are not measured at the plant.
 - **Plant descriptions and growth rules** for all three species.
@@ -34,7 +34,7 @@ These links download a file straight from your browser. Spreadsheets (Excel, Num
 | I want… | File |
 |---|---|
 | **One table, one row per measurement** (best first download: each measurement with its photo, species, location, date, temperature, rainfall, soil pH and the parameter it feeds) | [observations.csv](https://github.com/mhewson/lsys-tokens/raw/main/core/dist/analysis/observations.csv) and its [column descriptions with units](https://github.com/mhewson/lsys-tokens/raw/main/core/dist/analysis/datapackage.json) |
-| The 41 records in Darwin Core form (for biodiversity tools) | [archive.zip](https://github.com/mhewson/lsys-tokens/raw/main/core/dist/darwin-core/archive.zip) |
+| The 35 records in Darwin Core form (for biodiversity tools) | [archive.zip](https://github.com/mhewson/lsys-tokens/raw/main/core/dist/darwin-core/archive.zip) |
 | The fitted parameters, with number of photos, range and quartiles | [parameter.csv](https://github.com/mhewson/lsys-tokens/raw/main/core/dist/tables/parameter.csv) |
 | Environment values per record | [covariates.csv](https://github.com/mhewson/lsys-tokens/raw/main/core/dist/tables/covariates.csv) |
 | **Who to credit for each photo** (required when you reuse a measurement) | [CREDITS.md](https://github.com/mhewson/lsys-tokens/blob/main/core/dist/credits/CREDITS.md) |
@@ -47,7 +47,7 @@ The viewer draws each plant from its angles and rules. Locally it runs with `npm
 
 ## Licence
 
-The data this project adds is **CC BY 4.0**: reuse it freely and credit it. Records and photos from other people keep their own licence and rights holder, listed in the credits file. Six occurrence records are CC BY-NC 4.0 (non-commercial only). Details: [LICENCES](LICENCES.md).
+The data this project adds is **CC BY 4.0**: reuse it freely and credit it. Records and photos from other people keep their own licence and rights holder, listed in the credits file. Records marked non-commercial (CC BY-NC) are left out, so everything here can be reused with credit. Details: [LICENCES](LICENCES.md).
 
 ## How to cite
 

@@ -64,6 +64,8 @@ def check(records):
         if r["status"] == "active" and agg["n"] < MIN_IMAGES:
             errs.append(f"{r['id']}: active needs at least {MIN_IMAGES} counted images, has {agg['n']}")
     for r in records:
+        if r["kind"] == "occurrence" and "by-nc" in str(r["context"].get("dwc", {}).get("license")):
+            errs.append(f"{r['id']}: occurrence licence must be CC0 or CC BY")
         if r["kind"] == "measurement":
             if not any(o in r["context"].get("licence", "") for o in OPEN):
                 errs.append(f"{r['id']}: image licence must be CC0 or CC BY 4.0")

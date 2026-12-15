@@ -1,0 +1,12 @@
+{
+  "about": "CC BY-NC occurrences are dropped, not carried.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "occurrence.gbif-1801068395",
+      "path": "context.dwc.license",
+      "value": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+    }
+  ],
+  "error": "occurrence licence must be CC0 or CC BY"
+}

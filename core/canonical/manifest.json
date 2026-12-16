@@ -4,12 +4,12 @@
   "po": {
    "url": "http://purl.obolibrary.org/obo/po.obo",
    "version": "releases/2026-01-09",
-   "retrieved": null
+   "retrieved": "2026-12-16T19:06:38Z"
   },
   "dwc": {
    "url": "https://raw.githubusercontent.com/tdwg/dwc/master/vocabulary/term_versions.csv",
    "version": "term_versions.csv @ master",
-   "retrieved": null
+   "retrieved": "2026-12-16T19:06:39Z"
   },
   "gbif": {
    "url": "https://api.gbif.org/v1/",

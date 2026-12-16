@@ -2012,6 +2012,289 @@
    }
   },
   {
+   "id": "measurement.polystichum-munitum.pinna-insertion.brit-554364.claude",
+   "label": "pinna-insertion brit-554364.claude",
+   "kind": "measurement",
+   "value": 65.3,
+   "type": "number",
+   "definition": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3969742049",
+     "iri": "https://www.gbif.org/occurrence/3969742049"
+    },
+    {
+     "system": "image",
+     "id": "BRIT554364.jpg",
+     "iri": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0554000/BRIT554364.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-16",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "pinna-insertion",
+    "protocol": "1",
+    "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0554000/BRIT554364.jpg",
+    "rendition": {
+     "name": "original scan",
+     "url": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0554000/BRIT554364.jpg",
+     "width": 3744,
+     "height": 5616,
+     "bytes": 4445719,
+     "sha256": "3e8e3e7474f78f2e3698af6ab8bed9b3eceab51098be7365adef259d24e01091",
+     "fingerprinted": "2026-12-16"
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       1183.0,
+       1723.0
+      ],
+      [
+       1153.0,
+       2051.0
+      ],
+      [
+       1171.0,
+       1687.0
+      ],
+      [
+       1341.0,
+       1508.0
+      ],
+      [
+       1800.0,
+       2100.0
+      ],
+      [
+       1723.0,
+       2354.0
+      ],
+      [
+       1893.0,
+       2153.0
+      ],
+      [
+       2131.0,
+       2068.0
+      ],
+      [
+       2266.0,
+       2964.0
+      ],
+      [
+       2066.0,
+       3073.0
+      ],
+      [
+       2407.0,
+       3047.0
+      ],
+      [
+       2620.0,
+       3101.0
+      ],
+      [
+       2414.0,
+       3812.0
+      ],
+      [
+       2203.0,
+       3824.0
+      ],
+      [
+       2466.0,
+       3895.0
+      ],
+      [
+       2643.0,
+       3940.0
+      ],
+      [
+       2430.0,
+       4760.0
+      ],
+      [
+       2367.0,
+       4778.0
+      ],
+      [
+       2447.0,
+       4782.0
+      ],
+      [
+       2512.0,
+       4802.0
+      ]
+     ],
+     "curves": [
+      [
+       [
+        794.0,
+        1578.0
+       ],
+       [
+        903.0,
+        1608.0
+       ],
+       [
+        1086.0,
+        1681.0
+       ],
+       [
+        1268.0,
+        1742.0
+       ],
+       [
+        1450.0,
+        1839.0
+       ],
+       [
+        1632.0,
+        1924.0
+       ],
+       [
+        1814.0,
+        2070.0
+       ],
+       [
+        1935.0,
+        2191.0
+       ],
+       [
+        2057.0,
+        2313.0
+       ],
+       [
+        2166.0,
+        2458.0
+       ],
+       [
+        2214.0,
+        2623.0
+       ],
+       [
+        2253.0,
+        2700.0
+       ],
+       [
+        2285.0,
+        2790.0
+       ],
+       [
+        2304.0,
+        2893.0
+       ],
+       [
+        2317.0,
+        3073.0
+       ],
+       [
+        2324.0,
+        3227.0
+       ],
+       [
+        2337.0,
+        3330.0
+       ],
+       [
+        2369.0,
+        3523.0
+       ],
+       [
+        2407.0,
+        3665.0
+       ],
+       [
+        2421.0,
+        3863.0
+       ],
+       [
+        2453.0,
+        3953.0
+       ],
+       [
+        2491.0,
+        4043.0
+       ],
+       [
+        2511.0,
+        4120.0
+       ],
+       [
+        2504.0,
+        4223.0
+       ],
+       [
+        2492.0,
+        4339.0
+       ],
+       [
+        2479.0,
+        4480.0
+       ],
+       [
+        2466.0,
+        4596.0
+       ],
+       [
+        2440.0,
+        4750.0
+       ],
+       [
+        2414.0,
+        4879.0
+       ],
+       [
+        2363.0,
+        4995.0
+       ],
+       [
+        2324.0,
+        5123.0
+       ],
+       [
+        2299.0,
+        5220.0
+       ]
+      ]
+     ]
+    },
+    "parts": {
+     "0.1a": 76.7,
+     "0.1b": 65.0,
+     "0.3a": 61.9,
+     "0.3b": 64.7,
+     "0.5a": 65.5,
+     "0.5b": 71.6,
+     "0.7a": 90.8,
+     "0.7b": 56.2,
+     "0.9a": 62.7,
+     "0.9b": 84.3
+    },
+    "uncertainty": {
+     "value": 6.1,
+     "unit": "deg",
+     "method": "half-iqr-of-parts",
+     "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+    },
+    "counted": true,
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "rightsHolder": "Botanical Research Institute of Texas",
+    "creator": "",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "note": "one whole frond lying flat; the lowest pinna pair is at the right of the stipe tangle; some pinnae near 0.5 and 0.7 are partly covered by sori-bearing pinnae and a loose grass stem; landmarks read by eye from 100 px gridded crops"
+   }
+  },
+  {
    "id": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
    "label": "pinna-insertion inat-604712152.claude",
    "kind": "measurement",
@@ -2393,6 +2676,237 @@
     "creator": "ELAR corporation (Moscow, Russia)",
     "basisOfRecord": "PRESERVED_SPECIMEN",
     "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude",
+   "label": "pinna-insertion nmnh-17336136.claude",
+   "kind": "measurement",
+   "value": 91.9,
+   "type": "number",
+   "definition": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "6341111378",
+     "iri": "https://www.gbif.org/occurrence/6341111378"
+    },
+    {
+     "system": "image",
+     "id": "?i=17336136&h=2000",
+     "iri": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-16",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "pinna-insertion",
+    "protocol": "1",
+    "image": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000",
+    "rendition": {
+     "name": "h=2000 rendition",
+     "url": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000",
+     "width": 1489,
+     "height": 2000,
+     "bytes": 335686,
+     "sha256": "64af21dfbd4e9d4a88668115ea225cf2c5a674b3ed99242326a72f8d7326dbb0",
+     "fingerprinted": "2026-12-16"
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       690.0,
+       600.0
+      ],
+      [
+       600.0,
+       590.0
+      ],
+      [
+       725.0,
+       595.0
+      ],
+      [
+       780.0,
+       565.0
+      ],
+      [
+       785.0,
+       855.0
+      ],
+      [
+       692.0,
+       900.0
+      ],
+      [
+       825.0,
+       865.0
+      ],
+      [
+       922.0,
+       835.0
+      ],
+      [
+       875.0,
+       1065.0
+      ],
+      [
+       777.0,
+       1090.0
+      ],
+      [
+       920.0,
+       1135.0
+      ],
+      [
+       1020.0,
+       1125.0
+      ],
+      [
+       965.0,
+       1335.0
+      ],
+      [
+       860.0,
+       1310.0
+      ],
+      [
+       1005.0,
+       1355.0
+      ],
+      [
+       1120.0,
+       1335.0
+      ],
+      [
+       1035.0,
+       1595.0
+      ],
+      [
+       915.0,
+       1615.0
+      ],
+      [
+       1060.0,
+       1585.0
+      ],
+      [
+       1122.0,
+       1580.0
+      ]
+     ],
+     "curves": [
+      [
+       [
+        665.0,
+        490.0
+       ],
+       [
+        700.0,
+        570.0
+       ],
+       [
+        725.0,
+        650.0
+       ],
+       [
+        750.0,
+        720.0
+       ],
+       [
+        780.0,
+        810.0
+       ],
+       [
+        800.0,
+        870.0
+       ],
+       [
+        820.0,
+        930.0
+       ],
+       [
+        845.0,
+        990.0
+       ],
+       [
+        870.0,
+        1050.0
+       ],
+       [
+        900.0,
+        1135.0
+       ],
+       [
+        930.0,
+        1210.0
+       ],
+       [
+        960.0,
+        1280.0
+       ],
+       [
+        990.0,
+        1350.0
+       ],
+       [
+        1000.0,
+        1400.0
+       ],
+       [
+        1025.0,
+        1480.0
+       ],
+       [
+        1040.0,
+        1550.0
+       ],
+       [
+        1065.0,
+        1620.0
+       ],
+       [
+        1090.0,
+        1680.0
+       ],
+       [
+        1105.0,
+        1740.0
+       ]
+      ]
+     ]
+    },
+    "parts": {
+     "0.1a": 113.7,
+     "0.1b": 101.3,
+     "0.3a": 82.6,
+     "0.3b": 88.8,
+     "0.5a": 95.1,
+     "0.5b": 73.9,
+     "0.7a": 126.6,
+     "0.7b": 88.6,
+     "0.9a": 100.2,
+     "0.9b": 75.0
+    },
+    "uncertainty": {
+     "value": 8.5,
+     "unit": "deg",
+     "method": "half-iqr-of-parts",
+     "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+    },
+    "counted": true,
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "rightsHolder": "",
+    "creator": "Ingrid P. Lin",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "note": "the sterile frond (green) of a two-frond sheet, annotated because the fertile frond's base is hidden under it; the apex is overlaid by the fertile frond, so positions 0.7 and 0.9 are read between fertile pinnae; pinnae are pressed and curve toward the rachis base"
    }
   },
   {
@@ -2784,6 +3298,593 @@
     "creator": "",
     "basisOfRecord": "PRESERVED_SPECIMEN",
     "note": "leftmost of two whole fronds on the sheet; pinna midpoints estimated where pinnae run past the crop"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude",
+   "label": "pinna-insertion utc-00246979.claude",
+   "kind": "measurement",
+   "value": 74.8,
+   "type": "number",
+   "definition": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1986958132",
+     "iri": "https://www.gbif.org/occurrence/1986958132"
+    },
+    {
+     "system": "image",
+     "id": "UTC00246979.jpg",
+     "iri": "https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00246/UTC00246979.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-16",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "pinna-insertion",
+    "protocol": "1",
+    "image": "https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00246/UTC00246979.jpg",
+    "rendition": {
+     "name": "original scan",
+     "url": "https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00246/UTC00246979.jpg",
+     "width": 3744,
+     "height": 5616,
+     "bytes": 3384550,
+     "sha256": "18d873e21054578e15722eb122b01279c93f6deef87c276ee4d2b69d36b4e164",
+     "fingerprinted": "2026-12-16"
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       2935.0,
+       4372.0
+      ],
+      [
+       2717.0,
+       4345.0
+      ],
+      [
+       3000.0,
+       4416.0
+      ],
+      [
+       3221.0,
+       4362.0
+      ],
+      [
+       2706.0,
+       3419.0
+      ],
+      [
+       2483.0,
+       3417.0
+      ],
+      [
+       2734.0,
+       3345.0
+      ],
+      [
+       2900.0,
+       3270.0
+      ],
+      [
+       2374.0,
+       2474.0
+      ],
+      [
+       2148.0,
+       2474.0
+      ],
+      [
+       2414.0,
+       2499.0
+      ],
+      [
+       2586.0,
+       2322.0
+      ],
+      [
+       1980.0,
+       1597.0
+      ],
+      [
+       1799.0,
+       1577.0
+      ],
+      [
+       2010.0,
+       1609.0
+      ],
+      [
+       2158.0,
+       1491.0
+      ],
+      [
+       1637.0,
+       699.0
+      ],
+      [
+       1538.0,
+       684.0
+      ],
+      [
+       1654.0,
+       675.0
+      ],
+      [
+       1739.0,
+       647.0
+      ]
+     ],
+     "curves": [
+      [
+       [
+        3037.0,
+        4902.0
+       ],
+       [
+        3026.0,
+        4730.0
+       ],
+       [
+        2997.0,
+        4616.0
+       ],
+       [
+        2974.0,
+        4502.0
+       ],
+       [
+        2963.0,
+        4353.0
+       ],
+       [
+        2940.0,
+        4239.0
+       ],
+       [
+        2917.0,
+        4113.0
+       ],
+       [
+        2894.0,
+        4010.0
+       ],
+       [
+        2877.0,
+        3919.0
+       ],
+       [
+        2854.0,
+        3816.0
+       ],
+       [
+        2831.0,
+        3724.0
+       ],
+       [
+        2803.0,
+        3645.0
+       ],
+       [
+        2774.0,
+        3542.0
+       ],
+       [
+        2729.0,
+        3402.0
+       ],
+       [
+        2683.0,
+        3287.0
+       ],
+       [
+        2649.0,
+        3173.0
+       ],
+       [
+        2614.0,
+        3059.0
+       ],
+       [
+        2580.0,
+        2967.0
+       ],
+       [
+        2546.0,
+        2876.0
+       ],
+       [
+        2517.0,
+        2784.0
+       ],
+       [
+        2483.0,
+        2693.0
+       ],
+       [
+        2454.0,
+        2613.0
+       ],
+       [
+        2420.0,
+        2544.0
+       ],
+       [
+        2386.0,
+        2464.0
+       ],
+       [
+        2351.0,
+        2373.0
+       ],
+       [
+        2312.0,
+        2282.0
+       ],
+       [
+        2271.0,
+        2201.0
+       ],
+       [
+        2237.0,
+        2110.0
+       ],
+       [
+        2186.0,
+        2016.0
+       ],
+       [
+        2150.0,
+        1895.0
+       ],
+       [
+        2089.0,
+        1773.0
+       ],
+       [
+        2028.0,
+        1652.0
+       ],
+       [
+        1980.0,
+        1555.0
+       ],
+       [
+        1919.0,
+        1470.0
+       ],
+       [
+        1871.0,
+        1373.0
+       ],
+       [
+        1822.0,
+        1288.0
+       ],
+       [
+        1773.0,
+        1203.0
+       ],
+       [
+        1725.0,
+        1142.0
+       ],
+       [
+        1676.0,
+        1057.0
+       ],
+       [
+        1652.0,
+        960.0
+       ],
+       [
+        1646.0,
+        741.0
+       ],
+       [
+        1646.0,
+        620.0
+       ],
+       [
+        1640.0,
+        499.0
+       ],
+       [
+        1628.0,
+        389.0
+       ],
+       [
+        1622.0,
+        316.0
+       ],
+       [
+        1620.0,
+        146.0
+       ]
+      ]
+     ]
+    },
+    "parts": {
+     "0.1a": 78.7,
+     "0.1b": 80.5,
+     "0.3a": 71.7,
+     "0.3b": 87.5,
+     "0.5a": 67.0,
+     "0.5b": 67.2,
+     "0.7a": 57.4,
+     "0.7b": 77.8,
+     "0.9a": 81.4,
+     "0.9b": 71.8
+    },
+    "uncertainty": {
+     "value": 5.9,
+     "unit": "deg",
+     "method": "half-iqr-of-parts",
+     "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+    },
+    "counted": true,
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "rightsHolder": "Intermountain Herbarium (Utah State University)",
+    "creator": "",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "note": "the fertile frond (rachis running from upper right to bottom); a second, sterile frond lies across its base, so the lowest pinnae at the top are overlapped and the curve starts at the first clear pinna pair; fertile pinnae are narrow and curl toward the frond base on the right side; landmarks read by eye from 100 px gridded crops"
+   }
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.vt-200983.claude",
+   "label": "pinna-insertion vt-200983.claude",
+   "kind": "measurement",
+   "value": 68.4,
+   "type": "number",
+   "definition": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2572965175",
+     "iri": "https://www.gbif.org/occurrence/2572965175"
+    },
+    {
+     "system": "image",
+     "id": "UVMVT200983_lg.jpg",
+     "iri": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200983_lg.jpg"
+    }
+   ],
+   "provenance": {
+    "iss": "Claude (AI assistant), for mhewson",
+    "iat": "2026-12-16",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "deg",
+    "quantity": "pinna-insertion",
+    "protocol": "1",
+    "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200983_lg.jpg",
+    "rendition": {
+     "name": "_lg rendition",
+     "url": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200983_lg.jpg",
+     "width": 3600,
+     "height": 5400,
+     "bytes": 1794619,
+     "sha256": "06a6d450ea2aa9c2204bbbe2876da5184f274464be44097dc3b2ab00d1b85f13",
+     "fingerprinted": "2026-12-16"
+    },
+    "landmarks": {
+     "landmarks": [
+      [
+       986.0,
+       1904.0
+      ],
+      [
+       685.0,
+       2003.0
+      ],
+      [
+       1031.0,
+       1882.0
+      ],
+      [
+       1175.0,
+       1970.0
+      ],
+      [
+       977.0,
+       2396.0
+      ],
+      [
+       690.0,
+       2539.0
+      ],
+      [
+       1025.0,
+       2369.0
+      ],
+      [
+       1276.0,
+       2566.0
+      ],
+      [
+       959.0,
+       2970.0
+      ],
+      [
+       681.0,
+       3052.0
+      ],
+      [
+       1005.0,
+       2964.0
+      ],
+      [
+       1236.0,
+       3046.0
+      ],
+      [
+       959.0,
+       3457.0
+      ],
+      [
+       709.0,
+       3556.0
+      ],
+      [
+       1002.0,
+       3489.0
+      ],
+      [
+       1200.0,
+       3537.0
+      ],
+      [
+       966.0,
+       4041.0
+      ],
+      [
+       757.0,
+       4124.0
+      ],
+      null,
+      null
+     ],
+     "curves": [
+      [
+       [
+        1020.0,
+        1622.0
+       ],
+       [
+        1014.0,
+        1732.0
+       ],
+       [
+        1008.0,
+        1843.0
+       ],
+       [
+        1003.0,
+        1954.0
+       ],
+       [
+        1006.0,
+        2064.0
+       ],
+       [
+        1003.0,
+        2175.0
+       ],
+       [
+        997.0,
+        2286.0
+       ],
+       [
+        992.0,
+        2396.0
+       ],
+       [
+        986.0,
+        2507.0
+       ],
+       [
+        981.0,
+        2618.0
+       ],
+       [
+        992.0,
+        2729.0
+       ],
+       [
+        981.0,
+        2839.0
+       ],
+       [
+        980.0,
+        2954.0
+       ],
+       [
+        975.0,
+        3061.0
+       ],
+       [
+        970.0,
+        3168.0
+       ],
+       [
+        973.0,
+        3275.0
+       ],
+       [
+        975.0,
+        3382.0
+       ],
+       [
+        975.0,
+        3489.0
+       ],
+       [
+        975.0,
+        3596.0
+       ],
+       [
+        980.0,
+        3704.0
+       ],
+       [
+        986.0,
+        3821.0
+       ],
+       [
+        986.0,
+        3950.0
+       ],
+       [
+        978.0,
+        4079.0
+       ],
+       [
+        975.0,
+        4186.0
+       ],
+       [
+        954.0,
+        4298.0
+       ]
+      ]
+     ]
+    },
+    "parts": {
+     "0.1a": 69.2,
+     "0.1b": 61.1,
+     "0.3a": 60.4,
+     "0.3b": 54.5,
+     "0.5a": 70.9,
+     "0.5b": 73.1,
+     "0.7a": 68.4,
+     "0.7b": 76.4,
+     "0.9a": 64.8
+    },
+    "uncertainty": {
+     "value": 4.9,
+     "unit": "deg",
+     "method": "half-iqr-of-parts",
+     "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+    },
+    "counted": true,
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "rightsHolder": "University of Vermont, Pringle Herbarium, vascular plants excluding those from New England",
+    "creator": "",
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "note": "the left of two fronds on the sheet (leftmost by base); the other frond's stipe crosses its right side near the base and a sterile pinna overlaps the right side near 0.9, so 0.9b is left missing; right-side pinnae near 0.1 are partly hidden and their midpoints are estimates; landmarks read by eye from 100 px gridded crops"
    }
   }
  ]

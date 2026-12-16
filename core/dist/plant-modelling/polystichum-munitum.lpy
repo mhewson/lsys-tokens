@@ -3,7 +3,7 @@
 # Values are hand estimates (unverified) unless marked active (median of measurements; see core/canonical/measurement.json).
 # Tokens used (id = value; status; provenance):
 #   lsystem.polystichum-munitum.angle.frond-spread = 33.7; active; lsys-tokens measurements (aggregate), 2026-12-12; measured n=16, min 18.7, max 60.5, IQR 29.4-43.5
-#   lsystem.polystichum-munitum.angle.pinna-insertion = 76; active; lsys-tokens measurements (aggregate), 2026-12-12; measured n=5, min 70.3, max 93.6, IQR 73.8-79.7
+#   lsystem.polystichum-munitum.angle.pinna-insertion = 74.8; active; lsys-tokens measurements (aggregate), 2026-12-16; measured n=9, min 65.3, max 93.6, IQR 70.3-79.7
 #   lsystem.polystichum-munitum.axiom = "[<<<<A(0)][<<A(0)][A(0)][>>A(0)][>>>>A(0)]"; unverified; hand-estimate, 2026-12-11
 #   lsystem.polystichum-munitum.iterations = 14; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.probability.pinna-full = 0.8; unverified; hand-estimate, 2026-12-10
@@ -16,12 +16,12 @@
 # Notes: turns are in one plane (around U), as in the web viewer; branch width is not exported.
 
 FROND_SPREAD = 33.7  # deg, lsystem.polystichum-munitum.angle.frond-spread
-PINNA_INSERTION = 76  # deg, lsystem.polystichum-munitum.angle.pinna-insertion
+PINNA_INSERTION = 74.8  # deg, lsystem.polystichum-munitum.angle.pinna-insertion
 ITERATIONS = 14  # lsystem.polystichum-munitum.iterations
 PROBABILITY_PINNA_FULL = 0.8  # lsystem.polystichum-munitum.probability.pinna-full
 PROBABILITY_PINNA_SHORT = 0.15  # lsystem.polystichum-munitum.probability.pinna-short
 PROBABILITY_PINNA_MISSING = 0.05  # lsystem.polystichum-munitum.probability.pinna-missing
-PINNA_INSERTION_PROFILE = [[0.1,85.1,None,102.8,None,110.9],[0.3,65.2,77.3,82,85.2,103.4],[0.5,76,77.7,78.7,82.1,92.1],[0.7,67.1,70.3,70.6,78.2,89.3],[0.9,59.2,64.2,66.6,72.2,80.4]]  # lsystem.polystichum-munitum.angle.pinna-insertion profile: [position, min, q1, median, q3, max] per protocol position, linear between
+PINNA_INSERTION_PROFILE = [[0.1,65.2,77.4,90.2,108.2,110.9],[0.3,57.5,65.2,79.6,85.2,103.4],[0.5,67.1,72,77.7,82.1,92.1],[0.7,67.1,70.3,72.4,78.2,107.6],[0.9,59.2,64.8,72.2,76.6,87.6]]  # lsystem.polystichum-munitum.angle.pinna-insertion profile: [position, min, q1, median, q3, max] per protocol position, linear between
 SHRINK = 0.93  # lsystem.polystichum-munitum.shrink
 SEED = 1  # build option: the seed of every random draw (docs/GRAMMAR-STOCHASTIC.md)
 

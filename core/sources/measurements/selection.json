@@ -25,7 +25,9 @@
    "frond flat to the camera: the rachis is not strongly foreshortened and pinnae on both sides lie in the image plane",
    "the rachis can be traced, and pinnae near at least three of the five protocol positions can be told apart",
    "several qualifying fronds in one image: annotate the leftmost (by where its base is); one frond per image",
-   "the frond is not folded back on itself on the sheet: a fold lays the pinnae of one half over the other, so positions near and across the fold cannot be read (added 2026-12-12, #39)"
+   "the frond is not folded back on itself on the sheet: a fold lays the pinnae of one half over the other, so positions near and across the fold cannot be read (added 2026-12-12, #39)",
+   "the whole frond is on one sheet: a label reading 'sheet n of m' means the frond continues on another sheet, so its apex or its lowest pinnae are missing (added 2026-12-16, #39)",
+   "another frond overlapping this one is allowed only where pinnae at three or more of the five positions can still be told apart; the annotator names the frond chosen and what is hidden in the note (added 2026-12-16, #39)"
   ],
   "branch-insertion": [
    "a leader and the bases of at least 3 first-order branches are visible from the side, the proximal third of each branch unobstructed",

@@ -1,6 +1,6 @@
 # Part-first schema: design for review (#54 part 1)
 
-Design only. Nothing here changes `core/`, the schema or any output; the worked example in [part-first/example/](part-first/example/README.md) is not read by the build. Part 2 (the schema change) waits for the owner's review of the questions in section 10. Method reference: Nathan Curtis's articles "Components as Data", "Component Contracts and Schemas", "Component Examples as Data" and the spec-first authoring harness piece. I worked from the first three as pasted and from a summary of the harness one (spec files per part, catalog reports, staged rules, templates, validation); I did not read that article itself.
+Design only. Nothing here changes `core/`, the schema or any output; the worked example in [part-first/example/](part-first/example/README.md) is not read by the build. Part 2 (the schema change) waits for the owner's review of the questions in section 10. Method reference: Nathan Curtis's articles "Components as Data", "Component Contracts and Schemas", "Component Examples as Data", "Purposeful vs Aesthetic Naming" and the spec-first authoring harness piece. I worked from the four as pasted and from a summary of the harness one (spec files per part, catalog reports, staged rules, templates, validation); I did not read that article itself.
 
 ## 1. The short answer
 The owner's reading is right, with two cautions.
@@ -78,7 +78,16 @@ Which quantity is unverified, and what would verify it (a measurement protocol, 
 | Verifiable | rules: slot `oneOf` resolves, example legal against part, `includedWhen` consistent, no value in two places | each is a new validator rule with fixtures (part 2) |
 | Deterministic | sorted keys, seeded draws, no timestamps; regeneration diff empty | none known |
 | Efficient | reports and examples regenerate; a quality change touches one file | a part touches ~5 files; cost of authoring, not keeping true |
+| Consistent naming (Purposeful vs Aesthetic) | one scheme per prop, rule in section 8a | divergence-angle states mix pattern names and a number-derived name; two names for one property (below) |
 | Evolvable | decisions already append-only (0001–0051); add `partVersion` per part, separate from schema and data versions | today one `SCHEMA_VERSION` doubles as the data's model version, and core's version moves with it |
+
+### 8a. Naming rule: one scheme per property
+From "Purposeful vs Aesthetic Naming": a prop is either **purposeful** (names what the thing is or does) or **aesthetic** (names how it looks), never both in one enum, and never two props that can disagree.
+- **Purposeful** for plants: anatomical or functional states: `dissection: pinnate`, `lateral-arrangement: alternate`, `branching-mode: monopodial`; quality names such as `insertion-angle`. These are the default and what an ontology term can back.
+- **Aesthetic**: appearance words (`feathery`, `drooping`, a bare degree) are allowed only on a prop whose whole enum is aesthetic, and only where no anatomical state exists yet. Not in any current enum.
+- **No competing props.** Today's guard is the validator, which checks each descriptor claim against what the grammar draws and requires `drawnAs` plus a note when they differ: precedence is settled by verification, not by order. The part model keeps that rule for any pair of props that could contradict (`dissection` vs a pinnule angle).
+- **Escape hatch.** `drawnAs` is the one: a 2D stand-in for a claim 2D cannot draw, named and explained. No free numeric override beside a state.
+- **Cases to settle in part 2.** `divergence-angle` lists `distichous` and `decussate` (pattern names) beside `golden` (named after a number); and one property carries two names, `frond-spread` (our grammar) and `crown-azimuth` (the quality). Proposed: name by the quality (`crown-azimuth`), keep the old name as an alias, as for structures.
 
 From the harness piece: spec files per part (done above), staged rules (check the file shape first, then references, then cross-part rules, then examples), and templates (`core/sources/parts/_template/` so a new part starts valid).
 

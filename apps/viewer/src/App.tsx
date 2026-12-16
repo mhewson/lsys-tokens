@@ -87,7 +87,7 @@ function Viewer() {
   const turns = useMemo(() => turnBindings(sp), [sp]);
   const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n, tokenNumber, undefined, seed, tokenProfile), [sp, n, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const shape = useMemo(
-    () => (angleNames.every(a => a in angles) ? interpret(expanded, turns, angles, P.shrink.$value) : null),
+    () => (angleNames.every(a => a in angles) ? interpret(expanded, turns, angles, P.shrink.$value, P.widthRatio.$value) : null),
     [expanded, turns, angles], // eslint-disable-line react-hooks/exhaustive-deps
   );
 

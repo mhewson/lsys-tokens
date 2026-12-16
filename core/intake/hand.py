@@ -26,7 +26,7 @@ def semantic(Q):
         terms = q["terms"]
         out.append(record(f"quality.{qid}", q["label"], "quality", value=terms[0]["id"] if terms else None,
             vtype="ontology-term" if terms else None, definition=q["definition"], sources=term_sources(terms),
-            context={"unit": q["unit"], "scale": q["scale"]} | ({"note": q["note"]} if q.get("note") else {}), **meta))
+            context={"unit": q["unit"], "scale": q["scale"]} | ({"unitTerm": {"system": "NERC-P06", "id": Q["units"][q["unit"]]["iri"].rstrip("/").rsplit("/", 1)[1]} | Q["units"][q["unit"]]} if q["unit"] in Q.get("units", {}) else {}) | ({"note": q["note"]} if q.get("note") else {}), **meta))
     for qid, scale in Q["states"].items():
         if qid == "about": continue
         if qid not in Q["qualities"]: raise SystemExit(f"hand: states for unknown quality {qid}")

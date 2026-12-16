@@ -1,6 +1,6 @@
 # Contributing
 
-Proposed process (decision 0056); the owner decides and may change any of it. It describes what already happens, written for people as well as agents. Agents also follow [CLAUDE.md](CLAUDE.md).
+Proposed process (decision 0057); the owner decides and may change any of it. It describes what already happens, written for people as well as agents. Agents also follow [CLAUDE.md](CLAUDE.md).
 
 ## Propose
 Open an issue from `.github/ISSUE_TEMPLATE/for-claude.md`: the goal, the files to read first, what "done" looks like. Ideas not yet work can be a plain issue without the `for-claude` label.

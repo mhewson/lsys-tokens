@@ -1,0 +1,6 @@
+{"props": {
+  "dissection": {"quality": "quality.dissection", "type": "state", "enum": ["state.dissection.pinnate", "state.dissection.bipinnate"], "default": "state.dissection.pinnate",
+                 "meaning": "How many levels of lateral-bearing axes the frond has; selects which sub-parts exist (variants.json)"},
+  "branchingMode": {"quality": "quality.branching-mode", "type": "state", "enum": ["state.branching-mode.monopodial"], "default": "state.branching-mode.monopodial"},
+  "length": {"quality": "quality.derivation-depth", "type": "integer", "unit": "count", "minimum": 1, "meaning": "Growth steps of the rachis apex (grammar `iterations`)"},
+  "taper": {"quality": "quality.segment-length-ratio", "type": "number", "unit": "ratio", "minimum": 0, "maximum": 1}}}

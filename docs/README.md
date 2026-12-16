@@ -13,6 +13,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [VISION.md](VISION.md) | starting cold, or weighing whether a change moves the project toward its aims; hypotheses, not claims: the process-model aim, and the cross-field thesis "unify the architecture, not the vocabulary" with its axes, patterns and roadmap | ~12 KB |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | changing a stage, a source, the contract with consumers, or the run order | ~7 KB |
 | [SCHEMA.md](SCHEMA.md) | changing the record shape, a kind, a validator rule, or descriptors | ~8 KB |
+| [PART-FIRST.md](PART-FIRST.md) | reviewing the part-first schema design (#54); design only | ~16 KB |
 | [GRAMMAR.md](GRAMMAR.md) | writing or changing an L-system grammar, the expression language, or a grammar evaluator (viewer, L-Py export) | ~6 KB |
 | [GRAMMAR-STOCHASTIC.md](GRAMMAR-STOCHASTIC.md) | writing or changing stochastic rules (`probability` on a case), the seeded generator, or an evaluator's draws | ~4 KB |
 | [PROFILES.md](PROFILES.md) | reading or changing a value that varies along an organ (`context.profile`), `profile()` / `sampled()`, or seeded variation from measured spread | ~4 KB |

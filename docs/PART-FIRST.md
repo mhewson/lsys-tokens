@@ -94,12 +94,37 @@ From the harness piece: spec files per part (done above), staged rules (check th
 ## 9. Staging, so one PR does not rewrite the repo
 Part 2a: new kinds `part`, `slot`, qualities unchanged, parts for the sword fern only; the old path keeps working; `SCHEMA_VERSION` bump. 2b: plants and bindings, remove `angleDefs` and `descriptors` from `lsystem.json`. 2c: examples and reports. Part 3 of #54 (a `contract` target) then reads parts and plants, and can drop DTCG as the viewer's input. Bracken and Douglas-fir follow once the sword fern round-trips with identical output.
 
+## 9a. Per-consumer views
+Targets are already chosen by consumer, not platform (TARGETS.md, decision 0005), but each is hand-written code that picks its own fields, so "what does a botanist see of a frond?" has no single answer. Part-first makes it declarable: a **view** is a small data file saying which parts, sections, fields and units a consumer gets; a **target** is a view plus a format.
+```
+core/sources/views/<consumer>.json
+{"id": "view.field-botanist", "persona": 3, "parts": ["part.frond", "part.pinna"],
+ "sections": ["anatomy", "props", "examples"], "fields": ["label", "ontology", "definition", "unit", "status"],
+ "units": {"deg": "deg"}, "omit": ["bindings", "variants.set"], "format": "md"}
+```
+- **One source of truth.** A view stores no values, only selectors. It is applied to canonical, so a value lives in one record and every view reads it. Generated files are never edited by hand and carry the view id and schema version (no timestamps).
+- **Validated.** Rules: every selector resolves; a view may not drop `status` or `provenance` from any value it shows (the rule behind 0040: a value never travels without them); a unit conversion must be declared in the view; two views cannot give a field different meanings. A conformance fixture per rule, as for every validator rule.
+- **Candidate views, by persona** (counts from PERSONAS.md; none built):
+
+| Persona | View | Takes | Leaves out |
+|---|---|---|---|
+| 1, 2 design-systems lead, consultant | `design-system` | props, slots, variants, status, deprecation, schema and part versions | measurement detail |
+| 3 field botanist | `field` | part names with PO ids and plain definitions, what is measured and how, examples | bindings, grammar |
+| 5 plant modeller | `modeller` | props with units, the grammar, bindings per target (`.lpy`), seeded examples | licence text beyond a pointer |
+| 4 standards body | `vocabulary` | ontology mappings with match types, aliases, open mismatches | values |
+| 7 working scientist | `data` | CSV and Darwin Core: measurements, occurrences, licence and citation | grammar, slots |
+| a renderer developer (viewer, Blender) | `contract` | typed props, slots, defaults and examples as `.js` and `.d.ts` (#54 part 3) | prose |
+
+- **Limits.** A view selects and renames; it does not compute. Anything derived (an aggregate, a unit change) is a declared transform with a test, or it stays out. The first test of the idea is cheap: rebuild one existing target (`glossary`) from a view and diff it against today's file; no difference means the view language is enough.
+- Staging: views come after 2a (parts exist). Part 2 should not add views, only leave room for them.
+
 ## 10. Questions for the owner
 1. **Is a plant an example or a layer?** I made it a layer (taxon claims with values) and examples choices over it. The alternative, plants as the examples of a root part, is simpler but mixes values with demonstration.
 2. **Part granularity.** `part.crown` and `part.frond` are mine; `part.pinna` maps only by `closeMatch`. Accept parts without PO terms?
 3. **Where do symbols live?** In a binding (proposed) or on the part?
 4. **Schema versus data version** (section 8): split them in part 2?
-5. **Scale.** Three plants. Curtis's economics ("25 components don't need this") apply: the case for the cost is the second and third taxon, not the first.
+5. **Views.** Start with the glossary rebuild as the test, or with the field-botanist view the owner would read first?
+6. **Scale.** Three plants. Curtis's economics ("25 components don't need this") apply: the case for the cost is the second and third taxon, not the first.
 
 ## 11. Findings
 Logged in [FINDINGS.md](FINDINGS.md) under this PR. In short: a flat, per-kind record store hid a modelling error (frond-spread on the wrong part); botanical practice already had composition (PO `part_of`) and modularisation (ontology slims and subsets: this PO file defines `subsetdef`s) before design systems had slots; design-systems practice has the better answer on examples kept in step with tokens, and on versioning the model apart from the data.

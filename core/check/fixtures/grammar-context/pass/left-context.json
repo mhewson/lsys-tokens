@@ -1,0 +1,25 @@
+{
+  "about": "A case that reads the parameter of the module on its left, with a context-free fallback.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "left": "A(j)",
+            "condition": "j > t",
+            "successor": "FFL"
+          },
+          {
+            "successor": "FFL"
+          }
+        ]
+      }
+    }
+  ]
+}

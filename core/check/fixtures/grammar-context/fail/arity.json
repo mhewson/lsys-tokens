@@ -1,0 +1,22 @@
+{
+  "about": "A context that names a different number of parameters than the module takes.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "right": "A(i, j)",
+            "successor": "FFL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "right context A takes 1 parameter(s), given 2"
+}

@@ -4,7 +4,8 @@
 // No eval: expressions read only their rule's parameters and token values.
 // Erasable TypeScript only, so Node can run this file directly for the conformance test.
 
-export type RuleValue = string | { params?: string[]; cases: { condition?: string; successor: string }[] };
+export type Case = { condition?: string; successor: string; left?: string; right?: string };
+export type RuleValue = string | { params?: string[]; cases: Case[] };
 export type Rules = Record<string, RuleValue>;
 export type Module = [symbol: string, args: number[]];
 type Node =
@@ -140,7 +141,54 @@ function parseWord(text: string, params: string[]): [string, Node[]][] {
   return out;
 }
 
-type Compiled = Record<string, { params: string[]; cases: { cond: Node | null; succ: [string, Node[]][] }[] }>;
+type Ctx = { sym: string; names: string[] } | null;
+type Compiled = Record<string, { params: string[]; cases: { cond: Node | null; succ: [string, Node[]][]; left: Ctx; right: Ctx }[] }>;
+
+/** Symbols context matching steps over: F, L, ' and every turn symbol (brackets are the branch structure). */
+const isIgnored = (s: string) => "FL'".includes(s) || !(/^[A-Za-z0-9]$/.test(s) || s === '[' || s === ']');
+
+/** 'B(x, y)' -> {sym: 'B', names: ['x', 'y']}: one module whose parameters are fresh names (docs/GRAMMAR.md, #30). */
+function parseContext(text: string, where: string): Ctx {
+  const m = /^(\S)(?:\(\s*([a-z_][a-z0-9_]*(?:\s*,\s*[a-z_][a-z0-9_]*)*)\s*\))?$/.exec(text.trim());
+  if (!m || '()[],{}'.includes(m[1]) || isIgnored(m[1])) throw new Error(`${where}: context "${text}" must be one module of the form B or B(x, y), not a bracket, turn or drawing symbol`);
+  return { sym: m[1], names: m[2] ? m[2].split(',').map(n => n.trim()) : [] };
+}
+
+/** {index of [ or ]: index of its partner}. */
+function brackets(word: Module[]): Map<number, number> {
+  const out = new Map<number, number>(), stack: number[] = [];
+  word.forEach(([s], i) => {
+    if (s === '[') stack.push(i);
+    else if (s === ']' && stack.length) { const j = stack.pop()!; out.set(i, j); out.set(j, i); }
+  });
+  return out;
+}
+
+/** Indices of the modules that are word[i]'s left and right context, or null (docs/GRAMMAR.md, #30): both steps over
+ * ignored symbols and whole branches; going left, the [ that opens i's own branch is left behind; going right, a ] ends the axis. */
+function neighbours(word: Module[], i: number, match: Map<number, number>): [number | null, number | null] {
+  let left: number | null = null, right: number | null = null;
+  for (let j = i - 1; j >= 0;) {
+    const s = word[j][0];
+    if (s === ']' && match.has(j)) j = match.get(j)! - 1;
+    else if (s === '[' || s === ']' || isIgnored(s)) j--;
+    else { left = j; break; }
+  }
+  for (let j = i + 1; j < word.length;) {
+    const s = word[j][0];
+    if (s === '[' && match.has(j)) j = match.get(j)! + 1;
+    else if (s === ']') break;
+    else if (s === '[' || isIgnored(s)) j++;
+    else { right = j; break; }
+  }
+  return [left, right];
+}
+
+/** The names a context module binds, or null when it is absent or not the module the case names. */
+function bindContext(ctx: Ctx, idx: number | null, word: Module[]): Record<string, number> | null {
+  if (!ctx || idx === null || word[idx][0] !== ctx.sym || word[idx][1].length !== ctx.names.length) return null;
+  return Object.fromEntries(ctx.names.map((n, k) => [n, word[idx][1][k]]));
+}
 
 export function compile(rules: Rules): Compiled {
   const out: Compiled = {};
@@ -149,30 +197,47 @@ export function compile(rules: Rules): Compiled {
     const params = rule.params ?? [];
     out[sym] = {
       params,
-      cases: rule.cases.map(c => ({
-        cond: c.condition === undefined ? null : parseExpr(c.condition, params, 'bool'),
-        succ: parseWord(c.successor, params),
-      })),
+      cases: rule.cases.map(c => {
+        const left = c.left === undefined ? null : parseContext(c.left, `rule ${sym}`);
+        const right = c.right === undefined ? null : parseContext(c.right, `rule ${sym}`);
+        const names = [...params, ...(left?.names ?? []), ...(right?.names ?? [])];
+        if (new Set(names).size !== names.length) throw new Error(`rule ${sym}: a context parameter repeats another parameter's name`);
+        return {
+          cond: c.condition === undefined ? null : parseExpr(c.condition, names, 'bool'),
+          succ: parseWord(c.successor, names), left, right,
+        };
+      }),
     };
   }
   return out;
 }
 
-/** Rewrite n times in parallel; in each rule the first case whose condition holds applies; none -> unchanged. */
+/** Rewrite n times in parallel; in each rule the first case whose context and condition hold applies; none -> unchanged.
+ * Context is read from the word being rewritten, never from the one being built. */
 export function expand(axiom: string, rules: Rules, n: number, tokens: (id: string) => number, limit = 400000): Module[] {
   const R = compile(rules);
+  const usesContext = Object.values(R).some(r => r.cases.some(c => c.left || c.right));
   const ev = (a: Node, env: Record<string, number>) => evaluate(a, env, tokens) as number;
   let word: Module[] = parseWord(axiom, []).map(([s, args]) => [s, args.map(a => ev(a, {}))]);
   for (let k = 0; k < n && word.length < limit; k++) {
     const next: Module[] = [];
-    for (const m of word) {
+    const match = usesContext ? brackets(word) : new Map<number, number>();
+    for (const [i, m] of word.entries()) {
       const rule = R[m[0]];
       if (!rule) { next.push(m); continue; }
       if (m[1].length !== rule.params.length) throw new Error(`module ${m[0]} takes ${rule.params.length} parameter(s), given ${m[1].length}`);
-      const env = Object.fromEntries(rule.params.map((p, i) => [p, m[1][i]]));
-      const hit = rule.cases.find(c => c.cond === null || evaluate(c.cond, env, tokens));
-      if (!hit) next.push(m);
-      else for (const [s, args] of hit.succ) next.push([s, args.map(a => ev(a, env))]);
+      const own = Object.fromEntries(rule.params.map((p, k) => [p, m[1][k]]));
+      const nb = rule.cases.some(c => c.left || c.right) ? neighbours(word, i, match) : [null, null];
+      let done = false;
+      for (const c of rule.cases) {
+        const env = { ...own };
+        if (c.left) { const got = bindContext(c.left, nb[0], word); if (!got) continue; Object.assign(env, got); }
+        if (c.right) { const got = bindContext(c.right, nb[1], word); if (!got) continue; Object.assign(env, got); }
+        if (c.cond !== null && !evaluate(c.cond, env, tokens)) continue;
+        for (const [s, args] of c.succ) next.push([s, args.map(a => ev(a, env))]);
+        done = true; break;
+      }
+      if (!done) next.push(m);
     }
     word = next;
   }
@@ -187,5 +252,5 @@ export const moduleString = (w: Module[]) => w.map(([s, a]) => s + (a.length ? `
 export function ruleLines(sym: string, r: RuleValue): string[] {
   if (typeof r === 'string') return [`${sym} → ${r}`];
   const head = r.params?.length ? `${sym}(${r.params.join(', ')})` : sym;
-  return r.cases.map(c => `${head}${c.condition ? ` : ${c.condition}` : ''} → ${c.successor}`);
+  return r.cases.map(c => `${c.left ? `${c.left} < ` : ''}${head}${c.right ? ` > ${c.right}` : ''}${c.condition ? ` : ${c.condition}` : ''} → ${c.successor}`);
 }

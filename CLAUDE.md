@@ -18,7 +18,7 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 | Validator rule or its fixtures | `core/check/README.md`, `core/intake/validate.py`, `docs/SCHEMA.md` (grammar rules: also `docs/GRAMMAR.md`) |
 | L-system values or aliases | `core/sources/README.md`, `core/sources/hand/*.json` (data, not code), `docs/GRAMMAR.md` (rule shape and expressions) |
 | The viewer app | `apps/viewer/README.md`, `docs/ARCHITECTURE.md` (the contract) |
-| Grammar language or an evaluator | `docs/GRAMMAR.md`, `core/intake/grammar.py`, `core/check/README.md` |
+| Grammar language or an evaluator | `docs/GRAMMAR.md`, `docs/GRAMMAR-CONTEXT.md` (context rules), `core/intake/grammar.py`, `core/check/README.md` |
 | Why something is the way it is | `docs/README.md`, then grep the `## NNNN:` headings of DECISIONS.md and read only the relevant entries |
 | Repo conventions, routing, this file | `docs/README.md`, `core/check/context_check.py` |
 

@@ -1,0 +1,22 @@
+{
+  "about": "A context that is no module of the grammar.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "left": "Z",
+            "successor": "FFL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "left context Z is not a module of this grammar"
+}

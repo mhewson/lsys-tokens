@@ -1,0 +1,22 @@
+{
+  "about": "A context that is an ignored symbol (a drawing symbol).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "left": "F",
+            "successor": "FFL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "must be one module of the form B or B(x, y)"
+}

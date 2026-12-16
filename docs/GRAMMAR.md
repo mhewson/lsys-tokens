@@ -20,7 +20,7 @@ How an L-system grammar is written in canonical (`lsystem.<species>.axiom` and `
 - `F`, `L`, `'`, `[`, `]` and turn symbols take no arguments yet; lengths, explicit turn angles and 3D posture come with #25/#26.
 - Rewriting is parallel: every module of the word is rewritten from the previous word.
 
-Reserved for later issues, so the shape has room: `probability` on a case (#29, stochastic rules with a shared seeded PRNG) and `left` / `right` context on a case (#30, context-sensitive rules). The validator does not accept them yet.
+Reserved: `probability` on a case (#29, stochastic rules with a shared seeded PRNG); the validator does not accept it yet. `left` / `right` context on a case: docs/GRAMMAR-CONTEXT.md (#30).
 
 ## Expressions
 ```

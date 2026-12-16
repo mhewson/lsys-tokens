@@ -55,41 +55,77 @@ def lpy_show(word):
 
 
 def lpy_derive(src, n):
-    """The reader's derivation of L-Py source src, n steps -> [(symbol, args)]. Also used by check.lpy_run."""
+    """The reader's derivation of L-Py source src, n steps -> [(symbol, args)]. Also used by check.lpy_run.
+    Context productions (`left < X > right`) are matched as the file's `ignore:` line and docs/GRAMMAR.md say."""
     env = {"min": min, "max": max}
     lines = src.splitlines()
-    rules = {}  # sym -> (param names, [(condition or None, successor)])
+    rules = {}  # sym -> [(param names, left, right, condition or None, successor)] in file order
+    ignore = set()
+    head = re.compile(r"(?:(\w)\(([^)]*)\) < )?(\w)\(([^)]*)\)(?: > (\w)\(([^)]*)\))?")
+    names = lambda t: t.split(", ")
     k = 0
     while k < len(lines):
         ln = lines[k].split("#")[0].rstrip()
         if m := re.fullmatch(r"([A-Z_][A-Z0-9_]*) = (.+)", ln): env[m[1]] = eval(m[2], {"__builtins__": {}})
         elif ln.startswith("def clamp"): env["clamp"] = lambda x, lo, hi: min(max(x, lo), hi)
         elif ln.startswith("Axiom:"): axiom = ln[6:].strip()
-        elif m := re.fullmatch(r"(\w)\(([^)]*)\) --> (.+)", ln): rules[m[1]] = (m[2].split(", "), [(None, m[3])])
-        elif m := re.fullmatch(r"(\w)\(([^)]*)\) :", ln):
-            cases = []
-            k += 1
-            while k < len(lines) and lines[k].startswith("  "):
-                s = lines[k].strip()
-                if s.startswith("produce "): cases.append((None, s[8:]))
-                elif c := re.fullmatch(r"(?:if|elif) (.+):", s): k += 1; cases.append((c[1], lines[k].strip()[8:]))
-                elif s == "else:": k += 1; cases.append((None, lines[k].strip()[8:]))
+        elif ln.startswith("ignore:"): ignore = set(ln[7:].split())
+        elif (m := re.fullmatch(r"(.+?) (-->|:)(?: (.+))?", ln)) and (h := head.fullmatch(m[1])):
+            base = (names(h[4]), (h[1], names(h[2])) if h[1] else None, (h[5], names(h[6])) if h[5] else None)
+            out = rules.setdefault(h[3], [])
+            if m[2] == "-->": out.append((*base, None, m[3]))
+            else:
+                cond = None
                 k += 1
-            rules[m[1]] = (m[2].split(", "), cases); continue
+                while k < len(lines) and lines[k].startswith("  "):
+                    s = lines[k].strip()
+                    if s.startswith("produce "): out.append((*base, cond, s[8:]))
+                    elif c := re.fullmatch(r"(?:if|elif) (.+):", s): cond = c[1]
+                    elif s == "else:": cond = None
+                    k += 1
+                continue
         k += 1
     word = lpy_words(axiom, env)
     for _ in range(n):
+        match, stack = {}, []
+        for i, (sym, _a) in enumerate(word):
+            if sym == "[": stack.append(i)
+            elif sym == "]" and stack: j = stack.pop(); match[i], match[j] = j, i
+        near = lambda i: lpy_neighbours(word, i, match, ignore)
         nxt = []
-        for sym, args in word:
-            if sym not in rules: nxt.append((sym, args)); continue
-            ps, cases = rules[sym]
-            local = env | dict(zip(ps, args))
-            for cond, succ in cases:
-                if cond is None or eval(cond, {"__builtins__": {}}, local):
+        for i, (sym, args) in enumerate(word):
+            for ps, left, right, cond, succ in rules.get(sym, []):
+                local = env | dict(zip(ps, args))
+                nb = near(i) if left or right else (None, None)
+                ok = True
+                for spec, idx in ((left, nb[0]), (right, nb[1])):
+                    if not spec: continue
+                    if idx is None or word[idx][0] != spec[0] or len(word[idx][1]) != len(spec[1]): ok = False; break
+                    local |= dict(zip(spec[1], word[idx][1]))
+                if ok and (cond is None or eval(cond, {"__builtins__": {}}, local)):
                     nxt += lpy_words(succ, local); break
             else: nxt.append((sym, args))
         word = nxt
     return word
+
+
+def lpy_neighbours(word, i, match, ignore):
+    """Left and right context of word[i] in L-Py's word: skip ignored symbols and whole branches (docs/GRAMMAR.md, #30)."""
+    left = right = None
+    j = i - 1
+    while j >= 0:
+        s = word[j][0]
+        if s == "]" and j in match: j = match[j] - 1
+        elif s in "[]" or s in ignore: j -= 1
+        else: left = j; break
+    j = i + 1
+    while j < len(word):
+        s = word[j][0]
+        if s == "[" and j in match: j = match[j] + 1
+        elif s == "]": break
+        elif s == "[" or s in ignore: j += 1
+        else: right = j; break
+    return left, right
 
 
 def main():

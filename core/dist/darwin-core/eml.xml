@@ -12,7 +12,7 @@
   </metadataProvider>
   <language>en</language>
   <abstract>
-   <para>35 occurrence records of 3 taxa, and 48 measurement and environment-covariate rows (grid-cell values, not site measurements) in the MeasurementOrFact extension, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source; measurements are computed from landmarks placed on openly licensed images (docs/MEASUREMENT.md).</para>
+   <para>39 occurrence records of 3 taxa, and 52 measurement and environment-covariate rows (grid-cell values, not site measurements) in the MeasurementOrFact extension, gathered from public sources and normalized into one canonical schema by lsys-tokens. Values are passed through unchanged from each source; measurements are computed from landmarks placed on openly licensed images (docs/MEASUREMENT.md).</para>
   </abstract>
   <intellectualRights>
    <para>Data contributed by lsys-tokens (schema, measurements, parameters, compilation) is CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode; cite as in CITATION.cff at https://github.com/mhewson/lsys-tokens. Third-party records are not relicensed: each record carries its own licence, rights holder and citation (columns license, rightsHolder, bibliographicCitation) exactly as its source gave them, and keeps the citation requirements of the dataset it came from; see the sources listed under methods. Where a row and its dataset disagree, the row value is exported as received; records under CC BY-NC are left out of the export (docs/LICENCES.md).</para>

@@ -4,12 +4,13 @@ Generated from `canonical/measurement.json` by the `credits` target. Do not edit
 
 Cite the project as in `CITATION.cff`; the data it contributes is CC BY 4.0 (`LICENSE-DATA.md`). The licences below are the images' and occurrences' own, not ours.
 
-Measured values in lsys-tokens are computed from landmarks placed on 21 openly licensed images by 13 rights holders. CC BY 4.0 images require this attribution wherever the values are reused; CC0 images are credited as good practice. Each image was used unchanged except for placing landmarks on it (see docs/MEASUREMENT.md); no image is redistributed here.
+Measured values in lsys-tokens are computed from landmarks placed on 25 openly licensed images by 16 rights holders. CC BY 4.0 images require this attribution wherever the values are reused; CC0 images are credited as good practice. Each image was used unchanged except for placing landmarks on it (see docs/MEASUREMENT.md); no image is redistributed here.
 
 | Credit | Licence | Image | GBIF occurrence | Contributed to |
 |---|---|---|---|---|
 | © Alex Melnychuk; photo: Alex Melnychuk | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/518979056/original.jpg) | [5205833622](https://www.gbif.org/occurrence/5205833622) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Botanical Research Institute of Texas | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0552000/BRIT552018.jpg) | [3969638424](https://www.gbif.org/occurrence/3969638424) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
+| © Botanical Research Institute of Texas | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0554000/BRIT554364.jpg) | [3969742049](https://www.gbif.org/occurrence/3969742049) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
 | © Caleb Catto; photo: Caleb Catto | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/610992519/original.jpg) | [6131663792](https://www.gbif.org/occurrence/6131663792) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Caleb Catto; photo: Caleb Catto | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/611217163/original.jpg) | [6133197057](https://www.gbif.org/occurrence/6133197057) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Caleb Catto; photo: Caleb Catto | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/620085390/original.jpg) | [6179153374](https://www.gbif.org/occurrence/6179153374) | `lsystem.polystichum-munitum.angle.frond-spread` |
@@ -17,6 +18,8 @@ Measured values in lsys-tokens are computed from landmarks placed on 21 openly l
 | © Casey H. Richart; photo: Casey H. Richart | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/720773489/original.jpg) | [6520295696](https://www.gbif.org/occurrence/6520295696) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Ethan Schovanek; photo: Ethan Schovanek | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/604571451/original.jpg) | [5938450382](https://www.gbif.org/occurrence/5938450382) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Ethan Schovanek; photo: Ethan Schovanek | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/604910220/original.jpg) | [5938032963](https://www.gbif.org/occurrence/5938032963) | `lsystem.polystichum-munitum.angle.frond-spread` |
+| photo: Ingrid P. Lin | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://collections.nmnh.si.edu/media/?i=17336136&h=2000) | [6341111378](https://www.gbif.org/occurrence/6341111378) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
+| © Intermountain Herbarium (Utah State University) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00246/UTC00246979.jpg) | [1986958132](https://www.gbif.org/occurrence/1986958132) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
 | © Moscow State University (copyright is managed by Dr. Alexey P. Seregin); photo: ELAR corporation (Moscow, Russia) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://plant.depo.msu.ru/open/public/item/MW0570202/img/0.jpg?gbif) | [1801068395](https://www.gbif.org/occurrence/1801068395) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
 | © Nathan Odgers; photo: Nathan Odgers | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/605796894/original.jpg) | [6131093810](https://www.gbif.org/occurrence/6131093810) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Peter L Achuff; photo: Peter L Achuff | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/727495988/original.jpg) | [6552118325](https://www.gbif.org/occurrence/6552118325) | `lsystem.polystichum-munitum.angle.frond-spread` |
@@ -29,10 +32,11 @@ Measured values in lsys-tokens are computed from landmarks placed on 21 openly l
 | © Timothy McNitt; photo: Timothy McNitt | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/607874746/original.jpg) | [6130159328](https://www.gbif.org/occurrence/6130159328) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © Tom and T Herman; photo: Tom and T Herman | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://inaturalist-open-data.s3.amazonaws.com/photos/621935164/original.jpg) | [6179290104](https://www.gbif.org/occurrence/6179290104) | `lsystem.polystichum-munitum.angle.frond-spread` |
 | © UCSB - University of California Santa Barbara Herbarium | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [image](https://media01.symbiota.org/media/cch2/UCSB/UCSB067/UCSB067270.jpg) | [4608088692](https://www.gbif.org/occurrence/4608088692) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
+| © University of Vermont, Pringle Herbarium, vascular plants excluding those from New England | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [image](https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200983_lg.jpg) | [2572965175](https://www.gbif.org/occurrence/2572965175) | `lsystem.polystichum-munitum.angle.pinna-insertion` |
 
 ## Occurrence records
 
-The 35 occurrence records in `canonical/occurrence.json` carry the licence, rights holder and citation their source gave, copied unchanged. Reusing one under CC BY needs this attribution; CC BY-NC records are not exported (docs/LICENCES.md).
+The 39 occurrence records in `canonical/occurrence.json` carry the licence, rights holder and citation their source gave, copied unchanged. Reusing one under CC BY needs this attribution; CC BY-NC records are not exported (docs/LICENCES.md).
 
 | Occurrence | Licence | Rights holder | Citation |
 |---|---|---|---|
@@ -52,10 +56,13 @@ The 35 occurrence records in `canonical/occurrence.json` carry the licence, righ
 | [https://www.inaturalist.org/observations/333119938](https://www.gbif.org/occurrence/5938519310) Polystichum munitum 2026-01-01 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
 | [https://www.inaturalist.org/observations/334702690](https://www.gbif.org/occurrence/6130159328) Polystichum munitum 2026-01-13 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Timothy McNitt |  |
 | [https://www.inaturalist.org/observations/341615064](https://www.gbif.org/occurrence/6179290104) Polystichum munitum 2026-03-06 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Tom and T Herman |  |
+| [c1b0f96c-f7b5-4447-aeb4-a0174ce0d461](https://www.gbif.org/occurrence/2572965175) Polystichum munitum 2006-08-03 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | University of Vermont |  |
 | [c80ae98b-82e6-4469-932e-ac53934ece63](https://www.gbif.org/occurrence/2807596884) Polystichum munitum 2017-07-30 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
 | [547bb81b-d3bd-4434-b460-336423a29830](https://www.gbif.org/occurrence/4608088692) Polystichum munitum 1961-07-18 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
+| [http://n2t.net/ark:/65665/37c319d5d-385c-44ad-b4cd-c338038c292f](https://www.gbif.org/occurrence/6341111378) Polystichum munitum 2024-07-18 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | not given by source |  |
 | [5e93884f-f607-4f80-a2e6-0ec17047d042](https://www.gbif.org/occurrence/6176437144) Polystichum munitum 2025-03-19 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Boise State University, Snake River Plains Herbarium |  |
 | [2618f91b-96f3-496c-98fe-a7ac9360711e](https://www.gbif.org/occurrence/3969638424) Polystichum munitum 2015-07-21 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Botanical Research Institute of Texas |  |
+| [d1d33ca5-6c17-4c18-9541-0ad28defc506](https://www.gbif.org/occurrence/3969742049) Polystichum munitum 2001-07-01 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Botanical Research Institute of Texas |  |
 | [https://www.inaturalist.org/observations/333219506](https://www.gbif.org/occurrence/5938032963) Polystichum munitum 2026-01-01 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Ethan Schovanek |  |
 | [https://www.inaturalist.org/observations/333052058](https://www.gbif.org/occurrence/5938450382) Polystichum munitum 2026-01-01 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Ethan Schovanek |  |
 | [https://www.inaturalist.org/observations/333681171](https://www.gbif.org/occurrence/6131093810) Polystichum munitum 2026-01-05 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Nathan Odgers |  |
@@ -71,5 +78,6 @@ The 35 occurrence records in `canonical/occurrence.json` carry the licence, righ
 | [85ec0532-bfb9-4363-8ada-210450d4f817](https://ipt.pnwherbaria.org/archive.do?r=uwb) Pteridium aquilinum 2009-09-28 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
 | [b6b52d07-f596-40ca-8cae-e70f18850fc6](https://ipt.pnwherbaria.org/archive.do?r=uwb) Pteridium aquilinum 2010-05-20 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
 | [ca66df92-3429-4e14-bb2f-8a47d76743a2](https://ipt.pnwherbaria.org/archive.do?r=uwb) Polystichum munitum 2016-03-05 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | University of Washington Bothell |  |
+| [USU:UTC:246979](https://www.gbif.org/occurrence/1986958132) Polystichum munitum 2006-06-10 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Utah State University |  |
 
 1 CC BY occurrence(s) name no rights holder: occurrence.gbif-3404203462. The source gave none, so none is shown.

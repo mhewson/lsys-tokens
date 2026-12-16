@@ -378,6 +378,78 @@
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-12",
    "note": "the right frond of the lower plant: the left frond is crumpled and overlaps; tape covers pinnae near 0.6 and 0.75; 0.1 left missing where the fronds overlap at the crown"
+  },
+  {
+   "file": "landmarks/pinna-insertion/nmnh-17336136.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000",
+   "protocol": "1",
+   "rendition": {
+    "name": "h=2000 rendition",
+    "url": "https://collections.nmnh.si.edu/media/?i=17336136&h=2000",
+    "width": 1489,
+    "height": 2000,
+    "bytes": 335686,
+    "sha256": "64af21dfbd4e9d4a88668115ea225cf2c5a674b3ed99242326a72f8d7326dbb0",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "the sterile frond (green) of a two-frond sheet, annotated because the fertile frond's base is hidden under it; the apex is overlaid by the fertile frond, so positions 0.7 and 0.9 are read between fertile pinnae; pinnae are pressed and curve toward the rachis base"
+  },
+  {
+   "file": "landmarks/pinna-insertion/brit-554364.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0554000/BRIT554364.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "url": "https://web.corral.tacc.utexas.edu/brit/BRIT/BRIT0554000/BRIT554364.jpg",
+    "width": 3744,
+    "height": 5616,
+    "bytes": 4445719,
+    "sha256": "3e8e3e7474f78f2e3698af6ab8bed9b3eceab51098be7365adef259d24e01091",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "one whole frond lying flat; the lowest pinna pair is at the right of the stipe tangle; some pinnae near 0.5 and 0.7 are partly covered by sori-bearing pinnae and a loose grass stem; landmarks read by eye from 100 px gridded crops"
+  },
+  {
+   "file": "landmarks/pinna-insertion/utc-00246979.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00246/UTC00246979.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "url": "https://media01.symbiota.org/media/seinet/intermt/USU_UTC/UTC00246/UTC00246979.jpg",
+    "width": 3744,
+    "height": 5616,
+    "bytes": 3384550,
+    "sha256": "18d873e21054578e15722eb122b01279c93f6deef87c276ee4d2b69d36b4e164",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "the fertile frond (rachis running from upper right to bottom); a second, sterile frond lies across its base, so the lowest pinnae at the top are overlapped and the curve starts at the first clear pinna pair; fertile pinnae are narrow and curl toward the frond base on the right side; landmarks read by eye from 100 px gridded crops"
+  },
+  {
+   "file": "landmarks/pinna-insertion/vt-200983.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200983_lg.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "_lg rendition",
+    "url": "https://media01.symbiota.org/media/seinet/nansh/VT/UVMVT200/UVMVT200983_lg.jpg",
+    "width": 3600,
+    "height": 5400,
+    "bytes": 1794619,
+    "sha256": "06a6d450ea2aa9c2204bbbe2876da5184f274464be44097dc3b2ab00d1b85f13",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "the left of two fronds on the sheet (leftmost by base); the other frond's stipe crosses its right side near the base and a sterile pinna overlaps the right side near 0.9, so 0.9b is left missing; right-side pinnae near 0.1 are partly hidden and their midpoints are estimates; landmarks read by eye from 100 px gridded crops"
   }
  ]
 }

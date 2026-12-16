@@ -340,6 +340,64 @@
    "lsys:issued": "2026-12-11"
   },
   {
+   "@id": "lsys:occurrence.gbif-1986958132",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "USU:UTC:246979",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Idaho",
+   "dwc:decimalLatitude": 46.0611,
+   "dwc:decimalLongitude": -115.5192,
+   "dwc:eventDate": "2006-06-10",
+   "dwc:institutionCode": "USU",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "Utah State University",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/1986958132"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "USU",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-2572965175",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "c1b0f96c-f7b5-4447-aeb4-a0174ce0d461",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "California",
+   "dwc:decimalLatitude": 38.484417,
+   "dwc:decimalLongitude": -123.17565,
+   "dwc:eventDate": "2006-08-03",
+   "dwc:institutionCode": "VT",
+   "dwc:license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "dwc:rightsHolder": "University of Vermont",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/2572965175"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "VT",
+   "lsys:issued": "2026-12-02"
+  },
+  {
    "@id": "lsys:occurrence.gbif-2807596884",
    "@type": "dwc:Occurrence",
    "dwc:occurrenceID": "c80ae98b-82e6-4469-932e-ac53934ece63",
@@ -419,6 +477,35 @@
    },
    "rdfs:seeAlso": {
     "@id": "https://www.gbif.org/occurrence/3969638424"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "BRIT",
+   "lsys:issued": "2026-12-03"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-3969742049",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "d1d33ca5-6c17-4c18-9541-0ad28defc506",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Oregon",
+   "dwc:decimalLatitude": 45.5811,
+   "dwc:decimalLongitude": -118.3144,
+   "dwc:eventDate": "2001-07-01",
+   "dwc:institutionCode": "BRIT",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "Botanical Research Institute of Texas",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/3969742049"
    },
    "lsys:status": "active",
    "prov:wasAttributedTo": "BRIT",
@@ -1060,6 +1147,34 @@
    "lsys:status": "active",
    "prov:wasAttributedTo": "iNaturalist",
    "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-6341111378",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "http://n2t.net/ark:/65665/37c319d5d-385c-44ad-b4cd-c338038c292f",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "Oregon",
+   "dwc:decimalLatitude": 46.0678,
+   "dwc:decimalLongitude": -123.263,
+   "dwc:eventDate": "2024-07-18",
+   "dwc:institutionCode": "US",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/6341111378"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "US",
+   "lsys:issued": "2026-12-02"
   },
   {
    "@id": "lsys:occurrence.gbif-6400384681",

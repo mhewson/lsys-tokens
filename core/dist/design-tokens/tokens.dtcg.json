@@ -1591,7 +1591,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2023-09-13",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1618,7 +1618,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2008-01-14",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1645,7 +1645,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1672,7 +1672,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1699,7 +1699,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1726,7 +1726,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1753,7 +1753,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2023-06-28",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1780,7 +1780,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2023-06-28",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1807,7 +1807,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1834,7 +1834,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2023-06-28",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1861,7 +1861,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2008-01-14",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1888,7 +1888,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1915,7 +1915,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2008-01-14",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1942,7 +1942,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1969,7 +1969,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2023-06-28",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -1996,7 +1996,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -2023,7 +2023,7 @@
       "provenance": {
        "iss": "tdwg/dwc",
        "iat": "2026-05-26",
-       "retrieved": null
+       "retrieved": "2026-12-16T19:06:39Z"
       },
       "status": "active",
       "context": {
@@ -6848,7 +6848,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -6875,7 +6875,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -6905,7 +6905,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -6935,7 +6935,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -6965,7 +6965,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -6996,7 +6996,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -7023,7 +7023,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -7050,7 +7050,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {
@@ -7077,7 +7077,7 @@
      "provenance": {
       "iss": "Planteome/plant-ontology",
       "iat": "releases/2026-01-09",
-      "retrieved": null
+      "retrieved": "2026-12-16T19:06:38Z"
      },
      "status": "active",
      "context": {

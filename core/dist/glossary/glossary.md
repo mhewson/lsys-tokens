@@ -110,7 +110,7 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 
 **Sources:** [PO:0025073](http://purl.obolibrary.org/obo/PO_0025073) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `[`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.pseudotsuga-menziesii.angle.branch-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified) · ⚠️ **used, measured nowhere**
 
@@ -140,7 +140,7 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 
 **Sources:** [PO:0020043](http://purl.obolibrary.org/obo/PO_0020043) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `C`, in no grammar · ⚠️ **defined, used nowhere**
 
@@ -262,7 +262,7 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Sources:** [PO:0025034](http://purl.obolibrary.org/obo/PO_0025034) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `L`, drawn by *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.angle.frond-spread` (measured), `lsystem.pseudotsuga-menziesii.angle.needle-insertion` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified)
 
@@ -292,7 +292,7 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Sources:** [PO:0020055](http://purl.obolibrary.org/obo/PO_0020055) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `R`, in no grammar; parameters `lsystem.polystichum-munitum.angle.pinna-insertion` (measured), `lsystem.pteridium-aquilinum.angle.pinna-insertion` (unverified)
 
@@ -307,7 +307,7 @@ Our name for [compound leaf](#structure-compound-leaf) (`skos:broadMatch`).
 
 **Sources:** [PO:0020049](http://purl.obolibrary.org/obo/PO_0020049) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `P`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn*; parameters `lsystem.polystichum-munitum.descriptor.pinna-arrangement` (unverified), `lsystem.pteridium-aquilinum.angle.pinnule-insertion` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
 
@@ -444,7 +444,7 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 
 **Sources:** [PO:0025029](http://purl.obolibrary.org/obo/PO_0025029) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `A`, drawn by *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* · ⚠️ **used, measured nowhere**
 
@@ -485,7 +485,7 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 
 **Sources:** [PO:0020142](http://purl.obolibrary.org/obo/PO_0020142) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `F`, drawn by *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* · ⚠️ **used, measured nowhere**
 
@@ -498,7 +498,7 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 
 **Sources:** [PO:0020141](http://purl.obolibrary.org/obo/PO_0020141) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `N`, in no grammar · ⚠️ **defined, used nowhere**
 
@@ -511,7 +511,7 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 
 **Sources:** [PO:0025083](http://purl.obolibrary.org/obo/PO_0025083) `skos:exactMatch`, PO releases/2026-01-09
 
-**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved unknown or hand-authored
+**Provenance:** issued by Planteome/plant-ontology, releases/2026-01-09; retrieved 2026-12-16T19:06:38Z
 
 **Used by:** grammar symbol `S`, in no grammar · ⚠️ **defined, used nowhere**
 

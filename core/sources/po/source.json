@@ -3,9 +3,8 @@
  "url": "http://purl.obolibrary.org/obo/po.obo",
  "iss": "Planteome/plant-ontology",
  "version": "releases/2026-01-09",
- "retrieved": null,
+ "retrieved": "2026-12-16T19:06:38Z",
  "files": [
   "po.obo"
- ],
- "note": "Snapshot taken before v0.3; exact retrieval time not recorded. Run `python3 -m intake fetch po` to refresh."
+ ]
 }

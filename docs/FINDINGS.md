@@ -20,6 +20,7 @@ Things the design-systems model had no place for, or that were missing and had t
 ## Findings
 Things learned that are true regardless of what we do next.
 
+- 2026-12-16 · #46 · Finding: a value hard-coded in a consumer (the viewer's `w *= 0.7`) is invisible to every other target and carries no status, which is the design-systems "magic number" problem in a new place. Moving it into a token took four small edits (source, intake loop, viewer type, viewer call) and no schema change, so the contract absorbs new per-species parameters cheaply. The L-Py width export is not done: the L-Py turtle syntax could not be checked (docs host refused), and the issue says not to guess.
 - 2026-12-14 · #103 · A token pipeline assumes every record is a token, so a reference to a non-token record (an occurrence) broke Style Dictionary's reference resolution in the DTCG target, though the canonical validator accepted it. Reference integrity is checked twice, by our validator and by the token tool, and they disagree about what exists; the DTCG target now emits a bare id (decision 0038).
 - 2026-12-14 · PR 112, 113 · A new *output file* counts as a contract change, so even a credits CSV bumped SCHEMA_VERSION (0.14). Versioning the contract at file level is strict and cheap to check, but every small target change costs a bump.
 - 2026-12-14 · decision 0026 · Carrying rights per row exactly as received, even when it disagrees with the dataset, kept #88 and #90 simple. Provenance-as-received is a good default; reconciling is a separate, visible step.

@@ -31,12 +31,12 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `prediction` | `sources/hand/models.json`, computed by `intake/models.py` (#72) | degrees: a published model's output | `model` `{id, citation, equation, fit, scope}`, `inputs` `{name: {value, unit, source}}`, `unit`, `parameter` `{lsystem.…}`; `sources` = the paper; always `unverified`, never a parameter's value (0036) |
 
 ## L-system parameters
-Per species: `axiom`, `rules`, `iterations`, `shrink`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:
+Per species: `axiom`, `rules`, `iterations`, `shrink`, `widthRatio`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:
 
 ```json
 "<": {"angle": "{lsystem.polystichum-munitum.angle.frond-spread}", "sign": 1}
 ```
-The validator rejects a grammar that uses a turn symbol with no binding.
+The validator rejects an unbound turn symbol.
 
 Since v0.6 (#28) rules can be **parametric**: a rule is either a plain successor string (no parameters, as before) or `{"params": [...], "cases": [{"condition"?, "successor"}]}`, and expressions in conditions and arguments use a small language whose numbers are tokens (`{lsystem.….iterations}`), not literals. Shape, language, validator rules and the conformance grammar every evaluator must reproduce: [GRAMMAR.md](GRAMMAR.md).
 

@@ -404,6 +404,24 @@
    }
   },
   {
+   "id": "lsystem.polystichum-munitum.widthRatio",
+   "label": "widthRatio",
+   "kind": "parameter",
+   "value": 0.7,
+   "type": "number",
+   "definition": "Sword fern: clump of once-pinnate fronds",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}"
+   }
+  },
+  {
    "id": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
    "label": "angle.branch-insertion",
    "kind": "parameter",
@@ -617,6 +635,24 @@
    },
    "type": "grammar",
    "definition": "Turn symbol -> angle token it rotates by (sign +1 left, -1 right)",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}"
+   }
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "label": "widthRatio",
+   "kind": "parameter",
+   "value": 0.7,
+   "type": "number",
+   "definition": "Douglas fir: central leader, near-horizontal whorled branches",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",
@@ -860,6 +896,24 @@
    },
    "type": "grammar",
    "definition": "Turn symbol -> angle token it rotates by (sign +1 left, -1 right)",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}"
+   }
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.widthRatio",
+   "label": "widthRatio",
+   "kind": "parameter",
+   "value": 0.7,
+   "type": "number",
+   "definition": "Bracken: single tall, repeatedly divided frond",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",

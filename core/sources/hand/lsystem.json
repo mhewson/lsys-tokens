@@ -32,7 +32,7 @@
    },
    "angles": {"frond-spread": 14, "pinna-insertion": 14},
    "turns": {"<": "frond-spread", "+": "pinna-insertion"},
-   "iterations": 14, "shrink": 0.93,
+   "iterations": 14, "shrink": 0.93, "widthRatio": 0.7,
    "descriptors": {
     "dissection": {"state": "dissection.pinnate", "rule": "A"},
     "pinna-arrangement": {"state": "lateral-arrangement.alternate", "rule": "A", "lateral": "P", "structure": "structure.leaflet", "divergence": "distichous"},
@@ -44,7 +44,7 @@
    "axiom": "A", "rules": {"A": "F[+B]F[-B]'A", "B": "F[<P][>P]'B", "P": "FL"},
    "angles": {"pinna-insertion": 55, "pinnule-insertion": 55},
    "turns": {"+": "pinna-insertion", "<": "pinnule-insertion"},
-   "iterations": 9, "shrink": 0.85,
+   "iterations": 9, "shrink": 0.85, "widthRatio": 0.7,
    "descriptors": {
     "dissection": {"state": "dissection.bipinnate", "rule": "A", "note": "Bracken fronds are described as 2-3-pinnate (tripinnate near the base of large fronds); the grammar draws two levels, which is the bipinnate claim."},
     "pinna-arrangement": {"state": "lateral-arrangement.alternate", "rule": "A", "lateral": "B", "divergence": "distichous"},
@@ -57,7 +57,7 @@
    "axiom": "FFFA", "rules": {"A": "F[+B][-B]'A", "B": "F[<L][>L]'B"},
    "angles": {"branch-insertion": 72, "needle-insertion": 72},
    "turns": {"+": "branch-insertion", "<": "needle-insertion"},
-   "iterations": 16, "shrink": 0.9,
+   "iterations": 16, "shrink": 0.9, "widthRatio": 0.7,
    "descriptors": {
     "branch-arrangement": {"state": "lateral-arrangement.whorled", "drawnAs": "lateral-arrangement.opposite", "rule": "A", "lateral": "B", "structure": "structure.branch", "note": "Branches are whorled; a 2D side view can only show two per node."},
     "needle-arrangement": {"state": "lateral-arrangement.spiral", "drawnAs": "lateral-arrangement.opposite", "rule": "B", "lateral": "L", "structure": "structure.leaf", "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Their divergence angle has not been checked, so no constant is claimed."},

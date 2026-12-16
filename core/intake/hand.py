@@ -48,7 +48,7 @@ def normalize(hand):
     for sp, p in L["species"].items():
         tx = {"taxon": ref("taxon." + sp)}
         q = lambda rid: {"quality": quality_of[rid]} if rid in quality_of else {}
-        for k in ("axiom", "rules", "iterations", "shrink"):
+        for k in ("axiom", "rules", "iterations", "shrink", "widthRatio"):
             rid = f"lsystem.{sp}.{k}"
             grammar = k in ("axiom", "rules")
             note = {"note": p["grammarNote"]} if grammar and "grammarNote" in p else {}

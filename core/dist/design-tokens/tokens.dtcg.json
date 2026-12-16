@@ -5432,6 +5432,28 @@
      }
     },
     "key": "{lsystem.polystichum-munitum.turns}"
+   },
+   "widthRatio": {
+    "$value": 0.7,
+    "$description": "Sword fern: clump of once-pinnate fronds",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "parameter",
+      "sources": [],
+      "provenance": {
+       "iss": "hand-estimate",
+       "iat": "2026-12-10",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "taxon": "{taxon.polystichum-munitum}"
+      }
+     }
+    },
+    "key": "{lsystem.polystichum-munitum.widthRatio}"
    }
   },
   "pseudotsuga-menziesii": {
@@ -5697,6 +5719,28 @@
      }
     },
     "key": "{lsystem.pseudotsuga-menziesii.turns}"
+   },
+   "widthRatio": {
+    "$value": 0.7,
+    "$description": "Douglas fir: central leader, near-horizontal whorled branches",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "parameter",
+      "sources": [],
+      "provenance": {
+       "iss": "hand-estimate",
+       "iat": "2026-12-10",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "taxon": "{taxon.pseudotsuga-menziesii}"
+      }
+     }
+    },
+    "key": "{lsystem.pseudotsuga-menziesii.widthRatio}"
    }
   },
   "pteridium-aquilinum": {
@@ -5983,6 +6027,28 @@
      }
     },
     "key": "{lsystem.pteridium-aquilinum.turns}"
+   },
+   "widthRatio": {
+    "$value": 0.7,
+    "$description": "Bracken: single tall, repeatedly divided frond",
+    "$type": "number",
+    "$extensions": {
+     "org.lsys": {
+      "type": "number",
+      "kind": "parameter",
+      "sources": [],
+      "provenance": {
+       "iss": "hand-estimate",
+       "iat": "2026-12-10",
+       "retrieved": null
+      },
+      "status": "unverified",
+      "context": {
+       "taxon": "{taxon.pteridium-aquilinum}"
+      }
+     }
+    },
+    "key": "{lsystem.pteridium-aquilinum.widthRatio}"
    }
   }
  },

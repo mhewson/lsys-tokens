@@ -14,6 +14,7 @@ export function interpret(
   turns: Record<string, [string, number]>,
   angles: Record<string, number>,
   shrink: number,
+  widthRatio: number,
 ): { segs: Segment[]; leaves: Leaf[] } {
   const segs: Segment[] = [], leaves: Leaf[] = [];
   let x = 0, y = 0, a = -90, len = 1, w = 1;
@@ -24,7 +25,7 @@ export function interpret(
       segs.push([x, y, nx, ny, w]); x = nx; y = ny;
     }
     else if (turns[c]) a += turns[c][1] * (args.length ? args[0] : angles[turns[c][0]]); // `+(x)` turns by x degrees (#24)
-    else if (c === '[') { st.push([x, y, a, len, w]); w *= 0.7; }
+    else if (c === '[') { st.push([x, y, a, len, w]); w *= widthRatio; }
     else if (c === ']') [x, y, a, len, w] = st.pop()!;
     else if (c === "'") len *= shrink;
     else if (c === 'L') leaves.push([x, y, a, len]);

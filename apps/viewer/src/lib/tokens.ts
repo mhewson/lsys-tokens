@@ -34,6 +34,7 @@ export interface LSystem {
   iterations: Token<number>;
   rules: Token<Rules>;
   shrink: Token<number>;
+  widthRatio: Token<number>;
   turns: Token<Record<string, Turn>>;
 }
 interface Tokens {

@@ -22,7 +22,7 @@ Counter-based, so a draw depends only on three integers and no state is carried 
 fmix(h): h ^= h >> 16; h *= 0x85EBCA6B; h ^= h >> 13; h *= 0xC2B2AE35; return h ^ (h >> 16)      (all 32-bit, unsigned)
 draw(seed, step, j) = fmix( fmix( fmix(seed + 0x9E3779B9) ^ (step + 1) ) ^ (j + 1) ) / 2^32
 ```
-`step` is the derivation step (0-based). `j` counts draws made so far in that step: **every module of a stochastic rule draws exactly once, in word order** (left to right in the word being rewritten), whatever the alternative chosen. Modules of other rules do not draw. `seed` is a non-negative integer below 2^32; the viewer offers 1-9, and the L-Py file carries `SEED = 1`, a build option. The result is exact in a double, so every language agrees to the last bit.
+`step` is the derivation step (0-based). `j` counts draws made so far in that step: **every module of a stochastic rule draws exactly once, in word order** (left to right in the word being rewritten), whatever the alternative chosen. Modules of other rules do not draw, except that a `sampled()` call (docs/PROFILES.md, #24) takes the next draw wherever it is evaluated, after a stochastic rule's own pick. `seed` is a non-negative integer below 2^32; the viewer offers 1-9, and the L-Py file carries `SEED = 1`, a build option. The result is exact in a double, so every language agrees to the last bit.
 
 ## Evaluators
 - Reference `expand(..., seed=)`, viewer `expand(..., seed)`: a stochastic rule with no seed is an error.

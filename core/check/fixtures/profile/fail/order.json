@@ -1,0 +1,12 @@
+{
+  "about": "Two points out of order (positions must increase strictly).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points.1.position",
+      "value": 0.05
+    }
+  ],
+  "error": "must increase strictly"
+}

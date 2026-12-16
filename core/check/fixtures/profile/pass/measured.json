@@ -1,0 +1,11 @@
+{
+  "about": "The committed sword fern profile: five protocol positions, base to apex, linear (#24).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.interpolation",
+      "value": "linear"
+    }
+  ]
+}

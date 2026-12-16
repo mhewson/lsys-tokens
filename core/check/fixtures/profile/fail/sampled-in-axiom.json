@@ -1,0 +1,12 @@
+{
+  "about": "sampled() in the axiom, where no draw is made.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.axiom",
+      "path": "value",
+      "value": "A(sampled({lsystem.polystichum-munitum.angle.pinna-insertion}, 0))"
+    }
+  ],
+  "error": "cannot be used in the axiom"
+}

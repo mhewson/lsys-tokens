@@ -1,0 +1,12 @@
+{
+  "about": "An interpolation the schema does not define.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.interpolation",
+      "value": "spline"
+    }
+  ],
+  "error": "must be 'linear'"
+}

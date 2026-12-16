@@ -3,12 +3,13 @@ import json, re, statistics, sys
 from .common import CANON
 from . import angles
 from .predictions import predictions
+from .profiles import profile_call_errors, profile_errors
 from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, context_errors, probability_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
-GRAMMAR_SAFE = set("[]'")  # non-letter symbols that are not turns
+GRAMMAR_SAFE = set("[]'")  # non-turn symbols
 
 
 def load():
@@ -42,11 +43,12 @@ def check(records):
         if not p.get("iss") or not p.get("iat"): errs.append(f"{rid}: provenance needs iss and iat")
         if r.get("status") == "active" and p.get("iss", "").startswith("hand"):
             errs.append(f"{rid}: hand-set values cannot be active")
-    for r in records:  # every {reference} in value/context must point at a record
+    for r in records:  # every {reference} must point at a record
         for target in REF.findall(json.dumps([r["value"], r["context"]])):
             if target not in ids: errs.append(f"{r['id']}: reference to missing {{{target}}}")
     errs += grammars(records, ids)
-    for r in records:  # a measured parameter is the aggregate of its counted measurements (docs/MEASUREMENT.md)
+    errs += profile_errors(records, ids)
+    for r in records:  # a measured parameter aggregates its counted measurements (docs/MEASUREMENT.md)
         if r["kind"] != "parameter" or (r["status"] != "active" and "measurements" not in r["context"]): continue
         ms = [ids.get(t) for t in REF.findall(json.dumps(r["context"].get("measurements", [])))]
         if not ms: errs.append(f"{r['id']}: active parameter needs context.measurements"); continue
@@ -118,7 +120,7 @@ LITERALS = {0, 1, 2}  # structural constants; every other number in a grammar is
 
 
 def grammars(records, ids):
-    """Per species: rules and axiom parse, arities match, {tokens} are numbers, literals only 0/1/2, turns bound, context modules exist."""
+    """Per species: rules and axiom parse, arities match, {tokens} are numbers, literals 0/1/2 only, turns bound, contexts exist."""
     errs = []
     for r in records:
         if r["kind"] != "parameter" or not r["id"].endswith(".rules"): continue
@@ -138,13 +140,12 @@ def grammars(records, ids):
             trees = [a for _, args in w for a in args] + ([cond] if cond else [])
             for node in (n for t in trees for n in walk(t)):
                 if node[0] == "num" and node[1] not in LITERALS:
-                    errs.append(f"{where}: use a token for {node[1]}; only 0, 1, 2 may be written as numbers")
+                    errs.append(f"{where}: use a token for {node[1]}; only 0, 1, 2 may be literals")
+                if node[0] == "call" and node[1] in ("profile", "sampled"): errs += profile_call_errors(where, node, ids)
                 if node[0] == "ref":
                     t = ids.get(node[1])
                     if t and not (t["kind"] == "parameter" and t["type"] == "number"):
                         errs.append(f"{where}: {{{node[1]}}} is not a number token")
-                if node[0] == "call" and node[1] == "profile":
-                    errs.append(f"{where}: profile() needs profile tokens, which arrive with #24")
             loose = {s for s, _ in w if not s.isalnum() and s not in GRAMMAR_SAFE} - bound
             if loose: errs.append(f"{where}: turn symbols {sorted(loose)} not bound in {sp}.turns")
         errs += context_errors(compiled, words, rid)

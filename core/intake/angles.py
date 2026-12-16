@@ -125,6 +125,26 @@ def aggregate(by_image):
 SPREAD = ("n", "min", "max", "q1", "q3", "iqr")  # the aggregate's spread keys, as a parameter's context carries them
 
 
+PROFILE_OVER = "relative position along the parent axis: 0 at its base, 1 at its apex"
+
+
+def profile(items):
+    """[(image, parts)] of counted pinna-insertion annotations (parts keyed '<position><side>') -> the profile's points,
+    one per protocol position, base to apex (#24). A position's value in one annotation is the median of its sides;
+    each point then aggregates like a parameter does: median of per-image medians, with n, min, max and, from
+    IQR_MIN images, q1, q3, iqr, so a point is exactly as well supported as its n says."""
+    at = {}
+    for image, parts in items:
+        here = {}
+        for key, v in parts.items(): here.setdefault(float(key[:-1]), []).append(v)
+        for pos, vs in here.items(): at.setdefault(pos, {}).setdefault(image, []).append(statistics.median(vs))
+    out = []
+    for pos in sorted(at):
+        agg = aggregate(at[pos])
+        out.append({"position": pos, "median": agg["value"]} | {k: agg[k] for k in SPREAD if k in agg})
+    return out
+
+
 def agreement(by_image):
     """Between-annotator spread for images annotated more than once: {images, medianRange, maxRange}, or None."""
     ranges = [max(v) - min(v) for v in by_image.values() if len(v) > 1]

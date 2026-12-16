@@ -1,0 +1,18 @@
+{
+  "about": "Quartiles on a point from three images (only from five).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points.0.q1",
+      "value": 90
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points.0.q3",
+      "value": 100
+    }
+  ],
+  "error": "quartiles need n >= 5"
+}

@@ -200,5 +200,83 @@
     "4": "F[+FL]F[+FFL]F[+FB(3)]A(3)++FFCFL"
    }
   }
+ },
+ "profiles": {
+  "about": "Profiles (#24, docs/PROFILES.md): profile() and sampled() read a profile token at a relative position. Three points, quartiles at the first two only, so the relative positions 0 (before the first point: its values hold), 1/3 (between the two points with quartiles), 2/3 (between a point with and one without: min, median and max only) and 1 (past the last point) cover both quantile shapes. S carries both values as arguments so every evaluator's module string shows them. `expected` is keyed by seed, then n.",
+  "tokens": {},
+  "profiles": {
+   "p.curve": [
+    {
+     "position": 0.25,
+     "median": 10,
+     "min": 6,
+     "max": 15,
+     "q1": 8,
+     "q3": 12,
+     "n": 5
+    },
+    {
+     "position": 0.5,
+     "median": 20,
+     "min": 14,
+     "max": 30,
+     "q1": 17,
+     "q3": 24,
+     "n": 6
+    },
+    {
+     "position": 0.875,
+     "median": 12.5,
+     "min": 9,
+     "max": 18,
+     "n": 3
+    }
+   ]
+  },
+  "axiom": "A(0)",
+  "rules": {
+   "A": {
+    "params": [
+     "i"
+    ],
+    "cases": [
+     {
+      "condition": "i <= {c.limit}",
+      "successor": "S(profile({p.curve}, i / {c.limit}), sampled({p.curve}, i / {c.limit})) A(i + 1)"
+     }
+    ]
+   },
+   "S": {
+    "params": [
+     "a",
+     "b"
+    ],
+    "cases": [
+     {
+      "successor": "S(a, b)"
+     }
+    ]
+   }
+  },
+  "expected": {
+   "1": {
+    "1": "S(10,11.246736)A(1)",
+    "2": "S(10,11.246736)S(13.333333,11.733084)A(2)",
+    "3": "S(10,11.246736)S(13.333333,11.733084)S(16.666667,20.714689)A(3)",
+    "4": "S(10,11.246736)S(13.333333,11.733084)S(16.666667,20.714689)S(12.5,17.340155)A(4)"
+   },
+   "2": {
+    "1": "S(10,11.05335)A(1)",
+    "2": "S(10,11.05335)S(13.333333,13.858707)A(2)",
+    "3": "S(10,11.05335)S(13.333333,13.858707)S(16.666667,17.488926)A(3)",
+    "4": "S(10,11.05335)S(13.333333,13.858707)S(16.666667,17.488926)S(12.5,9.214598)A(4)"
+   },
+   "3": {
+    "1": "S(10,11.569286)A(1)",
+    "2": "S(10,11.569286)S(13.333333,14.489302)A(2)",
+    "3": "S(10,11.569286)S(13.333333,14.489302)S(16.666667,15.356668)A(3)",
+    "4": "S(10,11.569286)S(13.333333,14.489302)S(16.666667,15.356668)S(12.5,14.123936)A(4)"
+   }
+  }
  }
 }

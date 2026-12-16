@@ -21,3 +21,15 @@ for (const [seed, byN] of Object.entries(sg.expected)) {
 }
 console.log(`viewer stochastic conformance: seeds ${Object.keys(sg.expected).join(',')}; ${badSeeded} differences`);
 if (badSeeded || !Object.keys(sg.expected).length) process.exit(1);
+
+// Profiles section (#24): profile() and sampled() at seeds 1-3, reading the section's own profile tokens.
+const pg = g.profiles, pt = id => id in pg.tokens ? pg.tokens[id] : tokens(id), pp = id => pg.profiles[id];
+let badProfiles = 0;
+for (const [seed, byN] of Object.entries(pg.expected)) {
+  for (const [n, want] of Object.entries(byN)) {
+    const got = moduleString(expand(pg.axiom, pg.rules, +n, pt, undefined, +seed, pp));
+    if (got !== want) { badProfiles++; console.log(`  seed ${seed} n=${n}: ${got} != expected ${want}`); }
+  }
+}
+console.log(`viewer profiles conformance: seeds ${Object.keys(pg.expected).join(',')}; ${badProfiles} differences`);
+if (badProfiles || !Object.keys(pg.expected).length) process.exit(1);

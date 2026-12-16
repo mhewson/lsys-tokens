@@ -12,7 +12,7 @@ type Node =
   | ['num', number] | ['name', string] | ['ref', string] | ['neg', Node] | ['not', Node]
   | ['and' | 'or', Node, Node] | ['cmp' | 'bin', string, Node, Node] | ['call', string, Node[]];
 
-const FUNCS: Record<string, [number, number]> = { min: [2, Infinity], max: [2, Infinity], clamp: [3, 3], profile: [2, 2] };
+const FUNCS: Record<string, [number, number]> = { min: [2, Infinity], max: [2, Infinity], clamp: [3, 3], profile: [2, 2], sampled: [2, 2] };
 const KEYWORDS = new Set(['and', 'or', 'not']);
 const CMP = ['<=', '>=', '==', '!=', '<', '>'];
 const TOKEN = /\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}|(\d+(?:\.\d+)?)|([a-z_][a-z0-9_]*)|(<=|>=|==|!=|[-+*/^(),<>])|(\S)/g;
@@ -70,7 +70,7 @@ function parseExpr(text: string, params: string[], want: 'num' | 'bool'): Node {
         need(')');
         const [lo, hi] = FUNCS[name];
         if (args.length < lo || args.length > hi) throw new Error(`${name}() takes ${lo}-${hi} arguments in "${text}"`);
-        return ['call', name, args.map((a, k) => (name === 'profile' && k === 0 ? a : typed(a, false)))];
+        return ['call', name, args.map((a, k) => ((name === 'profile' || name === 'sampled') && k === 0 ? a : typed(a, false)))];
       }
       if (KEYWORDS.has(name)) throw new Error(`unexpected '${name}' in "${text}"`);
       if (!params.includes(name)) throw new Error(`unbound name '${name}' in "${text}"`);
@@ -83,9 +83,42 @@ function parseExpr(text: string, params: string[], want: 'num' | 'bool'): Node {
   return typed(n, want === 'bool');
 }
 
-function evaluate(n: Node, env: Record<string, number>, tokens: (id: string) => number): number | boolean {
-  const num = (x: Node) => evaluate(x, env, tokens) as number;
-  const bool = (x: Node) => evaluate(x, env, tokens) as boolean;
+/** Profile points as canonical stores them (docs/PROFILES.md, #24). q1 and q3 come together. */
+export type ProfilePoint = { position: number; median: number; min: number; max: number; q1?: number; q3?: number };
+/** What profile() and sampled() read: the profile of a token, and the next random number of the step. */
+type Ex = { profiles: (id: string) => ProfilePoint[] | undefined; u: () => number };
+
+const lerp = (x: number, y: number, w: number) => x + (y - x) * w;
+function segment(pts: ProfilePoint[], t: number): [ProfilePoint, ProfilePoint, number] {
+  if (t <= pts[0].position) return [pts[0], pts[0], 0];
+  if (t >= pts[pts.length - 1].position) return [pts[pts.length - 1], pts[pts.length - 1], 0];
+  for (let k = 0; k + 1 < pts.length; k++) {
+    if (t <= pts[k + 1].position) return [pts[k], pts[k + 1], (t - pts[k].position) / (pts[k + 1].position - pts[k].position)];
+  }
+  throw new Error('unreachable');
+}
+/** profile(token, t): the median at position t, linear between points; the end points hold outside the measured range. */
+export function profileMedian(pts: ProfilePoint[], t: number): number {
+  const [a, b, w] = segment(pts, t);
+  return lerp(a.median, b.median, w);
+}
+/** sampled(token, t) for a draw u in [0, 1): the quantile function at t, piecewise linear through min, q1, median, q3, max
+ *  (levels 0, .25, .5, .75, 1; only min, median, max where a neighbouring point has no quartiles). Stays in the measured range. */
+export function profileSample(pts: ProfilePoint[], t: number, u: number): number {
+  const [a, b, w] = segment(pts, t);
+  const quart = a.q1 !== undefined && a.q3 !== undefined && b.q1 !== undefined && b.q3 !== undefined;
+  const levels: [number, keyof ProfilePoint][] = quart
+    ? [[0, 'min'], [0.25, 'q1'], [0.5, 'median'], [0.75, 'q3'], [1, 'max']] : [[0, 'min'], [0.5, 'median'], [1, 'max']];
+  const vals = levels.map(([l, k]) => [l, lerp(a[k] as number, b[k] as number, w)] as const);
+  for (let k = 0; k + 1 < vals.length; k++) {
+    if (u < vals[k + 1][0]) return lerp(vals[k][1], vals[k + 1][1], (u - vals[k][0]) / (vals[k + 1][0] - vals[k][0]));
+  }
+  return vals[vals.length - 1][1];
+}
+
+function evaluate(n: Node, env: Record<string, number>, tokens: (id: string) => number, x: Ex): number | boolean {
+  const num = (m: Node) => evaluate(m, env, tokens, x) as number;
+  const bool = (m: Node) => evaluate(m, env, tokens, x) as boolean;
   switch (n[0]) {
     case 'num': return n[1];
     case 'name': return env[n[1]];
@@ -107,7 +140,12 @@ function evaluate(n: Node, env: Record<string, number>, tokens: (id: string) => 
       return v;
     }
     case 'call': {
-      if (n[1] === 'profile') throw new Error('profile() needs profile tokens, which arrive with #24');
+      if (n[1] === 'profile' || n[1] === 'sampled') {
+        const id = (n[2][0] as ['ref', string])[1], pts = x.profiles(id);
+        if (!pts) throw new Error(`${n[1]}(): {${id}} has no profile`);
+        const t = num(n[2][1]);
+        return n[1] === 'profile' ? profileMedian(pts, t) : profileSample(pts, t, x.u());
+      }
       const args = n[2].map(num);
       return n[1] === 'clamp' ? Math.min(Math.max(args[0], args[1]), args[2]) : n[1] === 'min' ? Math.min(...args) : Math.max(...args);
     }
@@ -234,16 +272,18 @@ export function compile(rules: Rules): Compiled {
 
 /** Rewrite n times in parallel; in each rule the first case whose context and condition hold applies; none -> unchanged.
  * Context is read from the word being rewritten, never from the one being built. */
-export function expand(axiom: string, rules: Rules, n: number, tokens: (id: string) => number, limit = 400000, seed?: number): Module[] {
+export function expand(axiom: string, rules: Rules, n: number, tokens: (id: string) => number, limit = 400000, seed?: number, profiles: (id: string) => ProfilePoint[] | undefined = () => undefined): Module[] {
   const R = compile(rules);
   const usesContext = Object.values(R).some(r => r.cases.some(c => c.left || c.right));
-  const ev = (a: Node, env: Record<string, number>) => evaluate(a, env, tokens) as number;
+  let ex: Ex = { profiles, u: () => { throw new Error('sampled() draws a random number, so it cannot be used in the axiom'); } };
+  const ev = (a: Node, env: Record<string, number>) => evaluate(a, env, tokens, ex) as number;
   let word: Module[] = parseWord(axiom, []).map(([s, args]) => [s, args.map(a => ev(a, {}))]);
   const stochastic = new Set(Object.entries(R).filter(([, r]) => r.cases[0].prob !== null).map(([s]) => s));
   if (stochastic.size && seed === undefined) throw new Error(`rule(s) ${[...stochastic].join(', ')} are stochastic: expand needs a seed`);
   for (let k = 0; k < n && word.length < limit; k++) {
     const next: Module[] = [];
-    let j = 0; // draws made in this step: one per module of a stochastic rule, in word order
+    let j = 0; // draws made in this step: one per module of a stochastic rule, then one per sampled() call, in word order
+    ex = { profiles, u: () => { if (seed === undefined) throw new Error('sampled() needs a seed'); return draw(seed, k, j++); } };
     const match = usesContext ? brackets(word) : new Map<number, number>();
     for (const [i, m] of word.entries()) {
       const rule = R[m[0]];
@@ -252,7 +292,7 @@ export function expand(axiom: string, rules: Rules, n: number, tokens: (id: stri
       const own = Object.fromEntries(rule.params.map((p, q) => [p, m[1][q]]));
       if (stochastic.has(m[0])) {
         // the first alternative whose running total of probabilities exceeds the draw; the last one if none does
-        const u = draw(seed as number, k, j++);
+        const u = ex.u();
         let total = 0;
         const pick = rule.cases.find(c => (total += tokens(c.prob as string)) > u) ?? rule.cases[rule.cases.length - 1];
         for (const [s, args] of pick.succ) next.push([s, args.map(a => ev(a, own))]);
@@ -264,7 +304,7 @@ export function expand(axiom: string, rules: Rules, n: number, tokens: (id: stri
         const env = { ...own };
         if (c.left) { const got = bindContext(c.left, nb[0], word); if (!got) continue; Object.assign(env, got); }
         if (c.right) { const got = bindContext(c.right, nb[1], word); if (!got) continue; Object.assign(env, got); }
-        if (c.cond !== null && !evaluate(c.cond, env, tokens)) continue;
+        if (c.cond !== null && !evaluate(c.cond, env, tokens, ex)) continue;
         for (const [s, args] of c.succ) next.push([s, args.map(a => ev(a, env))]);
         done = true; break;
       }

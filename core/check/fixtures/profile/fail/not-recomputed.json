@@ -1,0 +1,12 @@
+{
+  "about": "A median that is not what the measurements' parts give.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points.2.median",
+      "value": 80
+    }
+  ],
+  "error": "does not match its measurements"
+}

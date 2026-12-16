@@ -61,7 +61,7 @@ def lpy_derive(src, n, seed=None):
     env = {"min": min, "max": max}
     lines = src.splitlines()
     draws = set()  # symbols whose rule starts with `_u = _draw()` (#29)
-    helpers = re.search(r"# --- seeded draws.*?# --- end seeded draws", src, re.S)
+    helpers = "\n".join(re.findall(r"# --- seeded draws.*?# --- end seeded draws|# --- profiles.*?# --- end profiles", src, re.S))
     rules = {}  # sym -> [(param names, left, right, condition or None, successor)] in file order
     ignore = set()
     head = re.compile(r"(?:(\w)\(([^)]*)\) < )?(\w)\(([^)]*)\)(?: > (\w)\(([^)]*)\))?")
@@ -91,7 +91,8 @@ def lpy_derive(src, n, seed=None):
         k += 1
     word = lpy_words(axiom, env)
     ns = {"SEED": env.get("SEED", 1) if seed is None else seed}
-    if helpers: exec(helpers[0], ns)  # the file's own generator, as L-Py would run it
+    if helpers: exec(helpers, ns)  # the file's own generator and profile functions, as L-Py would run it
+    env |= {k: ns[k] for k in ("_median", "_sample") if k in ns}
     for _ in range(n):
         if helpers: ns["StartEach"]()
         match, stack = {}, []
@@ -142,6 +143,12 @@ def stochastic(g):
     return {"tokens": g["tokens"] | s["tokens"], "turns": g["turns"], "axiom": s["axiom"], "rules": s["rules"]}
 
 
+def profiles(g):
+    """The profiles section (#24) as a grammar of its own, and its profile tokens in the form the evaluators read."""
+    s = g["profiles"]
+    return {"tokens": g["tokens"] | s["tokens"], "turns": g["turns"], "axiom": s["axiom"], "rules": s["rules"]}, s["profiles"]
+
+
 def main():
     path = HERE / "conformance.json"
     g = json.load(open(path, encoding="utf-8"))
@@ -150,6 +157,8 @@ def main():
         g["expected"] = ref
         sg = stochastic(g)
         g["stochastic"]["expected"] = {str(k): {str(n): module_string(expand(sg["axiom"], sg["rules"], n, sg["tokens"], seed=k)) for n in N} for k in SEEDS}
+        pg, pp = profiles(g)
+        g["profiles"]["expected"] = {str(k): {str(n): module_string(expand(pg["axiom"], pg["rules"], n, pg["tokens"], seed=k, profiles=pp)) for n in N} for k in SEEDS}
         path.write_text(json.dumps(g, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print("grammar-conformance: wrote expected"); return
     src = subprocess.run(["node", str(HERE / "lpy_emit.mjs")], capture_output=True, text=True, check=True).stdout
@@ -168,7 +177,16 @@ def main():
             lpy = lpy_show(lpy_derive(src, n, k))
             if ref != want: bad.append(f"stochastic reference seed={k} n={n}: {ref} != expected {want}")
             if lpy != want: bad.append(f"stochastic L-Py seed={k} n={n}: {lpy} != expected {want}")
-    print(f"grammar-conformance: reference and L-Py export at n=1..{max(N)}, stochastic section at seeds {SEEDS}; {len(bad)} differences")
+    pg, pp = profiles(g)
+    src = subprocess.run(["node", str(HERE / "lpy_emit.mjs"), "profiles"], capture_output=True, text=True, check=True).stdout
+    for k in SEEDS:
+        for n in N:
+            want = g["profiles"]["expected"].get(str(k), {}).get(str(n))
+            ref = module_string(expand(pg["axiom"], pg["rules"], n, pg["tokens"], seed=k, profiles=pp))
+            lpy = lpy_show(lpy_derive(src, n, k))
+            if ref != want: bad.append(f"profiles reference seed={k} n={n}: {ref} != expected {want}")
+            if lpy != want: bad.append(f"profiles L-Py seed={k} n={n}: {lpy} != expected {want}")
+    print(f"grammar-conformance: reference and L-Py export at n=1..{max(N)}, stochastic and profiles sections at seeds {SEEDS}; {len(bad)} differences")
     for b in bad: print("  " + b)
     if bad: sys.exit(1)
 

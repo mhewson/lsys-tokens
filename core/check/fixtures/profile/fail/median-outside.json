@@ -1,0 +1,12 @@
+{
+  "about": "A median above its maximum (min <= q1 <= median <= q3 <= max).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points.2.median",
+      "value": 500
+    }
+  ],
+  "error": "must not decrease"
+}

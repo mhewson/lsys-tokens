@@ -10,7 +10,7 @@ import { expand, interpret, render } from '@/lib/lsystem';
 import { ruleLines } from '@/lib/grammar';
 import { allAsZip, formats, licenceFile, tables } from '@/lib/downloads';
 import {
-  BUILT_FOR_SCHEMA, T, isToken, meta, resolveRef, resolveValue, schemaMatches, schemaVersion, tokenNumber, turnBindings,
+  BUILT_FOR_SCHEMA, T, isToken, meta, resolveRef, resolveValue, schemaMatches, schemaVersion, tokenNumber, tokenProfile, turnBindings,
   type Status, type Token,
 } from '@/lib/tokens';
 
@@ -85,7 +85,7 @@ function Viewer() {
   useEffect(() => { setAngles(tokenAngles()); setN(P.iterations.$value); }, [sp]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const turns = useMemo(() => turnBindings(sp), [sp]);
-  const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n, tokenNumber, undefined, seed), [sp, n, seed]); // eslint-disable-line react-hooks/exhaustive-deps
+  const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n, tokenNumber, undefined, seed, tokenProfile), [sp, n, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const shape = useMemo(
     () => (angleNames.every(a => a in angles) ? interpret(expanded, turns, angles, P.shrink.$value) : null),
     [expanded, turns, angles], // eslint-disable-line react-hooks/exhaustive-deps

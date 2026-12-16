@@ -4,7 +4,7 @@ import tokensJson from '@lsys-tokens/core/dist/design-tokens/tokens.dtcg.json';
 import manifest from '@lsys-tokens/core/manifest.json';
 
 /** Schema version of the contract this app was written against (core/canonical/manifest.json). */
-export const BUILT_FOR_SCHEMA = '0.16';
+export const BUILT_FOR_SCHEMA = '0.17';
 export const schemaVersion: string = manifest.schemaVersion;
 export const schemaMatches = schemaVersion === BUILT_FOR_SCHEMA;
 
@@ -25,7 +25,7 @@ export interface Token<V = unknown> {
   $extensions: { 'org.lsys': Meta };
   key?: string;
 }
-import type { Rules } from './grammar';
+import type { Rules, ProfilePoint } from './grammar';
 
 export interface Turn { angle: string; sign: number }
 export interface LSystem {
@@ -87,4 +87,10 @@ export function tokenNumber(id: string): number {
   const v = resolveValue(resolveRef(`{${id}}`));
   if (typeof v !== 'number') throw new Error(`{${id}} is not a number token`);
   return v;
+}
+
+/** A token's profile along its parent axis (docs/PROFILES.md, #24), for profile() and sampled() in grammar expressions; undefined if it has none. */
+export function tokenProfile(id: string): ProfilePoint[] | undefined {
+  const p = (meta(resolveRef(`{${id}}`)).context?.profile as { points?: ProfilePoint[] } | undefined);
+  return p?.points;
 }

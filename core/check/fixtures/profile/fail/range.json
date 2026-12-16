@@ -1,0 +1,12 @@
+{
+  "about": "A position beyond the apex (positions are within 0-1).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points.4.position",
+      "value": 1.5
+    }
+  ],
+  "error": "within 0-1"
+}

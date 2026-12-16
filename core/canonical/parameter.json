@@ -83,6 +83,59 @@
     "q1": 73.8,
     "q3": 79.7,
     "iqr": 5.9,
+    "profile": {
+     "over": "relative position along the parent axis: 0 at its base, 1 at its apex",
+     "interpolation": "linear",
+     "points": [
+      {
+       "position": 0.1,
+       "median": 102.8,
+       "n": 4,
+       "min": 85.1,
+       "max": 110.9
+      },
+      {
+       "position": 0.3,
+       "median": 82.0,
+       "n": 5,
+       "min": 65.2,
+       "max": 103.4,
+       "q1": 77.3,
+       "q3": 85.2,
+       "iqr": 7.9
+      },
+      {
+       "position": 0.5,
+       "median": 78.7,
+       "n": 5,
+       "min": 76.0,
+       "max": 92.1,
+       "q1": 77.7,
+       "q3": 82.1,
+       "iqr": 4.4
+      },
+      {
+       "position": 0.7,
+       "median": 70.6,
+       "n": 5,
+       "min": 67.1,
+       "max": 89.3,
+       "q1": 70.3,
+       "q3": 78.2,
+       "iqr": 7.8
+      },
+      {
+       "position": 0.9,
+       "median": 66.6,
+       "n": 5,
+       "min": 59.2,
+       "max": 80.4,
+       "q1": 64.2,
+       "q3": 72.2,
+       "iqr": 8.0
+      }
+     ]
+    },
     "handEstimate": 14
    }
   },
@@ -102,7 +155,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
-    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution."
+    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), and since #24 each pinna's insertion angle is drawn from the measured pinna-insertion profile at that position (sampled(), docs/PROFILES.md), so lower and upper pinnae differ as in the specimens. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution."
    }
   },
   {
@@ -258,7 +311,7 @@
      "cases": [
       {
        "condition": "i < {lsystem.polystichum-munitum.iterations}",
-       "successor": "F[+P(i / {lsystem.polystichum-munitum.iterations})]F[-P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"
+       "successor": "F[+(sampled({lsystem.polystichum-munitum.angle.pinna-insertion}, i / {lsystem.polystichum-munitum.iterations}))P(i / {lsystem.polystichum-munitum.iterations})]F[-(sampled({lsystem.polystichum-munitum.angle.pinna-insertion}, i / {lsystem.polystichum-munitum.iterations}))P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"
       }
      ]
     },
@@ -293,7 +346,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
-    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution."
+    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), and since #24 each pinna's insertion angle is drawn from the measured pinna-insertion profile at that position (sampled(), docs/PROFILES.md), so lower and upper pinnae differ as in the specimens. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution."
    }
   },
   {

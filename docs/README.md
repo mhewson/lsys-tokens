@@ -15,11 +15,12 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [SCHEMA.md](SCHEMA.md) | changing the record shape, a kind, a validator rule, or descriptors | ~8 KB |
 | [GRAMMAR.md](GRAMMAR.md) | writing or changing an L-system grammar, the expression language, or a grammar evaluator (viewer, L-Py export) | ~6 KB |
 | [GRAMMAR-STOCHASTIC.md](GRAMMAR-STOCHASTIC.md) | writing or changing stochastic rules (`probability` on a case), the seeded generator, or an evaluator's draws | ~4 KB |
+| [PROFILES.md](PROFILES.md) | reading or changing a value that varies along an organ (`context.profile`), `profile()` / `sampled()`, or seeded variation from measured spread | ~4 KB |
 | [GRAMMAR-CONTEXT.md](GRAMMAR-CONTEXT.md) | writing or changing context-sensitive rules (`left` / `right` on a case), or an evaluator's neighbour matching | ~4 KB |
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, the landmark protocol, TPS files, how values are computed and aggregated | ~5 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
-| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~31 KB |
-| [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~8 KB |
+| [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~48 KB |
+| [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~12 KB |
 | [PERSONAS.md](PERSONAS.md) | checking a PR against the reviewers who know where the work must go (design-systems lead and consultant, field botanist, standards body, plant modeller, frontier researcher, working scientist) | ~11 KB |
 | [BACKLOG-BY-PERSONA.md](BACKLOG-BY-PERSONA.md) | choosing the next issue by persona need; which personas are underserved | ~4 KB |
 | [START-HERE.md](START-HERE.md) | writing or checking the plain-language page for researchers who are not developers (persona 7): counts, downloads, licence, citation; update its numbers when data changes | ~5 KB |

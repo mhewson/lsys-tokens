@@ -206,6 +206,9 @@ def derive(params, by_param):
         ctx = {"measurements": sorted(ref(r["id"]) for r in ms), "aggregate": "per-image median, then median across images",
                "minimumImages": MIN_IMAGES} | {k: s[k] for k in angles.SPREAD if k in s} | (
                {"agreement": s["agreement"]} if "agreement" in s else {})
+        items = [(r["context"]["image"], r["context"]["parts"]) for r in ms if isinstance(r["context"].get("parts"), dict)]
+        if items:  # a quantity measured at several positions along an axis keeps its profile (#24)
+            ctx["profile"] = {"over": angles.PROFILE_OVER, "interpolation": "linear", "points": angles.profile(items)}
         if s["n"] < MIN_IMAGES:
             p["context"] = p["context"] | ctx | {"measuredMedian": s["value"]}
             continue

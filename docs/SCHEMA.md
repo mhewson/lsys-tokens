@@ -1,6 +1,6 @@
 # Canonical schema (v0.17)
 
-Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
+Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths relative to `core/`). Every record has these fields:
 
 | Field | Meaning |
 |---|---|
@@ -22,7 +22,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `alias` | PO synonym or `sources/hand/aliases.json` | `{structure.…}` | `match` (SKOS), `via`, `target` |
 | `field` | Darwin Core term list | term IRI | `column` (export order) |
 | `taxon` | GBIF | GBIF taxon key | `family`, `rank`, `occurrencesInWashington` |
-| `occurrence` | GBIF (a sample per taxon, plus each measured image's occurrence, #32), or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field, including `license`, `rightsHolder`, `bibliographicCitation` as the source gave them, `""` if absent); DwC-A rows also `gbifTaxonKey` (GBIF backbone key of the resolved species) and `taxonMatch` `{by, name}` (the archive column that resolved the taxon: `acceptedNameUsage`, else `scientificName`) |
+| `occurrence` | GBIF (a sample per taxon, plus each measured image's occurrence, #32), or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field, including `license`, `rightsHolder`, `bibliographicCitation` as the source gave them, `""` if absent); DwC-A rows also `gbifTaxonKey` and `taxonMatch` `{by, name}` (the column that resolved the taxon) |
 | `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number, grammar, or `{state.…}` (descriptors) | `taxon`, `quality` `{quality.…}`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `min`, `max`, `q1`/`q3`/`iqr` (from 5 images), `handEstimate`, `profile` (docs/PROFILES.md); descriptors: see below |
 | `quality` | `sources/hand/qualities.json` | main ontology term (PATO, TO, FLOPO) or null | `unit`, `scale` (continuous, ordinal, nominal, constants, model parameter), `note`; each source keeps its own `match` |
 | `state` | `sources/hand/qualities.json` `states` | what the validator checks: pinnation degree, laterals per node, apex continues (boolean), or degrees for a constant | `quality` `{quality.…}`, `scale`, `minimum` (value is a lower bound), `citation` (literature, not a SKOS match) |
@@ -31,25 +31,27 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `prediction` | `sources/hand/models.json`, computed by `intake/models.py` (#72) | degrees: a published model's output | `model` `{id, citation, equation, fit, scope}`, `inputs` `{name: {value, unit, source}}`, `unit`, `parameter` `{lsystem.…}`; `sources` = the paper; always `unverified`, never a parameter's value (0036) |
 
 ## L-system parameters
-Per species: `axiom`, `rules`, `iterations`, `shrink`, `widthRatio`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:
+Per species: `axiom`, `rules`, `iterations`, `shrink`, `widthRatio`, one `angle.<structure>` per structure turned at, and `turns`, binding each turn symbol to an angle by reference:
 
 ```json
 "<": {"angle": "{lsystem.polystichum-munitum.angle.frond-spread}", "sign": 1}
 ```
 The validator rejects an unbound turn symbol.
 
-Since v0.6 (#28) rules can be **parametric**: a rule is either a plain successor string (no parameters, as before) or `{"params": [...], "cases": [{"condition"?, "successor"}]}`, and expressions in conditions and arguments use a small language whose numbers are tokens (`{lsystem.….iterations}`), not literals. Shape, language, validator rules and the conformance grammar every evaluator must reproduce: [GRAMMAR.md](GRAMMAR.md).
+Since v0.6 (#28) rules can be **parametric**: a rule is either a plain successor string (no parameters, as before) or `{"params": [...], "cases": [{"condition"?, "successor"}]}`, and expressions in conditions and arguments use a small language whose numbers are tokens (`{lsystem.….iterations}`), not literals. Shape, language, rules and conformance grammar: [GRAMMAR.md](GRAMMAR.md).
 
 ## Measured parameters
-A measurement's value is computed from its `context.landmarks` (docs/MEASUREMENT.md); the validator recomputes it and `context.parts`, rejecting a mismatch. A measured parameter lists its counted measurements in `context.measurements` (each points back with `context.parameter`), and carries the aggregate: the median of per-image medians, with its spread: `n`, `min`, `max` (of the per-image medians) and, from 5 images, `q1`, `q3`, `iqr` (v0.7, #40). It is `active` only from 5 counted images; below that `unverified`, aggregate in `context.measuredMedian`. The validator checks all of that, that every image is CC0 or CC BY 4.0, and (#48, #88) that its `licence` is an IRI and a `rightsHolder` or `creator` is named (or `"unknown"` with a `note`). An active value's replaced hand estimate is `context.handEstimate`.
+A measurement's value is computed from its `context.landmarks` (docs/MEASUREMENT.md); the validator recomputes it and `context.parts`. A measured parameter lists its counted measurements in `context.measurements` (each points back with `context.parameter`) and carries the aggregate: the median of per-image medians, with its spread: `n`, `min`, `max` (of the per-image medians) and, from 5 images, `q1`, `q3`, `iqr` (v0.7, #40). It is `active` only from 5 counted images; below that `unverified`, aggregate in `context.measuredMedian`. The validator checks that, that every image is CC0 or CC BY 4.0, and (#48, #88) that `licence` is an IRI and a `rightsHolder` or `creator` is named (or `"unknown"` with a `note`). An active value's replaced hand estimate is `context.handEstimate`.
 
-Every measurement carries `context.uncertainty` `{value, unit, method, note?}` (v0.7, #40): `unit` is the record's, `method` names how it was estimated. The one method so far, `half-iqr-of-parts`, is half the interquartile range of `context.parts` (the frond gaps or pinna angles the value is the median of); the validator recomputes it. Protocol 1 annotations recorded no uncertainty, so theirs was estimated afterwards from the stored landmarks and says so in `note`.
+Every measurement carries `context.uncertainty` `{value, unit, method, note?}` (v0.7, #40). The one method, `half-iqr-of-parts`, is half the IQR of `context.parts` (the frond gaps or pinna angles the value is the median of); the validator recomputes it. Protocol 1 records had none, so it was estimated afterwards and says so in `note`.
+
+**How much to trust a parameter (#116, decision 0058).** A parameter carries `n` and spread only when it has `context.measurements`; the validator rejects them on a hand-set one. `tables` derives, per parameter, `basis` (measured, provisional, hand-set), `n` (0 for hand-set), `uncertainty` (half the IQR of per-image medians, from 5 images) and `uncertainty_method` (`none: n=0` when there is nothing to state); per prediction, `basis` predicted and the model's residual SE.
 
 ## Alias layer
-Our name → source term, tried in order: PO term name; PO EXACT synonym (`active`, `skos:exactMatch`); hand mapping in `sources/hand/aliases.json` (`unverified`, match type and reasoning recorded). A hand alias can also name something with no L-system symbol of its own (frond, pinna, pinnule, needle): it must point at an existing structure, which lists it in `context.aliases`.
+Our name → source term, in order: PO term name; PO EXACT synonym (`active`, `skos:exactMatch`); hand mapping in `sources/hand/aliases.json` (`unverified`, match type and reasoning recorded). A hand alias may name something with no symbol of its own (frond, pinna, pinnule, needle): it must point at an existing structure, which lists it in `context.aliases`.
 
 ## Qualities, states and descriptors (v0.5, #55)
-A **quality** is a species-neutral property (insertion angle, leaf dissection, phyllotactic divergence angle). Numeric parameters point at theirs with `context.quality`. Some qualities have **states**, the shared values of the semantic layer: an ordered scale (dissection: simple 0, pinnate 1, bipinnate 2, tripinnate 3), a nominal one (arrangement: alternate, opposite, whorled, spiral; branching mode: monopodial, sympodial) or a set of constants (divergence angle: distichous 180°, decussate 90°, golden 137.5°). Each state cites an ontology term.
+A **quality** is a species-neutral property (insertion angle, leaf dissection, divergence angle). Numeric parameters point at theirs with `context.quality`. Some qualities have **states**, the shared values of the semantic layer: an ordered scale (dissection: simple 0, pinnate 1, bipinnate 2, tripinnate 3), a nominal one (arrangement: alternate, opposite, whorled, spiral; branching mode: monopodial, sympodial) or a set of constants (divergence angle: distichous 180°, decussate 90°, golden 137.5°). Each state cites an ontology term.
 
 A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose value is a state reference: what the plant is claimed to be. Context: `quality`, `rule` (or `rules`) and `lateral` (grammar symbols the claim is about), `structure`, optional `divergence` (a divergence-angle state), and `drawnAs` + `note` when a 2D grammar can only draw a stand-in. The validator checks the grammar against what it draws:
 
@@ -62,4 +64,4 @@ A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose valu
 | any | `drawnAs` differing from the claim needs `context.note`; a state must belong to the descriptor's quality |
 
 ## Environment covariates (#33)
-One `environment` record per measured occurrence × variable: annual mean temperature and annual precipitation (1991–2020 normals of one CMIP6 model, downscaled by Open-Meteo to 10 km) and soil pH in water, 0–30 cm (SoilGrids 2.0, 250 m). They describe the grid cell the occurrence falls in, not the site: the validator requires `scope: grid-cell`, `dataset`, `resolution`, `licence` and `unit`, and that `context.measurements` are measurement records of the same GBIF occurrence. A variable a dataset has no value for (SoilGrids masks urban and water cells) has no record; nothing is filled in. Why one model and modelled rather than station climate: docs/DECISIONS.md 0033.
+One `environment` record per measured occurrence × variable: annual mean temperature and annual precipitation (1991–2020 normals of one CMIP6 model, downscaled by Open-Meteo to 10 km) and soil pH in water, 0–30 cm (SoilGrids 2.0, 250 m). They describe the grid cell, not the site: the validator requires `scope: grid-cell`, `dataset`, `resolution`, `licence` and `unit`, and that `context.measurements` are records of the same GBIF occurrence. A variable a dataset lacks (SoilGrids masks urban and water cells) has no record; nothing is filled in. Why one modelled source: decision 0033.

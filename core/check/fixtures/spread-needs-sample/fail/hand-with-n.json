@@ -1,0 +1,12 @@
+{
+  "about": "A hand-set parameter claiming a sample size.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.shrink",
+      "path": "context.n",
+      "value": 12
+    }
+  ],
+  "error": "lsystem.pteridium-aquilinum.shrink: a parameter with no measurements cannot carry n, spread or a measured median"
+}

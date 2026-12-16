@@ -1,0 +1,11 @@
+{
+  "about": "A hand-set parameter with a note and no sample statistics still passes.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.pteridium-aquilinum.shrink",
+      "path": "context.note",
+      "value": "hand estimate"
+    }
+  ]
+}

@@ -8,15 +8,20 @@ when no accepted name is given. normalize() prints the names it could not resolv
 synonyms and near-miss spellings instead of skipping them silently (docs/DECISIONS.md 0031). Every other
 term in the archive must be listed in NOT_CARRIED, so nothing is dropped silently: a new
 term in a refreshed archive stops normalize until someone decides what to do with it.
+A name with no accepted name is looked up once, in fetch(), with GBIF species/match, and the answers are saved in
+sources/dwca/gbif_match.json; normalize() reads that file offline (docs/DECISIONS.md 0050).
 check/dwca_roundtrip.py compares the input rows with our darwin-core export."""
-import csv, difflib, io, json, re, xml.etree.ElementTree as ET, zipfile
-from .common import SOURCES, http_get, manifest, now, record, ref, write_manifest
+import csv, difflib, io, json, re, urllib.parse, xml.etree.ElementTree as ET, zipfile
+from .common import SOURCES, http_get, manifest, now, record, ref, write_json, write_manifest
 from .dwc import USED as DWC_USED
 from .gbif import SPECIES, slug
 
 NAME, CODE = "dwca", "uwb"
 URL = "https://ipt.pnwherbaria.org/archive.do?r=uwb"
 FILE = "dwca-uwb.zip"
+MATCHES = "gbif_match.json"  # scientificName -> GBIF species/match response, for rows with no acceptedNameUsage
+GBIF_API = "https://api.gbif.org/v1/"
+MIN_CONFIDENCE = 90  # GBIF match confidence (0-100) needed to import a row
 NS = {"t": "http://rs.tdwg.org/dwc/text/"}
 # Terms in the archive we do not carry, by local name. Decided per term; see docs/DECISIONS.md 0013.
 NOT_CARRIED = [
@@ -62,27 +67,48 @@ def binomial(name):
     return f"{w[0]} {w[1]}" if len(w) >= 2 and w[0][:1].isupper() and re.fullmatch(r"[a-z]+(-[a-z]+)*", w[1]) else None
 
 
-def resolve(row):
-    """(species or None, how) for one archive row. how is 'acceptedNameUsage', 'scientificName'
-    (no accepted name given), or None when the row has no usable name at all."""
+def load_matches():
+    f = SOURCES / NAME / MATCHES
+    return json.load(open(f, encoding="utf-8")) if f.exists() else {}
+
+
+def judge(match, keys):
+    """(species or None, verdict) for one GBIF species/match response. Only an EXACT match of
+    sufficient confidence whose species is one of ours is imported; FUZZY, HIGHERRANK and NONE never are."""
+    if not match:
+        return None, "not looked up"
+    kind, conf = match.get("matchType", "NONE"), match.get("confidence", 0)
+    ours = next((s for s, k in keys.items() if str(match.get("speciesKey", match.get("usageKey"))) == k), None)
+    if kind == "EXACT" and conf >= MIN_CONFIDENCE:
+        return ours, "matched" if ours else "matched another taxon"
+    return None, ("no match" if kind == "NONE" else "higher rank only" if kind == "HIGHERRANK"
+                  else "ambiguous" if ours else "low-confidence match elsewhere")
+
+
+def resolve(row, matches=None, keys=None):
+    """(species or None, how) for one archive row. how is 'acceptedNameUsage', 'gbif-species-match' (no
+    accepted name; the saved GBIF match for its scientificName), 'scientificName' (no accepted name
+    and no saved match), or None when the row has no usable name at all."""
     accepted = binomial(row.get("acceptedNameUsage", ""))
     if accepted:
         return (accepted if accepted in SPECIES else None), "acceptedNameUsage"
+    if row.get("acceptedNameUsage", "").strip() == "" and matches and row.get("scientificName", "") in matches:
+        return judge(matches[row["scientificName"]], keys or gbif_keys())[0], "gbif-species-match"
     sci = binomial(row.get("scientificName", ""))
     return ((sci if sci in SPECIES else None), "scientificName") if sci else (None, None)
 
 
 def species_of(row):
-    return resolve(row)[0]
+    return resolve(row, load_matches())[0]
 
 
-def report(rows):
+def report(rows, matches=None, keys=None):
     """Lines about names a reader should look at: imported synonyms and infraspecific names, our names
     the archive files elsewhere, names with no accepted name, and spellings close to ours."""
-    lines, seen = [], {}
+    lines, seen, matches, keys = [], {}, matches or {}, keys or gbif_keys()
     for r in rows:
         sci, acc = r.get("scientificName", ""), r.get("acceptedNameUsage", "")
-        seen.setdefault((sci, acc), resolve(r))
+        seen.setdefault((sci, acc), resolve(r, matches, keys))
     def add(title, items):
         if items:
             lines.append(f"  {title} ({len(items)}): " + "; ".join(sorted(items)))
@@ -92,8 +118,11 @@ def report(rows):
         if sp and len((a or s).split()) > 2 and binomial(a or s) == sp and (a or s) != sp])
     add("our species name, but the archive accepts another (not imported)", [f"{s} -> {a}" for (s, a), (sp, how) in seen.items()
         if not sp and binomial(s) in SPECIES])
-    add("no accepted name, scientificName not ours (unresolved, not imported)", [s or "(blank)" for (s, a), (sp, how) in seen.items()
-        if not sp and not binomial(a) and binomial(s) not in SPECIES])
+    add("imported via GBIF species/match (no accepted name)", [s for (s, a), (sp, how) in seen.items() if sp and how == "gbif-species-match"])
+    add("GBIF species/match is only fuzzy or low-confidence (not imported; check for a misspelling)", [f"{s} ({judge(matches[s], keys)[1]})" for (s, a), (sp, how) in seen.items()
+        if how == "gbif-species-match" and not sp and judge(matches[s], keys)[1] in ("ambiguous", "low-confidence match elsewhere")])
+    add("no accepted name, GBIF puts it outside our species (not imported)", [s or "(blank)" for (s, a), (sp, how) in seen.items()
+        if not sp and not binomial(a) and binomial(s) not in SPECIES and not (how == "gbif-species-match" and judge(matches[s], keys)[1] in ("ambiguous", "low-confidence match elsewhere"))])
     near = set()
     for (s, a), (sp, _) in seen.items():
         for n in {binomial(s), binomial(a)} - {None} if not sp else ():
@@ -110,16 +139,31 @@ def gbif_keys():
     return {s: str(json.load(open(d / f"match_{slug(s)}.json", encoding="utf-8"))["usageKey"]) for s in SPECIES}
 
 
+def fetch_matches():
+    """Save GBIF species/match for each distinct scientificName of a row with no acceptedNameUsage, in
+    sources/dwca/gbif_match.json. Names already saved are kept (a rerun asks only for missing ones)."""
+    d = SOURCES / NAME
+    _, rows = read_archive(d / FILE)
+    names = sorted({r["scientificName"] for r in rows if r.get("scientificName", "").strip() and not r.get("acceptedNameUsage", "").strip()})
+    saved = load_matches()
+    for n in names:
+        if n not in saved:
+            saved[n] = json.loads(http_get(GBIF_API + "species/match?" + urllib.parse.urlencode({"name": n})))
+    write_json(d / MATCHES, {n: saved[n] for n in names})
+    print(f"dwca: {len(names)} names without an accepted name matched against GBIF")
+
+
 def fetch():
     d = SOURCES / NAME
     d.mkdir(parents=True, exist_ok=True)
     http_get(URL, d / FILE)
+    fetch_matches()
     eml = ET.fromstring(zipfile.ZipFile(d / FILE).read("eml.xml"))
     text = lambda path: " ".join((eml.findtext(path) or "").split()) or None
     rights, citation = eml.find(".//intellectualRights//ulink"), text(".//additionalMetadata//citation")
     version = re.search(r"Version ([0-9]+(?:\.[0-9]+)*)", citation or "")
     write_manifest(NAME, url=URL, iss=text(".//dataset/title"), version=f"{CODE} v{version.group(1)}" if version else CODE,
-                   retrieved=now(), files=[FILE], license=rights.get("url") if rights is not None else None,
+                   retrieved=now(), files=[FILE, MATCHES], license=rights.get("url") if rights is not None else None,
                    citation=citation)
 
 
@@ -129,9 +173,9 @@ def normalize():
     unknown = [c for c in cols if c != "id" and c not in DWC_USED and c not in NOT_CARRIED]
     if unknown:
         raise SystemExit(f"dwca: terms neither carried nor listed in NOT_CARRIED: {unknown}")
-    out, keys = [], gbif_keys()
+    out, keys, matches = [], gbif_keys(), load_matches()
     for r in rows:
-        s, how = resolve(r)
+        s, how = resolve(r, matches, keys)
         if not s:
             continue
         dwc = {k: r.get(k, "") for k in DWC_USED}
@@ -140,8 +184,8 @@ def normalize():
             sources=[{"system": "DwC-A", "id": r["id"], "iri": m["url"]}],
             iss=dwc["institutionCode"] or m["iss"], iat=(r.get("modified") or m["retrieved"])[:10],
             retrieved=m["retrieved"], context={"taxon": ref("taxon." + s.lower().replace(" ", "-")), "gbifTaxonKey": keys[s],
-                     "taxonMatch": {"by": how, "name": r.get(how, "")}, "dwc": dwc}))
+                     "taxonMatch": {"by": how, "name": r.get("scientificName" if how == "gbif-species-match" else how, "")}, "dwc": dwc}))
     print(f"dwca: {len(out)} of {len(rows)} rows resolved to our taxa by name")
-    for line in report(rows):
+    for line in report(rows, matches, keys):
         print(line)
     return out

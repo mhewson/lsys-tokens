@@ -5298,6 +5298,546 @@
       "key": "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}"
      }
     },
+    "ucsb-020320": {
+     "claude": {
+      "$value": 69.9,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "2270254934",
+          "iri": "https://www.gbif.org/occurrence/2270254934"
+         },
+         {
+          "system": "image",
+          "id": "UCSB020320.jpg",
+          "iri": "https://media01.symbiota.org/media/cch2/UCSB/UCSB020/UCSB020320.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-16",
+         "retrieved": "2026-12-12T01:18:26Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB020/UCSB020320.jpg",
+         "rendition": {
+          "name": "original scan",
+          "url": "https://media01.symbiota.org/media/cch2/UCSB/UCSB020/UCSB020320.jpg",
+          "width": 3648,
+          "height": 5472,
+          "bytes": 7905955,
+          "sha256": "7abdafebdb1fc59387540f9b49ef19471883b13d821c0d8d1be36c7e7a1cf0da",
+          "fingerprinted": "2026-12-16"
+         },
+         "landmarks": {
+          "landmarks": [
+           [
+            1034,
+            2010
+           ],
+           [
+            930,
+            2145
+           ],
+           [
+            1095,
+            2032
+           ],
+           [
+            1240,
+            1990
+           ],
+           [
+            1317,
+            2686
+           ],
+           [
+            1160,
+            2804
+           ],
+           [
+            1352,
+            2736
+           ],
+           [
+            1542,
+            2794
+           ],
+           [
+            1530,
+            3322
+           ],
+           [
+            1390,
+            3417
+           ],
+           [
+            1595,
+            3382
+           ],
+           [
+            1775,
+            3417
+           ],
+           [
+            1791,
+            3978
+           ],
+           [
+            1671,
+            4021
+           ],
+           [
+            1831,
+            4018
+           ],
+           [
+            1966,
+            4031
+           ],
+           [
+            2005,
+            4608
+           ],
+           [
+            1955,
+            4641
+           ],
+           [
+            2023,
+            4618
+           ],
+           [
+            2083,
+            4641
+           ]
+          ],
+          "curves": [
+           [
+            [
+             990,
+             1732
+            ],
+            [
+             1052,
+             1988
+            ],
+            [
+             1136,
+             2156
+            ],
+            [
+             1196,
+             2312
+            ],
+            [
+             1244,
+             2456
+            ],
+            [
+             1292,
+             2624
+            ],
+            [
+             1351,
+             2784
+            ],
+            [
+             1390,
+             2940
+            ],
+            [
+             1449,
+             3070
+            ],
+            [
+             1494,
+             3187
+            ],
+            [
+             1540,
+             3317
+            ],
+            [
+             1585,
+             3421
+            ],
+            [
+             1624,
+             3512
+            ],
+            [
+             1657,
+             3603
+            ],
+            [
+             1696,
+             3720
+            ],
+            [
+             1731,
+             3785
+            ],
+            [
+             1781,
+             3922
+            ],
+            [
+             1812,
+             4035
+            ],
+            [
+             1850,
+             4147
+            ],
+            [
+             1881,
+             4247
+            ],
+            [
+             1925,
+             4347
+            ],
+            [
+             1962,
+             4472
+            ],
+            [
+             2000,
+             4585
+            ],
+            [
+             2025,
+             4685
+            ],
+            [
+             2050,
+             4785
+            ],
+            [
+             2081,
+             4897
+            ],
+            [
+             2106,
+             4978
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1a": 64.2,
+          "0.1b": 79.6,
+          "0.3a": 73.3,
+          "0.3b": 52.8,
+          "0.5a": 79.2,
+          "0.5b": 55.6,
+          "0.7a": 85.6,
+          "0.7b": 69.2,
+          "0.9a": 70.6,
+          "0.9b": 55
+         },
+         "uncertainty": {
+          "value": 10,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+         "rightsHolder": "University of California, Santa Barbara Herbarium",
+         "creator": "",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "the left of two whole fronds on the sheet (Polystichum munitum subsp. curtum, Riverside County); the pinnae at the base are crumpled and lobed, so 0.1a and 0.1b are estimates; landmarks read by eye from 100 px gridded crops"
+        },
+        "credits": "../credits/CREDITS.md"
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude}"
+     }
+    },
+    "ucsb-064151": {
+     "claude": {
+      "$value": 91,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "3799494797",
+          "iri": "https://www.gbif.org/occurrence/3799494797"
+         },
+         {
+          "system": "image",
+          "id": "UCSB064151_lg.jpg",
+          "iri": "https://media01.symbiota.org/media/cch2/UCSB/UCSB064/UCSB064151_lg.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-16",
+         "retrieved": "2026-12-12T01:18:26Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB064/UCSB064151_lg.jpg",
+         "rendition": {
+          "name": "_lg rendition",
+          "url": "https://media01.symbiota.org/media/cch2/UCSB/UCSB064/UCSB064151_lg.jpg",
+          "width": 3648,
+          "height": 5472,
+          "bytes": 6990141,
+          "sha256": "11db5c0f95f4c563ef163a537be476d18100320125bb6cbb2fbc7d67e231f403",
+          "fingerprinted": "2026-12-16"
+         },
+         "landmarks": {
+          "landmarks": [
+           [
+            2447,
+            2156
+           ],
+           [
+            2354,
+            2183
+           ],
+           [
+            2492,
+            2165
+           ],
+           [
+            2581,
+            2120
+           ],
+           [
+            2676,
+            2827
+           ],
+           [
+            2525,
+            2889
+           ],
+           [
+            2694,
+            2729
+           ],
+           [
+            2792,
+            2645
+           ],
+           [
+            2799,
+            3524
+           ],
+           [
+            2674,
+            3522
+           ],
+           [
+            2832,
+            3542
+           ],
+           [
+            2952,
+            3531
+           ],
+           [
+            2658,
+            4228
+           ],
+           [
+            2540,
+            4206
+           ],
+           [
+            2696,
+            4219
+           ],
+           [
+            2803,
+            4254
+           ],
+           [
+            2314,
+            4775
+           ],
+           [
+            2270,
+            4760
+           ],
+           [
+            2367,
+            4789
+           ],
+           [
+            2412,
+            4809
+           ]
+          ],
+          "curves": [
+           [
+            [
+             2359,
+             1859
+            ],
+            [
+             2401,
+             1970
+            ],
+            [
+             2446,
+             2100
+            ],
+            [
+             2492,
+             2243
+            ],
+            [
+             2537,
+             2373
+            ],
+            [
+             2576,
+             2477
+            ],
+            [
+             2622,
+             2594
+            ],
+            [
+             2658,
+             2712
+            ],
+            [
+             2686,
+             2852
+            ],
+            [
+             2707,
+             2964
+            ],
+            [
+             2749,
+             3104
+            ],
+            [
+             2777,
+             3272
+            ],
+            [
+             2798,
+             3412
+            ],
+            [
+             2812,
+             3552
+            ],
+            [
+             2805,
+             3762
+            ],
+            [
+             2763,
+             3972
+            ],
+            [
+             2719,
+             4086
+            ],
+            [
+             2667,
+             4242
+            ],
+            [
+             2615,
+             4372
+            ],
+            [
+             2563,
+             4476
+            ],
+            [
+             2511,
+             4567
+            ],
+            [
+             2446,
+             4645
+            ],
+            [
+             2368,
+             4749
+            ],
+            [
+             2290,
+             4840
+            ],
+            [
+             2212,
+             4892
+            ],
+            [
+             2121,
+             4910
+            ],
+            [
+             2010,
+             4904
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1a": 91.6,
+          "0.1b": 99,
+          "0.3a": 79,
+          "0.3b": 119.3,
+          "0.5a": 96.6,
+          "0.5b": 89.5,
+          "0.7a": 82.1,
+          "0.7b": 90.3,
+          "0.9a": 68.2,
+          "0.9b": 106.6
+         },
+         "uncertainty": {
+          "value": 7.2,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+         "rightsHolder": "UCSB - University of California Santa Barbara Herbarium",
+         "creator": "",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "the rightmost of three whole fronds on the sheet; its apex curls left; pressing has turned the right-side pinnae down (reflexed), so several angles are above 90 degrees; landmarks read by eye from 100 px gridded crops"
+        },
+        "credits": "../credits/CREDITS.md"
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude}"
+     }
+    },
     "ucsb-067270": {
      "claude": {
       "$value": 93.6,
@@ -5846,6 +6386,244 @@
       "key": "{measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude}"
      }
     },
+    "v236966": {
+     "claude": {
+      "$value": 72.8,
+      "$description": "pinna-insertion, docs/MEASUREMENT.md protocol 1",
+      "$type": "number",
+      "$extensions": {
+       "org.lsys": {
+        "type": "number",
+        "kind": "measurement",
+        "sources": [
+         {
+          "system": "GBIF",
+          "id": "1988164073",
+          "iri": "https://www.gbif.org/occurrence/1988164073"
+         },
+         {
+          "system": "image",
+          "id": "V236966.jpg",
+          "iri": "https://beaty.b-cdn.net/V236966.jpg"
+         }
+        ],
+        "provenance": {
+         "iss": "Claude (AI assistant), for mhewson",
+         "iat": "2026-12-16",
+         "retrieved": "2026-12-12T01:18:26Z"
+        },
+        "status": "active",
+        "context": {
+         "parameter": "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+         "taxon": "{taxon.polystichum-munitum}",
+         "unit": "deg",
+         "quantity": "pinna-insertion",
+         "protocol": "1",
+         "image": "https://beaty.b-cdn.net/V236966.jpg",
+         "rendition": {
+          "name": "as served",
+          "url": "https://beaty.b-cdn.net/V236966.jpg",
+          "width": 3830,
+          "height": 2548,
+          "bytes": 425874,
+          "sha256": "01e6ec89324d0c4729de3c57c1a94dfeea6aa4782a7ba674877a17825a0e8328",
+          "fingerprinted": "2026-12-16"
+         },
+         "landmarks": {
+          "landmarks": [
+           [
+            2429,
+            981
+           ],
+           [
+            2503,
+            1093
+           ],
+           [
+            2425,
+            915
+           ],
+           [
+            2324,
+            806
+           ],
+           [
+            2070,
+            1190
+           ],
+           [
+            2117,
+            1322
+           ],
+           [
+            2109,
+            1143
+           ],
+           [
+            1992,
+            1023
+           ],
+           [
+            1819,
+            1321
+           ],
+           [
+            1861,
+            1477
+           ],
+           [
+            1706,
+            1302
+           ],
+           [
+            1574,
+            1169
+           ],
+           [
+            1432,
+            1522
+           ],
+           [
+            1479,
+            1669
+           ],
+           [
+            1404,
+            1483
+           ],
+           [
+            1276,
+            1405
+           ],
+           [
+            1059,
+            1657
+           ],
+           [
+            1055,
+            1739
+           ],
+           [
+            1028,
+            1618
+           ],
+           [
+            978,
+            1572
+           ]
+          ],
+          "curves": [
+           [
+            [
+             2560,
+             853
+            ],
+            [
+             2500,
+             908
+            ],
+            [
+             2400,
+             968
+            ],
+            [
+             2300,
+             1038
+            ],
+            [
+             2200,
+             1108
+            ],
+            [
+             2100,
+             1148
+            ],
+            [
+             2000,
+             1198
+            ],
+            [
+             1913,
+             1249
+            ],
+            [
+             1815,
+             1293
+            ],
+            [
+             1705,
+             1336
+            ],
+            [
+             1607,
+             1402
+            ],
+            [
+             1509,
+             1456
+            ],
+            [
+             1411,
+             1500
+            ],
+            [
+             1313,
+             1538
+            ],
+            [
+             1193,
+             1582
+            ],
+            [
+             1084,
+             1617
+            ],
+            [
+             985,
+             1653
+            ],
+            [
+             898,
+             1685
+            ],
+            [
+             855,
+             1696
+            ]
+           ]
+          ]
+         },
+         "parts": {
+          "0.1a": 92.5,
+          "0.1b": 78.1,
+          "0.3a": 83,
+          "0.3b": 67.5,
+          "0.5a": 83.7,
+          "0.5b": 66.6,
+          "0.7a": 83.6,
+          "0.7b": 55.5,
+          "0.9a": 67.2,
+          "0.9b": 62.6
+         },
+         "uncertainty": {
+          "value": 8.3,
+          "unit": "deg",
+          "method": "half-iqr-of-parts",
+          "note": "estimated after the fact (#40) from the stored landmarks: half the interquartile range of context.parts; protocol 1 annotations recorded no uncertainty"
+         },
+         "counted": true,
+         "licence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+         "rightsHolder": "The University of British Columbia",
+         "creator": "",
+         "basisOfRecord": "PRESERVED_SPECIMEN",
+         "note": "one whole fertile frond; the pinnae are narrow and sickle-shaped, so each costa is read as a straight line from its base to its midpoint and the angle is a chord angle; landmarks read by eye from 50 px gridded crops"
+        },
+        "credits": "../credits/CREDITS.md"
+       }
+      },
+      "key": "{measurement.polystichum-munitum.pinna-insertion.v236966.claude}"
+     }
+    },
     "vt-200983": {
      "claude": {
       "$value": 68.4,
@@ -6161,7 +6939,7 @@
      "key": "{lsystem.polystichum-munitum.angle.frond-spread}"
     },
     "pinna-insertion": {
-     "$value": 74.8,
+     "$value": 74.3,
      "$description": "Angle between a pinna and the rachis it grows from",
      "$type": "number",
      "$extensions": {
@@ -6187,71 +6965,74 @@
          "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}",
          "{measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude}",
          "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude}",
          "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}",
          "{measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude}",
+         "{measurement.polystichum-munitum.pinna-insertion.v236966.claude}",
          "{measurement.polystichum-munitum.pinna-insertion.vt-200983.claude}"
         ],
         "aggregate": "per-image median, then median across images",
         "minimumImages": 5,
-        "n": 9,
+        "n": 12,
         "min": 65.3,
         "max": 93.6,
-        "q1": 70.3,
-        "q3": 79.7,
-        "iqr": 9.4,
+        "q1": 70.2,
+        "q3": 82.5,
+        "iqr": 12.3,
         "profile": {
          "over": "relative position along the parent axis: 0 at its base, 1 at its apex",
          "interpolation": "linear",
          "points": [
           {
            "position": 0.1,
-           "median": 90.2,
-           "n": 8,
+           "median": 85.3,
+           "n": 11,
            "min": 65.2,
            "max": 110.9,
-           "q1": 77.4,
-           "q3": 108.2,
-           "iqr": 30.8
+           "q1": 75.8,
+           "q3": 101.4,
+           "iqr": 25.7
           },
           {
            "position": 0.3,
-           "median": 79.6,
-           "n": 9,
+           "median": 78.5,
+           "n": 12,
            "min": 57.5,
            "max": 103.4,
-           "q1": 65.2,
-           "q3": 85.2,
-           "iqr": 20
+           "q1": 64.7,
+           "q3": 85.4,
+           "iqr": 20.6
           },
           {
            "position": 0.5,
-           "median": 77.7,
-           "n": 9,
+           "median": 76.8,
+           "n": 12,
            "min": 67.1,
-           "max": 92.1,
-           "q1": 72,
-           "q3": 82.1,
-           "iqr": 10.1
+           "max": 93,
+           "q1": 71.1,
+           "q3": 82.7,
+           "iqr": 11.6
           },
           {
            "position": 0.7,
-           "median": 72.4,
-           "n": 9,
+           "median": 73,
+           "n": 12,
            "min": 67.1,
            "max": 107.6,
-           "q1": 70.3,
-           "q3": 78.2,
-           "iqr": 7.8
+           "q1": 70.1,
+           "q3": 80.2,
+           "iqr": 10
           },
           {
            "position": 0.9,
-           "median": 72.2,
-           "n": 9,
+           "median": 69.4,
+           "n": 12,
            "min": 59.2,
            "max": 87.6,
-           "q1": 64.8,
-           "q3": 76.6,
-           "iqr": 11.8
+           "q1": 64.7,
+           "q3": 77.5,
+           "iqr": 12.9
           }
          ]
         },

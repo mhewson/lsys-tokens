@@ -450,6 +450,24 @@
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-16",
    "note": "the left of two fronds on the sheet (leftmost by base); the other frond's stipe crosses its right side near the base and a sterile pinna overlaps the right side near 0.9, so 0.9b is left missing; right-side pinnae near 0.1 are partly hidden and their midpoints are estimates; landmarks read by eye from 100 px gridded crops"
+  },
+  {
+   "file": "landmarks/pinna-insertion/ucsb-020320.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB020/UCSB020320.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "original scan",
+    "url": "https://media01.symbiota.org/media/cch2/UCSB/UCSB020/UCSB020320.jpg",
+    "width": 3648,
+    "height": 5472,
+    "bytes": 7905955,
+    "sha256": "7abdafebdb1fc59387540f9b49ef19471883b13d821c0d8d1be36c7e7a1cf0da",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "the left of two whole fronds on the sheet (Polystichum munitum subsp. curtum, Riverside County); the pinnae at the base are crumpled and lobed, so 0.1a and 0.1b are estimates; landmarks read by eye from 100 px gridded crops"
   }
  ]
 }

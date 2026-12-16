@@ -1,0 +1,27 @@
+{
+  "about": "A stochastic case that also has a condition.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "probability": "{lsystem.polystichum-munitum.probability.pinna-full}",
+            "condition": "t < 1",
+            "successor": "FFL"
+          },
+          {
+            "probability": "{lsystem.polystichum-munitum.probability.pinna-short}",
+            "successor": "FL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "cannot also have a condition or context"
+}

@@ -62,6 +62,10 @@ def normalize(hand):
             out.append(record(rid, f"angle.{name}", "parameter", value=deg,
                 vtype="number", definition=desc,
                 context=tx | q(rid) | {"unit": "deg", "structure": ref(structure)}, **meta))
+        for name, (prob, why) in p.get("probabilities", {}).items():
+            rid = f"lsystem.{sp}.probability.{name}"
+            out.append(record(rid, f"probability.{name}", "parameter", value=prob, vtype="number",
+                definition=why, context=tx | q(rid) | {"unit": "probability"}, **meta))
         turns = {}
         for left, name in p["turns"].items():
             a = ref(f"lsystem.{sp}.angle.{name}")

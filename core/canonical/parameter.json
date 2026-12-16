@@ -102,7 +102,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
-    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet, so the drawn plant is unchanged."
+    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution."
    }
   },
   {
@@ -190,6 +190,63 @@
    }
   },
   {
+   "id": "lsystem.polystichum-munitum.probability.pinna-full",
+   "label": "probability.pinna-full",
+   "kind": "parameter",
+   "value": 0.8,
+   "type": "number",
+   "definition": "Share of pinna positions that grow a full pinna (two segments). A hand estimate, not counted from specimens.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "probability"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "label": "probability.pinna-missing",
+   "kind": "parameter",
+   "value": 0.05,
+   "type": "number",
+   "definition": "Share of pinna positions that grow no pinna (a gap in the rachis). A hand estimate.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "probability"
+   }
+  },
+  {
+   "id": "lsystem.polystichum-munitum.probability.pinna-short",
+   "label": "probability.pinna-short",
+   "kind": "parameter",
+   "value": 0.15,
+   "type": "number",
+   "definition": "Share of pinna positions that grow a short pinna (one segment), as near the frond tip or after damage. A hand estimate.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-10",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "unit": "probability"
+   }
+  },
+  {
    "id": "lsystem.polystichum-munitum.rules",
    "label": "rules",
    "kind": "parameter",
@@ -211,7 +268,16 @@
      ],
      "cases": [
       {
+       "probability": "{lsystem.polystichum-munitum.probability.pinna-full}",
        "successor": "FFL"
+      },
+      {
+       "probability": "{lsystem.polystichum-munitum.probability.pinna-short}",
+       "successor": "FL"
+      },
+      {
+       "probability": "{lsystem.polystichum-munitum.probability.pinna-missing}",
+       "successor": ""
       }
      ]
     }
@@ -227,7 +293,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
-    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet, so the drawn plant is unchanged."
+    "note": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution."
    }
   },
   {

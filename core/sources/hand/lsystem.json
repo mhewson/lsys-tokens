@@ -15,11 +15,20 @@
   "polystichum-munitum": {
    "note": "Sword fern: clump of once-pinnate fronds",
    "grammarAuthored": "2026-12-11",
-   "grammarNote": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet, so the drawn plant is unchanged.",
+   "grammarNote": "Parametric since #28: the rachis apex A(i) counts its growth steps, and each pinna P(t) carries its relative position t = i / iterations along the rachis (0 at the base, towards 1 at the tip), ready for measured profiles (#24). P does not use t yet. Since #29 P is stochastic: each pinna position draws one of three outcomes (full, short, missing) with hand-estimated probabilities, so every seed grows a different frond. The plant is a model of variation, not a measured distribution.",
    "axiom": "[<<<<A(0)][<<A(0)][A(0)][>>A(0)][>>>>A(0)]",
    "rules": {
     "A": {"params": ["i"], "cases": [{"condition": "i < {lsystem.polystichum-munitum.iterations}", "successor": "F[+P(i / {lsystem.polystichum-munitum.iterations})]F[-P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"}]},
-    "P": {"params": ["t"], "cases": [{"successor": "FFL"}]}
+    "P": {"params": ["t"], "cases": [
+     {"probability": "{lsystem.polystichum-munitum.probability.pinna-full}", "successor": "FFL"},
+     {"probability": "{lsystem.polystichum-munitum.probability.pinna-short}", "successor": "FL"},
+     {"probability": "{lsystem.polystichum-munitum.probability.pinna-missing}", "successor": ""}
+    ]}
+   },
+   "probabilities": {
+    "pinna-full": [0.8, "Share of pinna positions that grow a full pinna (two segments). A hand estimate, not counted from specimens."],
+    "pinna-short": [0.15, "Share of pinna positions that grow a short pinna (one segment), as near the frond tip or after damage. A hand estimate."],
+    "pinna-missing": [0.05, "Share of pinna positions that grow no pinna (a gap in the rachis). A hand estimate."]
    },
    "angles": {"frond-spread": 14, "pinna-insertion": 14},
    "turns": {"<": "frond-spread", "+": "pinna-insertion"},

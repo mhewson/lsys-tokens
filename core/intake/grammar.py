@@ -14,6 +14,7 @@ KEYWORDS = {"and", "or", "not"}
 FUNCS = {"min": (2, None), "max": (2, None), "clamp": (3, 3), "profile": (2, 2)}  # name: (min args, max args)
 NAME = re.compile(r"[a-z_][a-z0-9_]*")
 TOKEN = re.compile(r"\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}|(\d+(?:\.\d+)?)|([a-z_][a-z0-9_]*)|(<=|>=|==|!=|[-+*/^(),<>])|(\S)")
+PROBABILITY = re.compile(r"\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}")
 CONTEXT = re.compile(r"(\S)(?:\(\s*([a-z_][a-z0-9_]*(?:\s*,\s*[a-z_][a-z0-9_]*)*)\s*\))?")
 NUMERIC_SYMBOLS = set()  # symbols that may take arguments without a rule (none yet: F, turns and L come with #25/#26)
 
@@ -258,13 +259,19 @@ def normalize_rules(value):
 
 def compile_rules(rules):
     """Parse every rule; raises GrammarError on the first problem (validate.py reports them all).
-    -> {symbol: (params, [(condition tree | None, successor word, left, right)])}; left / right are (symbol, names) or None."""
+    -> {symbol: (params, [(condition tree | None, successor word, left, right, probability token id | None)])}; left / right are (symbol, names) or None."""
     out = {}
     for sym, r in normalize_rules(rules).items():
         ps = r["params"]
         for c in r["cases"]:
-            extra = set(c) - {"condition", "successor", "left", "right"}
-            if extra: raise GrammarError(f"rule {sym}: unknown case field(s) {sorted(extra)} (probability is reserved for #29)")
+            extra = set(c) - {"condition", "successor", "left", "right", "probability"}
+            if extra: raise GrammarError(f"rule {sym}: unknown case field(s) {sorted(extra)}")
+        weighted = ["probability" in c for c in r["cases"]]
+        if any(weighted):
+            if not all(weighted): raise GrammarError(f"rule {sym}: either every case has a probability or none does")
+            if len(weighted) < 2: raise GrammarError(f"rule {sym}: a stochastic rule needs at least two alternatives")
+            if any(k in c for c in r["cases"] for k in ("condition", "left", "right")):
+                raise GrammarError(f"rule {sym}: a stochastic case cannot also have a condition or context (docs/GRAMMAR-STOCHASTIC.md)")
         for p in ps:
             if not NAME.fullmatch(p) or p in KEYWORDS or p in FUNCS: raise GrammarError(f"rule {sym}: bad parameter name {p!r}")
         if len(set(ps)) != len(ps): raise GrammarError(f"rule {sym}: repeated parameter")
@@ -276,7 +283,12 @@ def compile_rules(rules):
             for n in names[len(ps):]:
                 if n in KEYWORDS or n in FUNCS: raise GrammarError(f"rule {sym}: bad context parameter name {n!r}")
             if len(set(names)) != len(names): raise GrammarError(f"rule {sym}: a context parameter repeats another parameter's name")
-            cases.append((parse_expr(c["condition"], names, "bool") if "condition" in c else None, parse_word(c["successor"], names), left, right))
+            prob = None
+            if "probability" in c:
+                m = PROBABILITY.fullmatch(c["probability"]) if isinstance(c["probability"], str) else None
+                if not m: raise GrammarError(f"rule {sym}: probability {c['probability']!r} must be one {{token}} reference, not a number")
+                prob = m[1]
+            cases.append((parse_expr(c["condition"], names, "bool") if "condition" in c else None, parse_word(c["successor"], names), left, right, prob))
         out[sym] = (ps, cases)
     return out
 
@@ -332,7 +344,7 @@ def context_errors(compiled, words, rid):
     for _, w, _c in words:
         for s, args in w: arity.setdefault(s, len(args))
     for s, (_, cases) in compiled.items():
-        for _c, _w, left, right in cases:
+        for _c, _w, left, right, _p in cases:
             for side, ctx in (("left", left), ("right", right)):
                 if not ctx: continue
                 if ctx[0] not in arity: errs.append(f"{rid} rule {s}: {side} context {ctx[0]} is not a module of this grammar")
@@ -340,14 +352,45 @@ def context_errors(compiled, words, rid):
     return errs
 
 
-def expand(axiom, rules, n, tokens, limit=400000):
+M32 = 0xFFFFFFFF
+
+
+def fmix32(h):
+    """MurmurHash3's 32-bit finalizer: a bijection on 32-bit integers."""
+    h ^= h >> 16; h = (h * 0x85EBCA6B) & M32
+    h ^= h >> 13; h = (h * 0xC2B2AE35) & M32
+    return h ^ (h >> 16)
+
+
+def draw(seed, step, j):
+    """The j-th random number (0-based) of derivation step `step` (0-based) for `seed`, in [0, 1): a counter-based
+    generator, so a draw depends only on these three integers (docs/GRAMMAR-STOCHASTIC.md). 32 bits, exact in a double."""
+    h = fmix32((seed + 0x9E3779B9) & M32)
+    h = fmix32(h ^ ((step + 1) & M32))
+    h = fmix32(h ^ ((j + 1) & M32))
+    return h / 4294967296
+
+
+def choose(cases, tokens, u):
+    """The first alternative whose running total of probabilities exceeds u; the last one if rounding leaves none."""
+    total = 0.0
+    for c in cases:
+        total += tokens[c[4]]
+        if u < total: return c
+    return cases[-1]
+
+
+def expand(axiom, rules, n, tokens, limit=400000, seed=None):
     """Rewrite n times in parallel. In each rule the first case whose context and condition hold applies; no case, no change.
     Context is read from the word being rewritten, never from the one being built."""
     compiled = compile_rules(rules)
     uses_context = any(c[2] or c[3] for _, cases in compiled.values() for c in cases)
+    stochastic = {s for s, (_, cases) in compiled.items() if cases[0][4]}
+    if stochastic and seed is None: raise GrammarError(f"rule(s) {sorted(stochastic)} are stochastic: expand needs a seed")
     word = [(s, tuple(evaluate(a, {}, tokens) for a in args)) for s, args in parse_word(axiom)]
-    for _ in range(n):
+    for step in range(n):
         if len(word) >= limit: break
+        j = 0  # draws made so far in this step: one per module of a stochastic rule, in word order
         match = brackets(word) if uses_context else {}
         nxt = []
         for i, (sym, vals) in enumerate(word):
@@ -355,8 +398,12 @@ def expand(axiom, rules, n, tokens, limit=400000):
             if rule is None: nxt.append((sym, vals)); continue
             ps, cases = rule
             if len(vals) != len(ps): raise GrammarError(f"module {sym} takes {len(ps)} parameter(s), given {len(vals)}")
+            if sym in stochastic:
+                pick = choose(cases, tokens, draw(seed, step, j)); j += 1
+                nxt += [(s, tuple(evaluate(a, dict(zip(ps, vals)), tokens) for a in args)) for s, args in pick[1]]
+                continue
             nb = neighbours(word, i, match) if any(c[2] or c[3] for c in cases) else (None, None)
-            for cond, succ, left, right in cases:
+            for cond, succ, left, right, _p in cases:
                 env = dict(zip(ps, vals))
                 if left:
                     got = context_env(left, nb[0], word)
@@ -373,6 +420,22 @@ def expand(axiom, rules, n, tokens, limit=400000):
                 nxt.append((sym, vals))
         word = nxt
     return word
+
+
+def probability_errors(compiled, tokens_by_id, rid):
+    """Validator (#29): each stochastic rule's probabilities are number tokens in [0, 1] that sum to 1 (within 1e-9).
+    tokens_by_id: token id -> canonical record."""
+    errs = []
+    for s, (_, cases) in compiled.items():
+        if not cases[0][4]: continue
+        vals = []
+        for c in cases:
+            t = tokens_by_id.get(c[4])
+            if not t or t["kind"] != "parameter" or t["type"] != "number": errs.append(f"{rid} rule {s}: probability {{{c[4]}}} is not a number token"); continue
+            if not 0 <= t["value"] <= 1: errs.append(f"{rid} rule {s}: probability {{{c[4]}}} = {t['value']} is outside [0, 1]")
+            vals.append(t["value"])
+        if len(vals) == len(cases) and abs(sum(vals) - 1) > 1e-9: errs.append(f"{rid} rule {s}: probabilities sum to {sum(vals):g}, not 1")
+    return errs
 
 
 def fmt(x):

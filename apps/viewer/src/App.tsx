@@ -80,11 +80,12 @@ function Viewer() {
   const tokenAngles = () => Object.fromEntries(angleNames.map(n => [n, P.angle[n].$value]));
   const [angles, setAngles] = useState<Record<string, number>>(tokenAngles);
   const [n, setN] = useState(P.iterations.$value);
+  const [seed, setSeed] = useState(1); // random draws of stochastic rules (docs/GRAMMAR-STOCHASTIC.md)
   // Changing species resets the controls to that species' token values (as the old viewer did).
   useEffect(() => { setAngles(tokenAngles()); setN(P.iterations.$value); }, [sp]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const turns = useMemo(() => turnBindings(sp), [sp]);
-  const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n, tokenNumber), [sp, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  const expanded = useMemo(() => expand(P.axiom.$value, P.rules.$value, n, tokenNumber, undefined, seed), [sp, n, seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const shape = useMemo(
     () => (angleNames.every(a => a in angles) ? interpret(expanded, turns, angles, P.shrink.$value) : null),
     [expanded, turns, angles], // eslint-disable-line react-hooks/exhaustive-deps
@@ -152,6 +153,12 @@ function Viewer() {
               </div>
               <Slider min={1} max={20} step={1} value={[n]} onValueChange={([x]) => setN(x)} />
             </div>
+            {JSON.stringify(P.rules.$value).includes('"probability"') && (
+              <div className="space-y-2">
+                <Label>seed: {seed}<span className="font-normal text-muted-foreground"> (the same seed always grows the same plant)</span></Label>
+                <Slider min={1} max={9} step={1} value={[seed]} onValueChange={([x]) => setSeed(x)} />
+              </div>
+            )}
           </div>
         </Section>
 

@@ -1,0 +1,26 @@
+{
+  "about": "A probability token outside [0, 1] (an angle in degrees).",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "probability": "{lsystem.polystichum-munitum.angle.frond-spread}",
+            "successor": "FFL"
+          },
+          {
+            "probability": "{lsystem.polystichum-munitum.probability.pinna-short}",
+            "successor": "FL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "is outside [0, 1]"
+}

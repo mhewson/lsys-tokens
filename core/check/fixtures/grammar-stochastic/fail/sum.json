@@ -1,0 +1,12 @@
+{
+  "about": "Probabilities that sum to 0.7.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.probability.pinna-full",
+      "path": "value",
+      "value": 0.5
+    }
+  ],
+  "error": "probabilities sum to 0.7, not 1"
+}

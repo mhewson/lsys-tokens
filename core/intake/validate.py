@@ -4,7 +4,7 @@ from .common import CANON
 from . import angles
 from .predictions import predictions
 from .measurements import MIN_IMAGES, OPEN
-from .grammar import GrammarError, arity_errors, context_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
+from .grammar import GrammarError, arity_errors, context_errors, probability_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
@@ -148,6 +148,7 @@ def grammars(records, ids):
             loose = {s for s, _ in w if not s.isalnum() and s not in GRAMMAR_SAFE} - bound
             if loose: errs.append(f"{where}: turn symbols {sorted(loose)} not bound in {sp}.turns")
         errs += context_errors(compiled, words, rid)
+        errs += probability_errors(compiled, ids, rid)
     return errs
 
 

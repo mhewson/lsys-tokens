@@ -1,0 +1,9 @@
+{"id": "plant.polystichum-munitum", "label": "western sword fern", "taxon": "taxon.polystichum-munitum", "status": "unverified", "iss": "hand-estimate",
+ "root": "part.crown",
+ "selects": {"part.crown": {"spread": "{lsystem.polystichum-munitum.angle.frond-spread}"},
+             "part.frond": {"dissection": "{lsystem.polystichum-munitum.descriptor.dissection}", "branchingMode": "{lsystem.polystichum-munitum.descriptor.branching-mode}",
+                            "length": "{lsystem.polystichum-munitum.iterations}", "taper": "{lsystem.polystichum-munitum.shrink}"},
+             "part.pinna": {"insertion": "{lsystem.polystichum-munitum.angle.pinna-insertion}"}},
+ "variation": {"pinnaOutcomes": ["{lsystem.polystichum-munitum.probability.pinna-full}", "{lsystem.polystichum-munitum.probability.pinna-short}", "{lsystem.polystichum-munitum.probability.pinna-missing}"]},
+ "grammar": "{lsystem.polystichum-munitum.rules}",
+ "note": "Values stay where they are today (records under lsystem.polystichum-munitum.*); the plant file only says which part prop each one fills. A value is stated once."}

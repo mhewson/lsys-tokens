@@ -1,0 +1,7 @@
+{"id": "example.frond.sword-fern-seed-7", "kind": "instanceExample", "part": "part.frond", "plant": "plant.polystichum-munitum",
+ "intent": "One frond grown with the stochastic pinna draw, to show the gaps and short pinnae the shares produce.",
+ "configuration": {"seed": 7, "dissection": "state.dissection.pinnate"},
+ "slotContent": {"pinnae": "plant default (three outcomes)"},
+ "carries": "choices only: no angle, share or length is written here, they come from the plant",
+ "expect": {"pinnaeAlternate": true, "monopodial": true, "deterministic": "same seed, same string, in every evaluator (GRAMMAR-STOCHASTIC.md)"},
+ "status": "unverified", "iss": "hand-mapping"}

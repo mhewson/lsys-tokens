@@ -1,0 +1,2 @@
+{"slots": {"pinnules": {"accepts": ["part.pinnule"], "min": 0, "max": null, "includedWhen": "frond.dissection is bipinnate or deeper",
+                         "adds": {"props.pinnuleInsertion": {"quality": "quality.insertion-angle", "type": "number", "unit": "deg"}}}}}

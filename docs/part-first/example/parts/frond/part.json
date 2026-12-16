@@ -1,0 +1,39 @@
+{
+ "id": "part.frond",
+ "label": "frond",
+ "partVersion": "0.1.0",
+ "status": "unverified",
+ "iss": "hand-mapping",
+ "ontology": {
+  "structure": "structure.compound-leaf",
+  "id": "PO:0020043",
+  "match": "skos:broadMatch",
+  "alias": "frond"
+ },
+ "role": "organ",
+ "includes": {
+  "required": [
+   "part.rachis-axis"
+  ],
+  "optional": [
+   "part.pinna"
+  ],
+  "excluded": [
+   "part.sorus"
+  ]
+ },
+ "excludedNote": "part.sorus (spore clusters) is named so a reviewer can see it was left out on purpose: no grammar or measurement uses it.",
+ "anatomy": {
+  "axis": {
+   "type": "part",
+   "part": "part.rachis-axis",
+   "required": true
+  },
+  "pinnae": {
+   "type": "slot"
+  },
+  "sorus": {
+   "type": "excluded"
+  }
+ }
+}

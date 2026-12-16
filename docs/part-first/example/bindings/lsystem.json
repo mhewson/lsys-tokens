@@ -1,0 +1,4 @@
+{"binding": "lsystem", "about": "Everything that exists only because the target is an L-system string. Parts never mention it.",
+ "symbols": {"part.rachis-axis": "A", "part.pinna": "P", "part.frond": "[ ... ]", "internode": "F", "leaf-blade": "L"},
+ "turns": {"part.crown.spread": "<", "part.pinna.insertion": "+"},
+ "turnPairs": {"+": "-", "<": ">"}}

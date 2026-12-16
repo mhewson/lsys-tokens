@@ -1,0 +1,4 @@
+{"id": "part.pinna", "label": "pinna", "partVersion": "0.1.0", "status": "unverified", "iss": "hand-mapping",
+ "ontology": {"structure": "structure.leaflet", "id": "PO:0020049", "match": "skos:closeMatch", "alias": "pinna",
+              "note": "closeMatch only: in bracken a pinna is not an ultimate segment, so not a PO leaflet (aliases.json, #8)."},
+ "role": "organ"}

@@ -12,7 +12,7 @@
    "licence: the image (or, if it has none, its occurrence) is CC0 or CC BY 4.0 (applied by code)",
    "host: the image can be downloaded (hosts that refuse direct downloads are skipped by code; an image on a host this session may not reach stays unscreened, so the walk waits for it)",
    "one plant per occurrence: once an image of an occurrence counts for a quantity, its other images are skipped (applied by code)",
-   "the plant is Polystichum munitum as far as the image shows (sori round, pinnae with a thumb-like auricle)"
+   "the plant is the species the quantity is measured on as far as the image shows (sword fern: round sori, thumb-like auricle on the pinnae; Douglas-fir: pendent cones with three-pointed bracts; bracken: a large triangular 2-3-pinnate frond)"
   ],
   "frond-spread": [
    "living plant (pressed specimens are skipped by code)",
@@ -26,6 +26,17 @@
    "the rachis can be traced, and pinnae near at least three of the five protocol positions can be told apart",
    "several qualifying fronds in one image: annotate the leftmost (by where its base is); one frond per image",
    "the frond is not folded back on itself on the sheet: a fold lays the pinnae of one half over the other, so positions near and across the fold cannot be read (added 2026-12-12, #39)"
+  ],
+  "branch-insertion": [
+   "a leader and the bases of at least 3 first-order branches are visible from the side, the proximal third of each branch unobstructed",
+   "the apical part of the leader is in view (#72 compares the young apical branches; older ones droop)",
+   "camera roughly level (from below, angles are foreshortened); one tree, the leader not forked or broken"
+  ],
+  "pteridium-aquilinum/pinna-insertion": [
+   "one expanded frond in view from its lowest primary pinna pair to its apex (not croziers, not a mass of fronds)",
+   "frond flat to the camera (pressed sheets are, oblique field photos are not)",
+   "at least 800 px on the short side, so primary and secondary pinnae can be told apart",
+   "no bracken protocol yet (docs/MEASUREMENT-SPECIES.md): reachable sheets stay unscreened"
   ]
  }
 }

@@ -30,9 +30,10 @@
   <field index="4" term="http://rs.tdwg.org/dwc/terms/measurementValue"/>
   <field index="5" term="http://rs.tdwg.org/dwc/terms/measurementAccuracy"/>
   <field index="6" term="http://rs.tdwg.org/dwc/terms/measurementUnit"/>
-  <field index="7" term="http://rs.tdwg.org/dwc/terms/measurementDeterminedBy"/>
-  <field index="8" term="http://rs.tdwg.org/dwc/terms/measurementDeterminedDate"/>
-  <field index="9" term="http://rs.tdwg.org/dwc/terms/measurementMethod"/>
-  <field index="10" term="http://rs.tdwg.org/dwc/terms/measurementRemarks"/>
+  <field index="7" term="http://rs.tdwg.org/dwc/terms/measurementUnitID"/>
+  <field index="8" term="http://rs.tdwg.org/dwc/terms/measurementDeterminedBy"/>
+  <field index="9" term="http://rs.tdwg.org/dwc/terms/measurementDeterminedDate"/>
+  <field index="10" term="http://rs.tdwg.org/dwc/terms/measurementMethod"/>
+  <field index="11" term="http://rs.tdwg.org/dwc/terms/measurementRemarks"/>
  </extension>
 </archive>

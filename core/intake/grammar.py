@@ -14,11 +14,18 @@ KEYWORDS = {"and", "or", "not"}
 FUNCS = {"min": (2, None), "max": (2, None), "clamp": (3, 3), "profile": (2, 2)}  # name: (min args, max args)
 NAME = re.compile(r"[a-z_][a-z0-9_]*")
 TOKEN = re.compile(r"\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}|(\d+(?:\.\d+)?)|([a-z_][a-z0-9_]*)|(<=|>=|==|!=|[-+*/^(),<>])|(\S)")
+CONTEXT = re.compile(r"(\S)(?:\(\s*([a-z_][a-z0-9_]*(?:\s*,\s*[a-z_][a-z0-9_]*)*)\s*\))?")
 NUMERIC_SYMBOLS = set()  # symbols that may take arguments without a rule (none yet: F, turns and L come with #25/#26)
 
 
 class GrammarError(ValueError):
     pass
+
+
+def is_ignored(sym):
+    """Symbols context matching steps over (#30, docs/GRAMMAR.md): drawing symbols F, L and ' and every turn symbol.
+    Brackets are not ignored: they are the branch structure the matcher follows."""
+    return sym in "FL'" or (not sym.isalnum() and sym not in "[]")
 
 
 # --- expressions -------------------------------------------------------------------------------
@@ -231,6 +238,13 @@ def skeleton(text):
     return out
 
 
+def parse_context(text, where):
+    """'B(x, y)' -> ('B', ['x', 'y']); a context is one module whose parameters are fresh names."""
+    m = CONTEXT.fullmatch(text.strip()) if isinstance(text, str) else None
+    if not m or m[1] in "()[],{}" or is_ignored(m[1]): raise GrammarError(f"{where}: context {text!r} must be one module of the form B or B(x, y), not a bracket, turn or drawing symbol")
+    return m[1], [n.strip() for n in m[2].split(",")] if m[2] else []
+
+
 def normalize_rules(value):
     """Canonical rules value -> {symbol: {"params": [...], "cases": [{"condition"?, "successor"}]}}."""
     out = {}
@@ -243,18 +257,26 @@ def normalize_rules(value):
 
 
 def compile_rules(rules):
-    """Parse every rule; raises GrammarError on the first problem (validate.py reports them all)."""
+    """Parse every rule; raises GrammarError on the first problem (validate.py reports them all).
+    -> {symbol: (params, [(condition tree | None, successor word, left, right)])}; left / right are (symbol, names) or None."""
     out = {}
     for sym, r in normalize_rules(rules).items():
         ps = r["params"]
         for c in r["cases"]:
-            extra = set(c) - {"condition", "successor"}
-            if extra: raise GrammarError(f"rule {sym}: unknown case field(s) {sorted(extra)} (probability and context are reserved for #29, #30)")
+            extra = set(c) - {"condition", "successor", "left", "right"}
+            if extra: raise GrammarError(f"rule {sym}: unknown case field(s) {sorted(extra)} (probability is reserved for #29)")
         for p in ps:
             if not NAME.fullmatch(p) or p in KEYWORDS or p in FUNCS: raise GrammarError(f"rule {sym}: bad parameter name {p!r}")
         if len(set(ps)) != len(ps): raise GrammarError(f"rule {sym}: repeated parameter")
-        cases = [(parse_expr(c["condition"], ps, "bool") if "condition" in c else None, parse_word(c["successor"], ps))
-                 for c in r["cases"]]
+        cases = []
+        for c in r["cases"]:
+            left = parse_context(c["left"], f"rule {sym}") if "left" in c else None
+            right = parse_context(c["right"], f"rule {sym}") if "right" in c else None
+            names = ps + (left[1] if left else []) + (right[1] if right else [])
+            for n in names[len(ps):]:
+                if n in KEYWORDS or n in FUNCS: raise GrammarError(f"rule {sym}: bad context parameter name {n!r}")
+            if len(set(names)) != len(names): raise GrammarError(f"rule {sym}: a context parameter repeats another parameter's name")
+            cases.append((parse_expr(c["condition"], names, "bool") if "condition" in c else None, parse_word(c["successor"], names), left, right))
         out[sym] = (ps, cases)
     return out
 
@@ -268,20 +290,82 @@ def arity_errors(word, compiled, where):
     return errs
 
 
+def brackets(word):
+    """{index of [ or ]: index of its partner}; an unbalanced bracket has none."""
+    out, stack = {}, []
+    for i, (s, _) in enumerate(word):
+        if s == "[": stack.append(i)
+        elif s == "]" and stack: j = stack.pop(); out[i], out[j] = j, i
+    return out
+
+
+def neighbours(word, i, match):
+    """(left, right) indices of the modules that are word[i]'s context, or None (docs/GRAMMAR.md, #30).
+    Both steps over ignored symbols and over whole branches. Going left, a [ that opens the branch word[i] is in
+    is left behind, so the parent is the left neighbour; going right, a ] ends the axis: no right neighbour."""
+    j, left = i - 1, None
+    while j >= 0:
+        s = word[j][0]
+        if s == "]" and j in match: j = match[j] - 1
+        elif s == "[" or s == "]" or is_ignored(s): j -= 1
+        else: left = j; break
+    j, right, n = i + 1, None, len(word)
+    while j < n:
+        s = word[j][0]
+        if s == "[" and j in match: j = match[j] + 1
+        elif s == "]": break
+        elif s == "[" or is_ignored(s): j += 1
+        else: right = j; break
+    return left, right
+
+
+def context_env(spec, idx, word):
+    """The names a context module binds, or None when it is absent or is not the module the case names."""
+    if idx is None or word[idx][0] != spec[0] or len(word[idx][1]) != len(spec[1]): return None
+    return dict(zip(spec[1], word[idx][1]))
+
+
+def context_errors(compiled, words, rid):
+    """Validator (#30): each context module must be one the grammar uses, with as many parameters as it is given.
+    words: [(where, word, condition)] for every successor and the axiom."""
+    arity, errs = {s: len(ps) for s, (ps, _) in compiled.items()}, []
+    for _, w, _c in words:
+        for s, args in w: arity.setdefault(s, len(args))
+    for s, (_, cases) in compiled.items():
+        for _c, _w, left, right in cases:
+            for side, ctx in (("left", left), ("right", right)):
+                if not ctx: continue
+                if ctx[0] not in arity: errs.append(f"{rid} rule {s}: {side} context {ctx[0]} is not a module of this grammar")
+                elif arity[ctx[0]] != len(ctx[1]): errs.append(f"{rid} rule {s}: {side} context {ctx[0]} takes {arity[ctx[0]]} parameter(s), given {len(ctx[1])}")
+    return errs
+
+
 def expand(axiom, rules, n, tokens, limit=400000):
-    """Rewrite n times in parallel. In each rule the first case whose condition holds applies; no case, no change."""
+    """Rewrite n times in parallel. In each rule the first case whose context and condition hold applies; no case, no change.
+    Context is read from the word being rewritten, never from the one being built."""
     compiled = compile_rules(rules)
+    uses_context = any(c[2] or c[3] for _, cases in compiled.values() for c in cases)
     word = [(s, tuple(evaluate(a, {}, tokens) for a in args)) for s, args in parse_word(axiom)]
     for _ in range(n):
         if len(word) >= limit: break
+        match = brackets(word) if uses_context else {}
         nxt = []
-        for sym, vals in word:
+        for i, (sym, vals) in enumerate(word):
             rule = compiled.get(sym)
             if rule is None: nxt.append((sym, vals)); continue
             ps, cases = rule
             if len(vals) != len(ps): raise GrammarError(f"module {sym} takes {len(ps)} parameter(s), given {len(vals)}")
-            env = dict(zip(ps, vals))
-            for cond, succ in cases:
+            nb = neighbours(word, i, match) if any(c[2] or c[3] for c in cases) else (None, None)
+            for cond, succ, left, right in cases:
+                env = dict(zip(ps, vals))
+                if left:
+                    got = context_env(left, nb[0], word)
+                    if got is None: continue
+                    env |= got
+                if right:
+                    got = context_env(right, nb[1], word)
+                    if got is None: continue
+                    env |= got
                 if cond is None or evaluate(cond, env, tokens):
                     nxt += [(s, tuple(evaluate(a, env, tokens) for a in args)) for s, args in succ]
                     break

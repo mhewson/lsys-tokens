@@ -4,7 +4,7 @@ from .common import CANON
 from . import angles
 from .predictions import predictions
 from .measurements import MIN_IMAGES, OPEN
-from .grammar import GrammarError, arity_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
+from .grammar import GrammarError, arity_errors, context_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
 
 REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
@@ -118,8 +118,7 @@ LITERALS = {0, 1, 2}  # structural constants; every other number in a grammar is
 
 
 def grammars(records, ids):
-    """Per species: rules and axiom parse, modules get as many parameters as their rule declares, every
-    {token} in an expression is a number parameter, no literals but 0, 1, 2, every turn symbol is bound."""
+    """Per species: rules and axiom parse, arities match, {tokens} are numbers, literals only 0/1/2, turns bound, context modules exist."""
     errs = []
     for r in records:
         if r["kind"] != "parameter" or not r["id"].endswith(".rules"): continue
@@ -129,7 +128,7 @@ def grammars(records, ids):
         except (GrammarError, KeyError, TypeError, AttributeError) as e:
             errs.append(f"{rid}: does not parse: {e}"); continue
         axiom_rec = ids.get(sp + ".axiom")
-        words = [(rid + f" rule {s}", w, cond) for s, (_, cases) in compiled.items() for cond, w in cases]
+        words = [(rid + f" rule {s}", w, cond) for s, (_, cases) in compiled.items() for cond, w, *_ in cases]
         if axiom_rec:
             try: words.append((sp + ".axiom", parse_word(axiom_rec["value"]), None))
             except GrammarError as e: errs.append(f"{sp}.axiom: does not parse: {e}")
@@ -148,6 +147,7 @@ def grammars(records, ids):
                     errs.append(f"{where}: profile() needs profile tokens, which arrive with #24")
             loose = {s for s, _ in w if not s.isalnum() and s not in GRAMMAR_SAFE} - bound
             if loose: errs.append(f"{where}: turn symbols {sorted(loose)} not bound in {sp}.turns")
+        errs += context_errors(compiled, words, rid)
     return errs
 
 

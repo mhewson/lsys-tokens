@@ -1,0 +1,22 @@
+{
+  "about": "A context parameter that repeats the rule's own parameter name.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "left": "A(t)",
+            "successor": "FFL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "repeats another parameter's name"
+}

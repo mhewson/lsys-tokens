@@ -31,6 +31,13 @@ const TOKEN = /\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}/g;
 export const normalizeRules = rules => Object.fromEntries(Object.entries(rules).map(([s, r]) =>
   [s, typeof r === 'string' ? { params: [], cases: [{ successor: r }] } : { params: r.params ?? [], cases: r.cases }]));
 
+/** A context pattern 'B' or 'B(x, y)' -> {sym, names}. */
+export function contextModule(text, rule) {
+  const m = /^(\S)(?:\(\s*([a-z_][a-z0-9_]*(?:\s*,\s*[a-z_][a-z0-9_]*)*)\s*\))?$/.exec(text.trim());
+  if (!m) throw new Error(`plant-modelling: context "${text}" of rule ${rule} must be one module like B or B(x, y)`);
+  return { sym: m[1], names: m[2] ? m[2].split(',').map(n => n.trim()) : [] };
+}
+
 /** Successor or axiom text -> [{sym, args: [expression text]}]. Symbols are one character; spaces ignored. */
 function words(text) {
   const out = [];
@@ -85,9 +92,26 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
   const tr = (s, base) => translate(s, { base, turns, rewritten, expr });
   const ax = tr(axiom, '1');
   const prods = [];
+  let context = false;
   for (const [sym, { params, cases }] of Object.entries(R)) {
     if (params.includes('l')) throw new Error(`plant-modelling: rule ${sym} uses 'l', which carries length in L-Py`);
     const head = `${sym}(${['l', ...params].join(', ')})`;
+    if (cases.some(c => c.left || c.right)) {
+      // context (#30): one production per case, in order, each with its own pattern `left < X > right`; L-Py tries a
+      // module's productions in order and a production that does not produce is not applied, as our first-match rule
+      context = true;
+      for (const c of cases) {
+        const ctx = [c.left, c.right].map(t => (t ? contextModule(t, sym) : null));
+        for (const k of ctx) if (k && !rewritten.has(k.sym)) throw new Error(`plant-modelling: context ${k.sym} of rule ${sym} is not a module with a rule`);
+        if ([...params, ...ctx.flatMap(k => k?.names ?? [])].some(n => n === 'l_left' || n === 'l_right'))
+          throw new Error(`plant-modelling: rule ${sym} uses l_left or l_right, which carry length in L-Py`);
+        const mod = (k, name) => `${k.sym}(${[name, ...k.names].join(', ')})`;
+        const lhs = `${ctx[0] ? `${mod(ctx[0], 'l_left')} < ` : ''}${head}${ctx[1] ? ` > ${mod(ctx[1], 'l_right')}` : ''}`;
+        prods.push(c.condition ? `${lhs} :\n  if ${expr(c.condition)}:\n    produce ${tr(c.successor, 'l')}`
+          : `${lhs} --> ${tr(c.successor, 'l')}`);
+      }
+      continue;
+    }
     if (cases.length === 1 && !cases[0].condition) { prods.push(`${head} --> ${tr(cases[0].successor, 'l')}`); continue; }
     prods.push(`${head} :`);
     cases.forEach((c, i) => {
@@ -100,8 +124,9 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
   for (const [name, value, note] of consts) L.push(`${name} = ${value}${note ? `  # ${note}` : ''}`);
   L.push(`SHRINK = ${shrink}${shrinkNote ? `  # ${shrinkNote}` : ''}`);
   if (clamp) L.push('', 'def clamp(x, lo, hi): return min(max(x, lo), hi)');
-  L.push('', `module ${[...rewritten].join(', ')}`, '', `Axiom: ${ax}`, '',
-    `derivation length: ${iterations}${iterationsNote ? `  # ${iterationsNote}` : ''}`, 'production:', '', ...prods, '', 'endlsystem');
+  L.push('', `module ${[...rewritten].join(', ')}`, '', `Axiom: ${ax}`, '');
+  if (context) L.push(`ignore: ${['F', '~l', ...Object.keys(turns)].join(' ')}`, '');
+  L.push(`derivation length: ${iterations}${iterationsNote ? `  # ${iterationsNote}` : ''}`, 'production:', '', ...prods, '', 'endlsystem');
   return L.join('\n') + '\n';
 }
 
@@ -141,15 +166,59 @@ function evaluate(text, scope) {
   return v;
 }
 
-/** Rewrite a word list `steps` times. rules: sym -> {params, cases: [{test(scope), successor(scope)}]}. */
-function derive(word, rules, steps) {
+/** {index of [ or ]: index of its partner}. */
+function brackets(word) {
+  const out = new Map(), stack = [];
+  word.forEach(({ sym }, i) => {
+    if (sym === '[') stack.push(i);
+    else if (sym === ']' && stack.length) { const j = stack.pop(); out.set(i, j); out.set(j, i); }
+  });
+  return out;
+}
+
+/** Indices of word[i]'s left and right context modules, or null (docs/GRAMMAR.md, #30): both step over ignored symbols
+ *  and whole branches; going left the [ that opens i's own branch is left behind; going right a ] ends the axis. */
+function neighbours(word, i, match, ignored) {
+  let left = null, right = null;
+  for (let j = i - 1; j >= 0;) {
+    const s = word[j].sym;
+    if (s === ']' && match.has(j)) j = match.get(j) - 1;
+    else if (s === '[' || s === ']' || ignored(s)) j--;
+    else { left = j; break; }
+  }
+  for (let j = i + 1; j < word.length;) {
+    const s = word[j].sym;
+    if (s === '[' && match.has(j)) j = match.get(j) + 1;
+    else if (s === ']') break;
+    else if (s === '[' || ignored(s)) j++;
+    else { right = j; break; }
+  }
+  return [left, right];
+}
+
+/** Rewrite a word list `steps` times, each module from the previous word (context included). rules: sym -> {params,
+ *  cases: [{test(scope), successor(scope), params?, left?, right?}]}; a case's params override the rule's, and left /
+ *  right are {sym, names} context modules whose arguments bind to names. */
+function derive(word, rules, steps, ignored) {
   for (let n = 0; n < steps; n++) {
-    word = word.flatMap(m => {
+    const match = brackets(word);
+    word = word.flatMap((m, i) => {
       const r = rules[m.sym];
       if (!r) return [m];
-      const env = Object.fromEntries(r.params.map((p, j) => [p, m.args[j]]));
-      const c = r.cases.find(c => c.test(env));
-      return c ? c.successor(env) : [m];
+      let nb = null;
+      for (const c of r.cases) {
+        const env = Object.fromEntries((c.params ?? r.params).map((p, j) => [p, m.args[j]]));
+        let ok = true;
+        for (const [side, k] of [[c.left, 0], [c.right, 1]]) {
+          if (!side || !ok) continue;
+          nb ??= neighbours(word, i, match, ignored);
+          const o = nb[k] === null ? null : word[nb[k]];
+          if (!o || o.sym !== side.sym || o.args.length !== side.names.length) ok = false;
+          else side.names.forEach((nm, j) => { env[nm] = o.args[j]; });
+        }
+        if (ok && c.test(env)) return c.successor(env);
+      }
+      return [m];
     });
   }
   return word;
@@ -161,11 +230,15 @@ function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens) {
   const ev = (e, env) => evaluate(e.replace(TOKEN, (_, id) => `T${Object.keys(tokens).indexOf(id)}`),
     n => (n in env ? env[n] : /^T\d+$/.test(n) ? Object.values(tokens)[+n.slice(1)] : undefined));
   const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.args.map(a => ev(a, env)) }));
+  const ctx = (t, sym) => (t ? contextModule(t, sym) : undefined);
   const compiled = Object.fromEntries(Object.entries(R).map(([sym, { params, cases }]) => [sym, {
-    params, cases: cases.map(c => ({ test: env => !c.condition || ev(c.condition, env) === true, successor: env => mods(c.successor, env) })),
+    params, cases: cases.map(c => ({
+      test: env => !c.condition || ev(c.condition, env) === true, successor: env => mods(c.successor, env),
+      left: ctx(c.left, sym), right: ctx(c.right, sym),
+    })),
   }]));
   const out = []; const stack = []; let len = 1;
-  for (const { sym } of derive(mods(axiom, {}), compiled, steps)) {
+  for (const { sym } of derive(mods(axiom, {}), compiled, steps, sym => "FL'".includes(sym) || !/^[A-Za-z0-9]$/.test(sym))) {
     if (sym === '[') stack.push(len); else if (sym === ']') len = stack.pop();
     else if (sym === "'") len *= shrink;
     else if (sym === 'F' || sym === 'L') out.push([sym, len]);
@@ -182,24 +255,28 @@ function lpyDrawn(text, steps) {
   const lines = text.split('\n');
   const prod = lines.slice(lines.indexOf('production:') + 1, lines.indexOf('endlsystem'));
   const rules = {};
+  const head = /^(?:(\S)\(([^)]*)\) < )?(\S)\(([^)]*)\)(?: > (\S)\(([^)]*)\))?\s*(-->\s*(.*)|:)$/;
+  const names = t => t.split(',').map(p => p.trim());
   for (let i = 0; i < prod.length; i++) {
-    const m = prod[i].match(/^(\S)\(([^)]*)\)\s*(-->\s*(.*)|:)$/);
+    const m = prod[i].match(head);
     if (!m) continue;
-    const r = rules[m[1]] = { params: m[2].split(',').map(p => p.trim()), cases: [] };
-    if (m[4] !== undefined) { const s = m[4]; r.cases.push({ test: () => true, successor: env => mods(s, env) }); continue; }
+    const r = rules[m[3]] ??= { params: [], cases: [] };
+    const base = { params: names(m[4]), left: m[1] ? { sym: m[1], names: names(m[2]) } : undefined, right: m[5] ? { sym: m[5], names: names(m[6]) } : undefined };
+    if (m[8] !== undefined) { const s = m[8]; r.cases.push({ ...base, test: () => true, successor: env => mods(s, env) }); continue; }
     for (let cond = null; i + 1 < prod.length && /^\s/.test(prod[i + 1]); i++) {
       const l = prod[i + 1].trim(); let k;
       if ((k = l.match(/^(?:if|elif) (.*):$/))) cond = k[1];
       else if (l === 'else:') cond = null;
       else if ((k = l.match(/^produce (.*)$/))) {
         const c = cond, s = k[1];
-        r.cases.push({ test: env => c === null || ev(c, env) === true, successor: env => mods(s, env) });
+        r.cases.push({ ...base, test: env => c === null || ev(c, env) === true, successor: env => mods(s, env) });
       }
     }
   }
+  const ignore = new Set((text.match(/^ignore: (.*)$/m)?.[1] ?? '').split(' ').filter(Boolean));
   const axiom = mods(text.match(/^Axiom: (.*)$/m)[1], {});
   const out = [];
-  for (const { sym, args } of derive(axiom, rules, steps)) {
+  for (const { sym, args } of derive(axiom, rules, steps, sym => ignore.has(sym))) {
     if (sym === 'F' || sym === '~l') out.push([sym === 'F' ? 'F' : 'L', args[0]]);
     else if (sym === '+' || sym === '-') out.push(['turn', (sym === '+' ? 1 : -1) * consts[args[0]]]);
   }

@@ -28,6 +28,8 @@ Things learned that are true regardless of what we do next.
 - 2026-12-14 · PR 112 · The 40 KB context budget is enforced by a script, which worked, but the cost fell on an unrelated file (comments trimmed from `validate.py`). Budgets bound a task's reading set; they tax whatever file happens to sit near the limit.
 - 2026-12-14 · #121 · Finding: every number a scientist wants on the landing page (species, record and measurement counts, which values are measured) is already in the data, yet the page had to be written by hand and will go stale. Token and design-system practice generates docs from the tokens; here the generated glossary and credits exist but the front page does not use them. Follow-up filed.
 
+- 2026-12-15 · #133 · Finding: the two machine formats cannot carry the licence the way the human ones can. A DTCG token file has no field for licence or citation (design-token formats assume one author), while a Darwin Core archive already has `eml.xml` for exactly this, a point for biodiversity-standards practice. We link both unchanged and point the JSON to the licence file rather than invent a `$extensions` licence block.
+
 ## Where existing process beat design-systems process
 Cases where an ordinary, non-design-systems practice would have done better. These are the most useful entries for the experiment.
 

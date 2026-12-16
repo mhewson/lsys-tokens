@@ -12,6 +12,16 @@ const listed = new Set([...readFileSync(new URL('../src/lib/downloads.ts', impor
 const missing = readdirSync(dir).filter(f => !listed.has(f));
 if (missing.length) { console.log(`  not offered by the viewer: ${missing.join(', ')}`); process.exit(1); }
 
+const src = readFileSync(new URL('../src/lib/downloads.ts', import.meta.url), 'utf8');
+const core = dirname(createRequire(import.meta.url).resolve('@lsys-tokens/core/package.json'));
+for (const f of ['dist/design-tokens/tokens.dtcg.json', 'dist/darwin-core/archive.zip']) {
+  if (!src.includes(`core/${f}?url`)) { console.log(`  not offered by the viewer: ${f}`); process.exit(1); }
+  readFileSync(join(core, f)); // exists in the package
+}
+const dwc = join(core, 'dist/darwin-core/archive.zip');
+const eml = execFileSync('python3', ['-I', '-c', 'import sys, zipfile; print(zipfile.ZipFile(sys.argv[1]).read("eml.xml").decode())', dwc], { encoding: 'utf8' });
+if (!/CC BY 4\.0/.test(eml)) { console.log('  darwin-core archive eml.xml carries no licence'); process.exit(1); }
+
 const files = readdirSync(dir).map(name => ({ name, data: new Uint8Array(readFileSync(join(dir, name))) }));
 const tmp = mkdtempSync(join(tmpdir(), 'zip-')), zp = join(tmp, 'a.zip');
 writeFileSync(zp, zip(files));

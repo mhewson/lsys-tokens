@@ -468,6 +468,42 @@
    "annotator": "Claude (AI assistant), for mhewson",
    "on": "2026-12-16",
    "note": "the left of two whole fronds on the sheet (Polystichum munitum subsp. curtum, Riverside County); the pinnae at the base are crumpled and lobed, so 0.1a and 0.1b are estimates; landmarks read by eye from 100 px gridded crops"
+  },
+  {
+   "file": "landmarks/pinna-insertion/ucsb-064151.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://media01.symbiota.org/media/cch2/UCSB/UCSB064/UCSB064151_lg.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "_lg rendition",
+    "url": "https://media01.symbiota.org/media/cch2/UCSB/UCSB064/UCSB064151_lg.jpg",
+    "width": 3648,
+    "height": 5472,
+    "bytes": 6990141,
+    "sha256": "11db5c0f95f4c563ef163a537be476d18100320125bb6cbb2fbc7d67e231f403",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "the rightmost of three whole fronds on the sheet; its apex curls left; pressing has turned the right-side pinnae down (reflexed), so several angles are above 90 degrees; landmarks read by eye from 100 px gridded crops"
+  },
+  {
+   "file": "landmarks/pinna-insertion/v236966.claude.tps",
+   "quantity": "pinna-insertion",
+   "image": "https://beaty.b-cdn.net/V236966.jpg",
+   "protocol": "1",
+   "rendition": {
+    "name": "as served",
+    "url": "https://beaty.b-cdn.net/V236966.jpg",
+    "width": 3830,
+    "height": 2548,
+    "bytes": 425874,
+    "sha256": "01e6ec89324d0c4729de3c57c1a94dfeea6aa4782a7ba674877a17825a0e8328",
+    "fingerprinted": "2026-12-16"
+   },
+   "annotator": "Claude (AI assistant), for mhewson",
+   "on": "2026-12-16",
+   "note": "one whole fertile frond; the pinnae are narrow and sickle-shaped, so each costa is read as a straight line from its base to its midpoint and the angle is a chord angle; landmarks read by eye from 50 px gridded crops"
   }
  ]
 }

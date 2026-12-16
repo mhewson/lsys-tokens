@@ -53,7 +53,7 @@
    "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
    "label": "angle.pinna-insertion",
    "kind": "parameter",
-   "value": 74.8,
+   "value": 74.3,
    "type": "number",
    "definition": "Angle between a pinna and the rachis it grows from",
    "sources": [],
@@ -75,71 +75,74 @@
      "{measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude}",
      "{measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude}",
      "{measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude}",
+     "{measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude}",
+     "{measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude}",
      "{measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude}",
      "{measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude}",
+     "{measurement.polystichum-munitum.pinna-insertion.v236966.claude}",
      "{measurement.polystichum-munitum.pinna-insertion.vt-200983.claude}"
     ],
     "aggregate": "per-image median, then median across images",
     "minimumImages": 5,
-    "n": 9,
+    "n": 12,
     "min": 65.3,
     "max": 93.6,
-    "q1": 70.3,
-    "q3": 79.7,
-    "iqr": 9.4,
+    "q1": 70.2,
+    "q3": 82.5,
+    "iqr": 12.3,
     "profile": {
      "over": "relative position along the parent axis: 0 at its base, 1 at its apex",
      "interpolation": "linear",
      "points": [
       {
        "position": 0.1,
-       "median": 90.2,
-       "n": 8,
+       "median": 85.3,
+       "n": 11,
        "min": 65.2,
        "max": 110.9,
-       "q1": 77.4,
-       "q3": 108.2,
-       "iqr": 30.8
+       "q1": 75.8,
+       "q3": 101.4,
+       "iqr": 25.7
       },
       {
        "position": 0.3,
-       "median": 79.6,
-       "n": 9,
+       "median": 78.5,
+       "n": 12,
        "min": 57.5,
        "max": 103.4,
-       "q1": 65.2,
-       "q3": 85.2,
-       "iqr": 20.0
+       "q1": 64.7,
+       "q3": 85.4,
+       "iqr": 20.6
       },
       {
        "position": 0.5,
-       "median": 77.7,
-       "n": 9,
+       "median": 76.8,
+       "n": 12,
        "min": 67.1,
-       "max": 92.1,
-       "q1": 72.0,
-       "q3": 82.1,
-       "iqr": 10.1
+       "max": 93.0,
+       "q1": 71.1,
+       "q3": 82.7,
+       "iqr": 11.6
       },
       {
        "position": 0.7,
-       "median": 72.4,
-       "n": 9,
+       "median": 73.0,
+       "n": 12,
        "min": 67.1,
        "max": 107.6,
-       "q1": 70.3,
-       "q3": 78.2,
-       "iqr": 7.8
+       "q1": 70.1,
+       "q3": 80.2,
+       "iqr": 10.0
       },
       {
        "position": 0.9,
-       "median": 72.2,
-       "n": 9,
+       "median": 69.4,
+       "n": 12,
        "min": 59.2,
        "max": 87.6,
-       "q1": 64.8,
-       "q3": 76.6,
-       "iqr": 11.8
+       "q1": 64.7,
+       "q3": 77.5,
+       "iqr": 12.9
       }
      ]
     },

@@ -33,7 +33,7 @@ export const polystichumMunitumFrondSpread: AngleParameter<"lsystem.polystichum-
 /** Angle between a pinna and the rachis it grows from */
 export const polystichumMunitumPinnaInsertion: AngleParameter<"lsystem.polystichum-munitum.angle.pinna-insertion"> = {
   id: "lsystem.polystichum-munitum.angle.pinna-insertion",
-  value: 74.8,
+  value: 74.3,
   unit: 'deg',
   status: "active",
   issuer: "lsys-tokens measurements (aggregate)",

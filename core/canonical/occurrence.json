@@ -376,6 +376,92 @@
    }
   },
   {
+   "id": "occurrence.gbif-1988164073",
+   "label": "Polystichum munitum 2011-08-09",
+   "kind": "occurrence",
+   "value": "7188D92F-2D06-4841-A524-4664C1DECCD7",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "1988164073",
+     "iri": "https://www.gbif.org/occurrence/1988164073"
+    }
+   ],
+   "provenance": {
+    "iss": "BBM",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "7188D92F-2D06-4841-A524-4664C1DECCD7",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "CA",
+     "stateProvince": "British Columbia",
+     "decimalLatitude": 49.37645,
+     "decimalLongitude": -122.86235,
+     "eventDate": "2011-08-09",
+     "institutionCode": "BBM",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "The University of British Columbia",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-2270254934",
+   "label": "Polystichum munitum 1974-05-07",
+   "kind": "occurrence",
+   "value": "f8c36342-1a5d-11e3-b49f-525400a0a001",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "2270254934",
+     "iri": "https://www.gbif.org/occurrence/2270254934"
+    }
+   ],
+   "provenance": {
+    "iss": "UCSB",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "f8c36342-1a5d-11e3-b49f-525400a0a001",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "California",
+     "decimalLatitude": 33.71863,
+     "decimalLongitude": -116.79153,
+     "eventDate": "1974-05-07",
+     "institutionCode": "UCSB",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
    "id": "occurrence.gbif-2572965175",
    "label": "Polystichum munitum 2006-08-03",
    "kind": "occurrence",
@@ -499,6 +585,49 @@
      "eventDate": "2021-06-09",
      "institutionCode": "NEON",
      "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+     "rightsHolder": "",
+     "bibliographicCitation": ""
+    }
+   }
+  },
+  {
+   "id": "occurrence.gbif-3799494797",
+   "label": "Polystichum munitum 2019-04-30",
+   "kind": "occurrence",
+   "value": "2a8e28b8-2daf-4bff-983f-3ad7bd5b7401",
+   "type": "dwc-occurrence",
+   "definition": "",
+   "sources": [
+    {
+     "system": "GBIF",
+     "id": "3799494797",
+     "iri": "https://www.gbif.org/occurrence/3799494797"
+    }
+   ],
+   "provenance": {
+    "iss": "UCSB",
+    "iat": "2026-12-02",
+    "retrieved": "2026-12-12T01:18:26Z"
+   },
+   "status": "active",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "dwc": {
+     "occurrenceID": "2a8e28b8-2daf-4bff-983f-3ad7bd5b7401",
+     "basisOfRecord": "PRESERVED_SPECIMEN",
+     "scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+     "taxonID": "2651122",
+     "taxonRank": "SPECIES",
+     "kingdom": "Plantae",
+     "family": "Dryopteridaceae",
+     "genus": "Polystichum",
+     "countryCode": "US",
+     "stateProvince": "California",
+     "decimalLatitude": 39.17446,
+     "decimalLongitude": -122.98673,
+     "eventDate": "2019-04-30",
+     "institutionCode": "UCSB",
+     "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
      "rightsHolder": "",
      "bibliographicCitation": ""
     }

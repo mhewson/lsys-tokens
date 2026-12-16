@@ -22,7 +22,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [MEASUREMENT-SPECIES.md](MEASUREMENT-SPECIES.md) | why bracken and Douglas-fir angles are not measured yet, and what each needs (#51) | ~3 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
 | [DECISIONS.md](DECISIONS.md) | asking why something is the way it is; append a new one when a choice would surprise a reader | ~48 KB |
-| [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~12 KB |
+| [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~19 KB |
 | [PERSONAS.md](PERSONAS.md) | checking a PR against the reviewers who know where the work must go (design-systems lead and consultant, field botanist, standards body, plant modeller, frontier researcher, working scientist) | ~11 KB |
 | [BACKLOG-BY-PERSONA.md](BACKLOG-BY-PERSONA.md) | choosing the next issue by persona need; which personas are underserved | ~4 KB |
 | [START-HERE.md](START-HERE.md) | writing or checking the plain-language page for researchers who are not developers (persona 7): counts, downloads, licence, citation; update its numbers when data changes | ~7 KB |

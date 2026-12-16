@@ -369,6 +369,63 @@
    "lsys:issued": "2026-12-02"
   },
   {
+   "@id": "lsys:occurrence.gbif-1988164073",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "7188D92F-2D06-4841-A524-4664C1DECCD7",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "CA",
+   "dwc:stateProvince": "British Columbia",
+   "dwc:decimalLatitude": 49.37645,
+   "dwc:decimalLongitude": -122.86235,
+   "dwc:eventDate": "2011-08-09",
+   "dwc:institutionCode": "BBM",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "dwc:rightsHolder": "The University of British Columbia",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/1988164073"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "BBM",
+   "lsys:issued": "2026-12-02"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-2270254934",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "f8c36342-1a5d-11e3-b49f-525400a0a001",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "California",
+   "dwc:decimalLatitude": 33.71863,
+   "dwc:decimalLongitude": -116.79153,
+   "dwc:eventDate": "1974-05-07",
+   "dwc:institutionCode": "UCSB",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/2270254934"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UCSB",
+   "lsys:issued": "2026-12-02"
+  },
+  {
    "@id": "lsys:occurrence.gbif-2572965175",
    "@type": "dwc:Occurrence",
    "dwc:occurrenceID": "c1b0f96c-f7b5-4447-aeb4-a0174ce0d461",
@@ -452,6 +509,34 @@
    "lsys:status": "active",
    "prov:wasAttributedTo": "NEON",
    "lsys:issued": "2026-12-04"
+  },
+  {
+   "@id": "lsys:occurrence.gbif-3799494797",
+   "@type": "dwc:Occurrence",
+   "dwc:occurrenceID": "2a8e28b8-2daf-4bff-983f-3ad7bd5b7401",
+   "dwc:basisOfRecord": "PRESERVED_SPECIMEN",
+   "dwc:scientificName": "Polystichum munitum (Kaulf.) C.Presl",
+   "dwc:taxonID": "2651122",
+   "dwc:taxonRank": "SPECIES",
+   "dwc:kingdom": "Plantae",
+   "dwc:family": "Dryopteridaceae",
+   "dwc:genus": "Polystichum",
+   "dwc:countryCode": "US",
+   "dwc:stateProvince": "California",
+   "dwc:decimalLatitude": 39.17446,
+   "dwc:decimalLongitude": -122.98673,
+   "dwc:eventDate": "2019-04-30",
+   "dwc:institutionCode": "UCSB",
+   "dwc:license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "lsys:taxon": {
+    "@id": "lsys:taxon.polystichum-munitum"
+   },
+   "rdfs:seeAlso": {
+    "@id": "https://www.gbif.org/occurrence/3799494797"
+   },
+   "lsys:status": "active",
+   "prov:wasAttributedTo": "UCSB",
+   "lsys:issued": "2026-12-02"
   },
   {
    "@id": "lsys:occurrence.gbif-3969638424",

@@ -1,6 +1,6 @@
 # lsys-tokens v0.5
 
-**Not a developer?** Start with [the plain-language page](docs/START-HERE.md).
+**Not a developer?** See [the plain-language page](docs/START-HERE.md).
 
 Public plant vocabularies → **one canonical schema** → outputs for whatever tools a consumer already uses.
 
@@ -42,7 +42,7 @@ flowchart LR
 | check that every measured image is still the file that was measured (downloads them all; ask the owner) | `npm run check:images` |
 | see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
 
-Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root, for Style Dictionary and the workspace links).
+Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root).
 
 ## Where things live
 Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` consume it. Consumers depend only on **the contract** (`core/dist/` + `core/canonical/schema.json`, versioned by `schemaVersion`), read through `@lsys-tokens/core/...` package exports; see [architecture](docs/ARCHITECTURE.md#the-contract).
@@ -54,7 +54,7 @@ Three npm workspaces: `core/` is the data platform, `apps/*` and `examples/*` co
 - `core/dist/`: generated outputs, committed so consumers don't need to build. `core/dist/README.md` says what's there.
 - `apps/`: maintained consumers. `apps/viewer` is the GUI (React, Tailwind, shadcn/ui, Vite); see its [README](apps/viewer/README.md).
 - `examples/`: sample consumers of the contract, not part of the platform (empty now).
-- `docs/`: [index](docs/README.md) of every doc with when to read it: [vision](docs/VISION.md), [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md), [changelog](docs/CHANGELOG.md).
+- `docs/`: [index](docs/README.md) of every doc with when to read it: [vision](docs/VISION.md), [architecture](docs/ARCHITECTURE.md), [schema](docs/SCHEMA.md), [targets](docs/TARGETS.md), [decisions](docs/DECISIONS.md), [changelog](docs/CHANGELOG.md), [contributing](CONTRIBUTING.md).
 
 Each folder has a `README.md` (what it is, its contract, what not to read). [`CLAUDE.md`](CLAUDE.md) routes a task to the files it needs.
 

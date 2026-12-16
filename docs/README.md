@@ -1,12 +1,12 @@
 # docs/
 
-Project documentation: why the project is shaped as it is, and the rules a change has to keep. Not code, and nothing here is generated. Folder-level detail (what a folder holds, what not to read in it) lives in that folder's own `README.md`; `CLAUDE.md` at the root routes a task to the files it needs.
+Project documentation: why the project is shaped as it is, and the rules a change keeps. Nothing here is generated. Folder detail lives in each folder's `README.md`; root `CLAUDE.md` routes a task to its files.
 
 ## Cold start
-Reading order for someone (or a session) new to the project: [VISION](VISION.md) → the root [README](../README.md) → [ARCHITECTURE](ARCHITECTURE.md) → [SCHEMA](SCHEMA.md) → [DECISIONS](DECISIONS.md), reading only the decisions that touch your task (their titles are enough to choose).
+Reading order for a newcomer: [VISION](VISION.md) → the root [README](../README.md) → [ARCHITECTURE](ARCHITECTURE.md) → [SCHEMA](SCHEMA.md) → [DECISIONS](DECISIONS.md), reading only the decisions that touch your task (their titles are enough to choose).
 
 ## Index
-Sizes are rough, checked by `npm run context-check`.
+Sizes are rough (`npm run context-check`).
 
 | Doc | Read it when | Size |
 |---|---|---|
@@ -28,6 +28,7 @@ Sizes are rough, checked by `npm run context-check`.
 | [BACKLOG-BY-PERSONA.md](BACKLOG-BY-PERSONA.md) | choosing the next issue by persona need; which personas are underserved | ~4 KB |
 | [START-HERE.md](START-HERE.md) | writing or checking the plain-language page for researchers who are not developers (persona 7): counts, downloads, licence, citation; update its numbers when data changes | ~7 KB |
 | [RELEASING.md](RELEASING.md) | cutting a release, Zenodo archiving, wiring the DOI into CITATION.cff, README and START-HERE (owner steps marked) | ~2 KB |
+| [../CONTRIBUTING.md](../CONTRIBUTING.md) | proposing a change; versions, deprecation | ~3 KB |
 | [LICENCES.md](LICENCES.md) | choosing or checking a licence, or reusing a record whose source licence matters (what is CC BY 4.0, what is not) | ~4 KB |
 | [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~39 KB |
 

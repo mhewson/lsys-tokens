@@ -9,7 +9,7 @@
 #   lsystem.polystichum-munitum.probability.pinna-full = 0.8; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.probability.pinna-missing = 0.05; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.probability.pinna-short = 0.15; unverified; hand-estimate, 2026-12-10
-#   lsystem.polystichum-munitum.rules = {"A":{"params":["i"],"cases":[{"condition":"i < {lsystem.polystichum-munitum.iterations}","successor":"F[+P(i / {lsystem.polystichum-munitum.iterations})]F[-P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"}]},"P":{"params":["t"],"cases":[{"probability":"{lsystem.polystichum-munitum.probability.pinna-full}","successor":"FFL"},{"probability":"{lsystem.polystichum-munitum.probability.pinna-short}","successor":"FL"},{"probability":"{lsystem.polystichum-munitum.probability.pinna-missing}","successor":""}]}}; unverified; hand-estimate, 2026-12-11
+#   lsystem.polystichum-munitum.rules = {"A":{"params":["i"],"cases":[{"condition":"i < {lsystem.polystichum-munitum.iterations}","successor":"F[+(sampled({lsystem.polystichum-munitum.angle.pinna-insertion}, i / {lsystem.polystichum-munitum.iterations}))P(i / {lsystem.polystichum-munitum.iterations})]F[-(sampled({lsystem.polystichum-munitum.angle.pinna-insertion}, i / {lsystem.polystichum-munitum.iterations}))P(i / {lsystem.polystichum-munitum.iterations})]'A(i + 1)"}]},"P":{"params":["t"],"cases":[{"probability":"{lsystem.polystichum-munitum.probability.pinna-full}","successor":"FFL"},{"probability":"{lsystem.polystichum-munitum.probability.pinna-short}","successor":"FL"},{"probability":"{lsystem.polystichum-munitum.probability.pinna-missing}","successor":""}]}}; unverified; hand-estimate, 2026-12-11
 #   lsystem.polystichum-munitum.shrink = 0.93; unverified; hand-estimate, 2026-12-10
 #   lsystem.polystichum-munitum.turns = {"<":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":1},">":{"angle":"{lsystem.polystichum-munitum.angle.frond-spread}","sign":-1},"+":{"angle":"{lsystem.polystichum-munitum.angle.pinna-insertion}","sign":1},"-":{"angle":"{lsystem.polystichum-munitum.angle.pinna-insertion}","sign":-1}}; unverified; hand-estimate, 2026-12-10
 # Measured values credit the images they come from: dist/credits/CREDITS.md (CC BY 4.0 asks for attribution).
@@ -21,6 +21,7 @@ ITERATIONS = 14  # lsystem.polystichum-munitum.iterations
 PROBABILITY_PINNA_FULL = 0.8  # lsystem.polystichum-munitum.probability.pinna-full
 PROBABILITY_PINNA_SHORT = 0.15  # lsystem.polystichum-munitum.probability.pinna-short
 PROBABILITY_PINNA_MISSING = 0.05  # lsystem.polystichum-munitum.probability.pinna-missing
+PINNA_INSERTION_PROFILE = [[0.1,85.1,None,102.8,None,110.9],[0.3,65.2,77.3,82,85.2,103.4],[0.5,76,77.7,78.7,82.1,92.1],[0.7,67.1,70.3,70.6,78.2,89.3],[0.9,59.2,64.2,66.6,72.2,80.4]]  # lsystem.polystichum-munitum.angle.pinna-insertion profile: [position, min, q1, median, q3, max] per protocol position, linear between
 SHRINK = 0.93  # lsystem.polystichum-munitum.shrink
 SEED = 1  # build option: the seed of every random draw (docs/GRAMMAR-STOCHASTIC.md)
 
@@ -46,6 +47,27 @@ def _draw():
     return h / 4294967296
 # --- end seeded draws
 
+# --- profiles (docs/PROFILES.md): _median(P, t) is profile(token, t), _sample(P, t) is sampled(token, t)
+def _segment(P, t):
+    if t <= P[0][0]: return P[0], P[0], 0.0
+    if t >= P[-1][0]: return P[-1], P[-1], 0.0
+    for k in range(len(P) - 1):
+        if t <= P[k + 1][0]: return P[k], P[k + 1], (t - P[k][0]) / (P[k + 1][0] - P[k][0])
+def _lerp(x, y, w): return x + (y - x) * w
+def _median(P, t):
+    a, b, w = _segment(P, t)
+    return _lerp(a[3], b[3], w)
+def _sample(P, t):
+    a, b, w = _segment(P, t)
+    u = _draw()
+    quart = a[2] is not None and b[2] is not None
+    levels = [(0.0, 1), (0.25, 2), (0.5, 3), (0.75, 4), (1.0, 5)] if quart else [(0.0, 1), (0.5, 3), (1.0, 5)]
+    vals = [(l, _lerp(a[c], b[c], w)) for l, c in levels]
+    for k in range(len(vals) - 1):
+        if u < vals[k + 1][0]: return _lerp(vals[k][1], vals[k + 1][1], (u - vals[k][0]) / (vals[k + 1][0] - vals[k][0]))
+    return vals[-1][1]
+# --- end profiles
+
 module A, P
 
 Axiom: [+(FROND_SPREAD)+(FROND_SPREAD)+(FROND_SPREAD)+(FROND_SPREAD)A(1, 0)][+(FROND_SPREAD)+(FROND_SPREAD)A(1, 0)][A(1, 0)][-(FROND_SPREAD)-(FROND_SPREAD)A(1, 0)][-(FROND_SPREAD)-(FROND_SPREAD)-(FROND_SPREAD)-(FROND_SPREAD)A(1, 0)]
@@ -55,7 +77,7 @@ production:
 
 A(l, i) :
   if i < ITERATIONS:
-    produce F(l)[+(PINNA_INSERTION)P(l, i / ITERATIONS)]F(l)[-(PINNA_INSERTION)P(l, i / ITERATIONS)]A(l*SHRINK, i + 1)
+    produce F(l)[+(_sample(PINNA_INSERTION_PROFILE, i / ITERATIONS))P(l, i / ITERATIONS)]F(l)[-(_sample(PINNA_INSERTION_PROFILE, i / ITERATIONS))P(l, i / ITERATIONS)]A(l*SHRINK, i + 1)
 P(l, t) :
   _u = _draw()
   if _u < PROBABILITY_PINNA_FULL:

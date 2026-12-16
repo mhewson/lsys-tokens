@@ -1,5 +1,5 @@
 {
-  "about": "Unverified with four images: measuredMedian, n, min and max match; no quartiles below five images (#40).",
+  "about": "Unverified with four images: measuredMedian, n, min and max match; no quartiles below five images (#40). The profile (#24) is recomputed from the same four images.",
   "patch": [
     {
       "op": "set",
@@ -73,6 +73,48 @@
       "op": "unset",
       "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
       "path": "context.iqr"
+    },
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+      "path": "context.profile.points",
+      "value": [
+        {
+          "position": 0.1,
+          "median": 95.3,
+          "n": 3,
+          "min": 85.1,
+          "max": 110.9
+        },
+        {
+          "position": 0.3,
+          "median": 79.7,
+          "n": 4,
+          "min": 65.2,
+          "max": 85.2
+        },
+        {
+          "position": 0.5,
+          "median": 78.2,
+          "n": 4,
+          "min": 76.0,
+          "max": 82.1
+        },
+        {
+          "position": 0.7,
+          "median": 70.5,
+          "n": 4,
+          "min": 67.1,
+          "max": 78.2
+        },
+        {
+          "position": 0.9,
+          "median": 65.4,
+          "n": 4,
+          "min": 59.2,
+          "max": 72.2
+        }
+      ]
     }
   ]
 }

@@ -2,6 +2,7 @@
 // parametric since #28 (./grammar.ts); the turtle reads only module symbols, so parameters do not change the drawing yet.
 
 export { expand } from './grammar';
+export type { ProfilePoint } from './grammar';
 import type { Module } from './grammar';
 
 export type Segment = [x0: number, y0: number, x1: number, y1: number, width: number];
@@ -13,17 +14,18 @@ export function interpret(
   turns: Record<string, [string, number]>,
   angles: Record<string, number>,
   shrink: number,
+  widthRatio: number,
 ): { segs: Segment[]; leaves: Leaf[] } {
   const segs: Segment[] = [], leaves: Leaf[] = [];
   let x = 0, y = 0, a = -90, len = 1, w = 1;
   const st: [number, number, number, number, number][] = [];
-  for (const [c] of word) {
+  for (const [c, args] of word) {
     if (c === 'F') {
       const nx = x + len * Math.cos(a * Math.PI / 180), ny = y + len * Math.sin(a * Math.PI / 180);
       segs.push([x, y, nx, ny, w]); x = nx; y = ny;
     }
-    else if (turns[c]) a += turns[c][1] * angles[turns[c][0]];
-    else if (c === '[') { st.push([x, y, a, len, w]); w *= 0.7; }
+    else if (turns[c]) a += turns[c][1] * (args.length ? args[0] : angles[turns[c][0]]); // `+(x)` turns by x degrees (#24)
+    else if (c === '[') { st.push([x, y, a, len, w]); w *= widthRatio; }
     else if (c === ']') [x, y, a, len, w] = st.pop()!;
     else if (c === "'") len *= shrink;
     else if (c === 'L') leaves.push([x, y, a, len]);

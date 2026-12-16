@@ -1,0 +1,3 @@
+{"id": "part.crown", "label": "fern crown", "partVersion": "0.1.0", "status": "unverified", "iss": "hand-mapping",
+ "ontology": {"id": null, "match": null, "note": "No PO term: the clump of fronds on one rhizome tip. Owning frond-spread here, not on the frond, is the finding in PART-FIRST.md section 3."},
+ "role": "assembly", "ofKind": "plant-part"}

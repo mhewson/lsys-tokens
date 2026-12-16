@@ -21,6 +21,10 @@
   "candidates_human_observation_inland.json",
   "candidates_pseudotsuga-menziesii_human_observation_west.json",
   "candidates_pseudotsuga-menziesii_human_observation_east.json",
+  "candidates_pteridium-aquilinum_preserved_specimen_west.json",
+  "candidates_pteridium-aquilinum_preserved_specimen_east.json",
+  "candidates_pteridium-aquilinum_human_observation_west.json",
+  "candidates_pteridium-aquilinum_human_observation_east.json",
   "selection.json",
   "rejections.json",
   "annotations.json"
@@ -98,6 +102,27 @@
     }
    ],
    "retrieved": "2026-12-14T06:58:25Z"
+  },
+  "bracken": {
+   "species": "Pteridium aquilinum",
+   "basisOfRecord": [
+    "PRESERVED_SPECIMEN",
+    "HUMAN_OBSERVATION"
+   ],
+   "sample": 20,
+   "cells": [
+    {
+     "cell": "west",
+     "decimalLatitude": "30,62",
+     "decimalLongitude": "-170,-119.5"
+    },
+    {
+     "cell": "east",
+     "decimalLatitude": "30,62",
+     "decimalLongitude": "-119.5,-105"
+    }
+   ],
+   "retrieved": "2026-12-16T06:53:50Z"
   }
  }
 }

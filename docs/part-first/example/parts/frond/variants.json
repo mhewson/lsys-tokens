@@ -1,0 +1,22 @@
+{
+ "variants": [
+  {
+   "set": {
+    "part.pinna.slots.pinnules": "excluded"
+   },
+   "configuration": {
+    "dissection": "state.dissection.pinnate"
+   }
+  },
+  {
+   "set": {
+    "part.pinna.slots.pinnules": "included"
+   },
+   "note": "Bracken's case. Switching it on adds the pinnule-insertion prop to the frond's effective API; nothing else changes.",
+   "configuration": {
+    "dissection": "state.dissection.bipinnate"
+   }
+  }
+ ],
+ "about": "Each variant is a delta on the default (the part's api defaults plus its plant's values), keyed by prop configuration, as in Curtis's Components as Data. A delta may switch a sub-part or slot on or off; it may not state a value the plant already states."
+}

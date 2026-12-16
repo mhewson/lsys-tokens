@@ -1,5 +1,5 @@
 {
-  "about": "profile() before profile tokens exist (#24).",
+  "about": "profile() on a token that has no profile (#24).",
   "patch": [
     {
       "op": "set",
@@ -8,5 +8,5 @@
       "value": "FF[+P(profile({lsystem.polystichum-munitum.iterations}, t))]L"
     }
   ],
-  "error": "profile() needs profile tokens"
+  "error": "needs a number parameter that has a context.profile"
 }

@@ -11,7 +11,8 @@ expands; check/grammar_conformance.py holds them to the shared conformance gramm
 import math, re
 
 KEYWORDS = {"and", "or", "not"}
-FUNCS = {"min": (2, None), "max": (2, None), "clamp": (3, 3), "profile": (2, 2)}  # name: (min args, max args)
+PROFILE_FUNCS = ("profile", "sampled")  # first argument is a {token} holding a profile (docs/PROFILES.md, #24)
+FUNCS = {"min": (2, None), "max": (2, None), "clamp": (3, 3), "profile": (2, 2), "sampled": (2, 2)}  # name: (min args, max args)
 NAME = re.compile(r"[a-z_][a-z0-9_]*")
 TOKEN = re.compile(r"\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}|(\d+(?:\.\d+)?)|([a-z_][a-z0-9_]*)|(<=|>=|==|!=|[-+*/^(),<>])|(\S)")
 PROBABILITY = re.compile(r"\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}")
@@ -126,8 +127,8 @@ class Parser:
                 lo, hi = FUNCS[name]
                 if len(args) < lo or (hi and len(args) > hi):
                     raise GrammarError(f"{name}() takes {lo}{'' if hi == lo else '+' if not hi else f'-{hi}'} arguments in {self.text!r}")
-                if name == "profile" and args[0][0] != "ref": raise GrammarError(f"profile() needs a {{token}} first in {self.text!r}")
-                return ("call", name, [a if name == "profile" and k == 0 else self.want(a, "num") for k, a in enumerate(args)])
+                if name in PROFILE_FUNCS and args[0][0] != "ref": raise GrammarError(f"{name}() needs a {{token}} first in {self.text!r}")
+                return ("call", name, [a if name in PROFILE_FUNCS and k == 0 else self.want(a, "num") for k, a in enumerate(args)])
             if name in KEYWORDS: raise GrammarError(f"unexpected {name!r} in {self.text!r}")
             if name not in self.params: raise GrammarError(f"unbound name {name!r} in {self.text!r}")
             return ("name", name)
@@ -181,11 +182,51 @@ def evaluate(node, env, tokens):
         if not math.isfinite(v): raise GrammarError("result is not a finite number")
         return v
     if k == "call":
-        if node[1] == "profile": raise GrammarError("profile() needs profile tokens, which arrive with #24")
+        if node[1] in PROFILE_FUNCS:
+            pts = env.get("#p", {}).get(node[2][0][1])
+            if pts is None: raise GrammarError(f"{node[1]}(): {{{node[2][0][1]}}} has no profile")
+            t = evaluate(node[2][1], env, tokens)
+            if node[1] == "profile": return profile_median(pts, t)
+            if "#u" not in env: raise GrammarError("sampled() draws a random number, so it cannot be used in the axiom")
+            return profile_sample(pts, t, env["#u"]())
         args = [evaluate(a, env, tokens) for a in node[2]]
         if node[1] == "clamp": return min(max(args[0], args[1]), args[2])
         return min(args) if node[1] == "min" else max(args)
     raise GrammarError(f"bad node {k}")
+
+
+# --- profiles (docs/PROFILES.md, #24) ------------------------------------------------------------
+
+def lerp(x, y, w):
+    return x + (y - x) * w
+
+
+def profile_segment(points, t):
+    """(a, b, w): the two points around relative position t and the weight of b. Outside the measured positions the
+    nearest end point holds (no extrapolation)."""
+    if t <= points[0]["position"]: return points[0], points[0], 0.0
+    if t >= points[-1]["position"]: return points[-1], points[-1], 0.0
+    for a, b in zip(points, points[1:]):
+        if t <= b["position"]: return a, b, (t - a["position"]) / (b["position"] - a["position"])
+
+
+def profile_median(points, t):
+    """profile(token, t): the median at position t, linear between points."""
+    a, b, w = profile_segment(points, t)
+    return lerp(a["median"], b["median"], w)
+
+
+def profile_sample(points, t, u):
+    """sampled(token, t) with draw u in [0, 1): the quantile function at position t, piecewise linear through min (0), q1
+    (0.25), median (0.5), q3 (0.75) and max (1), each interpolated linearly in position. Where either neighbouring point
+    has no quartiles (fewer than 5 images) the levels are min, median and max only. Never leaves the measured range."""
+    a, b, w = profile_segment(points, t)
+    quart = all(k in p for p in (a, b) for k in ("q1", "q3"))
+    keys = [(0.0, "min"), (0.25, "q1"), (0.5, "median"), (0.75, "q3"), (1.0, "max")] if quart else [(0.0, "min"), (0.5, "median"), (1.0, "max")]
+    vals = [(lv, lerp(a[k], b[k], w)) for lv, k in keys]
+    for (l0, v0), (l1, v1) in zip(vals, vals[1:]):
+        if u < l1: return lerp(v0, v1, (u - l0) / (l1 - l0))
+    return vals[-1][1]
 
 
 # --- module strings ----------------------------------------------------------------------------
@@ -293,10 +334,17 @@ def compile_rules(rules):
     return out
 
 
+def is_turn(sym):
+    return not sym.isalnum() and sym not in "[]'"
+
+
 def arity_errors(word, compiled, where):
+    """A module takes as many arguments as its rule has parameters; a turn symbol with no rule takes none (its bound
+    angle) or one (the angle in degrees, #24); every other symbol without a rule takes none."""
     errs = []
     for sym, args in word:
         want = len(compiled[sym][0]) if sym in compiled else 0
+        if sym not in compiled and is_turn(sym) and len(args) == 1: continue
         if len(args) != want and sym not in NUMERIC_SYMBOLS:
             errs.append(f"{where}: module {sym} takes {want} parameter(s), given {len(args)}")
     return errs
@@ -380,17 +428,24 @@ def choose(cases, tokens, u):
     return cases[-1]
 
 
-def expand(axiom, rules, n, tokens, limit=400000, seed=None):
+def expand(axiom, rules, n, tokens, limit=400000, seed=None, profiles=None):
     """Rewrite n times in parallel. In each rule the first case whose context and condition hold applies; no case, no change.
     Context is read from the word being rewritten, never from the one being built."""
     compiled = compile_rules(rules)
     uses_context = any(c[2] or c[3] for _, cases in compiled.values() for c in cases)
     stochastic = {s for s, (_, cases) in compiled.items() if cases[0][4]}
     if stochastic and seed is None: raise GrammarError(f"rule(s) {sorted(stochastic)} are stochastic: expand needs a seed")
-    word = [(s, tuple(evaluate(a, {}, tokens) for a in args)) for s, args in parse_word(axiom)]
+    prof = {"#p": profiles or {}}
+    word = [(s, tuple(evaluate(a, dict(prof), tokens) for a in args)) for s, args in parse_word(axiom)]
     for step in range(n):
         if len(word) >= limit: break
-        j = 0  # draws made so far in this step: one per module of a stochastic rule, in word order
+        j = [0]  # draws made so far in this step: one per module of a stochastic rule, then one per sampled() call, in word order
+
+        def nextu(step=step):
+            if seed is None: raise GrammarError("sampled() needs a seed")
+            j[0] += 1
+            return draw(seed, step, j[0] - 1)
+        base = prof | {"#u": nextu}
         match = brackets(word) if uses_context else {}
         nxt = []
         for i, (sym, vals) in enumerate(word):
@@ -399,12 +454,12 @@ def expand(axiom, rules, n, tokens, limit=400000, seed=None):
             ps, cases = rule
             if len(vals) != len(ps): raise GrammarError(f"module {sym} takes {len(ps)} parameter(s), given {len(vals)}")
             if sym in stochastic:
-                pick = choose(cases, tokens, draw(seed, step, j)); j += 1
-                nxt += [(s, tuple(evaluate(a, dict(zip(ps, vals)), tokens) for a in args)) for s, args in pick[1]]
+                pick = choose(cases, tokens, nextu())
+                nxt += [(s, tuple(evaluate(a, base | dict(zip(ps, vals)), tokens) for a in args)) for s, args in pick[1]]
                 continue
             nb = neighbours(word, i, match) if any(c[2] or c[3] for c in cases) else (None, None)
             for cond, succ, left, right, _p in cases:
-                env = dict(zip(ps, vals))
+                env = base | dict(zip(ps, vals))
                 if left:
                     got = context_env(left, nb[0], word)
                     if got is None: continue

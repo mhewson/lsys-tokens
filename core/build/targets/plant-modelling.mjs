@@ -21,6 +21,9 @@
 //                    by running total: `if _u < P1:`, `elif _u < P1 + P2:`, `else:`. SEED is a constant of the file and the
 //                    helper functions are written into it (counter-based, so L-Py's own random numbers are not used);
 //                    `def StartEach()` restarts the draw counter at every derivation step. Not yet run in real L-Py (#43, #100).
+//   profiles      -> profile({t}, x) is _median(NAME_PROFILE, x) and sampled({t}, x) is _sample(NAME_PROFILE, x) (#24, docs/PROFILES.md): the
+//                    profile's rows are written into the file as a list, with the helpers; _sample draws with _draw().
+//   turn argument -> +(expr) / -(expr) turns by expr degrees instead of the bound angle (#24).
 // check/grammar_conformance.py expands the shared conformance grammar from this translation.
 // After writing each file, drawnCheck() derives it and the canonical grammar (viewer semantics) and
 // compares every drawn command (F and leaf lengths, turn angles); a mismatch fails the build (#45).
@@ -37,6 +40,25 @@ export function draw(seed, step, j) {
   h = fmix((h ^ (step + 1)) >>> 0);
   h = fmix((h ^ (j + 1)) >>> 0);
   return h / 4294967296;
+}
+/** Profiles (docs/PROFILES.md, #24): the median at relative position t, and a draw u of the quantile function there. The same
+ *  arithmetic as core/intake/grammar.py, the viewer, and the helpers written into each .lpy (only + - * /, so every language agrees). */
+const lerp = (x, y, w) => x + (y - x) * w;
+function segment(pts, t) {
+  if (t <= pts[0][0]) return [pts[0], pts[0], 0];
+  if (t >= pts[pts.length - 1][0]) return [pts[pts.length - 1], pts[pts.length - 1], 0];
+  for (let k = 0; k + 1 < pts.length; k++) if (t <= pts[k + 1][0]) return [pts[k], pts[k + 1], (t - pts[k][0]) / (pts[k + 1][0] - pts[k][0])];
+}
+/** A canonical profile's points as rows [position, min, q1 | null, median, q3 | null, max]: the form written into the .lpy. */
+export const profileRows = points => points.map(q => [q.position, q.min, q.q1 ?? null, q.median, q.q3 ?? null, q.max]);
+export function profileMedian(rows, t) { const [a, b, w] = segment(rows, t); return lerp(a[3], b[3], w); }
+export function profileSample(rows, t, u) {
+  const [a, b, w] = segment(rows, t);
+  const quart = a[2] !== null && b[2] !== null;
+  const levels = quart ? [[0, 1], [0.25, 2], [0.5, 3], [0.75, 4], [1, 5]] : [[0, 1], [0.5, 3], [1, 5]];
+  const vals = levels.map(([l, c]) => [l, lerp(a[c], b[c], w)]);
+  for (let k = 0; k + 1 < vals.length; k++) if (u < vals[k + 1][0]) return lerp(vals[k][1], vals[k + 1][1], (u - vals[k][0]) / (vals[k + 1][0] - vals[k][0]));
+  return vals[vals.length - 1][1];
 }
 /** The id inside a probability's `{token}`. */
 export function probabilityId(text, rule) {
@@ -66,6 +88,29 @@ const SEED_HELPERS = [
   '    _j += 1',
   '    return h / 4294967296',
   '# --- end seeded draws',
+];
+// profile rows are [position, min, q1 or None, median, q3 or None, max]; _sample draws with _draw(), so it needs SEED_HELPERS
+const PROFILE_HELPERS = [
+  '# --- profiles (docs/PROFILES.md): _median(P, t) is profile(token, t), _sample(P, t) is sampled(token, t)',
+  'def _segment(P, t):',
+  '    if t <= P[0][0]: return P[0], P[0], 0.0',
+  '    if t >= P[-1][0]: return P[-1], P[-1], 0.0',
+  '    for k in range(len(P) - 1):',
+  '        if t <= P[k + 1][0]: return P[k], P[k + 1], (t - P[k][0]) / (P[k + 1][0] - P[k][0])',
+  'def _lerp(x, y, w): return x + (y - x) * w',
+  'def _median(P, t):',
+  '    a, b, w = _segment(P, t)',
+  '    return _lerp(a[3], b[3], w)',
+  'def _sample(P, t):',
+  '    a, b, w = _segment(P, t)',
+  '    u = _draw()',
+  '    quart = a[2] is not None and b[2] is not None',
+  '    levels = [(0.0, 1), (0.25, 2), (0.5, 3), (0.75, 4), (1.0, 5)] if quart else [(0.0, 1), (0.5, 3), (1.0, 5)]',
+  '    vals = [(l, _lerp(a[c], b[c], w)) for l, c in levels]',
+  '    for k in range(len(vals) - 1):',
+  '        if u < vals[k + 1][0]: return _lerp(vals[k][1], vals[k + 1][1], (u - vals[k][0]) / (vals[k + 1][0] - vals[k][0]))',
+  '    return vals[-1][1]',
+  '# --- end profiles',
 ];
 const TOKEN = /\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}/g;
 
@@ -107,13 +152,13 @@ function translate(str, { base, turns, rewritten, expr }) {
   const len = k => (k === 0 ? base : `${base === '1' ? '' : `${base}*`}SHRINK${k > 1 ? `**${k}` : ''}`);
   const stack = []; let k = 0, out = '';
   for (const { sym: c, args } of words(str)) {
-    if (args.length && !rewritten.has(c)) throw new Error(`plant-modelling: '${c}' takes no parameters in "${str}"`);
+    if (args.length && !rewritten.has(c) && !(turns[c] && args.length === 1)) throw new Error(`plant-modelling: '${c}' takes no parameters in "${str}"`);
     if (c === '[') { stack.push(k); out += '['; }
     else if (c === ']') { k = stack.pop(); out += ']'; }
     else if (c === "'") k++;
     else if (c === 'F') out += `F(${len(k)})`;
     else if (c === 'L') out += `~l(${len(k)})`;
-    else if (turns[c]) out += `${turns[c].sign > 0 ? '+' : '-'}(${turns[c].name})`;
+    else if (turns[c]) out += `${turns[c].sign > 0 ? '+' : '-'}(${args.length ? expr(args[0]) : turns[c].name})`; // +(x): x degrees (#24)
     else if (rewritten.has(c)) out += `${c}(${[len(k), ...args.map(expr)].join(', ')})`;
     else throw new Error(`plant-modelling: no L-Py translation for symbol '${c}' in "${str}"`);
   }
@@ -125,11 +170,16 @@ function translate(str, { base, turns, rewritten, expr }) {
  * L-Py file body for one grammar (no header comments). turns: sym -> {name, sign}; consts: [[NAME, value, comment]];
  * tokenName: token id -> constant name. Exported so check/grammar_conformance.py can expand the conformance grammar.
  */
-export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, tokenName, iterationsNote = '', shrinkNote = '', seed = 1 }) {
+export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, tokenName, profileName = null, iterationsNote = '', shrinkNote = '', seed = 1 }) {
   const R = normalizeRules(rules);
   const rewritten = new Set(Object.keys(R));
-  let clamp = false;
-  const expr = e => e.trim().replace(TOKEN, (_, id) => tokenName(id)).replace(/\^/g, '**')
+  let clamp = false, profiled = false, sampled = false;
+  // profile({token}, t) / sampled({token}, t) -> _median(TOKEN_PROFILE, t) / _sample(TOKEN_PROFILE, t) (docs/PROFILES.md, #24)
+  const expr = e => e.trim().replace(/\b(profile|sampled)\(\s*\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}/g, (_, f, id) => {
+    if (!profileName) throw new Error(`plant-modelling: ${f}({${id}}) but no profile names were given`);
+    profiled = true; sampled ||= f === 'sampled';
+    return `${f === 'profile' ? '_median' : '_sample'}(${profileName(id)}`;
+  }).replace(TOKEN, (_, id) => tokenName(id)).replace(/\^/g, '**')
     .replace(/\bclamp\b/g, () => { clamp = true; return 'clamp'; }).replace(/\s+/g, ' ');
   const tr = (s, base) => translate(s, { base, turns, rewritten, expr });
   const ax = tr(axiom, '1');
@@ -179,9 +229,11 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
   const L = [];
   for (const [name, value, note] of consts) L.push(`${name} = ${value}${note ? `  # ${note}` : ''}`);
   L.push(`SHRINK = ${shrink}${shrinkNote ? `  # ${shrinkNote}` : ''}`);
+  stochastic ||= sampled;
   if (stochastic) L.push(`SEED = ${seed}  # build option: the seed of every random draw (docs/GRAMMAR-STOCHASTIC.md)`);
   if (clamp) L.push('', 'def clamp(x, lo, hi): return min(max(x, lo), hi)');
   if (stochastic) L.push('', ...SEED_HELPERS);
+  if (profiled) L.push('', ...PROFILE_HELPERS);
   L.push('', `module ${[...rewritten].join(', ')}`, '', `Axiom: ${ax}`, '');
   if (context) L.push(`ignore: ${['F', '~l', ...Object.keys(turns)].join(' ')}`, '');
   L.push(`derivation length: ${iterations}${iterationsNote ? `  # ${iterationsNote}` : ''}`, 'production:', '', ...prods, '', 'endlsystem');
@@ -191,12 +243,12 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
 // ---- drawn-lengths check (#45): canonical grammar (viewer semantics) vs the generated L-Py file ----
 
 /** Evaluate an expression of docs/GRAMMAR.md's language, or its L-Py form (`**`, named constants). No eval. */
-function evaluate(text, scope) {
+function evaluate(text, scope, extra = {}) {
   const toks = text.match(/\d+(?:\.\d+)?|\{[^}]+\}|[A-Za-z_][A-Za-z0-9_]*|\*\*|[<>=!]=|\S/g) ?? [];
   let i = 0;
   const peek = () => toks[i], eat = t => (toks[i] === t ? (i++, true) : false);
   const need = t => { if (!eat(t)) throw new Error(`plant-modelling: expected '${t}' in "${text}"`); };
-  const FN = { min: Math.min, max: Math.max, clamp: (x, lo, hi) => Math.min(Math.max(x, lo), hi) };
+  const FN = { min: Math.min, max: Math.max, clamp: (x, lo, hi) => Math.min(Math.max(x, lo), hi), ...extra };
   const or = () => { let v = and(); while (eat('or')) { const r = and(); v = v || r; } return v; };
   const and = () => { let v = not(); while (eat('and')) { const r = not(); v = v && r; } return v; };
   const not = () => (eat('not') ? !not() : cmp());
@@ -216,7 +268,7 @@ function evaluate(text, scope) {
     if (/^\d/.test(t)) return Number(t);
     if (FN[t]) { need('('); const a = [or()]; while (eat(',')) a.push(or()); need(')'); return FN[t](...a); }
     const v = scope(t);
-    if (typeof v !== 'number') throw new Error(`plant-modelling: unknown name '${t}' in "${text}"`);
+    if (typeof v !== 'number' && !Array.isArray(v)) throw new Error(`plant-modelling: unknown name '${t}' in "${text}"`);
     return v;
   };
   const v = or();
@@ -257,15 +309,15 @@ function neighbours(word, i, match, ignored) {
 /** Rewrite a word list `steps` times, each module from the previous word (context included). rules: sym -> {params,
  *  cases: [{test(scope), successor(scope), params?, left?, right?}]}; a case's params override the rule's, and left /
  *  right are {sym, names} context modules whose arguments bind to names. */
-function derive(word, rules, steps, ignored, seed = 1) {
+function derive(word, rules, steps, ignored, seed = 1, st = { step: 0, j: 0 }) {
   for (let n = 0; n < steps; n++) {
     const match = brackets(word);
-    let j = 0; // draws made in this step: one per module of a stochastic rule (r.draws), in word order
+    st.step = n; st.j = 0; // draws made in this step: one per module of a stochastic rule (r.draws), then one per sampled() call, in word order
     word = word.flatMap((m, i) => {
       const r = rules[m.sym];
       if (!r) return [m];
       let nb = null;
-      const u = r.draws ? draw(seed, n, j++) : undefined;
+      const u = r.draws ? draw(seed, n, st.j++) : undefined;
       for (const c of r.cases) {
         const env = Object.fromEntries((c.params ?? r.params).map((p, k) => [p, m.args[k]]));
         if (r.draws) env._u = u;
@@ -286,10 +338,12 @@ function derive(word, rules, steps, ignored, seed = 1) {
 }
 
 /** Canonical grammar -> drawn commands, as the web viewer draws them: ' multiplies length by shrink, [ ] scope it. */
-function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens, seed) {
+function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens, seed, profiles = {}) {
   const R = normalizeRules(rules);
-  const ev = (e, env) => evaluate(e.replace(TOKEN, (_, id) => `T${Object.keys(tokens).indexOf(id)}`),
-    n => (n in env ? env[n] : /^T\d+$/.test(n) ? Object.values(tokens)[+n.slice(1)] : undefined));
+  const st = { step: 0, j: 0 };
+  const fns = { profile: profileMedian, sampled: (rows, t) => profileSample(rows, t, draw(seed, st.step, st.j++)) };
+  const ev = (e, env) => evaluate(e.replace(TOKEN, (_, id) => (id in profiles ? `P${Object.keys(profiles).indexOf(id)}` : `T${Object.keys(tokens).indexOf(id)}`)),
+    n => (n in env ? env[n] : /^T\d+$/.test(n) ? Object.values(tokens)[+n.slice(1)] : /^P\d+$/.test(n) ? profileRows(Object.values(profiles)[+n.slice(1)]) : undefined), fns);
   const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.args.map(a => ev(a, env)) }));
   const ctx = (t, sym) => (t ? contextModule(t, sym) : undefined);
   const compiled = Object.fromEntries(Object.entries(R).map(([sym, { params, cases }]) => {
@@ -308,11 +362,11 @@ function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens, seed) {
     }) }];
   }));
   const out = []; const stack = []; let len = 1;
-  for (const { sym } of derive(mods(axiom, {}), compiled, steps, sym => "FL'".includes(sym) || !/^[A-Za-z0-9]$/.test(sym), seed)) {
+  for (const { sym, args } of derive(mods(axiom, {}), compiled, steps, sym => "FL'".includes(sym) || !/^[A-Za-z0-9]$/.test(sym), seed, st)) {
     if (sym === '[') stack.push(len); else if (sym === ']') len = stack.pop();
     else if (sym === "'") len *= shrink;
     else if (sym === 'F' || sym === 'L') out.push([sym, len]);
-    else if (turns[sym]) out.push(['turn', turns[sym].sign * turns[sym].value]);
+    else if (turns[sym]) out.push(['turn', turns[sym].sign * (args.length ? args[0] : turns[sym].value)]);
   }
   return out;
 }
@@ -320,8 +374,13 @@ function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens, seed) {
 /** Generated L-Py text -> drawn commands, read back from the file (its constants, axiom and productions). */
 function lpyDrawn(text, steps, seed) {
   const consts = Object.fromEntries([...text.matchAll(/^([A-Z][A-Z0-9_]*) = (-?[\d.]+)/gm)].map(([, n, v]) => [n, Number(v)]));
-  const ev = (e, env) => evaluate(e, n => (n in env ? env[n] : consts[n]));
-  const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.sym === '+' || w.sym === '-' ? w.args : w.args.map(a => ev(a, env)) }));
+  // profile rows are written as Python lists with None; read them back from the file
+  for (const [, n, v] of text.matchAll(/^([A-Z][A-Z0-9_]*) = (\[\[.*\]\])/gm)) consts[n] = JSON.parse(v.replace(/None/g, 'null'));
+  const st = { step: 0, j: 0 };
+  const sd = seed ?? consts.SEED ?? 1;
+  const fns = { _median: profileMedian, _sample: (rows, t) => profileSample(rows, t, draw(sd, st.step, st.j++)) };
+  const ev = (e, env) => evaluate(e, n => (n in env ? env[n] : consts[n]), fns);
+  const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.args.map(a => ev(a, env)) }));
   const lines = text.split('\n');
   const prod = lines.slice(lines.indexOf('production:') + 1, lines.indexOf('endlsystem'));
   const rules = {};
@@ -347,20 +406,20 @@ function lpyDrawn(text, steps, seed) {
   const ignore = new Set((text.match(/^ignore: (.*)$/m)?.[1] ?? '').split(' ').filter(Boolean));
   const axiom = mods(text.match(/^Axiom: (.*)$/m)[1], {});
   const out = [];
-  for (const { sym, args } of derive(axiom, rules, steps, sym => ignore.has(sym), seed ?? consts.SEED ?? 1)) {
+  for (const { sym, args } of derive(axiom, rules, steps, sym => ignore.has(sym), sd, st)) {
     if (sym === 'F' || sym === '~l') out.push([sym === 'F' ? 'F' : 'L', args[0]]);
-    else if (sym === '+' || sym === '-') out.push(['turn', (sym === '+' ? 1 : -1) * consts[args[0]]]);
+    else if (sym === '+' || sym === '-') out.push(['turn', (sym === '+' ? 1 : -1) * args[0]]);
   }
   return out;
 }
 
 /** Derive both forms the full derivation length and compare every drawn command; throws on a mismatch. */
-export function drawnCheck(species, grammar, lpyText, tokens) {
+export function drawnCheck(species, grammar, lpyText, tokens, profiles = {}) {
   // a stochastic grammar is compared at seeds 1-3, the file's own SEED standing in for each (#29)
-  const stochastic = Object.values(normalizeRules(grammar.rules)).some(r => r.cases[0].probability !== undefined);
+  const stochastic = Object.values(normalizeRules(grammar.rules)).some(r => r.cases[0].probability !== undefined || r.cases.some(c => /\bsampled\(/.test(c.successor)));
   let commands = 0;
   for (const seed of stochastic ? [1, 2, 3] : [undefined]) {
-    const a = canonicalDrawn(grammar, grammar.iterations, tokens, seed ?? 1), b = lpyDrawn(lpyText, grammar.iterations, seed);
+    const a = canonicalDrawn(grammar, grammar.iterations, tokens, seed ?? 1, profiles), b = lpyDrawn(lpyText, grammar.iterations, seed);
     const close = (x, y) => Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(x));
     const bad = a.length !== b.length ? a.length : a.findIndex(([s, v], i) => s !== b[i][0] || !close(v, b[i][1]));
     if (bad !== -1) {
@@ -384,15 +443,24 @@ function grammarFile(species, p, byId) {
     names.set(name, id); consts.set(name, rec);
     return name;
   };
+  const profs = new Map(); // constant name -> the parameter record whose context.profile it carries (#24)
+  const profileName = id => {
+    const rec = byId.get(id);
+    if (!rec?.context?.profile) throw new Error(`plant-modelling: {${id}} has no profile`);
+    const name = `${constName(rec.label)}_PROFILE`;
+    profs.set(name, rec);
+    return name;
+  };
   for (const [sym, { angle, sign }] of Object.entries(turnsRec.value)) turns[sym] = { name: tokenName(refId(angle)), sign };
   const body = lpyBody({
-    axiom: axiom.value, rules: rules.value, iterations: iterations.value, shrink: shrink.value, turns, tokenName,
+    axiom: axiom.value, rules: rules.value, iterations: iterations.value, shrink: shrink.value, turns, tokenName, profileName,
     consts: [], iterationsNote: iterations.id, shrinkNote: shrink.id,
   });
   // constants are known only after translation; angles first (as before #28), then other tokens
   const ordered = [...consts].sort(([, a], [, b]) => (b.context.unit === 'deg') - (a.context.unit === 'deg'));
   const constLines = ordered.map(([n, r]) => `${n} = ${r.value}  # ${r.context.unit === 'deg' ? 'deg, ' : ''}${r.id}`);
-  const used = [...new Set([axiom, rules, iterations, shrink, turnsRec, ...consts.values()])];
+  for (const [n, r] of profs) constLines.push(`${n} = ${JSON.stringify(profileRows(r.context.profile.points)).replace(/null/g, 'None')}  # ${r.id} profile: [position, min, q1, median, q3, max] per protocol position, linear between`);
+  const used = [...new Set([axiom, rules, iterations, shrink, turnsRec, ...consts.values(), ...profs.values()])];
   const prov = r => `${r.provenance.iss}, ${r.provenance.iat}`;
   // measured spread (#40): a median of 2 images must not read like a median of 200
   const spread = ({ context: c }) => c.n == null ? '' : `; measured n=${c.n}, min ${c.min}, max ${c.max}` +
@@ -415,7 +483,8 @@ function grammarFile(species, p, byId) {
     turns: Object.fromEntries(Object.entries(turnsRec.value).map(([s, { angle, sign }]) => [s, { sign, value: byId.get(refId(angle)).value }])),
   };
   const tokens = Object.fromEntries([...names].map(([, id]) => [id, byId.get(id).value]));
-  return { text, grammar, tokens };
+  const profiles = Object.fromEntries([...profs.values()].map(r => [r.id, r.context.profile.points]));
+  return { text, grammar, tokens, profiles };
 }
 
 export default {
@@ -428,10 +497,10 @@ export default {
     const species = [...new Set(params.map(r => r.id.split('.')[1]))].sort();
     const checked = [];
     for (const s of species) {
-      const { text, grammar, tokens } = grammarFile(s, p, byId);
+      const { text, grammar, tokens, profiles } = grammarFile(s, p, byId);
       const file = join(out, `${s}.lpy`);
       writeFileSync(file, text);
-      checked.push(`${s} ${drawnCheck(s, grammar, readFileSync(file, 'utf8'), tokens)} commands`);
+      checked.push(`${s} ${drawnCheck(s, grammar, readFileSync(file, 'utf8'), tokens, profiles)} commands`);
     }
     return [...species.map(s => `${s}.lpy`), `drawn lengths and turns match canonical (${checked.join('; ')})`];
   },

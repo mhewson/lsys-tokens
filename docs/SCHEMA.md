@@ -1,4 +1,4 @@
-# Canonical schema (v0.13)
+# Canonical schema (v0.17)
 
 Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths below are relative to `core/`). Every record, whatever its kind, has the same fields:
 
@@ -23,7 +23,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `field` | Darwin Core term list | term IRI | `column` (export order) |
 | `taxon` | GBIF | GBIF taxon key | `family`, `rank`, `occurrencesInWashington` |
 | `occurrence` | GBIF (a sample per taxon, plus each measured image's occurrence, #32), or an outside DwC-A (`sources/dwca/`, values copied unchanged, ids `occurrence.dwca-<code>-<coreid>`) | occurrenceID | `taxon` `{taxon.…}`, `dwc` (one value per Darwin Core field, including `license`, `rightsHolder`, `bibliographicCitation` as the source gave them, `""` if absent); DwC-A rows also `gbifTaxonKey` (GBIF backbone key of the resolved species) and `taxonMatch` `{by, name}` (the archive column that resolved the taxon: `acceptedNameUsage`, else `scientificName`) |
-| `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number, grammar, or `{state.…}` (descriptors) | `taxon`, `quality` `{quality.…}`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `min`, `max`, `q1`/`q3`/`iqr` (from 5 images), `handEstimate`; descriptors: see below |
+| `parameter` | `sources/hand/lsystem.json`; measured angles from `sources/measurements/` | number, grammar, or `{state.…}` (descriptors) | `taxon`, `quality` `{quality.…}`, `unit`, `structure` `{structure.…}`; when measured: `measurements` `[{measurement.…}]`, `aggregate`, `n`, `min`, `max`, `q1`/`q3`/`iqr` (from 5 images), `handEstimate`, `profile` (docs/PROFILES.md); descriptors: see below |
 | `quality` | `sources/hand/qualities.json` | main ontology term (PATO, TO, FLOPO) or null | `unit`, `scale` (continuous, ordinal, nominal, constants, model parameter), `note`; each source keeps its own `match` |
 | `state` | `sources/hand/qualities.json` `states` | what the validator checks: pinnation degree, laterals per node, apex continues (boolean), or degrees for a constant | `quality` `{quality.…}`, `scale`, `minimum` (value is a lower bound), `citation` (literature, not a SKOS match) |
 | `measurement` | `sources/measurements/landmarks/` (one per image per annotator per quantity; docs/MEASUREMENT.md) | degrees, computed from the landmarks | `parameter` `{lsystem.…}`, `taxon`, `unit`, `quantity`, `protocol`, `image`, `rendition` (name, url, width, height, and the fingerprint `bytes`, `sha256`, `fingerprinted`, or `unfingerprinted`: why not), `landmarks`, `parts`, `uncertainty`, `counted`, `licence`, `rightsHolder`, `creator` (as GBIF gave them), `basisOfRecord`, `note`; `sources` = GBIF occurrence (its record is `occurrence.gbif-<key>`) + image IRI; `iss` = who measured, `iat` = when |
@@ -31,12 +31,12 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `prediction` | `sources/hand/models.json`, computed by `intake/models.py` (#72) | degrees: a published model's output | `model` `{id, citation, equation, fit, scope}`, `inputs` `{name: {value, unit, source}}`, `unit`, `parameter` `{lsystem.…}`; `sources` = the paper; always `unverified`, never a parameter's value (0036) |
 
 ## L-system parameters
-Per species: `axiom`, `rules`, `iterations`, `shrink`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:
+Per species: `axiom`, `rules`, `iterations`, `shrink`, `widthRatio`, one `angle.<structure>` per structure the plant turns at, and `turns`, which binds each turn symbol to an angle by reference:
 
 ```json
 "<": {"angle": "{lsystem.polystichum-munitum.angle.frond-spread}", "sign": 1}
 ```
-The validator rejects a grammar that uses a turn symbol with no binding.
+The validator rejects an unbound turn symbol.
 
 Since v0.6 (#28) rules can be **parametric**: a rule is either a plain successor string (no parameters, as before) or `{"params": [...], "cases": [{"condition"?, "successor"}]}`, and expressions in conditions and arguments use a small language whose numbers are tokens (`{lsystem.….iterations}`), not literals. Shape, language, validator rules and the conformance grammar every evaluator must reproduce: [GRAMMAR.md](GRAMMAR.md).
 
@@ -63,6 +63,3 @@ A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose valu
 
 ## Environment covariates (#33)
 One `environment` record per measured occurrence × variable: annual mean temperature and annual precipitation (1991–2020 normals of one CMIP6 model, downscaled by Open-Meteo to 10 km) and soil pH in water, 0–30 cm (SoilGrids 2.0, 250 m). They describe the grid cell the occurrence falls in, not the site: the validator requires `scope: grid-cell`, `dataset`, `resolution`, `licence` and `unit`, and that `context.measurements` are measurement records of the same GBIF occurrence. A variable a dataset has no value for (SoilGrids masks urban and water cells) has no record; nothing is filled in. Why one model and modelled rather than station climate: docs/DECISIONS.md 0033.
-
-## Conformance fixtures (#65)
-Every validator rule has committed pass and fail fixtures in `core/check/fixtures/<rule>/`, run by `npm run conformance` (part of `npm run all` and CI): format and patch ops in `core/check/README.md` and the top of `core/check/conformance.py`. A new rule needs its folder in the same change. Fixtures whose `about` starts with "#55" are that issue's eight wrong claims.

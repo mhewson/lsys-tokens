@@ -3,6 +3,7 @@
  "iss": "hand-mapping",
  "authored": "2026-12-11",
  "status": "unverified",
+ "units": {"deg": {"iri": "http://vocab.nerc.ac.uk/collection/P06/current/UAAA/", "label": "Degrees", "match": "skos:exactMatch"}},
  "qualities": {
   "insertion-angle": {
    "label": "insertion angle",

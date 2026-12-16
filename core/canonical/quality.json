@@ -53,6 +53,13 @@
    "context": {
     "unit": "deg",
     "scale": "continuous",
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UAAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UAAA/",
+     "label": "Degrees",
+     "match": "skos:exactMatch"
+    },
     "note": "This is the quantity the frond-spread measurements (v0.6) recorded. The grammar uses the same value as a side-view elevation fan, which is a different quantity; #21 splits it into frond-azimuth (this quality) and frond-elevation (an insertion-type angle against the vertical, unmeasured). Closest botanical idea is the phyllotactic divergence angle (quality divergence-angle), but between neighbours rather than successive fronds."
    }
   },
@@ -136,6 +143,13 @@
    "context": {
     "unit": "deg",
     "scale": "constants",
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UAAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UAAA/",
+     "label": "Degrees",
+     "match": "skos:exactMatch"
+    },
     "note": "Not the same as an insertion angle (angle between organ and axis), which our parameters used to call 'divergence'. Values here are shared constants, not measurements: a plant claims one by reference, never by copying the number. A 2D grammar can only draw 180 deg (laterals on alternating sides); the others wait for 3D (#26)."
    }
   },
@@ -185,6 +199,13 @@
    "context": {
     "unit": "deg",
     "scale": "continuous",
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UAAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UAAA/",
+     "label": "Degrees",
+     "match": "skos:exactMatch"
+    },
     "note": "Renamed in v0.12 (#55): these parameters were called '-divergence'. In botany 'divergence angle' is the phyllotactic angle between successive organs around the stem (quality divergence-angle), a different quantity. Each insertion angle involves two structures, the lateral organ and the bearing axis (see `parameters`); a parameter still points at one."
    }
   },

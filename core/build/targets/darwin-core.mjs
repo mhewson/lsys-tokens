@@ -7,7 +7,7 @@ import { parseCSV, refId, toCSV, xmlEsc, zipStore } from '../lib.mjs';
 const REPO = 'https://github.com/mhewson/lsys-tokens';
 const DWC = 'http://rs.tdwg.org/dwc/terms/';
 // MeasurementOrFact columns after coreid; all are Darwin Core terms (http://rs.tdwg.org/dwc/terms/<name>).
-const MOF = ['measurementID', 'measurementType', 'measurementTypeID', 'measurementValue', 'measurementAccuracy', 'measurementUnit',
+const MOF = ['measurementID', 'measurementType', 'measurementTypeID', 'measurementValue', 'measurementAccuracy', 'measurementUnit', 'measurementUnitID',
   'measurementDeterminedBy', 'measurementDeterminedDate', 'measurementMethod', 'measurementRemarks'];
 // A quality's ontology term goes into measurementTypeID only when it names the same quantity (docs/DECISIONS.md 0029).
 const SAME = new Set(['skos:exactMatch', 'skos:closeMatch']);
@@ -20,6 +20,7 @@ function measurementRows({ ofKind, byId }, occurrenceByKey) {
     if (!occ) throw new Error(`darwin-core: ${m.id} has no occurrence record (GBIF ${gbif?.id})`);
     const c = m.context, param = byId.get(refId(c.parameter)), quality = param && byId.get(refId(param.context.quality));
     const typeId = quality?.sources.find(s => SAME.has(s.match))?.iri ?? '';
+    const unitId = quality?.context.unitTerm?.match && SAME.has(quality.context.unitTerm.match) ? quality.context.unitTerm.iri : '';
     const name = param.label.startsWith('angle.') ? `${param.label.slice(6).replace(/-/g, ' ')} angle` : param.label;
     const u = c.uncertainty;
     return {
@@ -30,6 +31,7 @@ function measurementRows({ ofKind, byId }, occurrenceByKey) {
       measurementValue: m.value,
       measurementAccuracy: u ? u.value : '',
       measurementUnit: c.unit,
+      measurementUnitID: unitId,
       measurementDeterminedBy: m.provenance.iss,
       measurementDeterminedDate: m.provenance.iat,
       measurementMethod: [`${m.definition}: angles computed from TPS landmarks, value is the median of the parts (${REPO}/blob/main/docs/MEASUREMENT.md)`,
@@ -58,6 +60,7 @@ function environmentRows({ ofKind, byId }) {
       measurementValue: e.value,
       measurementAccuracy: '',
       measurementUnit: c.unit,
+      measurementUnitID: '',
       measurementDeterminedBy: e.provenance.iss,
       measurementDeterminedDate: e.provenance.retrieved,
       measurementMethod: [`${c.dataset}, ${e.provenance.iat}`, `resolution: ${c.resolution}`, c.model ? `model ${c.model}` : '',

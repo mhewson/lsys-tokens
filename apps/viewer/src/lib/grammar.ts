@@ -4,7 +4,7 @@
 // No eval: expressions read only their rule's parameters and token values.
 // Erasable TypeScript only, so Node can run this file directly for the conformance test.
 
-export type Case = { condition?: string; successor: string; left?: string; right?: string };
+export type Case = { condition?: string; successor: string; left?: string; right?: string; probability?: string };
 export type RuleValue = string | { params?: string[]; cases: Case[] };
 export type Rules = Record<string, RuleValue>;
 export type Module = [symbol: string, args: number[]];
@@ -142,7 +142,20 @@ function parseWord(text: string, params: string[]): [string, Node[]][] {
 }
 
 type Ctx = { sym: string; names: string[] } | null;
-type Compiled = Record<string, { params: string[]; cases: { cond: Node | null; succ: [string, Node[]][]; left: Ctx; right: Ctx }[] }>;
+type Compiled = Record<string, { params: string[]; cases: { cond: Node | null; succ: [string, Node[]][]; left: Ctx; right: Ctx; prob: string | null }[] }>;
+
+/** Seeded draws (docs/GRAMMAR-STOCHASTIC.md, #29): the j-th number of derivation step `step` for `seed`, in [0, 1). Counter-based,
+ * identical to core/intake/grammar.py and the generator written into each L-Py file. */
+const fmix = (h: number) => {
+  h ^= h >>> 16; h = Math.imul(h, 0x85EBCA6B); h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35);
+  return (h ^ (h >>> 16)) >>> 0;
+};
+export function draw(seed: number, step: number, j: number): number {
+  let h = fmix((seed + 0x9E3779B9) >>> 0);
+  h = fmix((h ^ (step + 1)) >>> 0);
+  h = fmix((h ^ (j + 1)) >>> 0);
+  return h / 4294967296;
+}
 
 /** Symbols context matching steps over: F, L, ' and every turn symbol (brackets are the branch structure). */
 const isIgnored = (s: string) => "FL'".includes(s) || !(/^[A-Za-z0-9]$/.test(s) || s === '[' || s === ']');
@@ -202,7 +215,14 @@ export function compile(rules: Rules): Compiled {
         const right = c.right === undefined ? null : parseContext(c.right, `rule ${sym}`);
         const names = [...params, ...(left?.names ?? []), ...(right?.names ?? [])];
         if (new Set(names).size !== names.length) throw new Error(`rule ${sym}: a context parameter repeats another parameter's name`);
+        let prob: string | null = null;
+        if (c.probability !== undefined) {
+          const m = /^\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}$/.exec(c.probability);
+          if (!m) throw new Error(`rule ${sym}: probability "${c.probability}" must be one {token}`);
+          prob = m[1];
+        }
         return {
+          prob,
           cond: c.condition === undefined ? null : parseExpr(c.condition, names, 'bool'),
           succ: parseWord(c.successor, names), left, right,
         };
@@ -214,19 +234,30 @@ export function compile(rules: Rules): Compiled {
 
 /** Rewrite n times in parallel; in each rule the first case whose context and condition hold applies; none -> unchanged.
  * Context is read from the word being rewritten, never from the one being built. */
-export function expand(axiom: string, rules: Rules, n: number, tokens: (id: string) => number, limit = 400000): Module[] {
+export function expand(axiom: string, rules: Rules, n: number, tokens: (id: string) => number, limit = 400000, seed?: number): Module[] {
   const R = compile(rules);
   const usesContext = Object.values(R).some(r => r.cases.some(c => c.left || c.right));
   const ev = (a: Node, env: Record<string, number>) => evaluate(a, env, tokens) as number;
   let word: Module[] = parseWord(axiom, []).map(([s, args]) => [s, args.map(a => ev(a, {}))]);
+  const stochastic = new Set(Object.entries(R).filter(([, r]) => r.cases[0].prob !== null).map(([s]) => s));
+  if (stochastic.size && seed === undefined) throw new Error(`rule(s) ${[...stochastic].join(', ')} are stochastic: expand needs a seed`);
   for (let k = 0; k < n && word.length < limit; k++) {
     const next: Module[] = [];
+    let j = 0; // draws made in this step: one per module of a stochastic rule, in word order
     const match = usesContext ? brackets(word) : new Map<number, number>();
     for (const [i, m] of word.entries()) {
       const rule = R[m[0]];
       if (!rule) { next.push(m); continue; }
       if (m[1].length !== rule.params.length) throw new Error(`module ${m[0]} takes ${rule.params.length} parameter(s), given ${m[1].length}`);
-      const own = Object.fromEntries(rule.params.map((p, k) => [p, m[1][k]]));
+      const own = Object.fromEntries(rule.params.map((p, q) => [p, m[1][q]]));
+      if (stochastic.has(m[0])) {
+        // the first alternative whose running total of probabilities exceeds the draw; the last one if none does
+        const u = draw(seed as number, k, j++);
+        let total = 0;
+        const pick = rule.cases.find(c => (total += tokens(c.prob as string)) > u) ?? rule.cases[rule.cases.length - 1];
+        for (const [s, args] of pick.succ) next.push([s, args.map(a => ev(a, own))]);
+        continue;
+      }
       const nb = rule.cases.some(c => c.left || c.right) ? neighbours(word, i, match) : [null, null];
       let done = false;
       for (const c of rule.cases) {
@@ -252,5 +283,5 @@ export const moduleString = (w: Module[]) => w.map(([s, a]) => s + (a.length ? `
 export function ruleLines(sym: string, r: RuleValue): string[] {
   if (typeof r === 'string') return [`${sym} → ${r}`];
   const head = r.params?.length ? `${sym}(${r.params.join(', ')})` : sym;
-  return r.cases.map(c => `${c.left ? `${c.left} < ` : ''}${head}${c.right ? ` > ${c.right}` : ''}${c.condition ? ` : ${c.condition}` : ''} → ${c.successor}`);
+  return r.cases.map(c => `${c.left ? `${c.left} < ` : ''}${head}${c.right ? ` > ${c.right}` : ''}${c.condition ? ` : ${c.condition}` : ''}${c.probability ? ` : p = ${c.probability}` : ''} → ${c.successor || '(nothing)'}`);
 }

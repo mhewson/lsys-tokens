@@ -1,0 +1,26 @@
+{
+  "about": "A probability written as a number instead of a token.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "probability": "0.9",
+            "successor": "FFL"
+          },
+          {
+            "probability": "{lsystem.polystichum-munitum.probability.pinna-short}",
+            "successor": "FL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "must be one {token}"
+}

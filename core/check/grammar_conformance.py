@@ -15,6 +15,7 @@ from intake.grammar import expand, fmt, module_string
 
 HERE = Path(__file__).parent / "grammar"
 N = range(1, 5)
+SEEDS = (1, 2, 3)
 
 
 def lpy_words(text, env):
@@ -54,11 +55,13 @@ def lpy_show(word):
     return "".join(show(s, a) for s, a in word)
 
 
-def lpy_derive(src, n):
+def lpy_derive(src, n, seed=None):
     """The reader's derivation of L-Py source src, n steps -> [(symbol, args)]. Also used by check.lpy_run.
     Context productions (`left < X > right`) are matched as the file's `ignore:` line and docs/GRAMMAR.md say."""
     env = {"min": min, "max": max}
     lines = src.splitlines()
+    draws = set()  # symbols whose rule starts with `_u = _draw()` (#29)
+    helpers = re.search(r"# --- seeded draws.*?# --- end seeded draws", src, re.S)
     rules = {}  # sym -> [(param names, left, right, condition or None, successor)] in file order
     ignore = set()
     head = re.compile(r"(?:(\w)\(([^)]*)\) < )?(\w)\(([^)]*)\)(?: > (\w)\(([^)]*)\))?")
@@ -79,14 +82,18 @@ def lpy_derive(src, n):
                 k += 1
                 while k < len(lines) and lines[k].startswith("  "):
                     s = lines[k].strip()
-                    if s.startswith("produce "): out.append((*base, cond, s[8:]))
+                    if s == "_u = _draw()": draws.add(h[3])
+                    elif s == "produce" or s.startswith("produce "): out.append((*base, cond, s[8:]))
                     elif c := re.fullmatch(r"(?:if|elif) (.+):", s): cond = c[1]
                     elif s == "else:": cond = None
                     k += 1
                 continue
         k += 1
     word = lpy_words(axiom, env)
+    ns = {"SEED": env.get("SEED", 1) if seed is None else seed}
+    if helpers: exec(helpers[0], ns)  # the file's own generator, as L-Py would run it
     for _ in range(n):
+        if helpers: ns["StartEach"]()
         match, stack = {}, []
         for i, (sym, _a) in enumerate(word):
             if sym == "[": stack.append(i)
@@ -94,8 +101,9 @@ def lpy_derive(src, n):
         near = lambda i: lpy_neighbours(word, i, match, ignore)
         nxt = []
         for i, (sym, args) in enumerate(word):
+            u = ns["_draw"]() if sym in draws else None
             for ps, left, right, cond, succ in rules.get(sym, []):
-                local = env | dict(zip(ps, args))
+                local = env | dict(zip(ps, args)) | ({"_u": u} if u is not None else {})
                 nb = near(i) if left or right else (None, None)
                 ok = True
                 for spec, idx in ((left, nb[0]), (right, nb[1])):
@@ -128,12 +136,20 @@ def lpy_neighbours(word, i, match, ignore):
     return left, right
 
 
+def stochastic(g):
+    """The stochastic section as a grammar of its own: shared turns, the shared and its own tokens."""
+    s = g["stochastic"]
+    return {"tokens": g["tokens"] | s["tokens"], "turns": g["turns"], "axiom": s["axiom"], "rules": s["rules"]}
+
+
 def main():
     path = HERE / "conformance.json"
     g = json.load(open(path, encoding="utf-8"))
     ref = {str(n): module_string(expand(g["axiom"], g["rules"], n, g["tokens"])) for n in N}
     if "--write" in sys.argv:
         g["expected"] = ref
+        sg = stochastic(g)
+        g["stochastic"]["expected"] = {str(k): {str(n): module_string(expand(sg["axiom"], sg["rules"], n, sg["tokens"], seed=k)) for n in N} for k in SEEDS}
         path.write_text(json.dumps(g, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print("grammar-conformance: wrote expected"); return
     src = subprocess.run(["node", str(HERE / "lpy_emit.mjs")], capture_output=True, text=True, check=True).stdout
@@ -143,7 +159,16 @@ def main():
         lpy = lpy_expand(src, n)
         if ref[str(n)] != want: bad.append(f"reference n={n}: {ref[str(n)]} != expected {want}")
         if lpy != want: bad.append(f"L-Py n={n}: {lpy} != expected {want}")
-    print(f"grammar-conformance: reference and L-Py export at n=1..{max(N)}; {len(bad)} differences")
+    sg = stochastic(g)
+    src = subprocess.run(["node", str(HERE / "lpy_emit.mjs"), "stochastic"], capture_output=True, text=True, check=True).stdout
+    for k in SEEDS:
+        for n in N:
+            want = g["stochastic"]["expected"].get(str(k), {}).get(str(n))
+            ref = module_string(expand(sg["axiom"], sg["rules"], n, sg["tokens"], seed=k))
+            lpy = lpy_show(lpy_derive(src, n, k))
+            if ref != want: bad.append(f"stochastic reference seed={k} n={n}: {ref} != expected {want}")
+            if lpy != want: bad.append(f"stochastic L-Py seed={k} n={n}: {lpy} != expected {want}")
+    print(f"grammar-conformance: reference and L-Py export at n=1..{max(N)}, stochastic section at seeds {SEEDS}; {len(bad)} differences")
     for b in bad: print("  " + b)
     if bad: sys.exit(1)
 

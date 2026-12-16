@@ -1,0 +1,25 @@
+{
+  "about": "One alternative has a probability and one does not.",
+  "patch": [
+    {
+      "op": "set",
+      "id": "lsystem.polystichum-munitum.rules",
+      "path": "value.P",
+      "value": {
+        "params": [
+          "t"
+        ],
+        "cases": [
+          {
+            "probability": "{lsystem.polystichum-munitum.probability.pinna-full}",
+            "successor": "FFL"
+          },
+          {
+            "successor": "FL"
+          }
+        ]
+      }
+    }
+  ],
+  "error": "either every case has a probability or none does"
+}

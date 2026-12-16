@@ -9,3 +9,15 @@ const bad = Object.entries(g.expected).filter(([n, want]) => moduleString(expand
 for (const [n, want] of bad) console.log(`  n=${n}: ${moduleString(expand(g.axiom, g.rules, +n, tokens))} != expected ${want}`);
 console.log(`viewer grammar-conformance: n=${Object.keys(g.expected).join(',')}; ${bad.length} differences`);
 if (bad.length || !Object.keys(g.expected).length) process.exit(1);
+
+// Stochastic section (#29): the same grammar at seeds 1-3, with the shared turns and tokens.
+const sg = g.stochastic, st = id => { const v = id in sg.tokens ? sg.tokens[id] : g.tokens[id]; if (v === undefined) throw new Error(`unknown token {${id}}`); return v; };
+let badSeeded = 0;
+for (const [seed, byN] of Object.entries(sg.expected)) {
+  for (const [n, want] of Object.entries(byN)) {
+    const got = moduleString(expand(sg.axiom, sg.rules, +n, st, undefined, +seed));
+    if (got !== want) { badSeeded++; console.log(`  seed ${seed} n=${n}: ${got} != expected ${want}`); }
+  }
+}
+console.log(`viewer stochastic conformance: seeds ${Object.keys(sg.expected).join(',')}; ${badSeeded} differences`);
+if (badSeeded || !Object.keys(sg.expected).length) process.exit(1);

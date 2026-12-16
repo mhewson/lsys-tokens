@@ -123,5 +123,82 @@
   "2": "FFF[+BF]F[+B]A(2,4)[-C(1)][-C(0.25)[-F]]BFFD(1)N(2)F+M(6)[N(5)O(5)]N(3)[+O(2)]M(22)-N(7)",
   "3": "FFF[+BFF]F[+BF]LE(0.666667,-16,-1)[-C(0)[-F]][-L[-F]]BFFFD(1)N(3)F+M(11)[N(5)O(5)]N(3)[+O(2)]M(32)-N(7)",
   "4": "FFF[+BFFF]F[+BFF]L[+F]E(0.666667,-15,-2)[-L[-F]][-L[-F]]BFFFFD(1)N(3)F+O(3)[N(5)O(5)]N(3)[+O(2)]M(42)-N(7)"
+ },
+ "stochastic": {
+  "about": "Stochastic rules (#29, docs/GRAMMAR-STOCHASTIC.md): two stochastic rules (B with parameters and an empty alternative, C without), beside a conditional rule. Uses the tokens and turns above plus its own probabilities. `expected` is keyed by seed, then n.",
+  "tokens": {
+   "s.first": 0.5,
+   "s.second": 0.3,
+   "s.third": 0.2
+  },
+  "axiom": "A(0) C B(0)",
+  "rules": {
+   "A": {
+    "params": [
+     "i"
+    ],
+    "cases": [
+     {
+      "condition": "i < {c.limit}",
+      "successor": "F [+B(i)] A(i + 1)"
+     }
+    ]
+   },
+   "B": {
+    "params": [
+     "x"
+    ],
+    "cases": [
+     {
+      "probability": "{s.first}",
+      "successor": "F B(x + 1)"
+     },
+     {
+      "probability": "{s.second}",
+      "successor": "F L"
+     },
+     {
+      "probability": "{s.third}",
+      "successor": ""
+     }
+    ]
+   },
+   "C": {
+    "cases": [
+     {
+      "probability": "{s.first}",
+      "successor": "F C"
+     },
+     {
+      "probability": "{s.second}",
+      "successor": "+ C"
+     },
+     {
+      "probability": "{s.third}",
+      "successor": "C [- F]"
+     }
+    ]
+   }
+  },
+  "expected": {
+   "1": {
+    "1": "F[+B(0)]A(1)+CFL",
+    "2": "F[+FB(1)]F[+B(1)]A(2)++CFL",
+    "3": "F[+FFL]F[+FB(2)]F[+B(2)]A(3)++FCFL",
+    "4": "F[+FFL]F[+F]F[+FL]A(3)++FFCFL"
+   },
+   "2": {
+    "1": "F[+B(0)]A(1)+CFL",
+    "2": "F[+FL]F[+B(1)]A(2)+FCFL",
+    "3": "F[+FL]F[+FL]F[+B(2)]A(3)+F+CFL",
+    "4": "F[+FL]F[+FL]F[+FB(3)]A(3)+F+FCFL"
+   },
+   "3": {
+    "1": "F[+B(0)]A(1)+CFL",
+    "2": "F[+FL]F[+B(1)]A(2)++CFL",
+    "3": "F[+FL]F[+FB(2)]F[+B(2)]A(3)++FCFL",
+    "4": "F[+FL]F[+FFL]F[+FB(3)]A(3)++FFCFL"
+   }
+  }
  }
 }

@@ -17,6 +17,10 @@
 //                    clamp() is defined at the top of the file when used.
 //   conditions    -> `X(l, t) :` then `if cond: produce ...` / `elif` / `else`; no case holds -> no
 //                    produce, which L-Py treats as the rule not applying (the module stays), as ours.
+//   stochastic    -> a rule whose cases carry probabilities (#29, docs/GRAMMAR-STOCHASTIC.md) draws `_u = _draw()` and picks
+//                    by running total: `if _u < P1:`, `elif _u < P1 + P2:`, `else:`. SEED is a constant of the file and the
+//                    helper functions are written into it (counter-based, so L-Py's own random numbers are not used);
+//                    `def StartEach()` restarts the draw counter at every derivation step. Not yet run in real L-Py (#43, #100).
 // check/grammar_conformance.py expands the shared conformance grammar from this translation.
 // After writing each file, drawnCheck() derives it and the canonical grammar (viewer semantics) and
 // compares every drawn command (F and leaf lengths, turn angles); a mismatch fails the build (#45).
@@ -25,6 +29,44 @@ import { join } from 'node:path';
 import { refId } from '../lib.mjs';
 
 const constName = s => s.replace(/^angle\./, '').replace(/[^A-Za-z0-9]+/g, '_').toUpperCase();
+/** Seeded draws (docs/GRAMMAR-STOCHASTIC.md): the j-th number of derivation step `step` for `seed`, in [0, 1). Counter-based
+ *  (three 32-bit finalizer rounds), identical to core/intake/grammar.py, the viewer, and the helper written into each .lpy. */
+const fmix = h => { h ^= h >>> 16; h = Math.imul(h, 0x85EBCA6B); h ^= h >>> 13; h = Math.imul(h, 0xC2B2AE35); return (h ^ (h >>> 16)) >>> 0; };
+export function draw(seed, step, j) {
+  let h = fmix((seed + 0x9E3779B9) >>> 0);
+  h = fmix((h ^ (step + 1)) >>> 0);
+  h = fmix((h ^ (j + 1)) >>> 0);
+  return h / 4294967296;
+}
+/** The id inside a probability's `{token}`. */
+export function probabilityId(text, rule) {
+  const m = /^\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}$/.exec(String(text).trim());
+  if (!m) throw new Error(`plant-modelling: probability "${text}" of rule ${rule} must be one {token}`);
+  return m[1];
+}
+const SEED_HELPERS = [
+  '# --- seeded draws (docs/GRAMMAR-STOCHASTIC.md): the same generator as the viewer and the reference',
+  '_step = -1',
+  '_j = 0',
+  'def _fmix(h):',
+  '    h ^= h >> 16',
+  '    h = (h * 0x85EBCA6B) & 0xFFFFFFFF',
+  '    h ^= h >> 13',
+  '    h = (h * 0xC2B2AE35) & 0xFFFFFFFF',
+  '    return h ^ (h >> 16)',
+  'def StartEach():',
+  '    global _step, _j',
+  '    _step += 1',
+  '    _j = 0',
+  'def _draw():',
+  '    global _j',
+  '    h = _fmix((SEED + 0x9E3779B9) & 0xFFFFFFFF)',
+  '    h = _fmix(h ^ (_step + 1))',
+  '    h = _fmix(h ^ (_j + 1))',
+  '    _j += 1',
+  '    return h / 4294967296',
+  '# --- end seeded draws',
+];
 const TOKEN = /\{([a-z0-9_-]+(?:\.[a-z0-9_-]+)*)\}/g;
 
 /** Canonical rules value -> {sym: {params, cases}}; the old {"A": "F[+P]A"} form has no parameters. */
@@ -83,7 +125,7 @@ function translate(str, { base, turns, rewritten, expr }) {
  * L-Py file body for one grammar (no header comments). turns: sym -> {name, sign}; consts: [[NAME, value, comment]];
  * tokenName: token id -> constant name. Exported so check/grammar_conformance.py can expand the conformance grammar.
  */
-export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, tokenName, iterationsNote = '', shrinkNote = '' }) {
+export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, tokenName, iterationsNote = '', shrinkNote = '', seed = 1 }) {
   const R = normalizeRules(rules);
   const rewritten = new Set(Object.keys(R));
   let clamp = false;
@@ -92,10 +134,24 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
   const tr = (s, base) => translate(s, { base, turns, rewritten, expr });
   const ax = tr(axiom, '1');
   const prods = [];
-  let context = false;
+  let context = false, stochastic = false;
   for (const [sym, { params, cases }] of Object.entries(R)) {
     if (params.includes('l')) throw new Error(`plant-modelling: rule ${sym} uses 'l', which carries length in L-Py`);
     const head = `${sym}(${['l', ...params].join(', ')})`;
+    if (cases.some(c => c.probability !== undefined)) {
+      // stochastic (#29): one draw per module, alternatives chosen by running total of their probabilities
+      if (cases.some(c => c.probability === undefined || c.condition || c.left || c.right)) throw new Error(`plant-modelling: rule ${sym} mixes probabilities with conditions or context`);
+      stochastic = true;
+      prods.push(`${head} :`, '  _u = _draw()');
+      const total = [];
+      cases.forEach((c, i) => {
+        total.push(tokenName(probabilityId(c.probability, sym)));
+        prods.push(i === cases.length - 1 ? '  else:' : `  ${i === 0 ? 'if' : 'elif'} _u < ${total.join(' + ')}:`);
+        const succ = tr(c.successor, 'l');
+        prods.push(succ ? `    produce ${succ}` : '    produce');
+      });
+      continue;
+    }
     if (cases.some(c => c.left || c.right)) {
       // context (#30): one production per case, in order, each with its own pattern `left < X > right`; L-Py tries a
       // module's productions in order and a production that does not produce is not applied, as our first-match rule
@@ -123,7 +179,9 @@ export function lpyBody({ axiom, rules, iterations, shrink, turns, consts, token
   const L = [];
   for (const [name, value, note] of consts) L.push(`${name} = ${value}${note ? `  # ${note}` : ''}`);
   L.push(`SHRINK = ${shrink}${shrinkNote ? `  # ${shrinkNote}` : ''}`);
+  if (stochastic) L.push(`SEED = ${seed}  # build option: the seed of every random draw (docs/GRAMMAR-STOCHASTIC.md)`);
   if (clamp) L.push('', 'def clamp(x, lo, hi): return min(max(x, lo), hi)');
+  if (stochastic) L.push('', ...SEED_HELPERS);
   L.push('', `module ${[...rewritten].join(', ')}`, '', `Axiom: ${ax}`, '');
   if (context) L.push(`ignore: ${['F', '~l', ...Object.keys(turns)].join(' ')}`, '');
   L.push(`derivation length: ${iterations}${iterationsNote ? `  # ${iterationsNote}` : ''}`, 'production:', '', ...prods, '', 'endlsystem');
@@ -199,22 +257,25 @@ function neighbours(word, i, match, ignored) {
 /** Rewrite a word list `steps` times, each module from the previous word (context included). rules: sym -> {params,
  *  cases: [{test(scope), successor(scope), params?, left?, right?}]}; a case's params override the rule's, and left /
  *  right are {sym, names} context modules whose arguments bind to names. */
-function derive(word, rules, steps, ignored) {
+function derive(word, rules, steps, ignored, seed = 1) {
   for (let n = 0; n < steps; n++) {
     const match = brackets(word);
+    let j = 0; // draws made in this step: one per module of a stochastic rule (r.draws), in word order
     word = word.flatMap((m, i) => {
       const r = rules[m.sym];
       if (!r) return [m];
       let nb = null;
+      const u = r.draws ? draw(seed, n, j++) : undefined;
       for (const c of r.cases) {
-        const env = Object.fromEntries((c.params ?? r.params).map((p, j) => [p, m.args[j]]));
+        const env = Object.fromEntries((c.params ?? r.params).map((p, k) => [p, m.args[k]]));
+        if (r.draws) env._u = u;
         let ok = true;
         for (const [side, k] of [[c.left, 0], [c.right, 1]]) {
           if (!side || !ok) continue;
           nb ??= neighbours(word, i, match, ignored);
           const o = nb[k] === null ? null : word[nb[k]];
           if (!o || o.sym !== side.sym || o.args.length !== side.names.length) ok = false;
-          else side.names.forEach((nm, j) => { env[nm] = o.args[j]; });
+          else side.names.forEach((nm, q) => { env[nm] = o.args[q]; });
         }
         if (ok && c.test(env)) return c.successor(env);
       }
@@ -225,20 +286,29 @@ function derive(word, rules, steps, ignored) {
 }
 
 /** Canonical grammar -> drawn commands, as the web viewer draws them: ' multiplies length by shrink, [ ] scope it. */
-function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens) {
+function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens, seed) {
   const R = normalizeRules(rules);
   const ev = (e, env) => evaluate(e.replace(TOKEN, (_, id) => `T${Object.keys(tokens).indexOf(id)}`),
     n => (n in env ? env[n] : /^T\d+$/.test(n) ? Object.values(tokens)[+n.slice(1)] : undefined));
   const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.args.map(a => ev(a, env)) }));
   const ctx = (t, sym) => (t ? contextModule(t, sym) : undefined);
-  const compiled = Object.fromEntries(Object.entries(R).map(([sym, { params, cases }]) => [sym, {
-    params, cases: cases.map(c => ({
-      test: env => !c.condition || ev(c.condition, env) === true, successor: env => mods(c.successor, env),
-      left: ctx(c.left, sym), right: ctx(c.right, sym),
-    })),
-  }]));
+  const compiled = Object.fromEntries(Object.entries(R).map(([sym, { params, cases }]) => {
+    if (cases[0].probability === undefined) return [sym, {
+      params, cases: cases.map(c => ({
+        test: env => !c.condition || ev(c.condition, env) === true, successor: env => mods(c.successor, env),
+        left: ctx(c.left, sym), right: ctx(c.right, sym),
+      })),
+    }];
+    // stochastic (#29): the draw is `_u`; an alternative is chosen when `_u` is below the running total of probabilities
+    let total = 0;
+    return [sym, { params, draws: true, cases: cases.map((c, i) => {
+      total += tokens[probabilityId(c.probability, sym)];
+      const upto = total;
+      return { test: env => i === cases.length - 1 || env._u < upto, successor: env => mods(c.successor, env) };
+    }) }];
+  }));
   const out = []; const stack = []; let len = 1;
-  for (const { sym } of derive(mods(axiom, {}), compiled, steps, sym => "FL'".includes(sym) || !/^[A-Za-z0-9]$/.test(sym))) {
+  for (const { sym } of derive(mods(axiom, {}), compiled, steps, sym => "FL'".includes(sym) || !/^[A-Za-z0-9]$/.test(sym), seed)) {
     if (sym === '[') stack.push(len); else if (sym === ']') len = stack.pop();
     else if (sym === "'") len *= shrink;
     else if (sym === 'F' || sym === 'L') out.push([sym, len]);
@@ -248,7 +318,7 @@ function canonicalDrawn({ axiom, rules, shrink, turns }, steps, tokens) {
 }
 
 /** Generated L-Py text -> drawn commands, read back from the file (its constants, axiom and productions). */
-function lpyDrawn(text, steps) {
+function lpyDrawn(text, steps, seed) {
   const consts = Object.fromEntries([...text.matchAll(/^([A-Z][A-Z0-9_]*) = (-?[\d.]+)/gm)].map(([, n, v]) => [n, Number(v)]));
   const ev = (e, env) => evaluate(e, n => (n in env ? env[n] : consts[n]));
   const mods = (s, env) => words(s).map(w => ({ sym: w.sym, args: w.sym === '+' || w.sym === '-' ? w.args : w.args.map(a => ev(a, env)) }));
@@ -265,10 +335,11 @@ function lpyDrawn(text, steps) {
     if (m[8] !== undefined) { const s = m[8]; r.cases.push({ ...base, test: () => true, successor: env => mods(s, env) }); continue; }
     for (let cond = null; i + 1 < prod.length && /^\s/.test(prod[i + 1]); i++) {
       const l = prod[i + 1].trim(); let k;
-      if ((k = l.match(/^(?:if|elif) (.*):$/))) cond = k[1];
+      if (l === '_u = _draw()') r.draws = true;
+      else if ((k = l.match(/^(?:if|elif) (.*):$/))) cond = k[1];
       else if (l === 'else:') cond = null;
-      else if ((k = l.match(/^produce (.*)$/))) {
-        const c = cond, s = k[1];
+      else if ((k = l.match(/^produce(?: (.*))?$/))) {
+        const c = cond, s = k[1] ?? '';
         r.cases.push({ ...base, test: env => c === null || ev(c, env) === true, successor: env => mods(s, env) });
       }
     }
@@ -276,7 +347,7 @@ function lpyDrawn(text, steps) {
   const ignore = new Set((text.match(/^ignore: (.*)$/m)?.[1] ?? '').split(' ').filter(Boolean));
   const axiom = mods(text.match(/^Axiom: (.*)$/m)[1], {});
   const out = [];
-  for (const { sym, args } of derive(axiom, rules, steps, sym => ignore.has(sym))) {
+  for (const { sym, args } of derive(axiom, rules, steps, sym => ignore.has(sym), seed ?? consts.SEED ?? 1)) {
     if (sym === 'F' || sym === '~l') out.push([sym === 'F' ? 'F' : 'L', args[0]]);
     else if (sym === '+' || sym === '-') out.push(['turn', (sym === '+' ? 1 : -1) * consts[args[0]]]);
   }
@@ -285,14 +356,20 @@ function lpyDrawn(text, steps) {
 
 /** Derive both forms the full derivation length and compare every drawn command; throws on a mismatch. */
 export function drawnCheck(species, grammar, lpyText, tokens) {
-  const a = canonicalDrawn(grammar, grammar.iterations, tokens), b = lpyDrawn(lpyText, grammar.iterations);
-  const close = (x, y) => Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(x));
-  const bad = a.length !== b.length ? a.length : a.findIndex(([s, v], i) => s !== b[i][0] || !close(v, b[i][1]));
-  if (bad !== -1) {
-    throw new Error(`plant-modelling: ${species}.lpy draws differently from canonical at command ${bad} ` +
-      `(canonical ${JSON.stringify(a[bad] ?? 'end')}, L-Py ${JSON.stringify(b[bad] ?? 'end')}; ${a.length} vs ${b.length} commands)`);
+  // a stochastic grammar is compared at seeds 1-3, the file's own SEED standing in for each (#29)
+  const stochastic = Object.values(normalizeRules(grammar.rules)).some(r => r.cases[0].probability !== undefined);
+  let commands = 0;
+  for (const seed of stochastic ? [1, 2, 3] : [undefined]) {
+    const a = canonicalDrawn(grammar, grammar.iterations, tokens, seed ?? 1), b = lpyDrawn(lpyText, grammar.iterations, seed);
+    const close = (x, y) => Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(x));
+    const bad = a.length !== b.length ? a.length : a.findIndex(([s, v], i) => s !== b[i][0] || !close(v, b[i][1]));
+    if (bad !== -1) {
+      throw new Error(`plant-modelling: ${species}.lpy draws differently from canonical${stochastic ? ` at seed ${seed}` : ''} at command ${bad} ` +
+        `(canonical ${JSON.stringify(a[bad] ?? 'end')}, L-Py ${JSON.stringify(b[bad] ?? 'end')}; ${a.length} vs ${b.length} commands)`);
+    }
+    commands = a.length;
   }
-  return a.length;
+  return commands;
 }
 
 function grammarFile(species, p, byId) {

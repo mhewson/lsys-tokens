@@ -14,6 +14,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [ARCHITECTURE.md](ARCHITECTURE.md) | changing a stage, a source, the contract with consumers, or the run order | ~5 KB |
 | [SCHEMA.md](SCHEMA.md) | changing the record shape, a kind, a validator rule, or descriptors | ~8 KB |
 | [GRAMMAR.md](GRAMMAR.md) | writing or changing an L-system grammar, the expression language, or a grammar evaluator (viewer, L-Py export) | ~6 KB |
+| [GRAMMAR-STOCHASTIC.md](GRAMMAR-STOCHASTIC.md) | writing or changing stochastic rules (`probability` on a case), the seeded generator, or an evaluator's draws | ~4 KB |
 | [GRAMMAR-CONTEXT.md](GRAMMAR-CONTEXT.md) | writing or changing context-sensitive rules (`left` / `right` on a case), or an evaluator's neighbour matching | ~4 KB |
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, the landmark protocol, TPS files, how values are computed and aggregated | ~5 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
@@ -24,7 +25,7 @@ Sizes are rough and checked by `npm run context-check`; update them when a doc g
 | [START-HERE.md](START-HERE.md) | writing or checking the plain-language page for researchers who are not developers (persona 7): counts, downloads, licence, citation; update its numbers when data changes | ~5 KB |
 | [RELEASING.md](RELEASING.md) | cutting a release, Zenodo archiving, wiring the DOI into CITATION.cff, README and START-HERE (owner steps marked) | ~2 KB |
 | [LICENCES.md](LICENCES.md) | choosing or checking a licence, or reusing a record whose source licence matters (what is CC BY 4.0, what is not) | ~4 KB |
-| [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~26 KB |
+| [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~39 KB |
 
 ## Conventions
 - Decisions are append-only and numbered in order. A decision that is replaced stays, with a line "Superseded by NNNN" under its title.

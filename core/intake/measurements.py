@@ -17,6 +17,7 @@ from .common import SOURCES, http_get, manifest, now, record, ref, write_manifes
 NAME, API = "measurements", "https://api.gbif.org/v1/"
 SPECIES = "Polystichum munitum"
 DOUGLAS_FIR = "Pseudotsuga menziesii"
+BRACKEN = "Pteridium aquilinum"
 BASES, LICENCES, SAMPLE = ("PRESERVED_SPECIMEN", "HUMAN_OBSERVATION"), ("CC0_1_0", "CC_BY_4_0"), 15
 # The native range, sampled as a grid so no one region fills the pool (#39): the coast split into latitude bands,
 # plus the inland (Idaho, Montana, interior BC wet belt) east of INLAND. Garden escapes elsewhere fall outside.
@@ -29,14 +30,19 @@ CELLS = (("coast-30-40", "30,40", f"-170,{INLAND}"), ("coast-40-46", "40,46", f"
 # still stand, and the seeded order lets the range-wide candidates slot in around them.
 EARLIER = ("candidates_preserved_specimen.json", "candidates_human_observation.json")
 OPEN = ("creativecommons.org/publicdomain/zero/1.0", "creativecommons.org/licenses/by/4.0")
-# quantity -> the species it is measured on (#51, #72). A quantity belongs to one species, so an annotation names only
-# the quantity, and the species, taxon and parameter id follow from it.
-SUBJECTS = {"frond-spread": SPECIES, "pinna-insertion": SPECIES, "branch-insertion": DOUGLAS_FIR}
-QUANTITIES = tuple(SUBJECTS)
+# What is measured on which species (#51, #72): (species, quantity). A quantity is a protocol, so two species can share
+# one (sword fern and bracken both measure pinna-insertion). An annotation names its quantity and image, and the
+# species follows from the image's occurrence; the parameter id is lsystem.<species>.angle.<quantity>.
+TARGETS = ((SPECIES, "frond-spread"), (SPECIES, "pinna-insertion"), (DOUGLAS_FIR, "branch-insertion"),
+           (BRACKEN, "pinna-insertion"))
+QUANTITIES = tuple(dict.fromkeys(q for _, q in TARGETS))
 # Douglas-fir pool (#51): living trees only (a pressed branch is flattened and its angle is not the tree's), the native
 # range split at the Cascade crest into two cells, newest-first order of GBIF's default listing, SAMPLE_FIR per cell.
 FIR_CELLS = (("west", "30,62", "-170,-119.5"), ("east", "30,62", "-119.5,-105"))
 SAMPLE_FIR = 30
+# Bracken pool (#51): living plants and pressed specimens (a pinna on a sheet lies flat), the same two cells.
+BRACKEN_CELLS = (("west", "30,62", "-170,-119.5"), ("east", "30,62", "-119.5,-105"))
+SAMPLE_BRACKEN = 20
 MIN_IMAGES = 5  # a measured parameter turns active only from this many counted images (owner's choice, #22)
 
 
@@ -49,6 +55,7 @@ def fetch(only=None):
     `only` (a tuple of species names) fetches just those pools, leaving the frozen snapshots of the others as they are."""
     d, files = SOURCES / NAME, list(manifest(NAME)["files"]) if only else list(EARLIER)
     q0 = manifest(NAME)["query"] if only else {}
+    only = tuple(only) if only else None
     def pool_file(f, taxon, extra, basis, sample):
         q = urllib.parse.urlencode([("taxonKey", taxon), ("mediaType", "StillImage"), ("hasCoordinate", "true")] + extra +
                                    [("basisOfRecord", basis), ("limit", sample)] + [("license", l) for l in LICENCES])
@@ -67,6 +74,12 @@ def fetch(only=None):
         for cell, lat, lon in FIR_CELLS:
             pool_file(f"candidates_{slug(DOUGLAS_FIR)}_human_observation_{cell}.json", k,
                       [("decimalLatitude", lat), ("decimalLongitude", lon)], "HUMAN_OBSERVATION", SAMPLE_FIR)
+    if not only or BRACKEN in only:
+        k = key(BRACKEN)
+        for basis in BASES:
+            for cell, lat, lon in BRACKEN_CELLS:
+                pool_file(f"candidates_{slug(BRACKEN)}_{basis.lower()}_{cell}.json", k,
+                          [("decimalLatitude", lat), ("decimalLongitude", lon)], basis, SAMPLE_BRACKEN)
     files = [f for f in files if f.startswith("candidates_")] + ["selection.json", "rejections.json", "annotations.json"]
     q = {"species": SPECIES, "mediaType": "StillImage", "hasCoordinate": True,
          "license": list(LICENCES), "basisOfRecord": list(BASES), "sample": SAMPLE,
@@ -74,8 +87,13 @@ def fetch(only=None):
          "earlier": {"files": list(EARLIER), "stateProvince": "Washington", "sample": 10, "retrieved": "2026-12-11T01:29:32Z"},
          "douglasFir": {"species": DOUGLAS_FIR, "basisOfRecord": ["HUMAN_OBSERVATION"], "sample": SAMPLE_FIR,
                         "cells": [{"cell": c, "decimalLatitude": la, "decimalLongitude": lo} for c, la, lo in FIR_CELLS],
-                        "retrieved": now()}}
-    if only and SPECIES not in only: q = q0 | {"douglasFir": q["douglasFir"]}
+                        "retrieved": now()},
+         "bracken": {"species": BRACKEN, "basisOfRecord": list(BASES), "sample": SAMPLE_BRACKEN,
+                     "cells": [{"cell": c, "decimalLatitude": la, "decimalLongitude": lo} for c, la, lo in BRACKEN_CELLS],
+                     "retrieved": now()}}
+    if only:  # keep the frozen entries of the pools not fetched now
+        q = {k: v for k, v in q0.items()} | {k: q[k] for k, sp in (("douglasFir", DOUGLAS_FIR), ("bracken", BRACKEN)) if sp in only} | (
+            {k: q[k] for k in ("species", "mediaType", "hasCoordinate", "license", "basisOfRecord", "sample", "cells", "earlier")} if SPECIES in only else {})
     write_manifest(NAME, url=API, iss="GBIF (media metadata); landmarks placed by the annotators named in annotations.json",
                    version="GBIF occurrence index", retrieved=manifest(NAME)["retrieved"] if only and SPECIES not in only else now(),
                    files=files, query=q)
@@ -120,9 +138,9 @@ def select():
     rejected = {(r["quantity"], r["image"]): r["reason"] for r in load("rejections.json")["rejected"]}
     annotated = {(a["quantity"], a["image"]) for a in load("annotations.json")["annotations"]}
     out = {}
-    for q in QUANTITIES:
+    for sp, q in TARGETS:
         rows, used, stopped = [], set(), False
-        mine = {i: c for i, c in imgs.items() if c["occurrence"].get("species") == SUBJECTS[q]}
+        mine = {i: c for i, c in imgs.items() if c["occurrence"].get("species") == sp}
         for img in order(mine, sel["seed"], q):
             why = auto_reason(img, mine[img], q, sel["refuses"], used)
             if why: rows.append((img, "rejected", why))
@@ -131,14 +149,14 @@ def select():
                 rows.append((img, "counted", "")); used.add(str(mine[img]["occurrence"]["key"]))
             else:
                 stopped = True; rows.append((img, "unscreened", "annotated, but an earlier image is unscreened" if (q, img) in annotated else ""))
-        out[q] = rows
+        out[(sp, q)] = rows
     return out
 
 
 def report():
     """python3 -m intake select: the screening queue, so an annotator knows which image is next."""
-    for q, rows in select().items():
-        print(f"{q}: {sum(s == 'counted' for _, s, _ in rows)} counted (need {MIN_IMAGES})")
+    for (sp, q), rows in select().items():
+        print(f"{sp} {q}: {sum(s == 'counted' for _, s, _ in rows)} counted (need {MIN_IMAGES})")
         for i, (img, s, why) in enumerate(rows, 1):
             print(f"  {i:2} {s:10} {img}" + (f"  ({why})" if why else ""))
 
@@ -147,7 +165,7 @@ def normalize():
     """-> measurement records, plus {parameter id: [measurement records]} for derive().
     Every value is computed here from landmarks; a protocol error stops normalize."""
     m, imgs, sel = manifest(NAME), pool(), select()
-    counted = {(q, img) for q, rows in sel.items() for img, s, _ in rows if s == "counted"}
+    counted = {(q, img) for (_, q), rows in sel.items() for img, s, _ in rows if s == "counted"}
     out, by_param = [], {}
     for a in load("annotations.json")["annotations"]:
         c = imgs.get(a["image"])
@@ -156,7 +174,9 @@ def normalize():
         try: got = angles.compute(a["quantity"], lm)
         except angles.ProtocolError as e: raise SystemExit(f"{a['file']}: {e}")
         o, media = c["occurrence"], c["media"]
-        sp = slug(SUBJECTS[a["quantity"]])
+        species = c["occurrence"].get("species") or ""
+        if (species, a["quantity"]) not in TARGETS: raise SystemExit(f"annotations.json {a['file']}: {a['quantity']} is not measured on {species!r}")
+        sp = slug(species)
         stem = a["file"].rsplit("/", 1)[-1].removesuffix(".tps")
         param = f"lsystem.{sp}.angle.{a['quantity']}"
         r = record(f"measurement.{sp}.{a['quantity']}.{stem}", f"{a['quantity']} {stem}", "measurement",
@@ -175,7 +195,7 @@ def normalize():
         if r["context"]["counted"]: by_param.setdefault(param, []).append(r)
         # the measured occurrence itself, from the same snapshot, so the Darwin Core MeasurementOrFact rows have a core row
         if not any(x["id"] == f"occurrence.gbif-{o['key']}" for x in out):
-            out.append(gbif.occurrence(o, "taxon." + sp, o.get("species") or SUBJECTS[a["quantity"]], o["speciesKey"], m["retrieved"]))
+            out.append(gbif.occurrence(o, "taxon." + sp, species, o["speciesKey"], m["retrieved"]))
     return out, by_param
 
 

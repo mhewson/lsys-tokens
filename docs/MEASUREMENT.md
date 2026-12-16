@@ -2,7 +2,7 @@
 
 How a measured angle is made, from a GBIF query to a canonical parameter (#22). Only screening and landmark placement are human (or model) work; selection, computation and aggregation are code in `core/intake/` and are re-run by `npm run all`. Why it is built this way: [DECISIONS.md](DECISIONS.md) 0011 and 0022.
 
-Protocol version: **1**. An annotation names the version it followed (`annotations.json`, `protocol`); a change to what is placed or where gets a new version.
+Protocol version: **1** (unchanged by #51, which placed no landmarks). An annotation names the version it followed (`annotations.json`, `protocol`); a change to what is placed or where gets a new version.
 
 ## 1. Select
 - **Pool:** the still images in `core/sources/measurements/candidates_*.json`, a fixed GBIF query (`source.json` → `query`): georeferenced, openly licensed images from across the native range, sampled as a grid of coastal latitude bands plus the inland range so no one region fills the pool (#39), alongside the frozen Washington-only v0.6 pool.
@@ -44,3 +44,6 @@ One rule, `angles.aggregate`: the median of each image's annotations, then the m
 
 ## 6. Agreement
 An image may be annotated by more than one annotator (one file each). Where any image has more than one annotation, the parameter's `context.agreement` gives how many such images there are and the median and largest range between annotators.
+
+## 7. Other species
+`measurements.TARGETS` lists (species, quantity) pairs; a quantity is a protocol that two species may share. Bracken and Douglas-fir angles are not measured yet, and why is in [MEASUREMENT-SPECIES.md](MEASUREMENT-SPECIES.md) (#51).

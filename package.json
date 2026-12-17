@@ -21,6 +21,7 @@
     "check": "npm run check -w core",
     "conformance": "npm run conformance -w core",
     "all": "npm run context-check && npm run check:contract && npm run all -w core && npm run test -w apps/viewer",
+    "dev": "node scripts/dev.mjs",
     "viewer:dev": "npm run dev -w apps/viewer",
     "viewer:build": "npm run build -w apps/viewer",
     "context-check": "python3 core/check/context_check.py",
@@ -29,5 +30,8 @@
     "check:images": "npm run check:images -w core",
     "check:datapackage": "npm run check:datapackage -w core",
     "check:schema-version": "node scripts/check-schema-version.mjs"
+  },
+  "devDependencies": {
+    "marked": "^18.4.2"
   }
 }

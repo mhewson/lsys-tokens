@@ -12,7 +12,8 @@ From the repo root:
 
 ```
 npm install            # once
-npm run viewer:dev     # dev server
+npm run dev            # viewer at / plus the rendered docs at /docs/ (scripts/dev.mjs)
+npm run viewer:dev     # viewer dev server alone
 npm run viewer:build   # typecheck + build to apps/viewer/dist/ (not committed)
 ```
 

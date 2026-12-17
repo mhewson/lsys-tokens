@@ -40,7 +40,7 @@ flowchart LR
 | check that context files and the router match the repo | `npm run context-check` |
 | run the L-Py export in real L-Py (needs `openalea.lpy` from conda-forge; see `core/check/lpy_run.py`) | `npm run check:lpy` |
 | check that every measured image is still the file that was measured (downloads them all; ask the owner) | `npm run check:images` |
-| see the plants | `npm run viewer:dev` and open the URL it prints (or `npm run viewer:build` → `apps/viewer/dist/`) |
+| see plants and docs | `npm run dev` (viewer `/`, docs `/docs/`; plants only: `viewer:dev`; static: `viewer:build`) |
 
 Needs Python 3.9+ (standard library only) and Node 20.6+ (`npm install` once at the root).
 

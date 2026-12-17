@@ -20,7 +20,7 @@ Sizes are rough (`npm run context-check`).
 | [GRAMMAR-CONTEXT.md](GRAMMAR-CONTEXT.md) | writing or changing context-sensitive rules (`left` / `right` on a case), or an evaluator's neighbour matching | ~4 KB |
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, landmarks, TPS files, aggregation | ~7 KB |
 | [MEASUREMENT-SPECIES.md](MEASUREMENT-SPECIES.md) | why bracken and Douglas-fir angles are unmeasured (#51) | ~3 KB |
-| [PHOTO-BRIEF.md](PHOTO-BRIEF.md) | asking for purpose-made photos when no pool image passes (#156) | ~3 KB |
+| [PHOTO-BRIEF.md](PHOTO-BRIEF.md) | asking for purpose-made photos, or screening found iNaturalist photos, when no pool image passes (#156) | ~8 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
 | [DECISIONS.md](DECISIONS.md) | asking why something is as it is; append when a choice would surprise a reader | ~48 KB |
 | [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~19 KB |

@@ -18,6 +18,11 @@ def term_sources(terms):
              "label": t["label"], "match": t["match"]} for t in terms]
 
 
+def unit_term(u):
+    """A `units` entry (NERC P06 id, label; match defaults to exact) -> the quality's or environment record's `unitTerm`."""
+    return {"system": "NERC-P06", "id": u["id"], "iri": f"http://vocab.nerc.ac.uk/collection/P06/current/{u['id']}/", "label": u["label"], "match": u.get("match", "skos:exactMatch")}
+
+
 def semantic(Q):
     """qualities.json -> quality records and state records (the shared values)."""
     meta = dict(iss=Q["iss"], iat=Q["authored"], status="unverified")
@@ -26,7 +31,7 @@ def semantic(Q):
         terms = q["terms"]
         out.append(record(f"quality.{qid}", q["label"], "quality", value=terms[0]["id"] if terms else None,
             vtype="ontology-term" if terms else None, definition=q["definition"], sources=term_sources(terms),
-            context={"unit": q["unit"], "scale": q["scale"]} | ({"unitTerm": {"system": "NERC-P06", "id": Q["units"][q["unit"]]["iri"].rstrip("/").rsplit("/", 1)[1]} | Q["units"][q["unit"]]} if q["unit"] in Q.get("units", {}) else {}) | ({"note": q["note"]} if q.get("note") else {}), **meta))
+            context={"unit": q["unit"], "scale": q["scale"]} | ({"unitTerm": unit_term(Q["units"][q["unit"]])} if q["unit"] in Q.get("units", {}) else {}) | ({"note": q["note"]} if q.get("note") else {}), **meta))
     for qid, scale in Q["states"].items():
         if qid == "about": continue
         if qid not in Q["qualities"]: raise SystemExit(f"hand: states for unknown quality {qid}")

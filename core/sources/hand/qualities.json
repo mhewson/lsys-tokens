@@ -1,9 +1,9 @@
 {
- "about": "Semantic layer (#54 part 1 inventory, wired in by #55): the botanical qualities our grammars and parameters use, each mapped to ontology terms (PATO, Plant Trait Ontology TO, Flora Phenotype Ontology FLOPO) looked up in OLS on 2026-12-11, and the named states of the qualities that have them. normalize turns each quality into a `quality` record and each state into a `state` record. Hand judgement, so everything is unverified. `terms[].match` is SKOS from our quality or state to the ontology term. `usedBy` lists the numeric parameters of each quality; descriptors (lsystem.json) reach their quality through the state they name.",
+ "about": "Semantic layer (#54 part 1 inventory, wired in by #55): the botanical qualities our grammars and parameters use, each mapped to ontology terms (PATO, Plant Trait Ontology TO, Flora Phenotype Ontology FLOPO) looked up in OLS on 2026-12-11, and their named states. normalize turns each into a `quality` or `state` record. Hand judgement: all unverified. `terms[].match` is SKOS from our quality or state to the ontology term. `usedBy` lists each quality's numeric parameters; descriptors (lsystem.json) reach it through the state they name.",
  "iss": "hand-mapping",
  "authored": "2026-12-11",
  "status": "unverified",
- "units": {"deg": {"iri": "http://vocab.nerc.ac.uk/collection/P06/current/UAAA/", "label": "Degrees", "match": "skos:exactMatch"}},
+ "units": {"deg": {"id": "UAAA", "label": "Degrees"}, "Cel": {"id": "UPAA", "label": "Degrees Celsius"}, "mm": {"id": "UXMM", "label": "Millimetres"}, "pH": {"id": "UUPH", "label": "pH units"}},
  "qualities": {
   "insertion-angle": {
    "label": "insertion angle",

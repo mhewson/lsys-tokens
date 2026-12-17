@@ -42,6 +42,13 @@
      -132.040532
     ],
     "coordinateUncertaintyInMeters": 2500.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UPAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UPAA/",
+     "label": "Degrees Celsius",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      52.800003,
      -132.0
@@ -92,6 +99,13 @@
      -132.040532
     ],
     "coordinateUncertaintyInMeters": 2500.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UXMM",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UXMM/",
+     "label": "Millimetres",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      52.800003,
      -132.0
@@ -142,6 +156,13 @@
      -132.040532
     ],
     "coordinateUncertaintyInMeters": 2500.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -186,6 +207,13 @@
      -117.04413
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UPAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UPAA/",
+     "label": "Degrees Celsius",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      47.600006,
      -117.0
@@ -236,6 +264,13 @@
      -117.04413
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UXMM",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UXMM/",
+     "label": "Millimetres",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      47.600006,
      -117.0
@@ -286,6 +321,13 @@
      -117.04413
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -330,6 +372,13 @@
      -121.423
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UPAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UPAA/",
+     "label": "Degrees Celsius",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      47.40001,
      -121.399994
@@ -380,6 +429,13 @@
      -121.423
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UXMM",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UXMM/",
+     "label": "Millimetres",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      47.40001,
      -121.399994
@@ -430,6 +486,13 @@
      -121.423
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -474,6 +537,13 @@
      -125.14458
     ],
     "coordinateUncertaintyInMeters": 4000.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UPAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UPAA/",
+     "label": "Degrees Celsius",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      49.90001,
      -125.2
@@ -524,6 +594,13 @@
      -125.14458
     ],
     "coordinateUncertaintyInMeters": 4000.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UXMM",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UXMM/",
+     "label": "Millimetres",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      49.90001,
      -125.2
@@ -574,6 +651,13 @@
      -125.14458
     ],
     "coordinateUncertaintyInMeters": 4000.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -618,6 +702,13 @@
      -130.341363
     ],
     "coordinateUncertaintyInMeters": 8.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UPAA",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UPAA/",
+     "label": "Degrees Celsius",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      54.300003,
      -130.3
@@ -668,6 +759,13 @@
      -130.341363
     ],
     "coordinateUncertaintyInMeters": 8.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UXMM",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UXMM/",
+     "label": "Millimetres",
+     "match": "skos:exactMatch"
+    },
     "cell": [
      54.300003,
      -130.3
@@ -718,6 +816,13 @@
      -130.341363
     ],
     "coordinateUncertaintyInMeters": 8.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -762,6 +867,13 @@
      -123.00392
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -806,6 +918,13 @@
      -122.328944
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -850,6 +969,13 @@
      -123.353692
     ],
     "coordinateUncertaintyInMeters": 4.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -894,6 +1020,13 @@
      -122.325592
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -939,6 +1072,13 @@
      -122.453214
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -983,6 +1123,13 @@
      -122.653408
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -1027,6 +1174,13 @@
      -123.900445
     ],
     "coordinateUncertaintyInMeters": 4.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -1071,6 +1225,13 @@
      -123.019989
     ],
     "coordinateUncertaintyInMeters": 4.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -1115,6 +1276,13 @@
      -117.44355
     ],
     "coordinateUncertaintyInMeters": 14.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -1159,6 +1327,13 @@
      -123.275803
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -1203,6 +1378,13 @@
      -118.040745
     ],
     "coordinateUncertaintyInMeters": null,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   },
@@ -1247,6 +1429,13 @@
      -128.570286
     ],
     "coordinateUncertaintyInMeters": 6.0,
+    "unitTerm": {
+     "system": "NERC-P06",
+     "id": "UUPH",
+     "iri": "http://vocab.nerc.ac.uk/collection/P06/current/UUPH/",
+     "label": "pH units",
+     "match": "skos:exactMatch"
+    },
     "depth": "0-30 cm"
    }
   }

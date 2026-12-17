@@ -11,11 +11,24 @@ const COLS = ['id', 'label', 'kind', 'value', 'type', 'status', 'iss', 'iat', 'r
 // Spread and uncertainty (#40) as their own columns, so a spreadsheet need not parse the context JSON.
 const EXTRA = {
   measurement: ['unit', 'uncertainty', 'uncertainty_method'],
-  parameter: ['unit', 'n', 'min', 'max', 'q1', 'q3', 'iqr'],
+  parameter: ['unit', 'basis', 'n', 'uncertainty', 'uncertainty_method', 'min', 'max', 'q1', 'q3', 'iqr'],
+  prediction: ['basis', 'uncertainty', 'uncertainty_method'],
+};
+// How much to trust a value (#116, decision 0058): derived from fields already stored, so no record shape changes.
+// A parameter is measured (active: >= 5 images), provisional (some images, unverified) or hand-set (n = 0).
+// Its uncertainty is half the IQR of the per-image medians (0025's method, one level up), only from 5 images; below
+// that the reason is written in the method column instead of a blank. A prediction's is the model's residual SE.
+const trust = r => {
+  if (r.kind === 'prediction') return { basis: 'predicted', uncertainty: r.context.model?.fit?.RSE, uncertainty_method: 'model-residual-se' };
+  if (r.kind !== 'parameter') return {};
+  const n = r.context.n ?? 0;
+  const basis = r.status === 'active' ? 'measured' : n > 0 ? 'provisional' : 'hand-set';
+  if (n >= 5 && r.context.iqr !== undefined) return { basis, n, uncertainty: Math.round(r.context.iqr / 2 * 100) / 100, uncertainty_method: 'half-iqr-of-image-medians' };
+  return { basis, n, uncertainty: '', uncertainty_method: n === 0 ? 'none: n=0' : `none: n=${n}, fewer than 5 images` };
 };
 const extra = r => ({ unit: r.context.unit, uncertainty: r.context.uncertainty?.value,
   uncertainty_method: r.context.uncertainty?.method,
-  ...Object.fromEntries(['n', 'min', 'max', 'q1', 'q3', 'iqr'].map(k => [k, r.context[k]])) });
+  ...Object.fromEntries(['min', 'max', 'q1', 'q3', 'iqr'].map(k => [k, r.context[k]])), ...trust(r) });
 
 // Licence and citation that travel with the CSVs (#123). Version read from CITATION.cff so it never drifts.
 const cff = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '../../../CITATION.cff'), 'utf8');
@@ -42,7 +55,7 @@ Reading the tables
 export default {
   id: 'tables',
   audience: 'Data analysis (R, pandas, spreadsheets, SQL import)',
-  formats: ['<kind>.csv per record kind; value and context are JSON when not plain text; measurement.csv adds unit and uncertainty, parameter.csv unit and spread (n, min, max, q1, q3, iqr)',
+  formats: ['<kind>.csv per record kind; value and context are JSON when not plain text; measurement.csv adds unit and uncertainty, parameter.csv unit, basis (measured, provisional, hand-set), n, uncertainty and its method, and spread (min, max, q1, q3, iqr); prediction.csv basis and uncertainty (#116)',
     'covariates.csv: one row per occurrence x environment variable (grid-cell values, with dataset and resolution)',
     'LICENCE-AND-CITATION.txt: the licence and a copy-paste citation, for the CSVs to travel with (#123)',
     'prediction-comparison.csv: one row per model prediction beside its parameter (value, status, measured median, n), with the model\'s fit'],

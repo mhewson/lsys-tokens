@@ -48,6 +48,9 @@ def check(records):
             if target not in ids: errs.append(f"{r['id']}: reference to missing {{{target}}}")
     errs += grammars(records, ids)
     errs += profile_errors(records, ids)
+    for r in records:  # no spread without a sample (#116)
+        if r["kind"] == "parameter" and not r["context"].get("measurements") and set(r["context"]) & {"n", "min", "max", "q1", "q3", "iqr", "measuredMedian"}:
+            errs.append(f"{r['id']}: a parameter with no measurements cannot carry n, spread or a measured median")
     for r in records:  # a measured parameter aggregates its counted measurements (docs/MEASUREMENT.md)
         if r["kind"] != "parameter" or (r["status"] != "active" and "measurements" not in r["context"]): continue
         ms = [ids.get(t) for t in REF.findall(json.dumps(r["context"].get("measurements", [])))]

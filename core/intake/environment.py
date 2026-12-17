@@ -16,7 +16,7 @@ HTTP 429) stops that service and leaves the rest listed under `pending` in sourc
 Every value is a grid-cell value, not a site measurement: each record says its dataset, model, resolution and the
 cell it came from (context.scope = "grid-cell"); the validator refuses one that doesn't (docs/DECISIONS.md 0033)."""
 import gzip, json, statistics, subprocess, time, urllib.parse
-from . import measurements
+from . import hand, measurements
 from .common import SOURCES, manifest, now, record, ref, write_json, write_manifest
 
 NAME = "environment"
@@ -128,7 +128,7 @@ def climate_normal(resp):
             "annual-precipitation": None if None in pr else round(sum(pr) / years)}
 
 
-def normalize(measured):
+def normalize(measured, units=None):
     """-> environment records, one per occurrence x variable with a value. `measured` are the measurement records,
     so each environment record can point at the measurements it describes the conditions of."""
     d = SOURCES / NAME
@@ -163,5 +163,6 @@ def normalize(measured):
                          "scope": "grid-cell", "licence": ds["licence"], "occurrence": "{occurrence.gbif-%s}" % k,
                          "measurements": sorted(by_key.get(k, [])),
                          "coordinates": [p["decimalLatitude"], p["decimalLongitude"]],
-                         "coordinateUncertaintyInMeters": p["coordinateUncertaintyInMeters"]} | extra))
+                         "coordinateUncertaintyInMeters": p["coordinateUncertaintyInMeters"]}
+                         | ({"unitTerm": hand.unit_term(units[unit])} if unit in (units or {}) else {}) | extra))
     return out

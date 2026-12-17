@@ -60,7 +60,7 @@ function environmentRows({ ofKind, byId }) {
       measurementValue: e.value,
       measurementAccuracy: '',
       measurementUnit: c.unit,
-      measurementUnitID: '',
+      measurementUnitID: c.unitTerm?.match && SAME.has(c.unitTerm.match) ? c.unitTerm.iri : '',
       measurementDeterminedBy: e.provenance.iss,
       measurementDeterminedDate: e.provenance.retrieved,
       measurementMethod: [`${c.dataset}, ${e.provenance.iat}`, `resolution: ${c.resolution}`, c.model ? `model ${c.model}` : '',

@@ -1,0 +1,26 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-17",
+ "id": "part.frond",
+ "label": "frond",
+ "role": "organ",
+ "definition": "The compound leaf of a fern: a rachis bearing pinnae.",
+ "ontology": {
+  "structure": "structure.compound-leaf",
+  "match": "skos:broadMatch",
+  "alias": "frond"
+ },
+ "includes": {
+  "required": [
+   "part.rachis-axis"
+  ],
+  "optional": [
+   "part.pinna"
+  ],
+  "excluded": [
+   "part.sorus"
+  ]
+ },
+ "excludedNote": "part.sorus (spore clusters) is named so a reviewer can see it was left out on purpose: no grammar or measurement uses it."
+}

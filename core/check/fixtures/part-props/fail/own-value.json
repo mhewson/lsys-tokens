@@ -1,0 +1,12 @@
+{
+ "about": "A prop may not hold a value",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.props.length.value",
+   "value": 5
+  }
+ ],
+ "error": "takes its value from the plant"
+}

@@ -1,0 +1,13 @@
+{
+ "slots": {
+  "fronds": {
+   "accepts": [
+    "part.frond"
+   ],
+   "min": 1,
+   "max": null,
+   "repeat": "frondCount",
+   "arrangement": "fan by spread"
+  }
+ }
+}

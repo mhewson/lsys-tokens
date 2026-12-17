@@ -1,0 +1,12 @@
+{
+ "about": "A mapped part needs a SKOS match",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "sources.0.match",
+   "value": "sameAs"
+  }
+ ],
+ "error": "SKOS match"
+}

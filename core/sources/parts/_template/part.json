@@ -1,0 +1,11 @@
+{
+ "id": "part.NAME",
+ "label": "name",
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "YYYY-MM-DD",
+ "role": "organ",
+ "definition": "One sentence.",
+ "ontology": {"structure": "structure.leaf", "match": "skos:closeMatch", "alias": "name"},
+ "includes": {"required": [], "optional": [], "excluded": []}
+}

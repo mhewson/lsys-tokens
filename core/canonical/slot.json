@@ -1,0 +1,92 @@
+{
+ "kind": "slot",
+ "records": [
+  {
+   "id": "part.crown.slot.fronds",
+   "label": "fern crown: fronds",
+   "kind": "slot",
+   "value": null,
+   "type": null,
+   "definition": "A place in fern crown that holds part.frond.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-17",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "part": "{part.crown}",
+    "accepts": [
+     "{part.frond}"
+    ],
+    "min": 1,
+    "max": null,
+    "repeat": "frondCount",
+    "arrangement": "fan by spread"
+   }
+  },
+  {
+   "id": "part.frond.slot.pinnae",
+   "label": "frond: pinnae",
+   "kind": "slot",
+   "value": null,
+   "type": null,
+   "definition": "Default content is an example, not contract (examples arrive in part 2c): three stochastic outcomes with hand-estimated shares.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-17",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "part": "{part.frond}",
+    "accepts": [
+     "{part.pinna}"
+    ],
+    "min": 0,
+    "max": null,
+    "nullable": true,
+    "arrangement": {
+     "quality": "{quality.lateral-arrangement}",
+     "state": "{state.lateral-arrangement.alternate}",
+     "divergence": "{state.divergence-angle.distichous}"
+    },
+    "note": "Default content is an example, not contract (examples arrive in part 2c): three stochastic outcomes with hand-estimated shares."
+   }
+  },
+  {
+   "id": "part.pinna.slot.pinnules",
+   "label": "pinna: pinnules",
+   "kind": "slot",
+   "value": null,
+   "type": null,
+   "definition": "A place in pinna that holds part.pinnule.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-17",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "part": "{part.pinna}",
+    "accepts": [
+     "{part.pinnule}"
+    ],
+    "min": 0,
+    "max": null,
+    "includedWhen": "part.frond prop dissection is bipinnate or deeper",
+    "adds": {
+     "pinnuleInsertion": {
+      "quality": "{quality.insertion-angle}",
+      "type": "number",
+      "unit": "deg",
+      "meaning": "Angle between a pinnule and the pinna axis"
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "slots": {
+  "pinnae": {
+   "accepts": [
+    "part.pinna"
+   ],
+   "min": 0,
+   "max": null,
+   "nullable": true,
+   "arrangement": {
+    "quality": "quality.lateral-arrangement",
+    "state": "state.lateral-arrangement.alternate",
+    "divergence": "state.divergence-angle.distichous"
+   },
+   "note": "Default content is an example, not contract (examples arrive in part 2c): three stochastic outcomes with hand-estimated shares."
+  }
+ }
+}

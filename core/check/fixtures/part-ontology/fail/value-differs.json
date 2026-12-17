@@ -1,0 +1,12 @@
+{
+ "about": "Part value must be the mapped structure's PO id",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.crown",
+   "path": "value",
+   "value": "PO:0000001"
+  }
+ ],
+ "error": "no structure mapping"
+}

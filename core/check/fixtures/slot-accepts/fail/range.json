@@ -1,0 +1,18 @@
+{
+ "about": "max below min",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.crown.slot.fronds",
+   "path": "context.min",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "id": "part.crown.slot.fronds",
+   "path": "context.max",
+   "value": 2
+  }
+ ],
+ "error": "slot min must be"
+}

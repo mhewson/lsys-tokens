@@ -1,0 +1,17 @@
+{
+ "props": {
+  "spread": {
+   "quality": "quality.crown-azimuth",
+   "type": "number",
+   "unit": "deg",
+   "required": true,
+   "meaning": "Angle between neighbouring fronds as they fan out from the rhizome"
+  },
+  "frondCount": {
+   "type": "integer",
+   "minimum": 1,
+   "default": 5,
+   "meaning": "Fronds in the clump. Today fixed by the axiom (five bracketed A), so a hidden prop with no quality."
+  }
+ }
+}

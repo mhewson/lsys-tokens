@@ -1,0 +1,11 @@
+{
+ "about": "A tighter minimum",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.props.length.minimum",
+   "value": 2
+  }
+ ]
+}

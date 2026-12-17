@@ -1,0 +1,13 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-17",
+ "id": "part.rachis-axis",
+ "label": "rachis axis",
+ "role": "axis",
+ "definition": "The central axis of a frond that bears the pinnae.",
+ "ontology": {
+  "structure": "structure.leaf-rachis",
+  "match": "skos:exactMatch"
+ }
+}

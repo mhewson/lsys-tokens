@@ -1,0 +1,14 @@
+{
+ "about": "A slot must accept parts",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.crown.slot.fronds",
+   "path": "context.accepts",
+   "value": [
+    "{part.nope}"
+   ]
+  }
+ ],
+ "error": "not a part"
+}

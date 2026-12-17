@@ -3,17 +3,18 @@ python3 -m intake normalize             snapshots + hand values -> canonical/ (o
 python3 -m intake validate              check canonical/ only
 python3 -m intake select                the measurement screening queue (docs/MEASUREMENT.md)"""
 import sys
-from . import dwc, dwca, environment, gbif, hand, measurements, po, validate
+from . import dwc, dwca, environment, gbif, hand, measurements, parts, po, validate
 from .common import CANON, manifest, write_json
 
 ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif, "measurements": measurements, "dwca": dwca, "environment": environment}  # hand/ is edited by people, never fetched
-SCHEMA_VERSION = "0.17"
+SCHEMA_VERSION = "0.18"
 
 
 def normalize():
     h = hand.load()
     measured, by_param = measurements.normalize()
     records = po.normalize(h) + dwc.normalize() + gbif.normalize() + dwca.normalize() + measurements.derive(hand.normalize(h), by_param)
+    records += parts.normalize(records)
     have = {r["id"] for r in records}
     records += [r for r in measured if r["id"] not in have]  # a measured occurrence may already be in GBIF's sample
     records += environment.normalize([r for r in measured if r["kind"] == "measurement"], h["qualities"].get("units"))

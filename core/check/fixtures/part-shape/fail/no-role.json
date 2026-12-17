@@ -1,0 +1,11 @@
+{
+ "about": "A part without a role",
+ "patch": [
+  {
+   "op": "unset",
+   "id": "part.frond",
+   "path": "context.role"
+  }
+ ],
+ "error": "needs context.role"
+}

@@ -1,0 +1,14 @@
+{
+ "about": "A variant switches slots only",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.variants.0.set",
+   "value": {
+    "part.pinna": "excluded"
+   }
+  }
+ ],
+ "error": "not a slot"
+}

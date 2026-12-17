@@ -7402,7 +7402,7 @@
     },
     "needle-insertion": {
      "$value": 72,
-     "$description": "Angle between a needle and the branch it grows from",
+     "$description": "True 3D angle between needle axis and twig axis (unchanged by turning the twig; not a projection). Drawn as turn `<`",
      "$type": "number",
      "$extensions": {
       "org.lsys": {
@@ -7520,7 +7520,7 @@
         "quality": "{quality.lateral-arrangement}",
         "rule": "B",
         "lateral": "L",
-        "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Their divergence angle has not been checked, so no constant is claimed.",
+        "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Divergence: no token yet.",
         "structure": "{structure.leaf}",
         "drawnAs": "{state.lateral-arrangement.opposite}"
        }

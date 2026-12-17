@@ -9,7 +9,7 @@
   "pinna-insertion": ["Angle between a pinna and the rachis it grows from", "structure.leaf-rachis"],
   "pinnule-insertion": ["Angle between a pinnule and the pinna axis it grows from", "structure.leaflet"],
   "branch-insertion": ["Angle between a lateral branch and the main stem", "structure.branch"],
-  "needle-insertion": ["Angle between a needle and the branch it grows from", "structure.leaf"]
+  "needle-insertion": ["True 3D angle between needle axis and twig axis (unchanged by turning the twig; not a projection). Drawn as turn `<`", "structure.leaf"]
  },
  "species": {
   "polystichum-munitum": {
@@ -60,7 +60,7 @@
    "iterations": 16, "shrink": 0.9, "widthRatio": 0.7,
    "descriptors": {
     "branch-arrangement": {"state": "lateral-arrangement.whorled", "drawnAs": "lateral-arrangement.opposite", "rule": "A", "lateral": "B", "structure": "structure.branch", "note": "Branches are whorled; a 2D side view can only show two per node."},
-    "needle-arrangement": {"state": "lateral-arrangement.spiral", "drawnAs": "lateral-arrangement.opposite", "rule": "B", "lateral": "L", "structure": "structure.leaf", "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Their divergence angle has not been checked, so no constant is claimed."},
+    "needle-arrangement": {"state": "lateral-arrangement.spiral", "drawnAs": "lateral-arrangement.opposite", "rule": "B", "lateral": "L", "structure": "structure.leaf", "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Divergence: no token yet."},
     "branching-mode": {"state": "branching-mode.monopodial", "rules": ["A", "B"]}
    }
   }

@@ -48,7 +48,7 @@ export const pseudotsugaMenziesiiBranchInsertion: AngleParameter<"lsystem.pseudo
   issuer: "hand-estimate",
 };
 
-/** Angle between a needle and the branch it grows from */
+/** True 3D angle between needle axis and twig axis (unchanged by turning the twig; not a projection). Drawn as turn `<` */
 export const pseudotsugaMenziesiiNeedleInsertion: AngleParameter<"lsystem.pseudotsuga-menziesii.angle.needle-insertion"> = {
   id: "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
   value: 72,

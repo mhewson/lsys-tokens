@@ -1,0 +1,46 @@
+{
+  "about": "Illustrations of response chains: what could respond to what. Hand-written for the explorer, NOT canonical data and not a claim. A step with a `ref` points at a real record (its status and value are read from graph.json when the page loads); a step without one is a proposal that no record backs. Every link says what evidence supports it, and today the answer is none. Sources: docs/DRIVERS.md (driver classes), issue #139 (signal up the rachis), issue #118 (what-if runs).",
+  "chains": [
+    {
+      "id": "sun-on-frond",
+      "title": "More sun on a frond",
+      "question": "If a frond gets more light, what responds, and what causes the response?",
+      "source": "The owner's example (2026-12-18); driver classes from docs/DRIVERS.md",
+      "steps": [
+        { "role": "cause", "label": "More light reaches the frond", "ref": null, "note": "Light is not a driver class in docs/DRIVERS.md. Shading would fall under competition (#151); climate (#147) covers temperature and precipitation only. A light class would first need proposing." },
+        { "role": "mechanism", "label": "Leaf tissue responds (growth, thickness, angle...)", "ref": null, "note": "No mechanism is recorded. Per-leaf physiology is outside this repo's scope until #161 and #118 are done." },
+        { "role": "responder", "label": "The frond part", "ref": "part.frond", "note": "Its props are the places a response could show up. Which ones, if any, respond to light is unknown." },
+        { "role": "token", "label": "Candidate token: frond length (derivation depth)", "ref": "lsystem.polystichum-munitum.iterations", "note": "Filled by a hand-set value; no measurement of how it varies with light." },
+        { "role": "token", "label": "Candidate token: frond taper (segment length ratio)", "ref": "lsystem.polystichum-munitum.shrink", "note": "Hand-set; no measurement." },
+        { "role": "effect", "label": "The grown frond is longer, shorter or differently shaped", "ref": null, "note": "What the viewer would draw once a rule linked light to a token. No such rule exists." }
+      ],
+      "links": ["no data", "no data", "part has the prop (recorded)", "no data", "no data"]
+    },
+    {
+      "id": "signal-up-rachis",
+      "title": "A signal up the rachis (sketch of #139)",
+      "question": "How would a signal travelling up the rachis switch pinna production off at the measured pinna count?",
+      "source": "Issue #139, not built: a context-sensitive grammar kept apart from the current sword fern grammar",
+      "steps": [
+        { "role": "cause", "label": "A signal starts at the base of the rachis", "ref": null, "note": "A hypothesis about mechanism, not a measurement (#139's own wording)." },
+        { "role": "responder", "label": "The rachis axis part carries it upward", "ref": "part.rachis-axis", "note": "The part exists; it has no props yet, so nothing records a signal." },
+        { "role": "token", "label": "The grammar rules where it would be written", "ref": "lsystem.polystichum-munitum.rules", "note": "Context-sensitive rules are supported (docs/GRAMMAR-CONTEXT.md); this signal is not in them." },
+        { "role": "responder", "label": "The pinna part stops being produced", "ref": "part.pinna", "note": "The measured pinna count (#24 profile) is what the model would be compared with." },
+        { "role": "effect", "label": "The frond ends with the measured number of pinnae", "ref": null, "note": "A check, in #139, that its count matches the profile-based grammar's." }
+      ],
+      "links": ["hypothesis", "none", "none", "to be compared with a measured profile"]
+    },
+    {
+      "id": "what-if",
+      "title": "A what-if run (design note #118)",
+      "question": "If one value is changed, what regrows differently and how is it compared?",
+      "source": "Issue #118: a design note only, no code",
+      "steps": [
+        { "role": "cause", "label": "Override one token in a file", "ref": "lsystem.polystichum-munitum.angle.pinna-insertion", "note": "The measured pinna insertion angle, used here only as an example of a token someone could override. The override would stay unverified." },
+        { "role": "mechanism", "label": "Regrow with the same grammar and seed", "ref": null, "note": "Deterministic: only the override differs from the baseline." },
+        { "role": "effect", "label": "Compare with the baseline growth", "ref": null, "note": "What a comparison reports is still to be decided in the #118 note." }
+      ],
+      "links": ["unchanged grammar", "to be defined"]
+    }
+  ]
+}

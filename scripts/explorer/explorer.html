@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lsys-tokens explorer</title>
+<style>
+:root{--ink:#1c2b1c;--mute:#5d6b5d;--line:#cfd8cf;--bg:#f7faf7;
+ --measured:#1b7f3b;--provisional:#b7791f;--hand:#7a7a7a;--public:#2b6cb0;--layer:#0f7c8c;--pred:#7b4bb0}
+*{box-sizing:border-box}body{font:15px/1.45 system-ui,sans-serif;margin:0;color:var(--ink);background:var(--bg)}
+header{padding:.6rem 1rem;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header h1{font-size:1.1rem;margin:0 1rem 0 0;display:inline}header a{margin-left:1rem}
+nav{display:inline-flex;gap:.25rem;margin-left:.5rem}nav button{font:inherit;padding:.3rem .7rem;border:1px solid var(--line);background:#fff;border-radius:.4rem;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 22rem;gap:1rem;padding:1rem;align-items:start}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+#legend{padding:.4rem 1rem;font-size:.85rem;background:#fff;border-bottom:1px solid var(--line)}
+.key{display:inline-block;margin-right:.9rem}.sw{display:inline-block;width:.9rem;height:.9rem;border-radius:.2rem;vertical-align:-.15rem;margin-right:.25rem;border:2px solid}
+.b-measured{border-color:var(--measured);background:#e6f4ea}.b-provisional{border-color:var(--provisional);background:#fdf3de}
+.b-hand-set{border-color:var(--hand);background:#fff;border-style:dashed}.b-public-source{border-color:var(--public);background:#e8f0fa}
+.b-layer-estimate{border-color:var(--layer);background:#e2f4f6}.b-predicted{border-color:var(--pred);background:#f1e9fa}
+.band{background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:.6rem .8rem;margin-bottom:.8rem}
+.band.gap{border-style:dashed;background:repeating-linear-gradient(45deg,#fff,#fff 8px,#fbf4f4 8px,#fbf4f4 16px)}
+.band h2{font-size:1rem;margin:0}.band p{margin:.15rem 0 .5rem;color:var(--mute);font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.chip{font:inherit;font-size:.8rem;padding:.15rem .45rem;border-radius:.35rem;border:2px solid;cursor:pointer;color:var(--ink);text-align:left}
+.chip.sel{outline:3px solid #000}.chip.rel{outline:3px solid #e2a400}.chip.dim{opacity:.35}
+.chip.proposed{border-style:dotted;border-color:#b55;background:#fff;color:#833;cursor:default}
+.badge{font-size:.7rem;padding:0 .3rem;border-radius:.3rem;background:#0001;margin-left:.3rem}
+#panel{background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:.8rem;position:sticky;top:3.6rem;max-height:calc(100vh - 5rem);overflow:auto}
+#panel h3{margin:.0 0 .3rem;font-size:1rem}#panel ul{padding-left:1.1rem;margin:.3rem 0}#panel li{margin:.15rem 0}
+.mute{color:var(--mute)}code{background:#eef3ee;padding:0 .2em;font-size:.85em}
+svg#lines{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+#stage{position:relative}
+.card{background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:.6rem .8rem;margin:.5rem 0}
+.tree .card{margin-left:1.4rem;border-left:4px solid var(--line)}
+table.t{border-collapse:collapse;width:100%;font-size:.85rem}table.t td,table.t th{border:1px solid var(--line);padding:.25rem .4rem;vertical-align:top;text-align:left}
+.cols{display:flex;gap:.8rem;flex-wrap:wrap}.col{flex:1 1 11rem;background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:.5rem}
+.col h3{font-size:.9rem;margin:0 0 .4rem}
+.flow{display:flex;gap:.2rem;align-items:stretch;flex-wrap:wrap;margin:.6rem 0}
+.step{flex:0 1 11rem;border:2px solid;border-radius:.5rem;padding:.4rem .5rem;font-size:.82rem;background:#fff;cursor:pointer}
+.step.prop{border-style:dotted;border-color:#b55;color:#833}.step small{display:block;color:var(--mute)}
+.arrow{align-self:center;text-align:center;font-size:.72rem;color:var(--mute);width:5rem}
+.warn{border:2px solid #b55;background:#fff6f6;border-radius:.5rem;padding:.4rem .7rem;margin:.5rem 0;font-size:.88rem}
+select{font:inherit}
+</style></head><body>
+<header><h1>lsys-tokens explorer</h1>
+<nav id="tabs"></nav><a href="/docs/EXPLORER.md">How to read this page</a><a href="/docs/">Docs</a><a href="/">Plant viewer</a></header>
+<div id="legend"></div>
+<main><div id="view"></div><aside id="panel"><p class="mute">Click anything to see what it connects to.</p></aside></main>
+<script type="module" src="/explore/explorer.js"></script>
+</body></html>

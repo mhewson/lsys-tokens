@@ -22,6 +22,7 @@ The backlog is GitHub issues labelled `for-claude`; read the one you were given 
 | Context rules (`left` / `right`) | `docs/GRAMMAR.md`, `docs/GRAMMAR-CONTEXT.md`, `core/intake/grammar.py` |
 | Stochastic rules, seeds (`probability`) | `docs/GRAMMAR.md`, `docs/GRAMMAR-STOCHASTIC.md`, `core/intake/grammar.py` |
 | Why something is the way it is | `docs/README.md`, then grep the `## NNNN:` headings of DECISIONS.md and read only the relevant entries |
+| The explorer page or the graph | `docs/EXPLORER.md`, `scripts/explorer/README.md`, `core/build/targets/graph.mjs` |
 | Repo conventions, routing, this file | `docs/README.md`, `core/check/context_check.py` |
 
 ## Don't read unless needed

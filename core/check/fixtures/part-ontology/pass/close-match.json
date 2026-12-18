@@ -1,0 +1,11 @@
+{
+ "about": "closeMatch is accepted",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "sources.0.match",
+   "value": "skos:closeMatch"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "about": "partVersion must be x.y.z",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.partVersion",
+   "value": "1"
+  }
+ ],
+ "error": "partVersion"
+}

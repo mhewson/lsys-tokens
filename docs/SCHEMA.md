@@ -1,4 +1,4 @@
-# Canonical schema (v0.17)
+# Canonical schema (v0.18)
 
 Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (paths relative to `core/`). Every record has these fields:
 
@@ -6,7 +6,7 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 |---|---|
 | `id` | Dotted path, unique across canonical (`structure.leaf-rachis`). Also its address for references. |
 | `label` | Human name. |
-| `kind` | `structure`, `alias`, `field`, `taxon`, `occurrence`, `parameter`, `measurement`, `quality`, `state`, `environment`, `prediction`. Decides which file it lives in. |
+| `kind` | `structure`, `alias`, `field`, `taxon`, `occurrence`, `parameter`, `measurement`, `quality`, `state`, `environment`, `prediction`, `part`, `slot`. Decides which file it lives in. |
 | `value` | The value. A string `{id}` is a **reference** to another record (DTCG reference syntax). |
 | `type` | Value type: `ontology-term`, `alias`, `iri`, `gbif-taxon-key`, `dwc-occurrence`, `number`, `boolean`, `grammar`, `state` (a reference to a state record). |
 | `definition` | Text definition, from the source where there is one. |
@@ -29,6 +29,8 @@ Formal contract: [`core/canonical/schema.json`](../core/canonical/schema.json) (
 | `measurement` | `sources/measurements/landmarks/` (one per image per annotator per quantity; docs/MEASUREMENT.md) | degrees, computed from the landmarks | `parameter` `{lsystem.…}`, `taxon`, `unit`, `quantity`, `protocol`, `image`, `rendition` (name, url, width, height, and the fingerprint `bytes`, `sha256`, `fingerprinted`, or `unfingerprinted`: why not), `landmarks`, `parts`, `uncertainty`, `counted`, `licence`, `rightsHolder`, `creator` (as GBIF gave them), `basisOfRecord`, `note`; `sources` = GBIF occurrence (its record is `occurrence.gbif-<key>`) + image IRI; `iss` = who measured, `iat` = when |
 | `environment` | `sources/environment/` (SoilGrids 2.0 and Open-Meteo CMIP6 point queries at each measured occurrence, #33) | number: a grid-cell value (30-year normal or soil layer mean) | `variable`, `unit`, `dataset`, `resolution`, `scope` (always `grid-cell`), `licence`, `occurrence` `{occurrence.gbif-…}`, `measurements` `[{measurement.…}]` (its occurrence's), `coordinates`, `coordinateUncertaintyInMeters`, `unitTerm`; climate: `model`, `period`, `cell` (lat, lon of the model cell), `cellElevation`; soil: `depth`. `sources`: GBIF occurrence + query URL; `iss`/`iat`: the dataset's issuer/version |
 | `prediction` | `sources/hand/models.json`, computed by `intake/models.py` (#72) | degrees: a published model's output | `model` `{id, citation, equation, fit, scope}`, `inputs` `{name: {value, unit, source}}`, `unit`, `parameter` `{lsystem.…}`; `sources` = the paper; always `unverified`, never a parameter's value (0036) |
+| `part` | `sources/parts/<name>/` (#54) | its one PO id, or null | `role`, `partVersion`, `structure`, `includes`, `props`, `variants`; `unverified` |
+| `slot` | same folder; id `part.<name>.slot.<slot>` | null | `part`, `accepts`, `min`, `max`, `arrangement` |
 
 ## L-system parameters
 Per species: `axiom`, `rules`, `iterations`, `shrink`, `widthRatio`, one `angle.<structure>` per structure turned at, and `turns`, binding each turn symbol to an angle by reference:
@@ -65,3 +67,6 @@ A **descriptor** is a parameter `lsystem.<species>.descriptor.<name>` whose valu
 
 ## Environment covariates (#33)
 One `environment` record per measured occurrence × variable: annual mean temperature and annual precipitation (1991–2020 normals of one CMIP6 model, downscaled by Open-Meteo to 10 km) and soil pH in water, 0–30 cm (SoilGrids 2.0, 250 m). They describe the grid cell, not the site: the validator requires `scope: grid-cell`, `dataset`, `resolution`, `licence` and `unit`, and that `context.measurements` are records of the same GBIF occurrence. A variable a dataset lacks (SoilGrids masks urban and water cells) has no record; nothing is filled in. Why one modelled source: decision 0033.
+
+## Parts and slots (v0.18, #54, decision 0063)
+Rules: `intake/parts.py`; fixtures `part-*`, `slot-accepts`. A prop holds no value.

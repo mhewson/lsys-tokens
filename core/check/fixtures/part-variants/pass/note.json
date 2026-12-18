@@ -1,0 +1,11 @@
+{
+ "about": "A note on a variant",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.variants.1.note",
+   "value": "Bracken."
+  }
+ ]
+}

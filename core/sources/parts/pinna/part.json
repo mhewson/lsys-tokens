@@ -1,0 +1,15 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-17",
+ "id": "part.pinna",
+ "label": "pinna",
+ "role": "organ",
+ "definition": "A primary division of a fern frond, borne on the rachis.",
+ "ontology": {
+  "structure": "structure.leaflet",
+  "match": "skos:closeMatch",
+  "alias": "pinna",
+  "note": "closeMatch only: in bracken a pinna is not an ultimate segment, so not a PO leaflet (aliases.json, #8)."
+ }
+}

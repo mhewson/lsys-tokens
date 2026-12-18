@@ -1,0 +1,14 @@
+{
+ "about": "includes names a non-part",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.includes.optional",
+   "value": [
+    "{quality.dissection}"
+   ]
+  }
+ ],
+ "error": "not a part"
+}

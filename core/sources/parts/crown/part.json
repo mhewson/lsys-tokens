@@ -1,0 +1,13 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-17",
+ "id": "part.crown",
+ "label": "fern crown",
+ "role": "assembly",
+ "ontology": {
+  "id": null,
+  "note": "No PO term: the clump of fronds on one rhizome tip. Owning the angle between fronds here, not on the frond, is the finding in docs/PART-FIRST.md section 3."
+ },
+ "definition": "The clump of fronds growing from one rhizome tip."
+}

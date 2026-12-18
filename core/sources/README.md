@@ -5,6 +5,7 @@ Inputs, one folder per source. Each external source's folder holds the files exa
 | Folder | What | Size |
 |---|---|---|
 | `hand/` | values people set: L-system grammars and angles (`lsystem.json`), aliases, qualities and states, structure symbols | ~22 KB, of which `qualities.json` ~15 KB |
+| `parts/` | plant parts (#54) | 10 KB |
 | `po/` | Plant Ontology `po.obo` | 1.3 MB: grep, don't read |
 | `dwc/` | Darwin Core terms `dwc_terms.csv` | 1.3 MB: grep, don't read |
 | `gbif/` | GBIF match, count and occurrence responses for our three taxa | small JSON |

@@ -1,0 +1,15 @@
+{
+ "about": "Enum entries must be states of the prop's quality",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.props.dissection.enum",
+   "value": [
+    "{state.dissection.pinnate}",
+    "{state.branching-mode.monopodial}"
+   ]
+  }
+ ],
+ "error": "not a state of its quality"
+}

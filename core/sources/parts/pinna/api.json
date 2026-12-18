@@ -1,0 +1,11 @@
+{
+ "props": {
+  "insertion": {
+   "quality": "quality.insertion-angle",
+   "type": "number",
+   "unit": "deg",
+   "required": true,
+   "meaning": "Angle between a pinna and the rachis it grows from, at the point of attachment"
+  }
+ }
+}

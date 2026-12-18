@@ -1,0 +1,14 @@
+{
+ "about": "A variant must key on an enum value of a prop",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.variants.0.configuration",
+   "value": {
+    "dissection": "{state.dissection.tripinnate}"
+   }
+  }
+ ],
+ "error": "not an enum value"
+}

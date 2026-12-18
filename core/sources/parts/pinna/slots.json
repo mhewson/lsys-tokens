@@ -1,0 +1,20 @@
+{
+ "slots": {
+  "pinnules": {
+   "accepts": [
+    "part.pinnule"
+   ],
+   "min": 0,
+   "max": null,
+   "includedWhen": "part.frond prop dissection is bipinnate or deeper",
+   "adds": {
+    "pinnuleInsertion": {
+     "quality": "quality.insertion-angle",
+     "type": "number",
+     "unit": "deg",
+     "meaning": "Angle between a pinnule and the pinna axis"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "about": "A bumped partVersion",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.partVersion",
+   "value": "0.2.0"
+  }
+ ]
+}

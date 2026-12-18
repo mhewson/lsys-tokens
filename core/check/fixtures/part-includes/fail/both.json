@@ -1,0 +1,14 @@
+{
+ "about": "Included and excluded at once",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.frond",
+   "path": "context.includes.excluded",
+   "value": [
+    "part.pinna"
+   ]
+  }
+ ],
+ "error": "both included and excluded"
+}

@@ -1,10 +1,11 @@
 # core/intake/
 
-Python (standard library only): one adapter per source, plus the validator. Run as `python3 -m intake fetch|normalize|validate|select` from `core/`, or via the root npm scripts. Not the output code (that's `build/`).
+Python (standard library only): adapters and the validator. Run as `python3 -m intake fetch|normalize|validate|select` from `core/`, or via the root npm scripts. Not the output code (that's `build/`).
 
 | File | What |
 |---|---|
 | `<name>.py` (`po`, `dwc`, `gbif`, `measurements`, `dwca`, `environment`) | `fetch()` saves a snapshot to `sources/<name>/` (the only network code); `normalize()` turns the snapshot into records, offline and deterministic |
+| `parts.py` | `sources/parts/` → `part`, `slot` records; their rules (#54) |
 | `hand.py` | `sources/hand/` → records, all `unverified` |
 | `__main__.py` | the `ADAPTERS` registry and `normalize()`, which writes `canonical/` then validates |
 | `validate.py` | every validator rule. `check(records)` returns errors; `run()` loads `canonical/` and exits 1 on any |

@@ -1,0 +1,12 @@
+{
+ "about": "Unit must match the quality",
+ "patch": [
+  {
+   "op": "set",
+   "id": "part.pinna",
+   "path": "context.props.insertion.unit",
+   "value": "ratio"
+  }
+ ],
+ "error": "unit differs"
+}

@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.17",
+ "schemaVersion": "0.18",
  "sources": {
   "po": {
    "url": "http://purl.obolibrary.org/obo/po.obo",
@@ -48,8 +48,10 @@
   "measurement.json",
   "occurrence.json",
   "parameter.json",
+  "part.json",
   "prediction.json",
   "quality.json",
+  "slot.json",
   "state.json",
   "structure.json",
   "taxon.json"

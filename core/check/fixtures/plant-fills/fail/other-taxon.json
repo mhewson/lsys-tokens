@@ -1,0 +1,16 @@
+{
+ "about": "A prop filled by another taxon's token",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.fills.5",
+   "value": {
+    "part": "{part.pinna}",
+    "prop": "insertion",
+    "token": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}"
+   }
+  }
+ ],
+ "error": "of its own taxon"
+}

@@ -12,7 +12,7 @@ export default {
     // canonical records -> DTCG token tree (occurrences are data, not tokens; measurements stay, so measured values' {references} resolve)
     const tokens = {};
     for (const r of records) {
-      if (r.kind === 'occurrence' || r.kind === 'part' || r.kind === 'slot') continue; // parts are layer 3: DTCG carries only primitives and semantics (docs/PART-FIRST.md section 1)
+      if (r.kind === 'occurrence' || r.kind === 'part' || r.kind === 'slot' || r.kind === 'plant' || r.kind === 'binding') continue; // parts, plants and bindings are layers 3 and 4, or target-only: DTCG carries only primitives and semantics (docs/PART-FIRST.md section 1)
       const leaf = { $value: r.value, $description: (r.definition || '').slice(0, 300) };
       if (r.type === 'number') leaf.$type = 'number';
       leaf.$extensions = { 'org.lsys': { type: r.type, kind: r.kind, sources: r.sources,

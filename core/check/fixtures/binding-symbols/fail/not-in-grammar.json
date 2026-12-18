@@ -1,0 +1,12 @@
+{
+ "about": "A symbol the grammar never uses",
+ "patch": [
+  {
+   "op": "set",
+   "id": "binding.lsystem",
+   "path": "context.plants.0.symbols.0.symbol",
+   "value": "Z"
+  }
+ ],
+ "error": "does not appear"
+}

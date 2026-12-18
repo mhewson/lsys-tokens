@@ -1,0 +1,10 @@
+{
+ "about": "An unfilled prop that has a default",
+ "patch": [
+  {
+   "op": "unset",
+   "id": "plant.polystichum-munitum",
+   "path": "context.fills.2"
+  }
+ ]
+}

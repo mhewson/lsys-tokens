@@ -1,5 +1,5 @@
 {
- "schemaVersion": "0.18",
+ "schemaVersion": "0.19",
  "entries": [
   {
    "id": "state.lateral-arrangement.alternate",
@@ -150,7 +150,7 @@
     "drawnBy": [],
     "parameters": [
      {
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "id": "lsystem.polystichum-munitum.angle.crown-azimuth",
       "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
@@ -737,7 +737,7 @@
     ],
     "parameters": [
      {
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "id": "lsystem.polystichum-munitum.angle.crown-azimuth",
       "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"
@@ -1045,7 +1045,7 @@
     ],
     "parameters": [
      {
-      "id": "lsystem.polystichum-munitum.angle.frond-spread",
+      "id": "lsystem.polystichum-munitum.angle.crown-azimuth",
       "status": "active",
       "measured": true,
       "taxon": "Polystichum munitum (Kaulf.) C.Presl"

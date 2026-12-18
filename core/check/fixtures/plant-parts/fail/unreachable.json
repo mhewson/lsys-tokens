@@ -1,0 +1,12 @@
+{
+ "about": "A selected part the root does not reach",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.root",
+   "value": "{part.frond}"
+  }
+ ],
+ "error": "not reachable"
+}

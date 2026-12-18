@@ -1,0 +1,11 @@
+{
+ "about": "A plant with no parts yet",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.pteridium-aquilinum",
+   "path": "context.root",
+   "value": null
+  }
+ ]
+}

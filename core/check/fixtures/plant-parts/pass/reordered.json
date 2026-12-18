@@ -1,0 +1,16 @@
+{
+ "about": "Same parts, other order",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.parts",
+   "value": [
+    "{part.pinna}",
+    "{part.rachis-axis}",
+    "{part.frond}",
+    "{part.crown}"
+   ]
+  }
+ ]
+}

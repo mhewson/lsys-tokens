@@ -1,0 +1,72 @@
+{
+ "id": "plant.polystichum-munitum",
+ "label": "western sword fern",
+ "iss": "hand-estimate",
+ "authored": "2026-12-18",
+ "note": "Claims about the sword fern: which parts it uses, which token fills each part prop, its angle definitions and its botanical descriptors. Values stay in sources/hand/lsystem.json; `crown.frondCount` takes its default (5), as the axiom draws five fronds.",
+ "root": "part.crown",
+ "parts": [
+  "part.crown",
+  "part.frond",
+  "part.rachis-axis",
+  "part.pinna"
+ ],
+ "fills": [
+  {
+   "prop": "part.crown.spread",
+   "token": "angle.crown-azimuth"
+  },
+  {
+   "prop": "part.frond.dissection",
+   "token": "descriptor.dissection"
+  },
+  {
+   "prop": "part.frond.branchingMode",
+   "token": "descriptor.branching-mode"
+  },
+  {
+   "prop": "part.frond.length",
+   "token": "iterations"
+  },
+  {
+   "prop": "part.frond.taper",
+   "token": "shrink"
+  },
+  {
+   "prop": "part.pinna.insertion",
+   "token": "angle.pinna-insertion"
+  }
+ ],
+ "angles": {
+  "crown-azimuth": {
+   "definition": "Angle between neighbouring fronds as they fan out from the rhizome",
+   "structure": "structure.leaf",
+   "aliases": [
+    "frond-spread"
+   ]
+  },
+  "pinna-insertion": {
+   "definition": "Angle between a pinna and the rachis it grows from",
+   "structure": "structure.leaf-rachis"
+  }
+ },
+ "descriptors": {
+  "dissection": {
+   "state": "dissection.pinnate",
+   "rule": "A"
+  },
+  "pinna-arrangement": {
+   "state": "lateral-arrangement.alternate",
+   "rule": "A",
+   "lateral": "P",
+   "structure": "structure.leaflet",
+   "divergence": "distichous"
+  },
+  "branching-mode": {
+   "state": "branching-mode.monopodial",
+   "rules": [
+    "A"
+   ]
+  }
+ }
+}

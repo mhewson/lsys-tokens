@@ -1,0 +1,12 @@
+{
+ "about": "A symbol bound to a part the plant does not select",
+ "patch": [
+  {
+   "op": "set",
+   "id": "binding.lsystem",
+   "path": "context.plants.0.symbols.0.part",
+   "value": "{part.pinnule}"
+  }
+ ],
+ "error": "does not select"
+}

@@ -1,0 +1,21 @@
+{
+ "about": "A required sub-part of a selected part is not selected",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.parts",
+   "value": [
+    "{part.crown}",
+    "{part.frond}",
+    "{part.pinna}"
+   ]
+  },
+  {
+   "op": "unset",
+   "id": "plant.polystichum-munitum",
+   "path": "context.fills.5"
+  }
+ ],
+ "error": "requires part.rachis-axis"
+}

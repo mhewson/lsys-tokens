@@ -1,0 +1,46 @@
+{
+ "id": "plant.pteridium-aquilinum",
+ "label": "bracken",
+ "iss": "hand-estimate",
+ "authored": "2026-12-18",
+ "note": "Bracken has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
+ "root": null,
+ "parts": [],
+ "fills": [],
+ "angles": {
+  "pinna-insertion": {
+   "definition": "Angle between a pinna and the rachis it grows from",
+   "structure": "structure.leaf-rachis"
+  },
+  "pinnule-insertion": {
+   "definition": "Angle between a pinnule and the pinna axis it grows from",
+   "structure": "structure.leaflet"
+  }
+ },
+ "descriptors": {
+  "dissection": {
+   "state": "dissection.bipinnate",
+   "rule": "A",
+   "note": "Bracken fronds are described as 2-3-pinnate (tripinnate near the base of large fronds); the grammar draws two levels, which is the bipinnate claim."
+  },
+  "pinna-arrangement": {
+   "state": "lateral-arrangement.alternate",
+   "rule": "A",
+   "lateral": "B",
+   "divergence": "distichous"
+  },
+  "pinnule-arrangement": {
+   "state": "lateral-arrangement.opposite",
+   "rule": "B",
+   "lateral": "P",
+   "structure": "structure.leaflet"
+  },
+  "branching-mode": {
+   "state": "branching-mode.monopodial",
+   "rules": [
+    "A",
+    "B"
+   ]
+  }
+ }
+}

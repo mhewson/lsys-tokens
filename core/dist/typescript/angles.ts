@@ -2,7 +2,7 @@
 // status: `active` = measured (median of measurement records) or from a public source; `unverified` = hand estimate.
 
 export type AngleId =
-  | "lsystem.polystichum-munitum.angle.frond-spread"
+  | "lsystem.polystichum-munitum.angle.crown-azimuth"
   | "lsystem.polystichum-munitum.angle.pinna-insertion"
   | "lsystem.pseudotsuga-menziesii.angle.branch-insertion"
   | "lsystem.pseudotsuga-menziesii.angle.needle-insertion"
@@ -22,8 +22,8 @@ export interface AngleParameter<Id extends AngleId = AngleId> {
 }
 
 /** Angle between neighbouring fronds as they fan out from the rhizome */
-export const polystichumMunitumFrondSpread: AngleParameter<"lsystem.polystichum-munitum.angle.frond-spread"> = {
-  id: "lsystem.polystichum-munitum.angle.frond-spread",
+export const polystichumMunitumCrownAzimuth: AngleParameter<"lsystem.polystichum-munitum.angle.crown-azimuth"> = {
+  id: "lsystem.polystichum-munitum.angle.crown-azimuth",
   value: 33.7,
   unit: 'deg',
   status: "active",
@@ -76,7 +76,7 @@ export const pteridiumAquilinumPinnuleInsertion: AngleParameter<"lsystem.pteridi
 };
 
 export const angles: { readonly [K in AngleId]: AngleParameter<K> } = {
-  "lsystem.polystichum-munitum.angle.frond-spread": polystichumMunitumFrondSpread,
+  "lsystem.polystichum-munitum.angle.crown-azimuth": polystichumMunitumCrownAzimuth,
   "lsystem.polystichum-munitum.angle.pinna-insertion": polystichumMunitumPinnaInsertion,
   "lsystem.pseudotsuga-menziesii.angle.branch-insertion": pseudotsugaMenziesiiBranchInsertion,
   "lsystem.pseudotsuga-menziesii.angle.needle-insertion": pseudotsugaMenziesiiNeedleInsertion,

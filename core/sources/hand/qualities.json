@@ -62,7 +62,7 @@
     }
    ],
    "usedBy": [
-    "lsystem.polystichum-munitum.angle.frond-spread"
+    "lsystem.polystichum-munitum.angle.crown-azimuth"
    ],
    "note": "This is the quantity the frond-spread measurements (v0.6) recorded. The grammar uses the same value as a side-view elevation fan, which is a different quantity; #21 splits it into frond-azimuth (this quality) and frond-elevation (an insertion-type angle against the vertical, unmeasured). Closest botanical idea is the phyllotactic divergence angle (quality divergence-angle), but between neighbours rather than successive fronds."
   },
@@ -162,7 +162,7 @@
  },
  "parameters": {
   "about": "Each angle parameter's structures, after the #8 aliases. `organ` is the lateral organ the angle belongs to, `axis` the axis it is measured against. `current` is the single structure the parameter points at today.",
-  "lsystem.polystichum-munitum.angle.frond-spread": {
+  "lsystem.polystichum-munitum.angle.crown-azimuth": {
    "quality": "crown-azimuth",
    "organ": "structure.compound-leaf",
    "axis": null,

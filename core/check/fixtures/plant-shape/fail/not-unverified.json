@@ -1,0 +1,12 @@
+{
+ "about": "A hand-set plant claims to be active",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "status",
+   "value": "active"
+  }
+ ],
+ "error": "must be unverified"
+}

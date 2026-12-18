@@ -1,0 +1,16 @@
+{
+ "about": "A fill for a part the plant does not select",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.fills.5",
+   "value": {
+    "part": "{part.pinnule}",
+    "prop": "insertion",
+    "token": "{lsystem.polystichum-munitum.angle.pinna-insertion}"
+   }
+  }
+ ],
+ "error": "not a prop of a selected part"
+}

@@ -30,6 +30,10 @@ CELLS = (("coast-30-40", "30,40", f"-170,{INLAND}"), ("coast-40-46", "40,46", f"
 # still stand, and the seeded order lets the range-wide candidates slot in around them.
 EARLIER = ("candidates_preserved_specimen.json", "candidates_human_observation.json")
 OPEN = ("creativecommons.org/publicdomain/zero/1.0", "creativecommons.org/licenses/by/4.0")
+# A protocol name that differs from the angle token it measures (0064: the token is named by its quality, crown-azimuth;
+# the protocol keeps its published name, and the old token name stays an alias on the parameter).
+ANGLE_OF = {"frond-spread": "crown-azimuth"}
+
 # What is measured on which species (#51, #72): (species, quantity). A quantity is a protocol, so two species can share
 # one (sword fern and bracken both measure pinna-insertion). An annotation names its quantity and image, and the
 # species follows from the image's occurrence; the parameter id is lsystem.<species>.angle.<quantity>.
@@ -178,7 +182,7 @@ def normalize():
         if (species, a["quantity"]) not in TARGETS: raise SystemExit(f"annotations.json {a['file']}: {a['quantity']} is not measured on {species!r}")
         sp = slug(species)
         stem = a["file"].rsplit("/", 1)[-1].removesuffix(".tps")
-        param = f"lsystem.{sp}.angle.{a['quantity']}"
+        param = f"lsystem.{sp}.angle.{ANGLE_OF.get(a['quantity'], a['quantity'])}"
         r = record(f"measurement.{sp}.{a['quantity']}.{stem}", f"{a['quantity']} {stem}", "measurement",
             value=got["value"], vtype="number", definition=f"{a['quantity']}, docs/MEASUREMENT.md protocol {a['protocol']}",
             sources=[{"system": "GBIF", "id": str(o["key"]), "iri": f"https://www.gbif.org/occurrence/{o['key']}"},

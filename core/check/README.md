@@ -9,9 +9,9 @@ Tests, not a stage: nothing here writes `canonical/` or `dist/`. All but `lpy_ru
 | `grammar_conformance.py` + `grammar/` | `npm run grammar-conformance` | the reference evaluator and the L-Py export expand the shared conformance grammar (`grammar/conformance.json`) to its expected strings, stochastic and profiles at seeds 1-3 (#28, #29, #24) |
 | `linked_data.mjs` | `npm run linked-data-check` | `dist/linked-data/lsys.jsonld` loads as RDF with jsonld.js (offline): nothing dropped, triple count matches, predicates from declared namespaces, SKOS matches and `dct:source` are http(s) IRIs (#9) |
 | `test_angles.py` | `npm run check` | `angles.py` and `landmarks.py` give known angles on synthetic shapes; TPS round-trips (#22) |
-| `lpy_run.py` | `npm run check:lpy` (needs `openalea.lpy`; install line in the file); **not** in `npm run all` or CI | real L-Py derives the conformance grammar and every `dist/plant-modelling/*.lpy` to the expected length (#43) |
-| `datapackage.py` | `npm run check:datapackage`; **not** in `npm run all` (needs `frictionless` v5; exits 2 without it); CI has its own step (#106) | `dist/analysis/` validates as a Frictionless Data Package, and a copy with a numeric column declared boolean is rejected |
-| `images.py` | `npm run check:images`; **not** in `npm run all` or CI (downloads every measured image: ask first) | each measured image still has the SHA-256, byte and pixel size in `annotations.json`; `--record` adds new ones (#49) |
+| `lpy_run.py` | `npm run check:lpy`; **not** in `npm run all` or CI | real L-Py derives the conformance grammar and every `dist/plant-modelling/*.lpy` to the expected length (#43) |
+| `datapackage.py` | `npm run check:datapackage`; **not** in `npm run all` (needs `frictionless` v5; exits 2 without it); own CI step (#106) | `dist/analysis/` validates as a Frictionless Data Package, and a copy with a numeric column declared boolean is rejected |
+| `images.py` | `npm run check:images`; **not** in `npm run all` or CI: downloads every image, ask first | each measured image still has the SHA-256, byte and pixel size in `annotations.json`; `--record` adds new ones (#49) |
 | `context_check.py` | `npm run context-check` (root) | context files, the `CLAUDE.md` router and the docs index still match the repo (#64) |
 
 ## Conformance fixtures

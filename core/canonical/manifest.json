@@ -1,6 +1,6 @@
 {
- "schemaVersion": "0.19",
- "dataVersion": "0.1.0",
+ "schemaVersion": "0.20",
+ "dataVersion": "0.2.0",
  "sources": {
   "po": {
    "url": "http://purl.obolibrary.org/obo/po.obo",
@@ -46,6 +46,7 @@
   "alias.json",
   "binding.json",
   "environment.json",
+  "example.json",
   "field.json",
   "measurement.json",
   "occurrence.json",
@@ -57,6 +58,7 @@
   "slot.json",
   "state.json",
   "structure.json",
-  "taxon.json"
+  "taxon.json",
+  "view.json"
  ]
 }

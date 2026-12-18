@@ -1,0 +1,14 @@
+{
+ "about": "the example chooses a dissection the plant does not claim",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.configuration",
+   "value": {
+    "dissection": "{state.dissection.bipinnate}"
+   }
+  }
+ ],
+ "error": "stale"
+}

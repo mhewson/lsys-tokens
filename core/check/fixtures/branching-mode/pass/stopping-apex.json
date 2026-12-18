@@ -1,17 +1,23 @@
 {
-  "about": "A rule that stops at its apex may claim sympodial.",
-  "patch": [
-    {
-      "op": "set",
-      "id": "lsystem.polystichum-munitum.rules",
-      "path": "value.A.cases.0.successor",
-      "value": "F[+P(0)]F[-P(0)]"
-    },
-    {
-      "op": "set",
-      "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
-      "path": "value",
-      "value": "{state.branching-mode.sympodial}"
-    }
-  ]
+ "about": "A rule that stops at its apex may claim sympodial. (examples follow the plant)",
+ "patch": [
+  {
+   "op": "set",
+   "id": "lsystem.polystichum-munitum.rules",
+   "path": "value.A.cases.0.successor",
+   "value": "F[+P(0)]F[-P(0)]"
+  },
+  {
+   "op": "set",
+   "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "path": "value",
+   "value": "{state.branching-mode.sympodial}"
+  },
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.expect.1.state",
+   "value": "{state.branching-mode.sympodial}"
+  }
+ ]
 }

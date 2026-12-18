@@ -1,0 +1,79 @@
+{
+ "kind": "example",
+ "records": [
+  {
+   "id": "example.frond.pinnae-default-draw",
+   "label": "frond.pinnae-default-draw",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "What the frond's pinnae slot holds by default: a pinna at each alternate position, drawn full, short or missing by the plant's three hand-estimated shares.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "slotContent",
+    "part": "{part.frond}",
+    "plant": "{plant.polystichum-munitum}",
+    "slotContent": [
+     {
+      "slot": "{part.frond.slot.pinnae}",
+      "content": "{part.pinna}"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.polystichum-munitum.descriptor.pinna-arrangement}",
+      "state": "{state.lateral-arrangement.alternate}"
+     }
+    ],
+    "note": "Not contract: a default to start from. The shares are the plant's, not the example's."
+   }
+  },
+  {
+   "id": "example.frond.sword-fern-seed-7",
+   "label": "frond.sword-fern-seed-7",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "One frond grown with the stochastic pinna draw, to show the gaps and short pinnae the shares produce.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "instance",
+    "part": "{part.frond}",
+    "plant": "{plant.polystichum-munitum}",
+    "seed": 7,
+    "configuration": {
+     "dissection": "{state.dissection.pinnate}"
+    },
+    "slotContent": [
+     {
+      "slot": "{part.frond.slot.pinnae}",
+      "content": "plant-default"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.polystichum-munitum.descriptor.pinna-arrangement}",
+      "state": "{state.lateral-arrangement.alternate}"
+     },
+     {
+      "token": "{lsystem.polystichum-munitum.descriptor.branching-mode}",
+      "state": "{state.branching-mode.monopodial}"
+     }
+    ],
+    "note": "Choices only: no angle, share or length is written here, they come from the plant. Same seed, same string, in every evaluator (GRAMMAR-STOCHASTIC.md)."
+   }
+  }
+ ]
+}

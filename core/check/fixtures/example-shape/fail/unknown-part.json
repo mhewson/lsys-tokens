@@ -1,0 +1,12 @@
+{
+ "about": "example of a part that does not exist",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.part",
+   "value": "{part.nope}"
+  }
+ ],
+ "error": "not a part"
+}

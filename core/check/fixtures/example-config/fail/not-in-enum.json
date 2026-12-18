@@ -1,0 +1,14 @@
+{
+ "about": "state outside the prop's enum",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.configuration",
+   "value": {
+    "dissection": "{state.branching-mode.monopodial}"
+   }
+  }
+ ],
+ "error": "not in the prop's enum"
+}

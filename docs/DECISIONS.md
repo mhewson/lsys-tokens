@@ -229,3 +229,11 @@ Issue #181 (#54 part 2b), on the owner's answers of 2026-12-17 (plant = layer, s
 - **Why it is built for a graph.** A plant lists its parts, fills (part, prop, token) and claims as references; a part lists includes and slots; a binding lists plants and parts. Every dependency is an explicit `{id}`, so a relationship picture is a read of `canonical/`, not a new model.
 - Not done: `widthRatio` and the three pinna-outcome shares have no part prop, so no plant fills them (2a listed them as hidden props).
 
+## 0065: Examples are records checked against their part and plant, reports are queries over the catalog, and a view is selectors a target applies (v0.64)
+
+Issue #182 (#54 part 2c). `example` and `view` are new kinds (SCHEMA_VERSION 0.20, DATA_VERSION 0.2.0, core 0.20.0).
+- **Examples** (`sources/parts/<part>/examples/`) state choices only: a seed, states of props the part takes, what fills a slot. A numeric prop cannot be set (its value belongs to the plant). `expect` lists tokens of the plant and the state each must hold; when the plant changes one, the example fails validation as stale, so CI catches drift. Four rules: `example-shape`, `example-config`, `example-slots`, `example-stale`. Three older pass fixtures that change a plant's claim now also change the examples, which is the rule working.
+- **Reports** (`dist/reports/`, target `reports`) are queries, not stored data: quality usage, status by part, props with no quality (and numbers no part prop can type: `widthRatio` and the pinna shares), examples per part, variants coverage. First answers: `divergence-angle` is used by nothing; `lateral-arrangement` by no part prop; 4 of 5 parts have no example; bipinnate has a variant but no example.
+- **A view** is a record of selectors (`kinds`, `sections`, `fields`). The glossary target reads `view.glossary` and renders what it selects; the output is identical to the hand-written glossary (only the schema version in its header moved). Rule `view-fields`: a view may not drop `status` or `provenance`. The test passed, so the view language is enough for one target; whether it holds for a second (the field-botanist view) is untested.
+- Not done: examples for bracken and Douglas fir (they have no parts yet); rendering an example's string and comparing it (the expectation checks claims, not output).
+

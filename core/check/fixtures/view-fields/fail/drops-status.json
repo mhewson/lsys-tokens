@@ -1,0 +1,15 @@
+{
+ "about": "a view may not drop status",
+ "patch": [
+  {
+   "op": "set",
+   "id": "view.glossary",
+   "path": "context.fields",
+   "value": [
+    "definition",
+    "provenance"
+   ]
+  }
+ ],
+ "error": "may not drop status"
+}

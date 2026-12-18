@@ -5,6 +5,7 @@ from . import angles
 from .predictions import predictions
 from .parts import part_errors
 from .plants import plant_errors
+from .examples import example_errors
 from .profiles import profile_call_errors, profile_errors
 from .measurements import MIN_IMAGES, OPEN
 from .grammar import GrammarError, arity_errors, context_errors, probability_errors, compile_rules, normalize_rules, parse_word, skeleton, walk
@@ -116,7 +117,7 @@ def check(records):
         gbif = lambda m: next((s["id"] for s in m["sources"] if s["system"] == "GBIF"), None)  # None: nothing to compare
         if not ms or any(m is None or m["kind"] != "measurement" or gbif(m) not in (None, key) for m in ms):
             errs.append(f"{r['id']}: context.measurements must be measurement records of occurrence {key}")
-    return errs + predictions(records, ids) + descriptors(records, ids) + part_errors(records, ids) + plant_errors(records, ids)
+    return errs + predictions(records, ids) + descriptors(records, ids) + part_errors(records, ids) + plant_errors(records, ids) + example_errors(records, ids)
 
 
 # --- parametric grammars (#28, docs/GRAMMAR.md) ---

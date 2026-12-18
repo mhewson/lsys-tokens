@@ -1,0 +1,12 @@
+{
+ "id": "example.frond.pinnae-default-draw",
+ "exampleKind": "slotContent",
+ "part": "part.frond",
+ "plant": "plant.polystichum-munitum",
+ "intent": "What the frond's pinnae slot holds by default: a pinna at each alternate position, drawn full, short or missing by the plant's three hand-estimated shares.",
+ "slotContent": [{"slot": "part.frond.slot.pinnae", "content": "part.pinna"}],
+ "expect": [{"token": "lsystem.polystichum-munitum.descriptor.pinna-arrangement", "state": "state.lateral-arrangement.alternate"}],
+ "note": "Not contract: a default to start from. The shares are the plant's, not the example's.",
+ "iss": "hand-mapping",
+ "iat": "2026-12-18"
+}

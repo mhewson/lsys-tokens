@@ -1,0 +1,14 @@
+{
+ "about": "fewer fields is fine while status and provenance stay",
+ "patch": [
+  {
+   "op": "set",
+   "id": "view.glossary",
+   "path": "context.fields",
+   "value": [
+    "status",
+    "provenance"
+   ]
+  }
+ ]
+}

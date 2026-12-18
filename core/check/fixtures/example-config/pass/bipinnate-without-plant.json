@@ -1,0 +1,25 @@
+{
+ "about": "a generic example may choose any enum value",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.plant",
+   "value": null
+  },
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.expect",
+   "value": []
+  },
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.configuration",
+   "value": {
+    "dissection": "{state.dissection.bipinnate}"
+   }
+  }
+ ]
+}

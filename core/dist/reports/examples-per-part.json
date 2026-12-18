@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "part": "part.crown",
+   "examples": [],
+   "kinds": []
+  },
+  {
+   "part": "part.frond",
+   "examples": [
+    "example.frond.pinnae-default-draw",
+    "example.frond.sword-fern-seed-7"
+   ],
+   "kinds": [
+    "slotContent",
+    "instance"
+   ]
+  },
+  {
+   "part": "part.pinna",
+   "examples": [],
+   "kinds": []
+  },
+  {
+   "part": "part.pinnule",
+   "examples": [],
+   "kinds": []
+  },
+  {
+   "part": "part.rachis-axis",
+   "examples": [],
+   "kinds": []
+  }
+ ],
+ "partsWithNone": [
+  "part.crown",
+  "part.pinna",
+  "part.pinnule",
+  "part.rachis-axis"
+ ]
+}

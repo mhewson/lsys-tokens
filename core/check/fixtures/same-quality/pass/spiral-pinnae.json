@@ -1,11 +1,23 @@
 {
-  "about": "Any state of the same quality the grammar can draw.",
-  "patch": [
-    {
-      "op": "set",
-      "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
-      "path": "value",
-      "value": "{state.lateral-arrangement.spiral}"
-    }
-  ]
+ "about": "Any state of the same quality the grammar can draw. (examples follow the plant)",
+ "patch": [
+  {
+   "op": "set",
+   "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "path": "value",
+   "value": "{state.lateral-arrangement.spiral}"
+  },
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.expect.0.state",
+   "value": "{state.lateral-arrangement.spiral}"
+  },
+  {
+   "op": "set",
+   "id": "example.frond.pinnae-default-draw",
+   "path": "context.expect.0.state",
+   "value": "{state.lateral-arrangement.spiral}"
+  }
+ ]
 }

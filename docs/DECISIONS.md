@@ -267,7 +267,7 @@ Issue #188, with the owner's asks of 2026-12-18 (see how parts group, nest and i
 - **Not done here:** the viewer's evidence strip (#44) and iterations slider (#75), which are changes to the React app, and a Storybook site (#60, deferred, heavy dependency).
 - Not verified: the page was run and screenshotted through a small Node server using the same middleware, not through Vite (the viewer's dependencies were not installed). The `/explore/` mount in `scripts/dev.mjs` is a three-line addition that follows the `/dist/` route beside it.
 
-## 0NEXT: The core and botany split is done by tagging first, in five PRs, with `dist/` byte-identical at each step
+## 0070: The core and botany split is done by tagging first, in five PRs, with `dist/` byte-identical at each step
 
 Issue #66, scope proposed in `docs/CORE-PROFILE.md` for the owner to confirm. Chosen over a single move: the audit found the schema and build helpers already close to neutral (2 of 36 and 2 of 79 lines mention botany) and the botany leaks in the validator (38 of 250 lines), the kind enum and the folder names, so a tag file that assigns every kind, rule, module and target to `core` or `botany` can be added and checked first, with no behaviour change, and each later move (checks, kinds, folders, a gate) is then a small diff that the byte-identical `dist/` and the unchanged fixtures can verify. The gate runs inside `npm run all`, so CI needs no change. Open: the clash between this "profile" and #24's position profile, the FRBR work and instance split, and whether the part and slot kinds are core; each is listed for the owner in the note.
 

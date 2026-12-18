@@ -6,7 +6,8 @@ Fails if
   - a path named in CLAUDE.md doesn't exist;
   - a task row in CLAUDE.md's "Read first" table names a generated file, or its must-read set (plus the "Any task" row) exceeds TASK_BUDGET bytes;
   - docs/README.md misses a doc, or states a size more than 50% (and 2 KB) off;
-  - decision numbers in docs/DECISIONS.md are not 0001, 0002, ... in order (append-only).
+  - decision numbers in docs/DECISIONS.md are not 0001, 0002, ... in order (append-only), except one trailing `## 0NEXT:` heading a PR may leave for `npm run stamp` (#170);
+  - docs/CHANGELOG.md has a `vNEXT` entry anywhere but first, or more than one.
 Reads only small markdown files and file sizes, never file contents of data."""
 import re, sys
 from pathlib import Path
@@ -73,8 +74,13 @@ def main():
         stated, actual = int(m.group(1)), doc.stat().st_size / 1024
         if abs(actual - stated) > max(2, stated / 2): errs.append(f"docs/README.md: {doc.name} listed ~{stated} KB, is {actual:.0f} KB")
 
-    nums = [int(n) for n in re.findall(r"^## (\d{4}):", (ROOT / "docs/DECISIONS.md").read_text(encoding="utf-8"), re.M)]
+    text = (ROOT / "docs/DECISIONS.md").read_text(encoding="utf-8")
+    nums = [int(n) for n in re.findall(r"^## (\d{4}):", text, re.M)]
     if nums != list(range(1, len(nums) + 1)): errs.append(f"docs/DECISIONS.md: numbers not 1..{len(nums)} in order (append-only)")
+    heads = re.findall(r"^## (\d{4}|0NEXT):", text, re.M)  # a PR may leave one 0NEXT, last, for the stamp step (#170)
+    if heads.count("0NEXT") > 1 or ("0NEXT" in heads and heads[-1] != "0NEXT"): errs.append("docs/DECISIONS.md: at most one 0NEXT heading, and it must be last")
+    entries = re.findall(r"^- \*\*(v[\d.]+|vNEXT)\*\*", (ROOT / "docs/CHANGELOG.md").read_text(encoding="utf-8"), re.M)
+    if entries.count("vNEXT") > 1 or ("vNEXT" in entries and entries[0] != "vNEXT"): errs.append("docs/CHANGELOG.md: at most one vNEXT entry, and it must be first")
 
     print(f"context-check: {len(report)} sizes checked; {len(errs)} errors")
     for line in report: print("  " + line)

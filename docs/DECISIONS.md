@@ -246,3 +246,10 @@ Issue #183 (#54 part 2). A target `parts` writes `dist/parts/<part>.md` and a RE
 - SCHEMA_VERSION 0.21 (new dist files bump it, scripts/check-schema-version.mjs); DATA_VERSION unchanged: no record changed.
 - Not verified: the dev server's `/dist/` route was not run in this session (the viewer's dependencies, including vite, were not installed); the generated pages and the syntax of `scripts/dev.mjs` were.
 
+## 0NEXT: Version numbers for docs are stamped after merge by `npm run stamp`; schema, data and core versions stay hand-bumped (vNEXT)
+
+Issue #170, owner choice on 2026-12-18 (options: stamp docs numbers only, keep the status quo, stamp everything). Decision 0057 proposed it; this makes it real. A PR writes its changelog entry as `vNEXT` and its decision heading as `## 0NEXT:`; after merging, the owner runs `npm run stamp` on `main` and commits. `scripts/stamp-next.mjs` gives them the next free changelog version and decision number, and rewrites only the entry line, the heading, and references written as `decision` or `DECISIONS.md` followed by the token. `context_check.py` accepts one such heading (last) and one such entry (first); everything else about numbering is as before.
+- **Not stamped:** SCHEMA_VERSION, DATA_VERSION and core's version. They are written into generated files (`dist/README.md`, glossary headers, `canonical/manifest.json`), so stamping them would mean rebuilding and recommitting `dist/` after every merge. They still collide when two PRs bump them; the rule "one thread at a time, check main and open PRs" stays for those.
+- **No CI change:** the workflow files are untouched; the context check runs in `npm run all` as before.
+- **Cost:** one command and one commit after each merge that used the tokens. Tokens left unstamped would fail nothing in CI (the check allows them), so a forgotten stamp shows only as a `vNEXT` entry on `main`; the next PR's check would then need it stamped first.
+

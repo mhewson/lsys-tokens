@@ -7,6 +7,7 @@ Entries below were seeded on 2026-12-14 from the merged PR descriptions and `doc
 ## Gaps
 Things the design-systems model had no place for, or that were missing and had to be added.
 
+- 2026-12-18 · #170 · Gap: design-systems tokens have one version, so release practice assumes one. Here three numbers (schema, data, core) are written into generated files, which makes "assign the version at merge" impossible for them without rebuilding outputs. Only the changelog and decision numbers can be stamped; the rest stay hand-bumped (decision 0NEXT).
 - 2026-12-18 · #183 · Gap: a part's history has no home in the data. Design systems keep component changelogs beside the component; here the changelog is prose in docs and canonical holds only `partVersion`, so a generated page can show a version but not what changed. Recorded in decision 0066, not fixed.
 - 2026-12-18 · #182 · Gap: the first catalog report found numbers no part can hold: `widthRatio` (all three taxa) and the three pinna-outcome shares have no quality and no part prop, so a part's API is not the whole of what draws a plant. Design-systems practice assumes the component's props are the whole interface; here a stochastic draw's shares are hidden props. Filed as a follow-up, not hidden.
 - 2026-12-18 · #181 · Gap: nothing in design-systems practice says what a *binding* is. Component data is meant to be target-independent, yet `+`, `<` and `A` exist only because the target is an L-system string. Splitting them into a binding file was easy; the harder discovery is that the thing being bound differs per plant (`A` means the rachis apex in the fern and a branch in bracken), so a binding is per (target, plant), not per target.
@@ -51,6 +52,7 @@ Things learned that are true regardless of what we do next.
 ## Where existing process beat design-systems process
 Cases where an ordinary, non-design-systems practice would have done better. These are the most useful entries for the experiment.
 
+- 2026-12-18 · #170 · Version-at-merge is ordinary release practice (changelog fragments, release tooling); this repo's own process wrote numbers into files and paid for it in collisions. Borrowed, not invented.
 - 2026-12-18 · #183 · None for this PR.
 - 2026-12-18 · #182 · None for this PR: the stale-example check is design-systems practice (examples as data) that herbarium practice lacks, since a voucher is not re-checked when a taxon concept changes.
 - 2026-12-18 · #181 · Ontology practice already separated the model from the content: an OBO file has `format-version` and `data-version` as separate header lines. We reinvented the split a day after calling it a design-systems idea (Curtis, "evolvable"). PO's data-version is a release date; ours is semver. A date would avoid arguing about what counts as major.

@@ -24,12 +24,13 @@ Sizes are rough (`npm run context-check`).
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~5 KB |
 | [DECISIONS.md](DECISIONS.md) | asking why something is as it is; append when a choice would surprise a reader | ~72 KB |
 | [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~19 KB |
-| [PERSONAS.md](PERSONAS.md) | checking a PR against the reviewers who know where the work must go (design-systems lead and consultant, field botanist, standards body, plant modeller, frontier researcher, working scientist) | ~11 KB |
+| [PERSONAS.md](PERSONAS.md) | checking a PR against the seven reviewer personas | ~11 KB |
 | [BACKLOG-BY-PERSONA.md](BACKLOG-BY-PERSONA.md) | choosing the next issue by persona need; which personas are underserved | ~4 KB |
 | [START-HERE.md](START-HERE.md) | writing or checking the plain-language page for researchers who are not developers (persona 7): counts, downloads, licence, citation; update its numbers when data changes | ~7 KB |
 | [RELEASING.md](RELEASING.md) | cutting a release, Zenodo archiving, wiring the DOI into CITATION.cff, README and START-HERE (owner steps marked) | ~2 KB |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) | proposing a change; versions, deprecation | ~3 KB |
 | [LICENCES.md](LICENCES.md) | choosing or checking a licence, or reusing a record whose source licence matters (what is CC BY 4.0, what is not) | ~4 KB |
+| [DRIVERS.md](DRIVERS.md) | how climate, soil, pests, fungi and life stage enter the model (#146, #161) | ~9 KB |
 | [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~39 KB |
 
 ## Conventions

@@ -29,7 +29,8 @@
     "check:lpy": "npm run check:lpy -w core",
     "check:images": "npm run check:images -w core",
     "check:datapackage": "npm run check:datapackage -w core",
-    "check:schema-version": "node scripts/check-schema-version.mjs"
+    "check:schema-version": "node scripts/check-schema-version.mjs",
+    "stamp": "node scripts/stamp-next.mjs"
   },
   "devDependencies": {
     "marked": "^18.4.2"

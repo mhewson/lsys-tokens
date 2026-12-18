@@ -1,0 +1,45 @@
+{
+ "id": "plant.pseudotsuga-menziesii",
+ "label": "Douglas fir",
+ "iss": "hand-estimate",
+ "authored": "2026-12-18",
+ "note": "Douglas fir has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
+ "root": null,
+ "parts": [],
+ "fills": [],
+ "angles": {
+  "branch-insertion": {
+   "definition": "Angle between a lateral branch and the main stem",
+   "structure": "structure.branch"
+  },
+  "needle-insertion": {
+   "definition": "True 3D angle between needle axis and twig axis (unchanged by turning the twig; not a projection). Drawn as turn `<`",
+   "structure": "structure.leaf"
+  }
+ },
+ "descriptors": {
+  "branch-arrangement": {
+   "state": "lateral-arrangement.whorled",
+   "drawnAs": "lateral-arrangement.opposite",
+   "rule": "A",
+   "lateral": "B",
+   "structure": "structure.branch",
+   "note": "Branches are whorled; a 2D side view can only show two per node."
+  },
+  "needle-arrangement": {
+   "state": "lateral-arrangement.spiral",
+   "drawnAs": "lateral-arrangement.opposite",
+   "rule": "B",
+   "lateral": "L",
+   "structure": "structure.leaf",
+   "note": "Needles are spirally inserted on the twig; the grammar draws them as opposite pairs. Divergence: no token yet."
+  },
+  "branching-mode": {
+   "state": "branching-mode.monopodial",
+   "rules": [
+    "A",
+    "B"
+   ]
+  }
+ }
+}

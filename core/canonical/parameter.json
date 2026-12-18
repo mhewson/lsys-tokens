@@ -2,8 +2,8 @@
  "kind": "parameter",
  "records": [
   {
-   "id": "lsystem.polystichum-munitum.angle.frond-spread",
-   "label": "angle.frond-spread",
+   "id": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "label": "angle.crown-azimuth",
    "kind": "parameter",
    "value": 33.7,
    "type": "number",
@@ -20,6 +20,9 @@
     "quality": "{quality.crown-azimuth}",
     "unit": "deg",
     "structure": "{structure.leaf}",
+    "aliases": [
+     "frond-spread"
+    ],
     "measurements": [
      "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}",
      "{measurement.polystichum-munitum.frond-spread.inat-604571451.claude}",
@@ -384,11 +387,11 @@
    "kind": "parameter",
    "value": {
     "<": {
-     "angle": "{lsystem.polystichum-munitum.angle.frond-spread}",
+     "angle": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
      "sign": 1
     },
     ">": {
-     "angle": "{lsystem.polystichum-munitum.angle.frond-spread}",
+     "angle": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
      "sign": -1
     },
     "+": {

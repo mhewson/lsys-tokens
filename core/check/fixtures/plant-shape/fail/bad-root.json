@@ -1,0 +1,12 @@
+{
+ "about": "A root outside the plant's parts",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.root",
+   "value": "{part.pinnule}"
+  }
+ ],
+ "error": "root must be one of"
+}

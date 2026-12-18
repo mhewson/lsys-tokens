@@ -1,0 +1,14 @@
+{
+ "about": "An old name that is also a live record",
+ "patch": [
+  {
+   "op": "set",
+   "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "path": "context.aliases",
+   "value": [
+    "pinna-insertion"
+   ]
+  }
+ ],
+ "error": "is also a live record"
+}

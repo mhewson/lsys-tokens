@@ -90,9 +90,9 @@ export default {
       title: 'lsys-tokens: plant measurements joined with occurrence, environment and parameter',
       description: 'One row per landmark measurement of an openly licensed specimen or field image, joined with its GBIF '
         + 'occurrence, taxon, environment covariates (grid-cell values, not site measurements) and the L-system parameter '
-        + `it informs. Generated from lsys-tokens canonical schema ${manifest.schemaVersion}; see docs/TARGETS.md. `
+        + `it informs. Generated from lsys-tokens canonical schema ${manifest.schemaVersion}, data ${manifest.dataVersion}; see docs/TARGETS.md. `
         + 'Cite the image rights holders (image_rights_holder) and the sources listed here.',
-      version: manifest.schemaVersion,
+      version: manifest.dataVersion, // a data package's version is the data's, not the schema's (decision 0064)
       homepage: 'https://github.com/mhewson/lsys-tokens',
       licenses: [{ name: 'CC-BY-4.0', path: 'https://creativecommons.org/licenses/by/4.0/',
         title: 'Creative Commons Attribution 4.0: the licence of the data lsys-tokens contributes (LICENSE-DATA.md). Every row here comes from CC0 or CC BY 4.0 inputs (images, SoilGrids, Open-Meteo CMIP6 data), so none is more restrictive; cite as in CITATION.cff and keep the image rights holders.' }],

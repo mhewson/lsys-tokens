@@ -11,7 +11,7 @@
         ],
         "cases": [
           {
-            "probability": "{lsystem.polystichum-munitum.angle.frond-spread}",
+            "probability": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
             "successor": "FFL"
           },
           {

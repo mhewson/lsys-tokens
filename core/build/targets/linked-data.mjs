@@ -18,7 +18,7 @@ export default {
       'lsys:issued': r.provenance.iat });
     const graph = [{ '@id': 'lsys:scheme', '@type': 'skos:ConceptScheme', 'skos:prefLabel': 'lsys-tokens vocabulary',
       'dct:license': { '@id': 'https://creativecommons.org/licenses/by/4.0/' },
-      'lsys:schemaVersion': manifest.schemaVersion }];
+      'lsys:schemaVersion': manifest.schemaVersion, 'lsys:dataVersion': manifest.dataVersion }];
     for (const r of records) {
       const src = r.sources[0]?.iri;
       const v = vocab.get(r.id);

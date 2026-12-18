@@ -1,0 +1,48 @@
+{
+ "about": "One prop filled by two tokens",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.fills",
+   "value": [
+    {
+     "part": "{part.crown}",
+     "prop": "spread",
+     "token": "{lsystem.polystichum-munitum.angle.crown-azimuth}"
+    },
+    {
+     "part": "{part.frond}",
+     "prop": "dissection",
+     "token": "{lsystem.polystichum-munitum.descriptor.dissection}"
+    },
+    {
+     "part": "{part.frond}",
+     "prop": "branchingMode",
+     "token": "{lsystem.polystichum-munitum.descriptor.branching-mode}"
+    },
+    {
+     "part": "{part.frond}",
+     "prop": "length",
+     "token": "{lsystem.polystichum-munitum.iterations}"
+    },
+    {
+     "part": "{part.frond}",
+     "prop": "taper",
+     "token": "{lsystem.polystichum-munitum.shrink}"
+    },
+    {
+     "part": "{part.pinna}",
+     "prop": "insertion",
+     "token": "{lsystem.polystichum-munitum.angle.pinna-insertion}"
+    },
+    {
+     "part": "{part.pinna}",
+     "prop": "insertion",
+     "token": "{lsystem.polystichum-munitum.angle.crown-azimuth}"
+    }
+   ]
+  }
+ ],
+ "error": "filled twice"
+}

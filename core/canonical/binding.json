@@ -1,0 +1,53 @@
+{
+ "kind": "binding",
+ "records": [
+  {
+   "id": "binding.lsystem",
+   "label": "lsystem binding",
+   "kind": "binding",
+   "value": null,
+   "type": null,
+   "definition": "Everything that exists only because the target is an L-system string: turn symbols and their pairs, and which grammar symbol stands for which part. Parts and plants never mention it. `turns` maps a turn symbol to an angle token name under lsystem.<plant>.angle.*; `symbols` maps a part to the module that draws it in that plant's grammar.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "target": "lsystem",
+    "turnPairs": {
+     "+": "-",
+     "<": ">"
+    },
+    "plants": [
+     {
+      "plant": "{plant.polystichum-munitum}",
+      "turns": "{lsystem.polystichum-munitum.turns}",
+      "symbols": [
+       {
+        "part": "{part.pinna}",
+        "symbol": "P"
+       },
+       {
+        "part": "{part.rachis-axis}",
+        "symbol": "A"
+       }
+      ]
+     },
+     {
+      "plant": "{plant.pteridium-aquilinum}",
+      "turns": "{lsystem.pteridium-aquilinum.turns}",
+      "symbols": []
+     },
+     {
+      "plant": "{plant.pseudotsuga-menziesii}",
+      "turns": "{lsystem.pseudotsuga-menziesii.turns}",
+      "symbols": []
+     }
+    ]
+   }
+  }
+ ]
+}

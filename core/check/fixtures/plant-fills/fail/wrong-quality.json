@@ -1,0 +1,16 @@
+{
+ "about": "A prop filled by a token of another quality",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.fills.5",
+   "value": {
+    "part": "{part.pinna}",
+    "prop": "insertion",
+    "token": "{lsystem.polystichum-munitum.shrink}"
+   }
+  }
+ ],
+ "error": "is a"
+}

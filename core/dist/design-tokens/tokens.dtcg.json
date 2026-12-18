@@ -2255,7 +2255,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -2373,7 +2373,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -2486,7 +2486,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -2604,7 +2604,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -2737,7 +2737,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -2860,7 +2860,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -2968,7 +2968,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3081,7 +3081,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3214,7 +3214,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3337,7 +3337,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3455,7 +3455,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3578,7 +3578,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3681,7 +3681,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3824,7 +3824,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -3982,7 +3982,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -4085,7 +4085,7 @@
         },
         "status": "active",
         "context": {
-         "parameter": "{lsystem.polystichum-munitum.angle.frond-spread}",
+         "parameter": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
          "taxon": "{taxon.polystichum-munitum}",
          "unit": "deg",
          "quantity": "frond-spread",
@@ -7074,7 +7074,7 @@
  "lsystem": {
   "polystichum-munitum": {
    "angle": {
-    "frond-spread": {
+    "crown-azimuth": {
      "$value": 33.7,
      "$description": "Angle between neighbouring fronds as they fan out from the rhizome",
      "$type": "number",
@@ -7094,6 +7094,9 @@
         "quality": "{quality.crown-azimuth}",
         "unit": "deg",
         "structure": "{structure.leaf}",
+        "aliases": [
+         "frond-spread"
+        ],
         "measurements": [
          "{measurement.polystichum-munitum.frond-spread.inat-518979056.claude}",
          "{measurement.polystichum-munitum.frond-spread.inat-604571451.claude}",
@@ -7125,7 +7128,7 @@
        "credits": "../credits/CREDITS.md"
       }
      },
-     "key": "{lsystem.polystichum-munitum.angle.frond-spread}"
+     "key": "{lsystem.polystichum-munitum.angle.crown-azimuth}"
     },
     "pinna-insertion": {
      "$value": 74.3,
@@ -7504,11 +7507,11 @@
    "turns": {
     "$value": {
      "<": {
-      "angle": "{lsystem.polystichum-munitum.angle.frond-spread}",
+      "angle": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
       "sign": 1
      },
      ">": {
-      "angle": "{lsystem.polystichum-munitum.angle.frond-spread}",
+      "angle": "{lsystem.polystichum-munitum.angle.crown-azimuth}",
       "sign": -1
      },
      "+": {

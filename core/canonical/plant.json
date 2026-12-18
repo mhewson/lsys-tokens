@@ -1,0 +1,126 @@
+{
+ "kind": "plant",
+ "records": [
+  {
+   "id": "plant.polystichum-munitum",
+   "label": "western sword fern",
+   "kind": "plant",
+   "value": null,
+   "type": null,
+   "definition": "Claims about the sword fern: which parts it uses, which token fills each part prop, its angle definitions and its botanical descriptors. Values stay in sources/hand/lsystem.json; `crown.frondCount` takes its default (5), as the axiom draws five fronds.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.polystichum-munitum}",
+    "root": "{part.crown}",
+    "parts": [
+     "{part.crown}",
+     "{part.frond}",
+     "{part.rachis-axis}",
+     "{part.pinna}"
+    ],
+    "fills": [
+     {
+      "part": "{part.crown}",
+      "prop": "spread",
+      "token": "{lsystem.polystichum-munitum.angle.crown-azimuth}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "dissection",
+      "token": "{lsystem.polystichum-munitum.descriptor.dissection}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "branchingMode",
+      "token": "{lsystem.polystichum-munitum.descriptor.branching-mode}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "length",
+      "token": "{lsystem.polystichum-munitum.iterations}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "taper",
+      "token": "{lsystem.polystichum-munitum.shrink}"
+     },
+     {
+      "part": "{part.pinna}",
+      "prop": "insertion",
+      "token": "{lsystem.polystichum-munitum.angle.pinna-insertion}"
+     }
+    ],
+    "claims": [
+     "{lsystem.polystichum-munitum.angle.crown-azimuth}",
+     "{lsystem.polystichum-munitum.angle.pinna-insertion}",
+     "{lsystem.polystichum-munitum.descriptor.branching-mode}",
+     "{lsystem.polystichum-munitum.descriptor.dissection}",
+     "{lsystem.polystichum-munitum.descriptor.pinna-arrangement}"
+    ]
+   }
+  },
+  {
+   "id": "plant.pseudotsuga-menziesii",
+   "label": "Douglas fir",
+   "kind": "plant",
+   "value": null,
+   "type": null,
+   "definition": "Douglas fir has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "root": null,
+    "parts": [],
+    "fills": [],
+    "claims": [
+     "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}",
+     "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}",
+     "{lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement}",
+     "{lsystem.pseudotsuga-menziesii.descriptor.branching-mode}",
+     "{lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement}"
+    ]
+   }
+  },
+  {
+   "id": "plant.pteridium-aquilinum",
+   "label": "bracken",
+   "kind": "plant",
+   "value": null,
+   "type": null,
+   "definition": "Bracken has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-estimate",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "root": null,
+    "parts": [],
+    "fills": [],
+    "claims": [
+     "{lsystem.pteridium-aquilinum.angle.pinna-insertion}",
+     "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}",
+     "{lsystem.pteridium-aquilinum.descriptor.branching-mode}",
+     "{lsystem.pteridium-aquilinum.descriptor.dissection}",
+     "{lsystem.pteridium-aquilinum.descriptor.pinna-arrangement}",
+     "{lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement}"
+    ]
+   }
+  }
+ ]
+}

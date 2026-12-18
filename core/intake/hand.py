@@ -46,7 +46,9 @@ def semantic(Q):
     return out
 
 
-def normalize(hand):
+def normalize(hand, plants, binding):
+    """lsystem.json (values) + sources/plants (claims) + sources/bindings (turns) -> parameter records, ids unchanged
+    except where a plant renames an angle (0064)."""
     L, Q, out = hand["lsystem"], hand["qualities"], []
     meta = dict(iss=L["iss"], iat=L["authored"], status="unverified")
     quality_of = {pid: ref(f"quality.{qid}") for qid, q in Q["qualities"].items() for pid in q.get("usedBy", [])}
@@ -61,23 +63,25 @@ def normalize(hand):
             out.append(record(rid, k, "parameter", value=p[k],
                 vtype="grammar" if grammar else "number",
                 definition=p["note"], context=tx | q(rid) | note, **m))
+        claims = plants[sp]
         for name, deg in p["angles"].items():
-            desc, structure = L["angleDefs"][name]
+            if name not in claims["angles"]: raise SystemExit(f"hand: plants/{sp}/plant.json defines no angle {name!r}")
+            a = claims["angles"][name]
             rid = f"lsystem.{sp}.angle.{name}"
             out.append(record(rid, f"angle.{name}", "parameter", value=deg,
-                vtype="number", definition=desc,
-                context=tx | q(rid) | {"unit": "deg", "structure": ref(structure)}, **meta))
+                vtype="number", definition=a["definition"],
+                context=tx | q(rid) | {"unit": "deg", "structure": ref(a["structure"])} | ({"aliases": a["aliases"]} if a.get("aliases") else {}), **meta))
         for name, (prob, why) in p.get("probabilities", {}).items():
             rid = f"lsystem.{sp}.probability.{name}"
             out.append(record(rid, f"probability.{name}", "parameter", value=prob, vtype="number",
                 definition=why, context=tx | q(rid) | {"unit": "probability"}, **meta))
         turns = {}
-        for left, name in p["turns"].items():
+        for left, name in binding["plants"][sp]["turns"].items():
             a = ref(f"lsystem.{sp}.angle.{name}")
-            turns[left], turns[L["turnPairs"][left]] = {"angle": a, "sign": 1}, {"angle": a, "sign": -1}
+            turns[left], turns[binding["turnPairs"][left]] = {"angle": a, "sign": 1}, {"angle": a, "sign": -1}
         out.append(record(f"lsystem.{sp}.turns", "turns", "parameter", value=turns, vtype="grammar",
             definition="Turn symbol -> angle token it rotates by (sign +1 left, -1 right)", context=tx, **meta))
-        for name, d in p.get("descriptors", {}).items():
+        for name, d in claims.get("descriptors", {}).items():
             qid = d["state"].split(".")[0]
             ctx = tx | {"quality": ref(f"quality.{qid}")}
             ctx |= {k: d[k] for k in ("rule", "rules", "lateral", "note") if k in d}

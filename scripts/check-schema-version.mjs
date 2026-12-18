@@ -6,6 +6,8 @@
 // dist files don't count. And if SCHEMA_VERSION changed, core's package version
 // must have changed in its major part (major.minor while 0.x), as the contract in
 // docs/ARCHITECTURE.md promises. Compares the base ref with the working tree.
+// The data has its own version (decision 0064): if any record file under core/canonical/ changed (manifest.json and
+// schema.json aside), DATA_VERSION in the same file must have changed too. Schema and data bump independently.
 // Node standard library + git. Usage: node scripts/check-schema-version.mjs <base-ref>
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -21,7 +23,7 @@ if (!base) {
 const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' });
 
 const VERSION_FILE = 'core/intake/__main__.py';
-const versionOf = (text) => (text.match(/^SCHEMA_VERSION\s*=\s*["']([^"']+)["']/m) ?? [])[1];
+const versionOf = (text, name = 'SCHEMA_VERSION') => (text.match(new RegExp(`^${name}\\s*=\\s*["']([^"']+)["']`, 'm')) ?? [])[1];
 
 function* walk(dir) {
   for (const name of readdirSync(dir)) {
@@ -50,6 +52,15 @@ const exportsAdded = [...headExports].filter((e) => !baseExports.has(e)).sort();
 const exportsRemoved = [...baseExports].filter((e) => !headExports.has(e)).sort();
 const exportsChanged = exportsAdded.length + exportsRemoved.length > 0;
 
+const dataFiles = git('diff', '--name-only', base, '--', 'core/canonical/').split('\n')
+  .filter((f) => f.endsWith('.json') && !/\/(manifest|schema)\.json$/.test(f));
+const dataBefore = versionOf(git('show', `${base}:${VERSION_FILE}`), 'DATA_VERSION');
+const dataAfter = versionOf(readFileSync(join(ROOT, VERSION_FILE), 'utf8'), 'DATA_VERSION');
+if (dataFiles.length && dataAfter && dataBefore === dataAfter) {
+  console.error(`check-schema-version: DATA_VERSION is still "${dataAfter}" (${VERSION_FILE}) but records changed versus ${base}: ${dataFiles.join(', ')}.\nBump DATA_VERSION (minor for added records, major for a removed or renamed id or a changed value once 1.0), then npm run all.`);
+  process.exit(1);
+}
+
 const before = versionOf(git('show', `${base}:${VERSION_FILE}`));
 const after = versionOf(readFileSync(join(ROOT, VERSION_FILE), 'utf8'));
 
@@ -74,4 +85,4 @@ if (before !== after && breakingPart(basePkg.version) === breakingPart(headPkg.v
   console.error(`check-schema-version: SCHEMA_VERSION changed (${before} -> ${after}) but core's version in ${PKG_FILE} did not move its ${part} part (${basePkg.version} -> ${headPkg.version}) versus ${base}.\nA contract change bumps core's major version (minor while 0.x); see docs/ARCHITECTURE.md, "The contract". Bump "version" in ${PKG_FILE}, then npm run all.`);
   process.exit(1);
 }
-console.log(`check-schema-version: ok (schema ${schemaChanged ? 'changed' : 'unchanged'}, dist layout ${distLayoutChanged ? 'changed' : 'unchanged'}, exports ${exportsChanged ? 'changed' : 'unchanged'}, SCHEMA_VERSION ${before} -> ${after}, core ${basePkg.version} -> ${headPkg.version}, base ${base})`);
+console.log(`check-schema-version: ok (schema ${schemaChanged ? 'changed' : 'unchanged'}, dist layout ${distLayoutChanged ? 'changed' : 'unchanged'}, exports ${exportsChanged ? 'changed' : 'unchanged'}, SCHEMA_VERSION ${before} -> ${after}, DATA_VERSION ${dataBefore ?? 'none'} -> ${dataAfter}, core ${basePkg.version} -> ${headPkg.version}, base ${base})`);

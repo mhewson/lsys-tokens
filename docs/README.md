@@ -23,7 +23,7 @@ Sizes are rough (`npm run context-check`).
 | [PHOTO-BRIEF.md](PHOTO-BRIEF.md) | asking for purpose-made photos, or screening found iNaturalist photos, when no pool image passes (#156) | ~8 KB |
 | [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~5 KB |
 | [DECISIONS.md](DECISIONS.md) | asking why something is as it is; append when a choice would surprise a reader | ~72 KB |
-| [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~19 KB |
+| [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method here has shown | ~29 KB |
 | [PERSONAS.md](PERSONAS.md) | checking a PR against the seven reviewer personas | ~11 KB |
 | [BACKLOG-BY-PERSONA.md](BACKLOG-BY-PERSONA.md) | choosing the next issue by persona need; which personas are underserved | ~4 KB |
 | [START-HERE.md](START-HERE.md) | writing or checking the plain-language page for researchers who are not developers (persona 7): counts, downloads, licence, citation; update its numbers when data changes | ~7 KB |
@@ -31,6 +31,7 @@ Sizes are rough (`npm run context-check`).
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) | proposing a change; versions, deprecation | ~3 KB |
 | [LICENCES.md](LICENCES.md) | choosing or checking a licence, or reusing a record whose source licence matters (what is CC BY 4.0, what is not) | ~4 KB |
 | [DRIVERS.md](DRIVERS.md) | how climate, soil, pests, fungi and life stage enter the model (#146, #161) | ~9 KB |
+| [CORE-PROFILE.md](CORE-PROFILE.md) | core vs botany split (#66) | ~7 KB |
 | [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~39 KB |
 
 ## Conventions

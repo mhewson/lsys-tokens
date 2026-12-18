@@ -7,7 +7,7 @@ Entries below were seeded on 2026-12-14 from the merged PR descriptions and `doc
 ## Gaps
 Things the design-systems model had no place for, or that were missing and had to be added.
 
-- 2026-12-18 · #146 · Gap: `status` (`active`, `unverified`) says whether a value came from a source, not how it relates to the thing it describes: a grid-cell soil pH and a probe reading at the root are both `active`. Design tokens have no such axis because a token is a decision, not an observation. Proposed an evidence class (measurement, layer estimate, literature, assumption) beside status (decision 0NEXT, not built).
+- 2026-12-18 · #146 · Gap: `status` (`active`, `unverified`) says whether a value came from a source, not how it relates to the thing it describes: a grid-cell soil pH and a probe reading at the root are both `active`. Design tokens have no such axis because a token is a decision, not an observation. Proposed an evidence class (measurement, layer estimate, literature, assumption) beside status (decision 0068, not built).
 - 2026-12-18 · #170 · Gap: design-systems tokens have one version, so release practice assumes one. Here three numbers (schema, data, core) are written into generated files, which makes "assign the version at merge" impossible for them without rebuilding outputs. Only the changelog and decision numbers can be stamped; the rest stay hand-bumped (decision 0067).
 - 2026-12-18 · #183 · Gap: a part's history has no home in the data. Design systems keep component changelogs beside the component; here the changelog is prose in docs and canonical holds only `partVersion`, so a generated page can show a version but not what changed. Recorded in decision 0066, not fixed.
 - 2026-12-18 · #182 · Gap: the first catalog report found numbers no part can hold: `widthRatio` (all three taxa) and the three pinna-outcome shares have no quality and no part prop, so a part's API is not the whole of what draws a plant. Design-systems practice assumes the component's props are the whole interface; here a stochastic draw's shares are hidden props. Filed as a follow-up, not hidden.
@@ -30,6 +30,7 @@ Things the design-systems model had no place for, or that were missing and had t
 ## Findings
 Things learned that are true regardless of what we do next.
 
+- 2026-12-18 · #66 · Finding: a neutral core is cheapest to define by labelling. Auditing 17 kinds, 64 rules, 19 intake modules and 11 targets found the schema and build helpers nearly neutral (2 of 36 and 2 of 79 lines mention botany) and the botany in the validator, the kind list and the folder names; 20 of 64 rules are L-system or botany. Also found the word "profile" used twice for different things (#24's position profile and the field profile of VISION), a naming clash design systems avoid with a naming review.
 - 2026-12-18 · #183 · Finding: writing the geometry section showed the frond has no angle of its own: its turns belong to the crown and pinna, and the frond is drawn by its rachis axis. A part's page reads as a spec only because the plant and binding layers (0064) join the numbers to it; a part alone is a shape with no size.
 - 2026-12-18 · #182 · Finding: examples kept as data go stale mechanically. Making examples expect the plant's claims broke three older conformance fixtures that change a claim, exactly as intended; the fix was to update the examples with the claim. A glossary rebuilt from a view matched the hand-written one byte for byte, so selectors are enough for one target; one is not evidence for the language.
 - 2026-12-18 · #181 · Version split: with one `SCHEMA_VERSION`, adding a measurement and changing the shape looked identical to a consumer. Two numbers with two CI checks make the difference visible; the data version is the one a data package should cite, so the data package's `version` now uses it.
@@ -53,6 +54,7 @@ Things learned that are true regardless of what we do next.
 ## Where existing process beat design-systems process
 Cases where an ordinary, non-design-systems practice would have done better. These are the most useful entries for the experiment.
 
+- 2026-12-18 · #66 · None for this PR. (Aside: the schema doc's heading carried a version that had drifted from the manifest for the second time; it now points to the manifest.)
 - 2026-12-18 · #146 · Ecology already separates observations from model output and from literature claims (GloBI records an interaction with its source and the taxa the study worked on); the design-systems model had to be extended to say the same. The `interaction` proposal borrows that practice.
 - 2026-12-18 · #170 · Version-at-merge is ordinary release practice (changelog fragments, release tooling); this repo's own process wrote numbers into files and paid for it in collisions. Borrowed, not invented.
 - 2026-12-18 · #183 · None for this PR.

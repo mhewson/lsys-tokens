@@ -1,6 +1,6 @@
 # Drivers of plant development: design note (#146, #161)
 
-**Status:** design only. Nothing here changes `core/`, the schema or any output; every shape below is a proposal in decision 0NEXT. Datasets are named, not fetched; the licences named are for checking before use, not a clearance. Written for the owner's aim: model what drives outcome (form, size, growth) and treat the plant as a whole system (aerial form, roots, soil, soil biota and what passes between them), not as a set of leaf-level descriptions.
+**Status:** design only. Nothing here changes `core/`, the schema or any output; every shape below is a proposal in decision 0068. Datasets are named, not fetched; the licences named are for checking before use, not a clearance. Written for the owner's aim: model what drives outcome (form, size, growth) and treat the plant as a whole system (aerial form, roots, soil, soil biota and what passes between them), not as a set of leaf-level descriptions.
 
 ## 1. Short answer
 - **What exists:** two drivers, both as `environment` records: climate (annual mean temperature and precipitation, one CMIP6 model) and soil pH 0 to 30 cm (SoilGrids 2.0), each a grid-cell value at a measured occurrence (decision 0033). 27 records for 42 occurrences. Only the sword fern has measured parameters (16 and 12 images); bracken and Douglas-fir have none. Nothing links any driver to a parameter.
@@ -42,7 +42,7 @@ Decision 0033 holds: a coarse value never passes as a site measurement. Carried 
 - An **assumption** is `unverified` with provenance, as every hand-set value is.
 - A model output (a prediction) stays `unverified` and never `active` (decision for #72).
 
-## 5. Proposed shapes (decision 0NEXT; no schema bump now)
+## 5. Proposed shapes (decision 0068; no schema bump now)
 1. **`driver` kind, not an extension of `environment`.** `environment` is tied to one occurrence and a grid cell. Competition, life stage and management are not grid-cell values, and forcing them in would loosen the rule that protects the first two. Fields: `class`, `part` (aerial, root, soil, biotic), `variable`, `value`, `unit`, `scope` (grid-cell, site, individual, stand, taxon, family), `evidence`, `subject` (an occurrence, a taxon or a plant), plus `sources`. Existing `environment` records stay as they are and are shown as `class: climate` or `soil` by a view, so nothing is migrated.
 2. **`interaction` kind** for biotic edges: plant taxon, partner taxon, role (mutualist, pathogen, herbivore, associate), effect (direction, stated as the source states it), `scope`, and a citation. Many records per plant; none says "the" partner.
 3. **`dependsOn` in a parameter's or prediction's context:** a list of `{driver, relation, evidence}` where `relation` is `reaction-norm`, `constraint` or `context-rule` and `evidence` is `association` or `model`. It declares the claim; it does not compute anything.

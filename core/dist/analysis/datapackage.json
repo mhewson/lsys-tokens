@@ -2,7 +2,7 @@
  "profile": "tabular-data-package",
  "name": "lsys-tokens-observations",
  "title": "lsys-tokens: plant measurements joined with occurrence, environment and parameter",
- "description": "One row per landmark measurement of an openly licensed specimen or field image, joined with its GBIF occurrence, taxon, environment covariates (grid-cell values, not site measurements) and the L-system parameter it informs. Generated from lsys-tokens canonical schema 0.21, data 0.2.0; see docs/TARGETS.md. Cite the image rights holders (image_rights_holder) and the sources listed here.",
+ "description": "One row per landmark measurement of an openly licensed specimen or field image, joined with its GBIF occurrence, taxon, environment covariates (grid-cell values, not site measurements) and the L-system parameter it informs. Generated from lsys-tokens canonical schema 0.22, data 0.2.0; see docs/TARGETS.md. Cite the image rights holders (image_rights_holder) and the sources listed here.",
  "version": "0.2.0",
  "homepage": "https://github.com/mhewson/lsys-tokens",
  "licenses": [

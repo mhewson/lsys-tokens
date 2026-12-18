@@ -1,6 +1,6 @@
 # Part pages
 
-Generated from `canonical/` (schema 0.21, data 0.2.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
+Generated from `canonical/` (schema 0.22, data 0.2.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
 
 | Part | Role | Ontology | Version | Plants | Examples | Status |
 |---|---|---|---|---|---|---|

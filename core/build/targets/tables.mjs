@@ -55,10 +55,10 @@ Reading the tables
 export default {
   id: 'tables',
   audience: 'Data analysis (R, pandas, spreadsheets, SQL import)',
-  formats: ['<kind>.csv per record kind; value and context are JSON when not plain text; measurement.csv adds unit and uncertainty, parameter.csv unit, basis (measured, provisional, hand-set), n, uncertainty and its method, and spread (min, max, q1, q3, iqr); prediction.csv basis and uncertainty (#116)',
-    'covariates.csv: one row per occurrence x environment variable (grid-cell values, with dataset and resolution)',
+  formats: ['<kind>.csv per record kind (value and context are JSON when not plain text); measurement.csv adds unit and uncertainty; parameter.csv unit, basis (measured, provisional, hand-set), n, uncertainty and spread; prediction.csv basis and uncertainty (#116)',
+    'covariates.csv: one row per occurrence x environment variable (grid-cell values)',
     'LICENCE-AND-CITATION.txt: the licence and a copy-paste citation, for the CSVs to travel with (#123)',
-    'prediction-comparison.csv: one row per model prediction beside its parameter (value, status, measured median, n), with the model\'s fit'],
+    'prediction-comparison.csv: each model prediction beside its parameter, with the model\'s fit'],
   run({ records, ofKind, byId, out }) {
     const kinds = [...new Set(records.map(r => r.kind))].sort();
     for (const k of kinds) {

@@ -1,0 +1,3922 @@
+{
+ "layers": [
+  {
+   "id": "driver",
+   "title": "Drivers",
+   "gap": true,
+   "note": "What pushes a plant to grow one way or another: climate, soil, nutrients, pests, fungi, competition, life stage. No `driver` record kind exists yet (proposed in decision 0068, docs/DRIVERS.md); 27 `environment` records (climate and soil pH at 42 occurrences) are the nearest thing and sit in the evidence layer.",
+   "planned": [
+    "climate (#147)",
+    "soil (#148)",
+    "nutrients (#149)",
+    "pests, fungi and soil biota (#150)",
+    "competition (#151)",
+    "life stage (#152)",
+    "whole-system scope (#161)"
+   ],
+   "kinds": [],
+   "count": 0
+  },
+  {
+   "id": "plant",
+   "title": "Plants",
+   "note": "A plant says which parts it uses and which token fills each part prop.",
+   "kinds": [
+    "plant",
+    "taxon",
+    "binding"
+   ],
+   "count": 7
+  },
+  {
+   "id": "part",
+   "title": "Parts",
+   "note": "Reusable pieces: a part has props, slots that hold other parts, and examples.",
+   "kinds": [
+    "part",
+    "slot",
+    "example"
+   ],
+   "count": 10
+  },
+  {
+   "id": "token",
+   "title": "Tokens",
+   "note": "Named values (angles, counts, ratios, descriptors, grammar pieces) that fill part props.",
+   "kinds": [
+    "parameter",
+    "prediction"
+   ],
+   "count": 38
+  },
+  {
+   "id": "primitive",
+   "title": "Vocabulary",
+   "note": "What a thing is (structure), what is said about it (quality), and the values a quality can take (state). Mapped to public ontologies where one exists.",
+   "kinds": [
+    "structure",
+    "quality",
+    "state",
+    "alias"
+   ],
+   "count": 35
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "note": "Measurements taken from specimen images, and the climate and soil values read at their locations.",
+   "kinds": [
+    "measurement",
+    "environment",
+    "occurrence"
+   ],
+   "count": 97
+  }
+ ],
+ "nodes": [
+  {
+   "id": "alias.frond",
+   "kind": "alias",
+   "layer": "primitive",
+   "label": "frond",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "alias.needle",
+   "kind": "alias",
+   "layer": "primitive",
+   "label": "needle",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "{structure.leaf}"
+  },
+  {
+   "id": "alias.pinna",
+   "kind": "alias",
+   "layer": "primitive",
+   "label": "pinna",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "{structure.leaflet}"
+  },
+  {
+   "id": "alias.pinnule",
+   "kind": "alias",
+   "layer": "primitive",
+   "label": "pinnule",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "{structure.leaflet}"
+  },
+  {
+   "id": "alias.rachis",
+   "kind": "alias",
+   "layer": "primitive",
+   "label": "rachis",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "{structure.leaf-rachis}"
+  },
+  {
+   "id": "binding.lsystem",
+   "kind": "binding",
+   "layer": "plant",
+   "label": "lsystem binding",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "environment.gbif-1801068395.annual-mean-temperature",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 1801068395",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 7.9,
+   "variable": "annual-mean-temperature"
+  },
+  {
+   "id": "environment.gbif-1801068395.annual-precipitation",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 1801068395",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 2018,
+   "variable": "annual-precipitation"
+  },
+  {
+   "id": "environment.gbif-1801068395.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 1801068395",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.2,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-2807596884.annual-mean-temperature",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 2807596884",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 8.1,
+   "variable": "annual-mean-temperature"
+  },
+  {
+   "id": "environment.gbif-2807596884.annual-precipitation",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 2807596884",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 667,
+   "variable": "annual-precipitation"
+  },
+  {
+   "id": "environment.gbif-2807596884.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 2807596884",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 6.3,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-3969638424.annual-mean-temperature",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 3969638424",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.4,
+   "variable": "annual-mean-temperature"
+  },
+  {
+   "id": "environment.gbif-3969638424.annual-precipitation",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 3969638424",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 2104,
+   "variable": "annual-precipitation"
+  },
+  {
+   "id": "environment.gbif-3969638424.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 3969638424",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.2,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-4608088692.annual-mean-temperature",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 4608088692",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 9.6,
+   "variable": "annual-mean-temperature"
+  },
+  {
+   "id": "environment.gbif-4608088692.annual-precipitation",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 4608088692",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 2099,
+   "variable": "annual-precipitation"
+  },
+  {
+   "id": "environment.gbif-4608088692.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 4608088692",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.6,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-5205833622.annual-mean-temperature",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual mean air temperature, 1991-2020 at GBIF occurrence 5205833622",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 6.6,
+   "variable": "annual-mean-temperature"
+  },
+  {
+   "id": "environment.gbif-5205833622.annual-precipitation",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Annual precipitation, 1991-2020 at GBIF occurrence 5205833622",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 2887,
+   "variable": "annual-precipitation"
+  },
+  {
+   "id": "environment.gbif-5205833622.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5205833622",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 4.9,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-5938043898.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938043898",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.9,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-5938076002.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938076002",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.4,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-5938450382.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938450382",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.8,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-5938510708.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938510708",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.8,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-5938519310.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 5938519310",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.7,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6130159328.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6130159328",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.6,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6131093810.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6131093810",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 6,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6133197057.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6133197057",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6179153374.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6179153374",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.9,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6179290104.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6179290104",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.8,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6520295696.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6520295696",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 6.1,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "environment.gbif-6552118325.soil-ph-0-30cm",
+   "kind": "environment",
+   "layer": "evidence",
+   "label": "Soil pH (H2O), 0-30 cm at GBIF occurrence 6552118325",
+   "status": "active",
+   "basis": "layer-estimate",
+   "value": 5.5,
+   "variable": "soil-ph-0-30cm"
+  },
+  {
+   "id": "example.frond.pinnae-default-draw",
+   "kind": "example",
+   "layer": "part",
+   "label": "frond.pinnae-default-draw",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "example.frond.sword-fern-seed-7",
+   "kind": "example",
+   "layer": "part",
+   "label": "frond.sword-fern-seed-7",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "angle.crown-azimuth",
+   "status": "active",
+   "basis": "measured",
+   "value": 33.7,
+   "n": 16,
+   "unit": "deg"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "angle.pinna-insertion",
+   "status": "active",
+   "basis": "measured",
+   "value": 74.3,
+   "n": 12,
+   "unit": "deg"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.axiom",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "axiom",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.branching-mode",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.descriptor.dissection",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.dissection",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.pinna-arrangement",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.iterations",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "iterations",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 14
+  },
+  {
+   "id": "lsystem.polystichum-munitum.probability.pinna-full",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "probability.pinna-full",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.8,
+   "unit": "probability"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "probability.pinna-missing",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.05,
+   "unit": "probability"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.probability.pinna-short",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "probability.pinna-short",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.15,
+   "unit": "probability"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.rules",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "rules",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.shrink",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "shrink",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.93
+  },
+  {
+   "id": "lsystem.polystichum-munitum.turns",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "turns",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.polystichum-munitum.widthRatio",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "widthRatio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.7
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "angle.branch-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 72,
+   "unit": "deg"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "angle.needle-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 72,
+   "unit": "deg"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.axiom",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "axiom",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "FFFA"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.branch-arrangement",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.branching-mode",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.needle-arrangement",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.iterations",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "iterations",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 16
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.rules",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "rules",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.shrink",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "shrink",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.9
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.turns",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "turns",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "widthRatio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.7
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "angle.pinna-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 55,
+   "unit": "deg"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "angle.pinnule-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 55,
+   "unit": "deg"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.axiom",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "axiom",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "A"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.branching-mode",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.dissection",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.pinna-arrangement",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "descriptor.pinnule-arrangement",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.iterations",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "iterations",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 9
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.rules",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "rules",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.shrink",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "shrink",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.85
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.turns",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "turns",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "lsystem.pteridium-aquilinum.widthRatio",
+   "kind": "parameter",
+   "layer": "token",
+   "label": "widthRatio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0.7
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-518979056.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 33.1
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604571451.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-604571451.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 34.3
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-604712150.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 42.4
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-604891196.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 27.6
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604893131.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-604893131.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 32.4
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604910220.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-604910220.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 30.5
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-604920255.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-604920255.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 46.8
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-605796894.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-605796894.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 30
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-607874746.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-607874746.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 35.9
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-610992519.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-610992519.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 27.3
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-611217163.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-611217163.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 35.9
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-620085390.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-620085390.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 60.5
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-621935164.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-621935164.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 24.6
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-674258530.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-674258530.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 18.7
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-720773489.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-720773489.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 53.7
+  },
+  {
+   "id": "measurement.polystichum-munitum.frond-spread.inat-727495988.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "frond-spread inat-727495988.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 53.1
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion brit-552018.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 79.7
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.brit-554364.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion brit-554364.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 65.3
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion inat-604712152.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 76
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion mw-0570202.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 70.3
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion nmnh-17336136.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 91.9
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion tex-6720311825843632888.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 73.8
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion ucsb-020320.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 69.9
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion ucsb-064151.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 91
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion ucsb-067270.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 93.6
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion utc-00246979.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 74.8
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.v236966.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion v236966.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 72.8
+  },
+  {
+   "id": "measurement.polystichum-munitum.pinna-insertion.vt-200983.claude",
+   "kind": "measurement",
+   "layer": "evidence",
+   "label": "pinna-insertion vt-200983.claude",
+   "status": "active",
+   "basis": "measured",
+   "value": 68.4
+  },
+  {
+   "id": "occurrence.dwca-uwb-016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2009-06-07",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.dwca-uwb-67d7a3f3-1315-4116-a177-98373b48b43a",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pseudotsuga menziesii 2019-02-02",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.dwca-uwb-6baf3cb3-2818-469e-a13a-7f2cdef4e03d",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pseudotsuga menziesii 2015-05-09",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.dwca-uwb-85ec0532-bfb9-4363-8ada-210450d4f817",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pteridium aquilinum 2009-09-28",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.dwca-uwb-b6b52d07-f596-40ca-8cae-e70f18850fc6",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pteridium aquilinum 2010-05-20",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.dwca-uwb-ca66df92-3429-4e14-bb2f-8a47d76743a2",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2016-03-05",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-1801068395",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 1957-08",
+   "status": "active",
+   "basis": "public-source",
+   "value": "MW0570202"
+  },
+  {
+   "id": "occurrence.gbif-1986958132",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2006-06-10",
+   "status": "active",
+   "basis": "public-source",
+   "value": "USU:UTC:246979"
+  },
+  {
+   "id": "occurrence.gbif-1988164073",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2011-08-09",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-2270254934",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 1974-05-07",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-2572965175",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2006-08-03",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-2807596884",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2017-07-30",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-3404203462",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pteridium aquilinum 2021-06-09",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-3799494797",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2019-04-30",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-3969638424",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2015-07-21",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-3969742049",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2001-07-01",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-4062226444",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pteridium aquilinum 2022-08-08",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-4608088692",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 1961-07-18",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5205833622",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2025-06-10",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5887265040",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pteridium aquilinum 2024-06-26",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5887301979",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pseudotsuga menziesii 2024-07-15",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5887353422",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Pseudotsuga menziesii 2024-07-10",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5887391524",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2025-03-31",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5887450622",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2025-05-13",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5938032963",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-01",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5938043898",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-02",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5938076002",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-02",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5938450382",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-01",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5938510708",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-02",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-5938519310",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-01",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6130159328",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-13",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6131093810",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-05",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6131663792",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-25",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6133197057",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-01-25",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6176437144",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2025-03-19",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6176460438",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2024-03-23",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6179153374",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-02-28",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6179290104",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-03-06",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6341111378",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2024-07-18",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6400384681",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-06-06",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6520295696",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-04-25",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "occurrence.gbif-6552118325",
+   "kind": "occurrence",
+   "layer": "evidence",
+   "label": "Polystichum munitum 2026-09-02",
+   "status": "active",
+   "basis": "public-source"
+  },
+  {
+   "id": "part.crown",
+   "kind": "part",
+   "layer": "part",
+   "label": "fern crown",
+   "status": "unverified",
+   "basis": "hand-set",
+   "role": "assembly",
+   "props": [
+    {
+     "name": "frondCount",
+     "type": "integer"
+    },
+    {
+     "name": "spread",
+     "quality": "quality.crown-azimuth",
+     "unit": "deg",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "id": "part.crown.slot.fronds",
+   "kind": "slot",
+   "layer": "part",
+   "label": "fern crown: fronds",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "part.frond",
+   "kind": "part",
+   "layer": "part",
+   "label": "frond",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PO:0020043",
+   "role": "organ",
+   "props": [
+    {
+     "name": "branchingMode",
+     "quality": "quality.branching-mode",
+     "type": "state"
+    },
+    {
+     "name": "dissection",
+     "quality": "quality.dissection",
+     "type": "state"
+    },
+    {
+     "name": "length",
+     "quality": "quality.derivation-depth",
+     "unit": "count",
+     "type": "integer"
+    },
+    {
+     "name": "taper",
+     "quality": "quality.segment-length-ratio",
+     "unit": "ratio",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "id": "part.frond.slot.pinnae",
+   "kind": "slot",
+   "layer": "part",
+   "label": "frond: pinnae",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "part.pinna",
+   "kind": "part",
+   "layer": "part",
+   "label": "pinna",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PO:0020049",
+   "role": "organ",
+   "props": [
+    {
+     "name": "insertion",
+     "quality": "quality.insertion-angle",
+     "unit": "deg",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "id": "part.pinna.slot.pinnules",
+   "kind": "slot",
+   "layer": "part",
+   "label": "pinna: pinnules",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "part.pinnule",
+   "kind": "part",
+   "layer": "part",
+   "label": "pinnule",
+   "status": "unverified",
+   "basis": "hand-set",
+   "role": "organ",
+   "props": []
+  },
+  {
+   "id": "part.rachis-axis",
+   "kind": "part",
+   "layer": "part",
+   "label": "rachis axis",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PO:0020055",
+   "role": "axis",
+   "props": []
+  },
+  {
+   "id": "plant.polystichum-munitum",
+   "kind": "plant",
+   "layer": "plant",
+   "label": "western sword fern",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "plant.pseudotsuga-menziesii",
+   "kind": "plant",
+   "layer": "plant",
+   "label": "Douglas fir",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "plant.pteridium-aquilinum",
+   "kind": "plant",
+   "layer": "plant",
+   "label": "bracken",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "prediction.pseudotsuga-menziesii.branch-insertion",
+   "kind": "prediction",
+   "layer": "token",
+   "label": "predicted branch angle of insertion, from vertical, pseudotsuga menziesii",
+   "status": "unverified",
+   "basis": "predicted",
+   "value": 78.9
+  },
+  {
+   "id": "quality.branching-mode",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "branching mode",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "quality.crown-azimuth",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "azimuth between neighbouring organs around a crown",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PATO:0002326"
+  },
+  {
+   "id": "quality.derivation-depth",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "derivation depth",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "quality.dissection",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "leaf dissection",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PATO:0000410"
+  },
+  {
+   "id": "quality.divergence-angle",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "divergence angle (phyllotactic)",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PATO:0002326"
+  },
+  {
+   "id": "quality.insertion-angle",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "insertion angle",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PATO:0002326"
+  },
+  {
+   "id": "quality.lateral-arrangement",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "arrangement of lateral organs along an axis",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "TO:0006014"
+  },
+  {
+   "id": "quality.segment-length-ratio",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "segment length ratio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PATO:0001470"
+  },
+  {
+   "id": "state.branching-mode.monopodial",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "monopodial",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": true
+  },
+  {
+   "id": "state.branching-mode.sympodial",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "sympodial",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": false
+  },
+  {
+   "id": "state.dissection.bipinnate",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "bipinnate",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 2
+  },
+  {
+   "id": "state.dissection.pinnate",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "pinnate (once-pinnate)",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 1
+  },
+  {
+   "id": "state.dissection.simple",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "simple",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 0
+  },
+  {
+   "id": "state.dissection.tripinnate",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "tripinnate",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 3
+  },
+  {
+   "id": "state.divergence-angle.decussate",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "decussate (90 deg)",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 90
+  },
+  {
+   "id": "state.divergence-angle.distichous",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "distichous (180 deg)",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 180
+  },
+  {
+   "id": "state.divergence-angle.golden",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "golden angle (about 137.5 deg)",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 137.5
+  },
+  {
+   "id": "state.lateral-arrangement.alternate",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "alternate",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 1
+  },
+  {
+   "id": "state.lateral-arrangement.opposite",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "opposite",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 2
+  },
+  {
+   "id": "state.lateral-arrangement.spiral",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "spiral",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 1
+  },
+  {
+   "id": "state.lateral-arrangement.whorled",
+   "kind": "state",
+   "layer": "primitive",
+   "label": "whorled",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": 3
+  },
+  {
+   "id": "structure.branch",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "branch",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0025073"
+  },
+  {
+   "id": "structure.compound-leaf",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "compound leaf",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0020043"
+  },
+  {
+   "id": "structure.leaf",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "leaf",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0025034"
+  },
+  {
+   "id": "structure.leaf-rachis",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "leaf rachis",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0020055"
+  },
+  {
+   "id": "structure.leaflet",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "leaflet",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0020049"
+  },
+  {
+   "id": "structure.shoot-axis",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "shoot axis",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0025029"
+  },
+  {
+   "id": "structure.stem-internode",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "stem internode",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0020142"
+  },
+  {
+   "id": "structure.stem-node",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "stem node",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0020141"
+  },
+  {
+   "id": "structure.strobilus",
+   "kind": "structure",
+   "layer": "primitive",
+   "label": "strobilus",
+   "status": "active",
+   "basis": "public-source",
+   "value": "PO:0025083"
+  },
+  {
+   "id": "taxon.polystichum-munitum",
+   "kind": "taxon",
+   "layer": "plant",
+   "label": "Polystichum munitum (Kaulf.) C.Presl",
+   "status": "active",
+   "basis": "public-source",
+   "value": "2651122"
+  },
+  {
+   "id": "taxon.pseudotsuga-menziesii",
+   "kind": "taxon",
+   "layer": "plant",
+   "label": "Pseudotsuga menziesii (Mirb.) Franco",
+   "status": "active",
+   "basis": "public-source",
+   "value": "2685796"
+  },
+  {
+   "id": "taxon.pteridium-aquilinum",
+   "kind": "taxon",
+   "layer": "plant",
+   "label": "Pteridium aquilinum (L.) Kuhn",
+   "status": "active",
+   "basis": "public-source",
+   "value": "5275012"
+  }
+ ],
+ "edges": [
+  {
+   "from": "alias.frond",
+   "to": "structure.compound-leaf",
+   "relation": "takes state"
+  },
+  {
+   "from": "alias.needle",
+   "to": "structure.leaf",
+   "relation": "takes state"
+  },
+  {
+   "from": "alias.pinna",
+   "to": "structure.leaflet",
+   "relation": "takes state"
+  },
+  {
+   "from": "alias.pinnule",
+   "to": "structure.leaflet",
+   "relation": "takes state"
+  },
+  {
+   "from": "alias.rachis",
+   "to": "structure.leaf-rachis",
+   "relation": "takes state"
+  },
+  {
+   "from": "environment.gbif-1801068395.annual-mean-temperature",
+   "to": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-1801068395.annual-mean-temperature",
+   "to": "occurrence.gbif-1801068395",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-1801068395.annual-precipitation",
+   "to": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-1801068395.annual-precipitation",
+   "to": "occurrence.gbif-1801068395",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-1801068395.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-1801068395.soil-ph-0-30cm",
+   "to": "occurrence.gbif-1801068395",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-2807596884.annual-mean-temperature",
+   "to": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-2807596884.annual-mean-temperature",
+   "to": "occurrence.gbif-2807596884",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-2807596884.annual-precipitation",
+   "to": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-2807596884.annual-precipitation",
+   "to": "occurrence.gbif-2807596884",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-2807596884.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-2807596884.soil-ph-0-30cm",
+   "to": "occurrence.gbif-2807596884",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-3969638424.annual-mean-temperature",
+   "to": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-3969638424.annual-mean-temperature",
+   "to": "occurrence.gbif-3969638424",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-3969638424.annual-precipitation",
+   "to": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-3969638424.annual-precipitation",
+   "to": "occurrence.gbif-3969638424",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-3969638424.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-3969638424.soil-ph-0-30cm",
+   "to": "occurrence.gbif-3969638424",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-4608088692.annual-mean-temperature",
+   "to": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-4608088692.annual-mean-temperature",
+   "to": "occurrence.gbif-4608088692",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-4608088692.annual-precipitation",
+   "to": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-4608088692.annual-precipitation",
+   "to": "occurrence.gbif-4608088692",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-4608088692.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-4608088692.soil-ph-0-30cm",
+   "to": "occurrence.gbif-4608088692",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5205833622.annual-mean-temperature",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5205833622.annual-mean-temperature",
+   "to": "occurrence.gbif-5205833622",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5205833622.annual-precipitation",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5205833622.annual-precipitation",
+   "to": "occurrence.gbif-5205833622",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5205833622.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5205833622.soil-ph-0-30cm",
+   "to": "occurrence.gbif-5205833622",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5938043898.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604920255.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5938043898.soil-ph-0-30cm",
+   "to": "occurrence.gbif-5938043898",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5938076002.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5938076002.soil-ph-0-30cm",
+   "to": "occurrence.gbif-5938076002",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5938450382.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604571451.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5938450382.soil-ph-0-30cm",
+   "to": "occurrence.gbif-5938450382",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5938510708.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604893131.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5938510708.soil-ph-0-30cm",
+   "to": "occurrence.gbif-5938510708",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-5938519310.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5938519310.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-5938519310.soil-ph-0-30cm",
+   "to": "occurrence.gbif-5938519310",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6130159328.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-607874746.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6130159328.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6130159328",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6131093810.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-605796894.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6131093810.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6131093810",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6133197057.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-611217163.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6133197057.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6133197057",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6179153374.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-620085390.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6179153374.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6179153374",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6179290104.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-621935164.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6179290104.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6179290104",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6520295696.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-720773489.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6520295696.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6520295696",
+   "relation": "taken at"
+  },
+  {
+   "from": "environment.gbif-6552118325.soil-ph-0-30cm",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-727495988.claude",
+   "relation": "read where measured"
+  },
+  {
+   "from": "environment.gbif-6552118325.soil-ph-0-30cm",
+   "to": "occurrence.gbif-6552118325",
+   "relation": "taken at"
+  },
+  {
+   "from": "example.frond.pinnae-default-draw",
+   "to": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.frond.pinnae-default-draw",
+   "to": "part.frond",
+   "relation": "of"
+  },
+  {
+   "from": "example.frond.pinnae-default-draw",
+   "to": "part.frond.slot.pinnae",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.frond.pinnae-default-draw",
+   "to": "part.pinna",
+   "relation": "uses part"
+  },
+  {
+   "from": "example.frond.pinnae-default-draw",
+   "to": "plant.polystichum-munitum",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.frond.pinnae-default-draw",
+   "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "part.frond",
+   "relation": "of"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "part.frond.slot.pinnae",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "plant.polystichum-munitum",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "state.branching-mode.monopodial",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "state.dissection.pinnate",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.sword-fern-seed-7",
+   "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604571451.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604893131.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604910220.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-604920255.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-605796894.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-607874746.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-610992519.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-611217163.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-620085390.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-621935164.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-674258530.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-720773489.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "measurement.polystichum-munitum.frond-spread.inat-727495988.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "part.crown",
+   "relation": "fills",
+   "prop": "spread",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "quality.crown-azimuth",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "structure.leaf",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.brit-554364.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.v236966.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "measurement.polystichum-munitum.pinna-insertion.vt-200983.claude",
+   "relation": "measured from"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "part.pinna",
+   "relation": "fills",
+   "prop": "insertion",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "quality.insertion-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "structure.leaf-rachis",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.axiom",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "branchingMode",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "to": "quality.branching-mode",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "to": "state.branching-mode.monopodial",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.dissection",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "dissection",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.dissection",
+   "to": "quality.dissection",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.dissection",
+   "to": "state.dissection.pinnate",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.dissection",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "to": "state.divergence-angle.distichous",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "to": "structure.leaflet",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.iterations",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "length",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.iterations",
+   "to": "quality.derivation-depth",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.iterations",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-full",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-short",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.rules",
+   "to": "lsystem.polystichum-munitum.probability.pinna-full",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.rules",
+   "to": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.rules",
+   "to": "lsystem.polystichum-munitum.probability.pinna-short",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.rules",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.shrink",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "taper",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.shrink",
+   "to": "quality.segment-length-ratio",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.shrink",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.turns",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.turns",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.turns",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.turns",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.turns",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.widthRatio",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "to": "quality.insertion-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "to": "structure.branch",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "to": "quality.insertion-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "to": "structure.leaf",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.axiom",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "to": "state.lateral-arrangement.opposite",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "to": "state.lateral-arrangement.whorled",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "to": "structure.branch",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+   "to": "quality.branching-mode",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+   "to": "state.branching-mode.monopodial",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "to": "state.lateral-arrangement.opposite",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "to": "state.lateral-arrangement.spiral",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "to": "structure.leaf",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.iterations",
+   "to": "quality.derivation-depth",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.iterations",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.rules",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.shrink",
+   "to": "quality.segment-length-ratio",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.shrink",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.turns",
+   "to": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.turns",
+   "to": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.turns",
+   "to": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.turns",
+   "to": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.turns",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "to": "quality.insertion-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "to": "structure.leaf-rachis",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "to": "quality.insertion-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "to": "structure.leaflet",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.axiom",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "to": "quality.branching-mode",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "to": "state.branching-mode.monopodial",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "to": "quality.dissection",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "to": "state.dissection.bipinnate",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "to": "state.divergence-angle.distichous",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "to": "state.lateral-arrangement.opposite",
+   "relation": "takes state"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "to": "structure.leaflet",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.iterations",
+   "to": "quality.derivation-depth",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.iterations",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.rules",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.shrink",
+   "to": "quality.segment-length-ratio",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.shrink",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.turns",
+   "to": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.turns",
+   "to": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.turns",
+   "to": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.turns",
+   "to": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "relation": "uses token"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.turns",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.widthRatio",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-518979056.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604571451.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604571451.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604712150.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604891196.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604893131.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604893131.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604910220.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604910220.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604920255.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-604920255.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-605796894.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-605796894.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-607874746.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-607874746.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-610992519.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-610992519.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-611217163.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-611217163.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-620085390.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-620085390.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-621935164.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-621935164.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-674258530.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-674258530.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-720773489.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-720773489.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-727495988.claude",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.frond-spread.inat-727495988.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.brit-552018.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.brit-554364.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.brit-554364.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.inat-604712152.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.mw-0570202.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.nmnh-17336136.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.tex-6720311825843632888.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.ucsb-020320.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.ucsb-064151.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.ucsb-067270.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.utc-00246979.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.v236966.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.v236966.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.vt-200983.claude",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "measures token"
+  },
+  {
+   "from": "measurement.polystichum-munitum.pinna-insertion.vt-200983.claude",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.dwca-uwb-016c29e7-31e3-4cd3-8ee1-7fa0ae163ec0",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.dwca-uwb-67d7a3f3-1315-4116-a177-98373b48b43a",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.dwca-uwb-6baf3cb3-2818-469e-a13a-7f2cdef4e03d",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.dwca-uwb-85ec0532-bfb9-4363-8ada-210450d4f817",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.dwca-uwb-b6b52d07-f596-40ca-8cae-e70f18850fc6",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.dwca-uwb-ca66df92-3429-4e14-bb2f-8a47d76743a2",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-1801068395",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-1986958132",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-1988164073",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-2270254934",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-2572965175",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-2807596884",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-3404203462",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-3799494797",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-3969638424",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-3969742049",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-4062226444",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-4608088692",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5205833622",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5887265040",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5887301979",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5887353422",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5887391524",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5887450622",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5938032963",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5938043898",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5938076002",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5938450382",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5938510708",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-5938519310",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6130159328",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6131093810",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6131663792",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6133197057",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6176437144",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6176460438",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6179153374",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6179290104",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6341111378",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6400384681",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6520295696",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "occurrence.gbif-6552118325",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "part.crown",
+   "to": "quality.crown-azimuth",
+   "relation": "is about",
+   "prop": "spread"
+  },
+  {
+   "from": "part.crown.slot.fronds",
+   "to": "part.crown",
+   "relation": "of"
+  },
+  {
+   "from": "part.crown.slot.fronds",
+   "to": "part.frond",
+   "relation": "accepts"
+  },
+  {
+   "from": "part.frond",
+   "to": "part.pinna",
+   "relation": "includes (optional)"
+  },
+  {
+   "from": "part.frond",
+   "to": "part.rachis-axis",
+   "relation": "includes (required)"
+  },
+  {
+   "from": "part.frond",
+   "to": "quality.branching-mode",
+   "relation": "is about",
+   "prop": "branchingMode"
+  },
+  {
+   "from": "part.frond",
+   "to": "quality.derivation-depth",
+   "relation": "is about",
+   "prop": "length"
+  },
+  {
+   "from": "part.frond",
+   "to": "quality.dissection",
+   "relation": "is about",
+   "prop": "dissection"
+  },
+  {
+   "from": "part.frond",
+   "to": "quality.segment-length-ratio",
+   "relation": "is about",
+   "prop": "taper"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.branching-mode.monopodial",
+   "relation": "allows state",
+   "prop": "branchingMode"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.branching-mode.monopodial",
+   "relation": "default state",
+   "prop": "branchingMode"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.dissection.bipinnate",
+   "relation": "allows state",
+   "prop": "dissection"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.dissection.bipinnate",
+   "relation": "variant switches on"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.dissection.pinnate",
+   "relation": "allows state",
+   "prop": "dissection"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.dissection.pinnate",
+   "relation": "default state",
+   "prop": "dissection"
+  },
+  {
+   "from": "part.frond",
+   "to": "state.dissection.pinnate",
+   "relation": "variant switches on"
+  },
+  {
+   "from": "part.frond",
+   "to": "structure.compound-leaf",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "part.frond.slot.pinnae",
+   "to": "part.frond",
+   "relation": "of"
+  },
+  {
+   "from": "part.frond.slot.pinnae",
+   "to": "part.pinna",
+   "relation": "accepts"
+  },
+  {
+   "from": "part.frond.slot.pinnae",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "part.frond.slot.pinnae",
+   "to": "state.divergence-angle.distichous",
+   "relation": "takes state"
+  },
+  {
+   "from": "part.frond.slot.pinnae",
+   "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
+   "from": "part.pinna",
+   "to": "quality.insertion-angle",
+   "relation": "is about",
+   "prop": "insertion"
+  },
+  {
+   "from": "part.pinna",
+   "to": "structure.leaflet",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "part.pinna.slot.pinnules",
+   "to": "part.pinna",
+   "relation": "of"
+  },
+  {
+   "from": "part.pinna.slot.pinnules",
+   "to": "part.pinnule",
+   "relation": "accepts"
+  },
+  {
+   "from": "part.pinna.slot.pinnules",
+   "to": "quality.insertion-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "part.rachis-axis",
+   "to": "structure.leaf-rachis",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "relation": "supplies token",
+   "prop": "spread",
+   "part": "part.crown"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "relation": "supplies token",
+   "prop": "insertion",
+   "part": "part.pinna"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "relation": "supplies token",
+   "prop": "branchingMode",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.descriptor.dissection",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.descriptor.dissection",
+   "relation": "supplies token",
+   "prop": "dissection",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.iterations",
+   "relation": "supplies token",
+   "prop": "length",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.shrink",
+   "relation": "supplies token",
+   "prop": "taper",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.crown",
+   "relation": "root part"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.crown",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.frond",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.pinna",
+   "relation": "draws part as",
+   "symbol": "P"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.pinna",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.rachis-axis",
+   "relation": "draws part as",
+   "symbol": "A"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "part.rachis-axis",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "taxon.polystichum-munitum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "taxon.pseudotsuga-menziesii",
+   "relation": "of taxon"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "taxon.pteridium-aquilinum",
+   "relation": "of taxon"
+  },
+  {
+   "from": "prediction.pseudotsuga-menziesii.branch-insertion",
+   "to": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "relation": "predicts token"
+  },
+  {
+   "from": "state.branching-mode.monopodial",
+   "to": "quality.branching-mode",
+   "relation": "is about"
+  },
+  {
+   "from": "state.branching-mode.sympodial",
+   "to": "quality.branching-mode",
+   "relation": "is about"
+  },
+  {
+   "from": "state.dissection.bipinnate",
+   "to": "quality.dissection",
+   "relation": "is about"
+  },
+  {
+   "from": "state.dissection.pinnate",
+   "to": "quality.dissection",
+   "relation": "is about"
+  },
+  {
+   "from": "state.dissection.simple",
+   "to": "quality.dissection",
+   "relation": "is about"
+  },
+  {
+   "from": "state.dissection.tripinnate",
+   "to": "quality.dissection",
+   "relation": "is about"
+  },
+  {
+   "from": "state.divergence-angle.decussate",
+   "to": "quality.divergence-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "state.divergence-angle.distichous",
+   "to": "quality.divergence-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "state.divergence-angle.golden",
+   "to": "quality.divergence-angle",
+   "relation": "is about"
+  },
+  {
+   "from": "state.lateral-arrangement.alternate",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "state.lateral-arrangement.opposite",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "state.lateral-arrangement.spiral",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "state.lateral-arrangement.whorled",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  }
+ ],
+ "groupings": [
+  {
+   "id": "depth",
+   "title": "Nesting depth",
+   "question": "How far down the whole is it?",
+   "caveat": "Depth is counted from the part that nothing else holds, through `includes` and slots.",
+   "groups": [
+    {
+     "label": "depth 0",
+     "members": [
+      "part.crown"
+     ]
+    },
+    {
+     "label": "depth 1",
+     "members": [
+      "part.frond"
+     ]
+    },
+    {
+     "label": "depth 2",
+     "members": [
+      "part.pinna",
+      "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "depth 3",
+     "members": [
+      "part.pinnule"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "role",
+   "title": "Role in the model",
+   "question": "Is it an assembly, an organ or an axis?",
+   "caveat": "The role is the repo's own label (part.context.role), not a botanical term.",
+   "groups": [
+    {
+     "label": "assembly",
+     "members": [
+      "part.crown"
+     ]
+    },
+    {
+     "label": "axis",
+     "members": [
+      "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "organ",
+     "members": [
+      "part.frond",
+      "part.pinna",
+      "part.pinnule"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "botanist",
+   "title": "Botanist's term (Plant Ontology)",
+   "question": "Which standard plant term is it a kind of?",
+   "caveat": "Only the term each part is mapped to is held. The ontology's own is-a tree (organ, leaf, ...) is not in canonical, so parts cannot yet be grouped by a broader botanical class.",
+   "groups": [
+    {
+     "label": "compound leaf",
+     "members": [
+      "part.frond"
+     ]
+    },
+    {
+     "label": "leaf rachis",
+     "members": [
+      "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "leaflet",
+     "members": [
+      "part.pinna"
+     ]
+    },
+    {
+     "label": "no ontology term yet (gap)",
+     "members": [
+      "part.crown",
+      "part.pinnule"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "describes",
+   "title": "What it describes",
+   "question": "Which qualities (angle, arrangement, depth...) do its props state?",
+   "caveat": "A part can describe several qualities, so it can appear in several groups: those are the crossovers.",
+   "groups": [
+    {
+     "label": "azimuth between neighbouring organs around a crown",
+     "members": [
+      "part.crown"
+     ]
+    },
+    {
+     "label": "branching mode",
+     "members": [
+      "part.frond"
+     ]
+    },
+    {
+     "label": "derivation depth",
+     "members": [
+      "part.frond"
+     ]
+    },
+    {
+     "label": "insertion angle",
+     "members": [
+      "part.pinna"
+     ]
+    },
+    {
+     "label": "leaf dissection",
+     "members": [
+      "part.frond"
+     ]
+    },
+    {
+     "label": "no quality-typed prop",
+     "members": [
+      "part.pinnule",
+      "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "segment length ratio",
+     "members": [
+      "part.frond"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plant",
+   "title": "Plants that use it",
+   "question": "Which plants draw this part?",
+   "caveat": "Only the sword fern uses parts so far; bracken and Douglas fir use none (#186).",
+   "groups": [
+    {
+     "label": "frond.pinnae-default-draw",
+     "members": [
+      "part.pinna"
+     ]
+    },
+    {
+     "label": "used by no plant",
+     "members": [
+      "part.pinnule"
+     ]
+    },
+    {
+     "label": "western sword fern",
+     "members": [
+      "part.crown",
+      "part.frond",
+      "part.pinna",
+      "part.rachis-axis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "What its props rest on",
+   "question": "Is any prop filled by a measured token?",
+   "caveat": "A part is \"measured\" here only if a token filling one of its props is itself measured (n >= 5 images). The part itself is never measured.",
+   "groups": [
+    {
+     "label": "has a measured prop",
+     "members": [
+      "part.crown",
+      "part.pinna"
+     ]
+    },
+    {
+     "label": "no prop filled by any token",
+     "members": [
+      "part.pinnule",
+      "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "only hand-set props filled",
+     "members": [
+      "part.frond"
+     ]
+    }
+   ]
+  }
+ ],
+ "omitted": [
+  {
+   "kind": "field",
+   "count": 17
+  },
+  {
+   "kind": "view",
+   "count": 1
+  }
+ ]
+}

@@ -490,7 +490,7 @@ function grammarFile(species, p, byId) {
 export default {
   id: 'plant-modelling',
   audience: 'Plant modellers and botanists using L-system tools (L-Py / OpenAlea)',
-  formats: ['<species>.lpy per species (L-Py grammar; angles and other tokens resolved into named constants, length carried as the first module parameter, rule parameters and conditions in L-Py\'s native syntax)'],
+  formats: ['<species>.lpy per species (L-Py grammar; tokens resolved into named constants, length as the first module parameter)'],
   run({ ofKind, byId, out }) {
     const params = ofKind('parameter').filter(r => r.id.startsWith('lsystem.'));
     const p = new Map(params.map(r => [r.id, r]));

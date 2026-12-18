@@ -2,6 +2,7 @@
 // One local server for people: the plant viewer at `/` (Vite, hot reload) and the
 // markdown docs at `/docs/` (rendered on request, no build step, nothing written).
 // It also renders the generated markdown in core/dist/ (part pages, reports, glossary) at `/dist/`, read-only (#183).
+// The explorer (#188) is at `/explore/`: how parts, plants, tokens and evidence depend on each other, drawn from dist/graph/graph.json.
 // Dev tooling only: not part of the data flow, reads no canonical file.
 // Usage: npm run dev   (port 5173, or the next free one; --open is not set)
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -9,6 +10,7 @@ import { dirname, join, resolve, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 import { marked } from 'marked';
+import { explorerMiddleware } from './explorer/server.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DOCS = join(ROOT, 'docs');
@@ -21,7 +23,7 @@ const page = (title, body) => `<!doctype html><html lang="en"><head><meta charse
 nav{padding:.5rem 0;border-bottom:1px solid #cfd8cf;margin-bottom:1rem}nav a{margin-right:1rem}
 table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #cfd8cf;padding:.25rem .5rem;vertical-align:top}
 code{background:#eef3ee;padding:0 .2em}pre{background:#eef3ee;padding:.75rem;overflow-x:auto}pre code{padding:0}</style></head>
-<body><nav><a href="/">Plant viewer</a><a href="/docs/">Docs index</a><a href="/dist/parts/README.md">Part pages</a></nav>${body}</body></html>`;
+<body><nav><a href="/">Plant viewer</a><a href="/docs/">Docs index</a><a href="/explore/">Explorer</a><a href="/dist/parts/README.md">Part pages</a></nav>${body}</body></html>`;
 
 /** Where a link inside a doc should go: another doc stays on this server, anything else in the repo opens on GitHub. */
 function rewrite(href, fromDir) {
@@ -71,6 +73,7 @@ const docsPlugin = {
 
 docsPlugin.configureServer = ((orig) => (server) => {
   orig(server);
+  server.middlewares.use('/explore', explorerMiddleware);
   server.middlewares.use('/dist', (req, res, next) => {
     const file = normalize(join(DIST, decodeURIComponent((req.url || '/').split('?')[0])));
     if (!file.startsWith(DIST + sep) || !file.endsWith('.md') || !existsSync(file)) return next();

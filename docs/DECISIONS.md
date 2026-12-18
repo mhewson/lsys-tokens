@@ -237,3 +237,12 @@ Issue #182 (#54 part 2c). `example` and `view` are new kinds (SCHEMA_VERSION 0.2
 - **A view** is a record of selectors (`kinds`, `sections`, `fields`). The glossary target reads `view.glossary` and renders what it selects; the output is identical to the hand-written glossary (only the schema version in its header moved). Rule `view-fields`: a view may not drop `status` or `provenance`. The test passed, so the view language is enough for one target; whether it holds for a second (the field-botanist view) is untested.
 - Not done: examples for bracken and Douglas fir (they have no parts yet); rendering an example's string and comparing it (the expectation checks claims, not output).
 
+## 0066: Part pages are generated markdown from canonical, rendered by the dev docs server; a part's history is only its version (v0.65)
+
+Issue #183 (#54 part 2). A target `parts` writes `dist/parts/<part>.md` and a README index. Options for rendering: (a) a new docs build, (b) pages as viewer routes, (c) extend the existing `npm run dev` docs server (decision 0061) to render markdown under `core/dist/` at `/dist/`. Chose (c): no new tool, links between pages and to `docs/` work, GitHub renders the same files.
+- Sections: anatomy, properties, geometry, behaviour, tokens, uncertainty, examples, history. Geometry joins a part's filled angle, ratio and count props with the binding's module and turn symbols; uncertainty reads status, `n`, spread and range of the filling token (decision 0058).
+- Every relationship is a link or an id (includes, slots, used in, plants, examples), and each page ends with them as a list, so the graph of #188 can be generated from the same records.
+- **History is thin on purpose.** Targets read only canonical, which holds `partVersion` and provenance but no changelog, so a page shows those and links CHANGELOG and DECISIONS. A per-part history would need a record kind; not added without a need.
+- SCHEMA_VERSION 0.21 (new dist files bump it, scripts/check-schema-version.mjs); DATA_VERSION unchanged: no record changed.
+- Not verified: the dev server's `/dist/` route was not run in this session (the viewer's dependencies, including vite, were not installed); the generated pages and the syntax of `scripts/dev.mjs` were.
+

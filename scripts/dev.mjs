@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // One local server for people: the plant viewer at `/` (Vite, hot reload) and the
 // markdown docs at `/docs/` (rendered on request, no build step, nothing written).
-// Dev tooling only: not part of the data flow, reads no canonical or dist file.
+// It also renders the generated markdown in core/dist/ (part pages, reports, glossary) at `/dist/`, read-only (#183).
+// Dev tooling only: not part of the data flow, reads no canonical file.
 // Usage: npm run dev   (port 5173, or the next free one; --open is not set)
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve, normalize, sep } from 'node:path';
@@ -11,6 +12,7 @@ import { marked } from 'marked';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DOCS = join(ROOT, 'docs');
+const DIST = join(ROOT, 'core/dist');
 const REPO = 'https://github.com/mhewson/lsys-tokens/blob/main/';
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -19,7 +21,7 @@ const page = (title, body) => `<!doctype html><html lang="en"><head><meta charse
 nav{padding:.5rem 0;border-bottom:1px solid #cfd8cf;margin-bottom:1rem}nav a{margin-right:1rem}
 table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #cfd8cf;padding:.25rem .5rem;vertical-align:top}
 code{background:#eef3ee;padding:0 .2em}pre{background:#eef3ee;padding:.75rem;overflow-x:auto}pre code{padding:0}</style></head>
-<body><nav><a href="/">Plant viewer</a><a href="/docs/">Docs index</a></nav>${body}</body></html>`;
+<body><nav><a href="/">Plant viewer</a><a href="/docs/">Docs index</a><a href="/dist/parts/README.md">Part pages</a></nav>${body}</body></html>`;
 
 /** Where a link inside a doc should go: another doc stays on this server, anything else in the repo opens on GitHub. */
 function rewrite(href, fromDir) {
@@ -28,6 +30,7 @@ function rewrite(href, fromDir) {
   const abs = resolve(fromDir, path);
   if (!abs.startsWith(ROOT + sep)) return href;
   if (abs.startsWith(DOCS + sep) && abs.endsWith('.md')) return `/docs/${abs.slice(DOCS.length + 1)}${hash && '#' + hash}`;
+  if (abs.startsWith(DIST + sep) && abs.endsWith('.md')) return `/dist/${abs.slice(DIST.length + 1)}${hash && '#' + hash}`;
   return REPO + abs.slice(ROOT.length + 1) + (hash && '#' + hash);
 }
 
@@ -66,8 +69,18 @@ const docsPlugin = {
   },
 };
 
+docsPlugin.configureServer = ((orig) => (server) => {
+  orig(server);
+  server.middlewares.use('/dist', (req, res, next) => {
+    const file = normalize(join(DIST, decodeURIComponent((req.url || '/').split('?')[0])));
+    if (!file.startsWith(DIST + sep) || !file.endsWith('.md') || !existsSync(file)) return next();
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    res.end(renderDoc(file));
+  });
+})(docsPlugin.configureServer);
+
 const server = await createServer({ root: join(ROOT, 'apps/viewer'), plugins: [docsPlugin] });
 await server.listen();
 server.printUrls();
 const base = server.resolvedUrls?.local?.[0]?.replace(/\/$/, '');
-if (base) console.log(`  ➜  Docs:    ${base}/docs/`);
+if (base) console.log(`  ➜  Docs:    ${base}/docs/\n  ➜  Parts:   ${base}/dist/parts/README.md`);

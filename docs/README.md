@@ -21,7 +21,7 @@ Sizes are rough (`npm run context-check`).
 | [MEASUREMENT.md](MEASUREMENT.md) | measuring an angle from images: selection, landmarks, TPS files, aggregation | ~7 KB |
 | [MEASUREMENT-SPECIES.md](MEASUREMENT-SPECIES.md) | why bracken and Douglas-fir angles are unmeasured (#51) | ~3 KB |
 | [PHOTO-BRIEF.md](PHOTO-BRIEF.md) | asking for purpose-made photos, or screening found iNaturalist photos, when no pool image passes (#156) | ~8 KB |
-| [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~3 KB |
+| [TARGETS.md](TARGETS.md) | adding or changing an output in `core/dist/` | ~5 KB |
 | [DECISIONS.md](DECISIONS.md) | asking why something is as it is; append when a choice would surprise a reader | ~48 KB |
 | [FINDINGS.md](FINDINGS.md) | adding a PR's finding, or reviewing what applying design-systems method to this data has shown: gaps, findings, where older process was better | ~19 KB |
 | [PERSONAS.md](PERSONAS.md) | checking a PR against the reviewers who know where the work must go (design-systems lead and consultant, field botanist, standards body, plant modeller, frontier researcher, working scientist) | ~11 KB |

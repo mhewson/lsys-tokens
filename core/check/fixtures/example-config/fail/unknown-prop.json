@@ -1,0 +1,14 @@
+{
+ "about": "sets a prop the part does not take",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.configuration",
+   "value": {
+    "wiggle": "{state.dissection.pinnate}"
+   }
+  }
+ ],
+ "error": "does not take"
+}

@@ -1,0 +1,31 @@
+{
+ "rows": [
+  {
+   "part": "part.frond",
+   "prop": "branchingMode",
+   "state": "state.branching-mode.monopodial",
+   "variant": false,
+   "examples": [],
+   "gap": "no variant, no example"
+  },
+  {
+   "part": "part.frond",
+   "prop": "dissection",
+   "state": "state.dissection.pinnate",
+   "variant": true,
+   "examples": [
+    "example.frond.sword-fern-seed-7"
+   ],
+   "gap": null
+  },
+  {
+   "part": "part.frond",
+   "prop": "dissection",
+   "state": "state.dissection.bipinnate",
+   "variant": true,
+   "examples": [],
+   "gap": "variant, no example"
+  }
+ ],
+ "gaps": 2
+}

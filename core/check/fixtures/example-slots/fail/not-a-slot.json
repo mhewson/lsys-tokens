@@ -1,0 +1,17 @@
+{
+ "about": "slotContent names a slot of another part",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.slotContent",
+   "value": [
+    {
+     "slot": "{part.crown.slot.fronds}",
+     "content": "plant-default"
+    }
+   ]
+  }
+ ],
+ "error": "not a slot of"
+}

@@ -9,7 +9,7 @@ Parts of a plant (`part.crown`, `part.frond`, `part.pinna`, …), one folder per
 | `slots.json` | places that hold other parts: `accepts`, `min`, `max` |
 | `variants.json` | prop configuration → slots switched on or off |
 
-`_template/` is a valid start for a new part. Plants live in `../plants/` and bindings in `../bindings/` (2b); examples (2c) are not here yet.
+`_template/` is a valid start for a new part. Plants live in `../plants/` and bindings in `../bindings/` (2b); examples are in `<part>/examples/*.json` (#182): `exampleKind` (`instance` or `slotContent`), `part`, `plant`, optional `seed`, `configuration` (states only), `slotContent`, `expect` (tokens of the plant and the state each must still hold; a stale one fails validation). Views are in `../views/`.
 
 ## Contract with neighbours
 Read only by `intake/parts.py`; refers to `structure`, `quality` and `state` records by id, so a quality change touches one file.

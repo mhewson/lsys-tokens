@@ -1,0 +1,14 @@
+{
+ "about": "sets a numeric prop: a value belongs to the plant",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.configuration",
+   "value": {
+    "length": 14
+   }
+  }
+ ],
+ "error": "belongs to the plant"
+}

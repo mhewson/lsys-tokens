@@ -1,0 +1,12 @@
+{
+ "about": "unknown exampleKind",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.exampleKind",
+   "value": "screenshot"
+  }
+ ],
+ "error": "exampleKind"
+}

@@ -16,8 +16,8 @@
    "dct:license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/"
    },
-   "lsys:schemaVersion": "0.19",
-   "lsys:dataVersion": "0.1.0"
+   "lsys:schemaVersion": "0.20",
+   "lsys:dataVersion": "0.2.0"
   },
   {
    "@id": "lsys:alias.frond",

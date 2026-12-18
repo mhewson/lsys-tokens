@@ -1,0 +1,15 @@
+{
+ "about": "the plant no longer selects the part",
+ "patch": [
+  {
+   "op": "set",
+   "id": "plant.polystichum-munitum",
+   "path": "context.parts",
+   "value": [
+    "{part.crown}",
+    "{part.rachis-axis}"
+   ]
+  }
+ ],
+ "error": "does not select"
+}

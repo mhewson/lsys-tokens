@@ -1,0 +1,37 @@
+{
+ "props": [
+  "part.crown.frondCount"
+ ],
+ "numbersNoPartCanType": [
+  {
+   "plant": "plant.polystichum-munitum",
+   "parameter": "lsystem.polystichum-munitum.probability.pinna-full",
+   "status": "unverified"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "parameter": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "status": "unverified"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "parameter": "lsystem.polystichum-munitum.probability.pinna-short",
+   "status": "unverified"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "parameter": "lsystem.polystichum-munitum.widthRatio",
+   "status": "unverified"
+  },
+  {
+   "plant": "plant.pseudotsuga-menziesii",
+   "parameter": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "status": "unverified"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "parameter": "lsystem.pteridium-aquilinum.widthRatio",
+   "status": "unverified"
+  }
+ ]
+}

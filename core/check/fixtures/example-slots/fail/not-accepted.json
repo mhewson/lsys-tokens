@@ -1,0 +1,17 @@
+{
+ "about": "slot given a part it does not accept",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.slotContent",
+   "value": [
+    {
+     "slot": "{part.frond.slot.pinnae}",
+     "content": "{part.crown}"
+    }
+   ]
+  }
+ ],
+ "error": "does not accept"
+}

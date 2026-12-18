@@ -1,0 +1,15 @@
+{
+ "about": "a view may not drop provenance",
+ "patch": [
+  {
+   "op": "set",
+   "id": "view.glossary",
+   "path": "context.fields",
+   "value": [
+    "status",
+    "definition"
+   ]
+  }
+ ],
+ "error": "may not drop provenance"
+}

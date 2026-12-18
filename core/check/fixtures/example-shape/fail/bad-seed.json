@@ -1,0 +1,12 @@
+{
+ "about": "seed must be an integer",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.seed",
+   "value": "seven"
+  }
+ ],
+ "error": "seed must be an integer"
+}

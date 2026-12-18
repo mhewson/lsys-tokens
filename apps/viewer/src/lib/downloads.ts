@@ -5,6 +5,8 @@ import alias from '@lsys-tokens/core/dist/tables/alias.csv?url';
 import covariates from '@lsys-tokens/core/dist/tables/covariates.csv?url';
 import environment from '@lsys-tokens/core/dist/tables/environment.csv?url';
 import field from '@lsys-tokens/core/dist/tables/field.csv?url';
+import example from '@lsys-tokens/core/dist/tables/example.csv?url';
+import view from '@lsys-tokens/core/dist/tables/view.csv?url';
 import binding from '@lsys-tokens/core/dist/tables/binding.csv?url';
 import measurement from '@lsys-tokens/core/dist/tables/measurement.csv?url';
 import occurrence from '@lsys-tokens/core/dist/tables/occurrence.csv?url';
@@ -40,6 +42,8 @@ export const tables: { file: string; url: string; note: string }[] = [
   { file: 'binding.csv', url: binding, note: 'L-system turn and part symbols (unverified)' },
   { file: 'part.csv', url: part, note: 'plant parts (unverified)' },
   { file: 'plant.csv', url: plant, note: 'which parts a taxon uses and what fills each prop (unverified)' },
+  { file: 'example.csv', url: example, note: 'worked examples of a part: choices only (unverified)' },
+  { file: 'view.csv', url: view, note: 'which records and fields a consumer sees (unverified)' },
   { file: 'slot.csv', url: slot, note: 'places in a part that hold other parts' },
 ];
 /** Other formats of the same data, for tool users. Each says what it is for (docs/TARGETS.md). */

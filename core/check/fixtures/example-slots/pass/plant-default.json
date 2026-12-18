@@ -1,0 +1,16 @@
+{
+ "about": "the plant's default fills the slot",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.slotContent",
+   "value": [
+    {
+     "slot": "{part.frond.slot.pinnae}",
+     "content": "plant-default"
+    }
+   ]
+  }
+ ]
+}

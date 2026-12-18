@@ -1,0 +1,84 @@
+{
+ "rows": [
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.crown",
+   "prop": "frondCount",
+   "source": "default",
+   "status": "default",
+   "basis": "default",
+   "quality": null
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.crown",
+   "prop": "spread",
+   "source": "lsystem.polystichum-munitum.angle.crown-azimuth",
+   "status": "active",
+   "basis": "measured",
+   "quality": "quality.crown-azimuth"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.frond",
+   "prop": "branchingMode",
+   "source": "lsystem.polystichum-munitum.descriptor.branching-mode",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.branching-mode"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.frond",
+   "prop": "dissection",
+   "source": "lsystem.polystichum-munitum.descriptor.dissection",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.dissection"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.frond",
+   "prop": "length",
+   "source": "lsystem.polystichum-munitum.iterations",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.derivation-depth"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.frond",
+   "prop": "taper",
+   "source": "lsystem.polystichum-munitum.shrink",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.segment-length-ratio"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.pinna",
+   "prop": "insertion",
+   "source": "lsystem.polystichum-munitum.angle.pinna-insertion",
+   "status": "active",
+   "basis": "measured",
+   "quality": "quality.insertion-angle"
+  }
+ ],
+ "counts": {
+  "plant.polystichum-munitum / part.crown": {
+   "unverified": 0,
+   "active": 1,
+   "default": 1
+  },
+  "plant.polystichum-munitum / part.frond": {
+   "unverified": 4,
+   "active": 0,
+   "default": 0
+  },
+  "plant.polystichum-munitum / part.pinna": {
+   "unverified": 0,
+   "active": 1,
+   "default": 0
+  }
+ }
+}

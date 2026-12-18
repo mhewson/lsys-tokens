@@ -1,0 +1,46 @@
+{
+ "kind": "view",
+ "records": [
+  {
+   "id": "view.glossary",
+   "label": "glossary view",
+   "kind": "view",
+   "value": null,
+   "type": null,
+   "definition": "Selectors only: the view stores no value. The glossary target reads this record and renders what it selects (PART-FIRST.md 9a); status and provenance may not be dropped (decision 0040).",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-18",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "consumer": "People reading the project vocabulary, and tools that load it as JSON",
+    "persona": 4,
+    "format": "md+json",
+    "kinds": [
+     "structure",
+     "quality",
+     "state",
+     "alias"
+    ],
+    "sections": [
+     "gap-map",
+     "terms"
+    ],
+    "fields": [
+     "status",
+     "aliasOf",
+     "definition",
+     "sourceDefinition",
+     "aliases",
+     "sources",
+     "provenance",
+     "usedBy",
+     "notes"
+    ]
+   }
+  }
+ ]
+}

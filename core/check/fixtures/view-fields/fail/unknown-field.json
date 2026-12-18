@@ -1,0 +1,16 @@
+{
+ "about": "a selector that resolves to nothing",
+ "patch": [
+  {
+   "op": "set",
+   "id": "view.glossary",
+   "path": "context.fields",
+   "value": [
+    "status",
+    "provenance",
+    "colour"
+   ]
+  }
+ ],
+ "error": "unknown field"
+}

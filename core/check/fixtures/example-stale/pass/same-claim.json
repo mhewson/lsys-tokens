@@ -1,0 +1,16 @@
+{
+ "about": "expecting what the plant says",
+ "patch": [
+  {
+   "op": "set",
+   "id": "example.frond.sword-fern-seed-7",
+   "path": "context.expect",
+   "value": [
+    {
+     "token": "{lsystem.polystichum-munitum.descriptor.pinna-arrangement}",
+     "state": "{state.lateral-arrangement.alternate}"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "rows": [
+  {
+   "quality": "quality.branching-mode",
+   "props": [
+    "part.frond.branchingMode"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.descriptor.branching-mode",
+    "lsystem.pseudotsuga-menziesii.descriptor.branching-mode",
+    "lsystem.pteridium-aquilinum.descriptor.branching-mode"
+   ]
+  },
+  {
+   "quality": "quality.crown-azimuth",
+   "props": [
+    "part.crown.spread"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.angle.crown-azimuth"
+   ]
+  },
+  {
+   "quality": "quality.derivation-depth",
+   "props": [
+    "part.frond.length"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.iterations",
+    "lsystem.pseudotsuga-menziesii.iterations",
+    "lsystem.pteridium-aquilinum.iterations"
+   ]
+  },
+  {
+   "quality": "quality.dissection",
+   "props": [
+    "part.frond.dissection"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.descriptor.dissection",
+    "lsystem.pteridium-aquilinum.descriptor.dissection"
+   ]
+  },
+  {
+   "quality": "quality.divergence-angle",
+   "props": [],
+   "parameters": []
+  },
+  {
+   "quality": "quality.insertion-angle",
+   "props": [
+    "part.pinna.insertion"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.angle.pinna-insertion",
+    "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+    "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+    "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+    "lsystem.pteridium-aquilinum.angle.pinnule-insertion"
+   ]
+  },
+  {
+   "quality": "quality.lateral-arrangement",
+   "props": [],
+   "parameters": [
+    "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
+    "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+    "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+    "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+    "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement"
+   ]
+  },
+  {
+   "quality": "quality.segment-length-ratio",
+   "props": [
+    "part.frond.taper"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.shrink",
+    "lsystem.pseudotsuga-menziesii.shrink",
+    "lsystem.pteridium-aquilinum.shrink"
+   ]
+  }
+ ],
+ "unusedByParts": [
+  "quality.divergence-angle",
+  "quality.lateral-arrangement"
+ ],
+ "unusedAnywhere": [
+  "quality.divergence-angle"
+ ]
+}

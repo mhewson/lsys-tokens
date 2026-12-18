@@ -7,6 +7,7 @@ Entries below were seeded on 2026-12-14 from the merged PR descriptions and `doc
 ## Gaps
 Things the design-systems model had no place for, or that were missing and had to be added.
 
+- 2026-12-18 · #146 · Gap: `status` (`active`, `unverified`) says whether a value came from a source, not how it relates to the thing it describes: a grid-cell soil pH and a probe reading at the root are both `active`. Design tokens have no such axis because a token is a decision, not an observation. Proposed an evidence class (measurement, layer estimate, literature, assumption) beside status (decision 0NEXT, not built).
 - 2026-12-18 · #170 · Gap: design-systems tokens have one version, so release practice assumes one. Here three numbers (schema, data, core) are written into generated files, which makes "assign the version at merge" impossible for them without rebuilding outputs. Only the changelog and decision numbers can be stamped; the rest stay hand-bumped (decision 0067).
 - 2026-12-18 · #183 · Gap: a part's history has no home in the data. Design systems keep component changelogs beside the component; here the changelog is prose in docs and canonical holds only `partVersion`, so a generated page can show a version but not what changed. Recorded in decision 0066, not fixed.
 - 2026-12-18 · #182 · Gap: the first catalog report found numbers no part can hold: `widthRatio` (all three taxa) and the three pinna-outcome shares have no quality and no part prop, so a part's API is not the whole of what draws a plant. Design-systems practice assumes the component's props are the whole interface; here a stochastic draw's shares are hidden props. Filed as a follow-up, not hidden.
@@ -52,6 +53,7 @@ Things learned that are true regardless of what we do next.
 ## Where existing process beat design-systems process
 Cases where an ordinary, non-design-systems practice would have done better. These are the most useful entries for the experiment.
 
+- 2026-12-18 · #146 · Ecology already separates observations from model output and from literature claims (GloBI records an interaction with its source and the taxa the study worked on); the design-systems model had to be extended to say the same. The `interaction` proposal borrows that practice.
 - 2026-12-18 · #170 · Version-at-merge is ordinary release practice (changelog fragments, release tooling); this repo's own process wrote numbers into files and paid for it in collisions. Borrowed, not invented.
 - 2026-12-18 · #183 · None for this PR.
 - 2026-12-18 · #182 · None for this PR: the stale-example check is design-systems practice (examples as data) that herbarium practice lacks, since a voucher is not re-checked when a taxon concept changes.

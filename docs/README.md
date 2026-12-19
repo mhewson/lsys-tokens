@@ -33,7 +33,7 @@ Sizes are rough (`npm run context-check`).
 | [DRIVERS.md](DRIVERS.md) | how climate, soil, pests, fungi and life stage enter the model (#146, #161) | ~9 KB |
 | [CORE-PROFILE.md](CORE-PROFILE.md) | core vs botany split (#66) | ~7 KB |
 | [CROWN-BEARINGS.md](CROWN-BEARINGS.md) | a crown's angle from frond bearings (design only) | ~5 KB |
-| [PROP-NARROWING.md](PROP-NARROWING.md) | props as family, component, plant (design only) | ~5 KB |
+| [PROP-NARROWING.md](PROP-NARROWING.md) | props as family, component, plant (design only) | ~6 KB |
 | [CHOICE-TREE.md](CHOICE-TREE.md) | which choices narrow which plants (design only) | ~5 KB |
 | [EXPLORER.md](EXPLORER.md) | reading the explorer page (`/explore/`): its tabs, colours and limits (#188) | ~4 KB |
 | [CHANGELOG.md](CHANGELOG.md) | writing the release note for your change (add at the top), or finding when something changed | ~39 KB |

@@ -44,3 +44,17 @@ Every prop of the five parts, and the quality it rests on (checked in `part.json
 1. Which props first? Suggest `crown.spread` (angle, measured) and `frond.taper` (ratio, hand-set).
 2. May a semantic limit be a derived formula (a constraint between props), which is a schema feature, or only a static range for now?
 3. Where does the family live for a prop with no quality (`frondCount`): a new quality, or stay a plain integer?
+
+## 6. Function categories as the semantic layer (owner's proposal, 2026-12-19)
+The semantic layer need not be written prop by prop. **Categories by function** (growth, reproduction, defence, nutrition, structure and support) can be the semantic groups themselves, as an "action colour" group culls the colour scale for every use at once:
+
+| Layer | Colour | Plant props |
+|---|---|---|
+| Family | the full scale | a quality: every value it could take |
+| Semantic group | action, danger, surface | a **function category**: which qualities serve it, and the range each allows |
+| Choice | a brand's value | a plant's value, inside its function group's range |
+
+- A quality carries a `function` tag; a part prop inherits its group's limits unless it states tighter ones. Defence would gather toxicity (a chemical trait of a named tissue), spines (a modified leaf), hairs and toughness, and disease resistance (an interaction with a named pathogen, not a prop; see `docs/DRIVERS.md`).
+- The same tag drives the explorer's Regroup tab, so "by function" is a view of the data, not a second list to maintain.
+- Cautions: a conifer needle is mainly a photosynthetic leaf, not a defence, so the tag belongs to a quality of a part, never to the word "needle". Traits vary by tissue and by consumer, so each needs its tissue and, for toxicity or resistance, its partner named.
+- Not built. Suggested first step: tag the eight existing qualities (all structural or growth) and see whether any group is empty or crowded. Related: the trait model in `research/ets-fit.md` (Ecological Traitdata Standard).

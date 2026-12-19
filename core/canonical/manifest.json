@@ -1,6 +1,6 @@
 {
- "schemaVersion": "0.22",
- "dataVersion": "0.2.0",
+ "schemaVersion": "0.23",
+ "dataVersion": "0.3.0",
  "sources": {
   "po": {
    "url": "http://purl.obolibrary.org/obo/po.obo",

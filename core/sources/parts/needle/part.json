@@ -1,0 +1,14 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19",
+ "id": "part.needle",
+ "label": "needle",
+ "role": "organ",
+ "definition": "A needle-shaped leaf borne on a branch.",
+ "ontology": {
+  "structure": "structure.leaf",
+  "match": "skos:broadMatch",
+  "note": "broadMatch: PO's leaf covers any leaf; the needle is the conifer case."
+ }
+}

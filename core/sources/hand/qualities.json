@@ -3,7 +3,24 @@
  "iss": "hand-mapping",
  "authored": "2026-12-11",
  "status": "unverified",
- "units": {"deg": {"id": "UAAA", "label": "Degrees"}, "Cel": {"id": "UPAA", "label": "Degrees Celsius"}, "mm": {"id": "UXMM", "label": "Millimetres"}, "pH": {"id": "UUPH", "label": "pH units"}},
+ "units": {
+  "deg": {
+   "id": "UAAA",
+   "label": "Degrees"
+  },
+  "Cel": {
+   "id": "UPAA",
+   "label": "Degrees Celsius"
+  },
+  "mm": {
+   "id": "UXMM",
+   "label": "Millimetres"
+  },
+  "pH": {
+   "id": "UUPH",
+   "label": "pH units"
+  }
+ },
  "qualities": {
   "insertion-angle": {
    "label": "insertion angle",
@@ -158,6 +175,38 @@
     "lsystem.pseudotsuga-menziesii.iterations"
    ],
    "note": "Not a botanical quality, and no ontology term should be forced onto it. It stands in for developmental age or the number of metamers (e.g. pinna pairs per frond), which are measurable; a future version could derive it from a counted quality instead of hand-setting it."
+  },
+  "width-ratio": {
+   "label": "width ratio",
+   "definition": "Width of an axis segment relative to the segment before it along the same axis (how quickly an axis thins).",
+   "unit": "ratio",
+   "scale": "continuous",
+   "terms": [
+    {
+     "id": "PATO:0001470",
+     "label": "ratio",
+     "match": "skos:broadMatch"
+    }
+   ],
+   "usedBy": [
+    "lsystem.polystichum-munitum.widthRatio",
+    "lsystem.pteridium-aquilinum.widthRatio",
+    "lsystem.pseudotsuga-menziesii.widthRatio"
+   ],
+   "note": "No ontology term found for a width ratio between successive segments (the sibling of segment-length-ratio). Drawing width only; no measurement exists. Added by #190 so the part API holds every number that draws a plant."
+  },
+  "outcome-share": {
+   "label": "outcome share",
+   "definition": "Share of positions along an axis at which a stochastic draw grows one named outcome (full, short or missing organ); the shares of one draw sum to 1.",
+   "unit": "probability",
+   "scale": "continuous",
+   "terms": [],
+   "usedBy": [
+    "lsystem.polystichum-munitum.probability.pinna-full",
+    "lsystem.polystichum-munitum.probability.pinna-short",
+    "lsystem.polystichum-munitum.probability.pinna-missing"
+   ],
+   "note": "No ontology term: a modelling quantity of the stochastic grammar (docs/GRAMMAR-STOCHASTIC.md), not a trait anyone measured. Decision NEXT: a stochastic share is a prop (a quality-typed number of the part whose positions it draws), so the part API is the whole of what draws a plant."
   }
  },
  "parameters": {

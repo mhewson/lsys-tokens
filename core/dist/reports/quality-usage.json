@@ -23,7 +23,8 @@
   {
    "quality": "quality.derivation-depth",
    "props": [
-    "part.frond.length"
+    "part.frond.length",
+    "part.leader.length"
    ],
    "parameters": [
     "lsystem.polystichum-munitum.iterations",
@@ -49,7 +50,10 @@
   {
    "quality": "quality.insertion-angle",
    "props": [
-    "part.pinna.insertion"
+    "part.branch.insertion",
+    "part.needle.insertion",
+    "part.pinna.insertion",
+    "part.pinnule.insertion"
    ],
    "parameters": [
     "lsystem.polystichum-munitum.angle.pinna-insertion",
@@ -71,14 +75,40 @@
    ]
   },
   {
+   "quality": "quality.outcome-share",
+   "props": [
+    "part.pinna.fullShare",
+    "part.pinna.missingShare",
+    "part.pinna.shortShare"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.probability.pinna-full",
+    "lsystem.polystichum-munitum.probability.pinna-missing",
+    "lsystem.polystichum-munitum.probability.pinna-short"
+   ]
+  },
+  {
    "quality": "quality.segment-length-ratio",
    "props": [
-    "part.frond.taper"
+    "part.frond.taper",
+    "part.leader.taper"
    ],
    "parameters": [
     "lsystem.polystichum-munitum.shrink",
     "lsystem.pseudotsuga-menziesii.shrink",
     "lsystem.pteridium-aquilinum.shrink"
+   ]
+  },
+  {
+   "quality": "quality.width-ratio",
+   "props": [
+    "part.frond.widthRatio",
+    "part.leader.widthRatio"
+   ],
+   "parameters": [
+    "lsystem.polystichum-munitum.widthRatio",
+    "lsystem.pseudotsuga-menziesii.widthRatio",
+    "lsystem.pteridium-aquilinum.widthRatio"
    ]
   }
  ],

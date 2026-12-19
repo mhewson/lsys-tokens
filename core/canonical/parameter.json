@@ -271,6 +271,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.outcome-share}",
     "unit": "probability"
    }
   },
@@ -290,6 +291,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.outcome-share}",
     "unit": "probability"
    }
   },
@@ -309,6 +311,7 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.outcome-share}",
     "unit": "probability"
    }
   },
@@ -431,7 +434,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.polystichum-munitum}"
+    "taxon": "{taxon.polystichum-munitum}",
+    "quality": "{quality.width-ratio}"
    }
   },
   {
@@ -674,7 +678,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.pseudotsuga-menziesii}"
+    "taxon": "{taxon.pseudotsuga-menziesii}",
+    "quality": "{quality.width-ratio}"
    }
   },
   {
@@ -935,7 +940,8 @@
    },
    "status": "unverified",
    "context": {
-    "taxon": "{taxon.pteridium-aquilinum}"
+    "taxon": "{taxon.pteridium-aquilinum}",
+    "quality": "{quality.width-ratio}"
    }
   }
  ]

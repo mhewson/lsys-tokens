@@ -1,5 +1,5 @@
 {
- "about": "A prop with a default may be left unfilled",
+ "about": "A prop with a default may be left unfilled (the pinna's shares and the crown's frondCount)",
  "patch": [
   {
    "op": "set",
@@ -35,6 +35,11 @@
      "part": "{part.pinna}",
      "prop": "insertion",
      "token": "{lsystem.polystichum-munitum.angle.pinna-insertion}"
+    },
+    {
+     "part": "{part.frond}",
+     "prop": "widthRatio",
+     "token": "{lsystem.polystichum-munitum.widthRatio}"
     }
    ]
   }

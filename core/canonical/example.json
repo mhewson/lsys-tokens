@@ -2,6 +2,113 @@
  "kind": "example",
  "records": [
   {
+   "id": "example.branch.douglas-fir-needles",
+   "label": "branch.douglas-fir-needles",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "What a branch's needles slot holds: needles, spirally inserted on the twig.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "slotContent",
+    "part": "{part.branch}",
+    "plant": "{plant.pseudotsuga-menziesii}",
+    "slotContent": [
+     {
+      "slot": "{part.branch.slot.needles}",
+      "content": "{part.needle}"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement}",
+      "state": "{state.lateral-arrangement.spiral}"
+     }
+    ],
+    "note": "Drawn as opposite pairs (descriptor drawnAs); no divergence token yet."
+   }
+  },
+  {
+   "id": "example.crown.sword-fern-fan",
+   "label": "crown.sword-fern-fan",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "What the crown's fronds slot holds: a frond, repeated frondCount times and fanned out by the spread angle.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "slotContent",
+    "part": "{part.crown}",
+    "plant": "{plant.polystichum-munitum}",
+    "slotContent": [
+     {
+      "slot": "{part.crown.slot.fronds}",
+      "content": "{part.frond}"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.polystichum-munitum.descriptor.dissection}",
+      "state": "{state.dissection.pinnate}"
+     }
+    ],
+    "note": "Choices only: the spread and the count come from the plant (the count is the part's default)."
+   }
+  },
+  {
+   "id": "example.frond.bracken-bipinnate",
+   "label": "frond.bracken-bipinnate",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "A bracken frond: twice divided, so the pinnae slot brings in pinnules; one growing apex, no stochastic draw.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "instance",
+    "part": "{part.frond}",
+    "plant": "{plant.pteridium-aquilinum}",
+    "configuration": {
+     "dissection": "{state.dissection.bipinnate}",
+     "branchingMode": "{state.branching-mode.monopodial}"
+    },
+    "slotContent": [
+     {
+      "slot": "{part.frond.slot.pinnae}",
+      "content": "plant-default"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.pteridium-aquilinum.descriptor.dissection}",
+      "state": "{state.dissection.bipinnate}"
+     },
+     {
+      "token": "{lsystem.pteridium-aquilinum.descriptor.pinna-arrangement}",
+      "state": "{state.lateral-arrangement.alternate}"
+     }
+    ],
+    "note": "Choices only: no angle or length is written here, they come from the plant. The pinna's three shares take their defaults (every position a full pinna)."
+   }
+  },
+  {
    "id": "example.frond.pinnae-default-draw",
    "label": "frond.pinnae-default-draw",
    "kind": "example",
@@ -73,6 +180,72 @@
      }
     ],
     "note": "Choices only: no angle, share or length is written here, they come from the plant. Same seed, same string, in every evaluator (GRAMMAR-STOCHASTIC.md)."
+   }
+  },
+  {
+   "id": "example.leader.douglas-fir-whorls",
+   "label": "leader.douglas-fir-whorls",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "What the leader's branches slot holds: whorled branches, drawn in a side view as an opposite pair.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "slotContent",
+    "part": "{part.leader}",
+    "plant": "{plant.pseudotsuga-menziesii}",
+    "slotContent": [
+     {
+      "slot": "{part.leader.slot.branches}",
+      "content": "{part.branch}"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement}",
+      "state": "{state.lateral-arrangement.whorled}"
+     }
+    ],
+    "note": "The plant says it draws the whorl as a pair (its descriptor's drawnAs); the part says whorled."
+   }
+  },
+  {
+   "id": "example.pinna.bracken-pinnules",
+   "label": "pinna.bracken-pinnules",
+   "kind": "example",
+   "value": null,
+   "type": null,
+   "definition": "What a bracken pinna's pinnules slot holds: pinnules, opposite along the pinna axis. The slot is switched on because the frond is bipinnate.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "exampleKind": "slotContent",
+    "part": "{part.pinna}",
+    "plant": "{plant.pteridium-aquilinum}",
+    "slotContent": [
+     {
+      "slot": "{part.pinna.slot.pinnules}",
+      "content": "{part.pinnule}"
+     }
+    ],
+    "expect": [
+     {
+      "token": "{lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement}",
+      "state": "{state.lateral-arrangement.opposite}"
+     }
+    ],
+    "note": "The sword fern's pinna has this slot excluded; its example is the frond's."
    }
   }
  ]

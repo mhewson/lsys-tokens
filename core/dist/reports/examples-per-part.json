@@ -1,25 +1,57 @@
 {
  "rows": [
   {
+   "part": "part.branch",
+   "examples": [
+    "example.branch.douglas-fir-needles"
+   ],
+   "kinds": [
+    "slotContent"
+   ]
+  },
+  {
    "part": "part.crown",
-   "examples": [],
-   "kinds": []
+   "examples": [
+    "example.crown.sword-fern-fan"
+   ],
+   "kinds": [
+    "slotContent"
+   ]
   },
   {
    "part": "part.frond",
    "examples": [
+    "example.frond.bracken-bipinnate",
     "example.frond.pinnae-default-draw",
     "example.frond.sword-fern-seed-7"
    ],
    "kinds": [
-    "slotContent",
-    "instance"
+    "instance",
+    "slotContent"
    ]
   },
   {
-   "part": "part.pinna",
+   "part": "part.leader",
+   "examples": [
+    "example.leader.douglas-fir-whorls"
+   ],
+   "kinds": [
+    "slotContent"
+   ]
+  },
+  {
+   "part": "part.needle",
    "examples": [],
    "kinds": []
+  },
+  {
+   "part": "part.pinna",
+   "examples": [
+    "example.pinna.bracken-pinnules"
+   ],
+   "kinds": [
+    "slotContent"
+   ]
   },
   {
    "part": "part.pinnule",
@@ -33,8 +65,7 @@
   }
  ],
  "partsWithNone": [
-  "part.crown",
-  "part.pinna",
+  "part.needle",
   "part.pinnule",
   "part.rachis-axis"
  ]

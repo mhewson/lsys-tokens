@@ -1,0 +1,11 @@
+{
+ "props": {
+  "insertion": {
+   "quality": "quality.insertion-angle",
+   "type": "number",
+   "unit": "deg",
+   "required": true,
+   "meaning": "Angle between a lateral branch and the main stem"
+  }
+ }
+}

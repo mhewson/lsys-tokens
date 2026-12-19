@@ -33,6 +33,14 @@
    "minimum": 0,
    "maximum": 1,
    "meaning": "Each growth step's length as a fraction of the one before"
+  },
+  "widthRatio": {
+   "quality": "quality.width-ratio",
+   "type": "number",
+   "unit": "ratio",
+   "minimum": 0,
+   "maximum": 1,
+   "meaning": "Each growth step's width as a fraction of the one before (grammar `widthRatio`; drawing width only)"
   }
  }
 }

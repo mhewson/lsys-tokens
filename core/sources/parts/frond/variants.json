@@ -15,7 +15,7 @@
    "set": {
     "part.pinna.slot.pinnules": "included"
    },
-   "note": "Bracken's case. Switching it on adds the pinnule-insertion prop to the frond's effective API; nothing else changes."
+   "note": "Bracken's case. Switching it on brings in part.pinnule, whose insertion prop the plant fills; nothing else changes."
   }
  ],
  "about": "Each variant is a delta on the default (the part's api defaults plus its plant's values), keyed by prop configuration. A delta may switch a slot on or off; it may not state a value the plant already states."

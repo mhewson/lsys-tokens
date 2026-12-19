@@ -5,8 +5,10 @@
    "prop": "branchingMode",
    "state": "state.branching-mode.monopodial",
    "variant": false,
-   "examples": [],
-   "gap": "no variant, no example"
+   "examples": [
+    "example.frond.bracken-bipinnate"
+   ],
+   "gap": null
   },
   {
    "part": "part.frond",
@@ -23,9 +25,11 @@
    "prop": "dissection",
    "state": "state.dissection.bipinnate",
    "variant": true,
-   "examples": [],
-   "gap": "variant, no example"
+   "examples": [
+    "example.frond.bracken-bipinnate"
+   ],
+   "gap": null
   }
  ],
- "gaps": 2
+ "gaps": 0
 }

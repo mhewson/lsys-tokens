@@ -18,6 +18,12 @@
    "id": "example.frond.sword-fern-seed-7",
    "path": "context.configuration.dissection",
    "value": "{state.dissection.bipinnate}"
+  },
+  {
+   "op": "set",
+   "id": "example.crown.sword-fern-fan",
+   "path": "context.expect.0.state",
+   "value": "{state.dissection.bipinnate}"
   }
  ]
 }

@@ -7,8 +7,8 @@ from . import dwc, dwca, environment, examples, gbif, hand, measurements, parts,
 from .common import CANON, manifest, write_json
 
 ADAPTERS = {"po": po, "dwc": dwc, "gbif": gbif, "measurements": measurements, "dwca": dwca, "environment": environment}  # hand/ is edited by people, never fetched
-SCHEMA_VERSION = "0.22"  # the shape of canonical/: kinds, fields, rules (docs/DECISIONS.md 0066)
-DATA_VERSION = "0.2.0"    # the records in canonical/: bump when any record file changes (scripts/check-schema-version.mjs)
+SCHEMA_VERSION = "0.23"  # the shape of canonical/: kinds, fields, rules (docs/DECISIONS.md 0066)
+DATA_VERSION = "0.3.0"    # the records in canonical/: bump when any record file changes (scripts/check-schema-version.mjs)
 
 
 def normalize():

@@ -1,0 +1,30 @@
+{
+ "id": "example.frond.bracken-bipinnate",
+ "exampleKind": "instance",
+ "part": "part.frond",
+ "plant": "plant.pteridium-aquilinum",
+ "intent": "A bracken frond: twice divided, so the pinnae slot brings in pinnules; one growing apex, no stochastic draw.",
+ "configuration": {
+  "dissection": "state.dissection.bipinnate",
+  "branchingMode": "state.branching-mode.monopodial"
+ },
+ "slotContent": [
+  {
+   "slot": "part.frond.slot.pinnae",
+   "content": "plant-default"
+  }
+ ],
+ "expect": [
+  {
+   "token": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "state": "state.dissection.bipinnate"
+  },
+  {
+   "token": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "state": "state.lateral-arrangement.alternate"
+  }
+ ],
+ "note": "Choices only: no angle or length is written here, they come from the plant. The pinna's three shares take their defaults (every position a full pinna).",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19"
+}

@@ -1,0 +1,16 @@
+{
+ "slots": {
+  "needles": {
+   "accepts": [
+    "part.needle"
+   ],
+   "min": 0,
+   "max": null,
+   "arrangement": {
+    "quality": "quality.lateral-arrangement",
+    "state": "state.lateral-arrangement.spiral"
+   },
+   "note": "Needles are spirally inserted on the twig; the plant draws them as opposite pairs."
+  }
+ }
+}

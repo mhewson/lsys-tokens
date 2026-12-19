@@ -1,6 +1,6 @@
 # rachis axis (`part.rachis-axis`)
 
-Generated from `canonical/` (schema 0.22, data 0.2.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
+Generated from `canonical/` (schema 0.23, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
 
 > The central axis of a frond that bears the pinnae.
 
@@ -29,6 +29,7 @@ How each plant draws this part: the grammar module (from the binding) and the an
 | Plant | Drawn as | Geometric prop | Value | Turn symbols | Status | Provenance |
 |---|---|---|---|---|---|---|
 | western sword fern | `A` |  |  |  |  |  |
+| bracken | `A` |  |  |  |  |  |
 
 ## Behaviour
 
@@ -59,4 +60,4 @@ _none_
 Part version `0.1.0`, authored hand-mapping, 2026-12-17, status unverified. The part carries only its version here: what changed between versions is in [docs/CHANGELOG.md](../../../docs/CHANGELOG.md) and [docs/DECISIONS.md](../../../docs/DECISIONS.md), which targets do not read (they read canonical only).
 
 ---
-Relationships on this page, as ids: includes none; slots none; used in none; plants plant.polystichum-munitum.
+Relationships on this page, as ids: includes none; slots none; used in none; plants plant.polystichum-munitum, plant.pteridium-aquilinum.

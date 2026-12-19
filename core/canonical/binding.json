@@ -39,12 +39,38 @@
      {
       "plant": "{plant.pteridium-aquilinum}",
       "turns": "{lsystem.pteridium-aquilinum.turns}",
-      "symbols": []
+      "symbols": [
+       {
+        "part": "{part.pinna}",
+        "symbol": "B"
+       },
+       {
+        "part": "{part.pinnule}",
+        "symbol": "P"
+       },
+       {
+        "part": "{part.rachis-axis}",
+        "symbol": "A"
+       }
+      ]
      },
      {
       "plant": "{plant.pseudotsuga-menziesii}",
       "turns": "{lsystem.pseudotsuga-menziesii.turns}",
-      "symbols": []
+      "symbols": [
+       {
+        "part": "{part.branch}",
+        "symbol": "B"
+       },
+       {
+        "part": "{part.leader}",
+        "symbol": "A"
+       },
+       {
+        "part": "{part.needle}",
+        "symbol": "L"
+       }
+      ]
      }
     ]
    }

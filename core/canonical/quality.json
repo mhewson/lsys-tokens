@@ -238,6 +238,26 @@
    }
   },
   {
+   "id": "quality.outcome-share",
+   "label": "outcome share",
+   "kind": "quality",
+   "value": null,
+   "type": null,
+   "definition": "Share of positions along an axis at which a stochastic draw grows one named outcome (full, short or missing organ); the shares of one draw sum to 1.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "unit": "probability",
+    "scale": "continuous",
+    "note": "No ontology term: a modelling quantity of the stochastic grammar (docs/GRAMMAR-STOCHASTIC.md), not a trait anyone measured. Decision NEXT: a stochastic share is a prop (a quality-typed number of the part whose positions it draws), so the part API is the whole of what draws a plant."
+   }
+  },
+  {
    "id": "quality.segment-length-ratio",
    "label": "segment length ratio",
    "kind": "quality",
@@ -270,6 +290,34 @@
     "unit": "ratio",
     "scale": "continuous",
     "note": "No ontology term found for a length ratio between successive internodes or segments. It could be measured from the same images as the angles (segment lengths along a rachis). One value per species today, applied to every axis; real ratios likely differ between rachis, pinna and branch."
+   }
+  },
+  {
+   "id": "quality.width-ratio",
+   "label": "width ratio",
+   "kind": "quality",
+   "value": "PATO:0001470",
+   "type": "ontology-term",
+   "definition": "Width of an axis segment relative to the segment before it along the same axis (how quickly an axis thins).",
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001470",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001470",
+     "label": "ratio",
+     "match": "skos:broadMatch"
+    }
+   ],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "unit": "ratio",
+    "scale": "continuous",
+    "note": "No ontology term found for a width ratio between successive segments (the sibling of segment-length-ratio). Drawing width only; no measurement exists. Added by #190 so the part API holds every number that draws a plant."
    }
   }
  ]

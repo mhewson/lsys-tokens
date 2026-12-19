@@ -1,11 +1,91 @@
 {
- "about": "A plant with no parts yet",
+ "about": "A plant with no parts yet (no symbols bound to them, its examples plant-less)",
  "patch": [
   {
    "op": "set",
    "id": "plant.pteridium-aquilinum",
    "path": "context.root",
    "value": null
+  },
+  {
+   "op": "set",
+   "id": "plant.pteridium-aquilinum",
+   "path": "context.parts",
+   "value": []
+  },
+  {
+   "op": "set",
+   "id": "plant.pteridium-aquilinum",
+   "path": "context.fills",
+   "value": []
+  },
+  {
+   "op": "set",
+   "id": "binding.lsystem",
+   "path": "context.plants",
+   "value": [
+    {
+     "plant": "{plant.polystichum-munitum}",
+     "turns": "{lsystem.polystichum-munitum.turns}",
+     "symbols": [
+      {
+       "part": "{part.pinna}",
+       "symbol": "P"
+      },
+      {
+       "part": "{part.rachis-axis}",
+       "symbol": "A"
+      }
+     ]
+    },
+    {
+     "plant": "{plant.pteridium-aquilinum}",
+     "turns": "{lsystem.pteridium-aquilinum.turns}",
+     "symbols": []
+    },
+    {
+     "plant": "{plant.pseudotsuga-menziesii}",
+     "turns": "{lsystem.pseudotsuga-menziesii.turns}",
+     "symbols": [
+      {
+       "part": "{part.branch}",
+       "symbol": "B"
+      },
+      {
+       "part": "{part.leader}",
+       "symbol": "A"
+      },
+      {
+       "part": "{part.needle}",
+       "symbol": "L"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "id": "example.frond.bracken-bipinnate",
+   "path": "context.plant",
+   "value": null
+  },
+  {
+   "op": "set",
+   "id": "example.frond.bracken-bipinnate",
+   "path": "context.expect",
+   "value": []
+  },
+  {
+   "op": "set",
+   "id": "example.pinna.bracken-pinnules",
+   "path": "context.plant",
+   "value": null
+  },
+  {
+   "op": "set",
+   "id": "example.pinna.bracken-pinnules",
+   "path": "context.expect",
+   "value": []
   }
  ]
 }

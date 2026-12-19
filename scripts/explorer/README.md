@@ -5,7 +5,8 @@ The explorer page (#188), served by `npm run dev` at `/explore/`. Dev tooling fo
 | File | What |
 |---|---|
 | `server.mjs` | middleware mounted by `scripts/dev.mjs`; serves the files below and the graph |
-| `explorer.html`, `explorer.js` | the page: five tabs (layers, parts and props, regroup, response chains, gaps), plain JS and SVG |
+| `explorer.html`, `explorer.js` | the page: six tabs (canvas, layers, parts and props, regroup, response chains, gaps), plain JS and SVG |
+| `canvas.js` | the Canvas tab: boxes with property rows and ports, wires, drag, pan, zoom |
 | `chains.json` | the response-chain illustrations. Hand-written, **not canonical data**; every `ref` must be a node in `graph.json` |
 | `explorer.test.mjs` | `npm run check:explorer`: the graph is self-consistent, drivers are shown as a gap, every chain ref exists |
 

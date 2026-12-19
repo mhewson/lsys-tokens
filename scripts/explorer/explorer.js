@@ -17,14 +17,15 @@ function h(tag, attrs, ...kids) {
   for (const k of kids.flat(Infinity)) if (k !== null && k !== undefined && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
   return e;
 }
-const st = { tab: 'layers', sel: null, open: new Set(), a: 'role', b: 'botanist' };
+import { renderCanvas } from '/explore/canvas.js';
+const st = { tab: 'canvas', sel: null, open: new Set(), a: 'role', b: 'botanist' };
 const view = document.getElementById('view'), panel = document.getElementById('panel');
 
 // ---- legend and tabs ----
 document.getElementById('legend').append(h('strong', {}, 'Colour = how the value was obtained: '),
   ...Object.entries(BASIS).map(([k, v]) => h('span', { class: 'key' }, h('span', { class: `sw b-${k}` }), v)),
   h('span', { class: 'key' }, h('span', { class: 'sw', style: 'border:2px dotted #b55' }), 'proposed, no record'));
-const TABS = [['layers', 'Layers'], ['tree', 'Parts and props'], ['regroup', 'Regroup'], ['chains', 'Response chains'], ['gaps', 'Gaps']];
+const TABS = [['canvas', 'Canvas'], ['layers', 'Layers'], ['tree', 'Parts and props'], ['regroup', 'Regroup'], ['chains', 'Response chains'], ['gaps', 'Gaps']];
 const tabs = document.getElementById('tabs');
 function drawTabs() { tabs.replaceChildren(...TABS.map(([id, t]) => h('button', { 'aria-pressed': st.tab === id, onclick: () => { st.tab = id; render(); } }, t))); }
 
@@ -211,7 +212,8 @@ function renderGaps() {
 
 function render() {
   drawTabs();
-  ({ layers: renderLayers, tree: renderTree, regroup: renderRegroup, chains: renderChains, gaps: renderGaps })[st.tab]();
+  document.querySelector('main').classList.toggle('wide', st.tab === 'canvas');
+  ({ canvas: () => renderCanvas({ G, N, OUT, IN, view, st, select, short, name, BASIS, BADGE, val, h, rerender: render }), layers: renderLayers, tree: renderTree, regroup: renderRegroup, chains: renderChains, gaps: renderGaps })[st.tab]();
   drawPanel();
 }
 render();

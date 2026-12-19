@@ -5,9 +5,10 @@
 ## The idea in one paragraph
 Everything in the data is a **record**, and records point at each other by id. A plant says which **parts** it uses; a part has **props** (settings it can have); a **token** (a named value, like the angle between pinnae) fills a prop; a token rests on a **measurement** or on nothing but a hand estimate; and the words they use (an angle, a leaflet, pinnate) come from a shared **vocabulary**. The explorer draws those pointers.
 
-## The five tabs
+## The six tabs
 | Tab | Question it answers |
 |---|---|
+| **Canvas** (opens first) | What does it look like as connected boxes? Each record is a box with its properties as rows, in the style of Token Studio or a node editor: environment values and measurements feed tokens, tokens plug into the props of parts, parts nest and are used by plants. Wire colour is how the value was obtained. Drag boxes by their title, drag the background to pan, scroll to zoom, click a box for its links; tick the box to add the quality each prop states. Empty props are red; the drivers box is dashed and empty. |
 | **Layers** | What is stacked on what? Plants and parts on top, tokens, vocabulary and evidence below. Click a box and its links are drawn to everything it points at or is pointed at by; the side panel says each link in words. The top band, **Drivers**, is empty on purpose: it is where climate, soil, pests and fungi will sit (docs/DRIVERS.md), so the picture shows what is missing as well as what is there. |
 | **Parts and props** | How do parts nest and what fills each prop? Each part is a card inside the part that includes it. Each prop row shows the token that fills it (or says that nothing does). The table underneath shows what each plant imports: which parts it uses and which tokens it supplies. |
 | **Regroup** | What if I sort the same parts a different way? Choose a grouping (by role, by botanical term, by what the props describe, by plant, by what the props rest on, by depth), optionally crossed with a second. A part that sits in several boxes, or a box whose parts land in different boxes of the other grouping, is a crossover. |

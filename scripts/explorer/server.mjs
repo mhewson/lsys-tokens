@@ -8,7 +8,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const GRAPH = resolve(HERE, '../../core/dist/graph/graph.json');
 const FILES = {
   '': ['explorer.html', 'text/html; charset=utf-8'], 'index.html': ['explorer.html', 'text/html; charset=utf-8'],
-  'explorer.js': ['explorer.js', 'text/javascript; charset=utf-8'], 'chains.json': ['chains.json', 'application/json'],
+  'explorer.js': ['explorer.js', 'text/javascript; charset=utf-8'], 'canvas.js': ['canvas.js', 'text/javascript; charset=utf-8'], 'chains.json': ['chains.json', 'application/json'],
 };
 
 /** Connect-style middleware mounted at /explore. */

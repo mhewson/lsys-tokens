@@ -3,17 +3,40 @@
  "label": "Douglas fir",
  "iss": "hand-estimate",
  "authored": "2026-12-18",
- "note": "Douglas fir has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
- "root": null,
- "parts": [],
- "fills": [],
+ "note": "Douglas fir: a leader bearing whorled branches that bear needles (#186). Angle definitions come from the part prop each angle fills. Leader and fills are hand-estimates like every value here.",
+ "root": "part.leader",
+ "parts": [
+  "part.leader",
+  "part.branch",
+  "part.needle"
+ ],
+ "fills": [
+  {
+   "prop": "part.leader.length",
+   "token": "iterations"
+  },
+  {
+   "prop": "part.leader.taper",
+   "token": "shrink"
+  },
+  {
+   "prop": "part.leader.widthRatio",
+   "token": "widthRatio"
+  },
+  {
+   "prop": "part.branch.insertion",
+   "token": "angle.branch-insertion"
+  },
+  {
+   "prop": "part.needle.insertion",
+   "token": "angle.needle-insertion"
+  }
+ ],
  "angles": {
   "branch-insertion": {
-   "definition": "Angle between a lateral branch and the main stem",
    "structure": "structure.branch"
   },
   "needle-insertion": {
-   "definition": "True 3D angle between needle axis and twig axis (unchanged by turning the twig; not a projection). Drawn as turn `<`",
    "structure": "structure.leaf"
   }
  },

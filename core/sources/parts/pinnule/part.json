@@ -8,6 +8,6 @@
  "definition": "A division of a pinna in a twice-divided frond.",
  "ontology": {
   "id": null,
-  "note": "No direct PO term; in bracken the pinnule is the ultimate segment, a PO leaflet, but the sword fern never draws it. Mapping left open (#54)."
+  "note": "No direct PO term here: in bracken the pinnule is the ultimate segment, a PO leaflet, but the sword fern never draws it, and a part's mapping must hold for every plant. Mapping left open on purpose (#54, #186)."
  }
 }

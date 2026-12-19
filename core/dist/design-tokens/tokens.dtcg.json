@@ -7375,6 +7375,7 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.outcome-share}",
         "unit": "probability"
        }
       }
@@ -7398,6 +7399,7 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.outcome-share}",
         "unit": "probability"
        }
       }
@@ -7421,6 +7423,7 @@
        "status": "unverified",
        "context": {
         "taxon": "{taxon.polystichum-munitum}",
+        "quality": "{quality.outcome-share}",
         "unit": "probability"
        }
       }
@@ -7558,7 +7561,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.polystichum-munitum}"
+       "taxon": "{taxon.polystichum-munitum}",
+       "quality": "{quality.width-ratio}"
       }
      }
     },
@@ -7845,7 +7849,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.pseudotsuga-menziesii}"
+       "taxon": "{taxon.pseudotsuga-menziesii}",
+       "quality": "{quality.width-ratio}"
       }
      }
     },
@@ -8153,7 +8158,8 @@
       },
       "status": "unverified",
       "context": {
-       "taxon": "{taxon.pteridium-aquilinum}"
+       "taxon": "{taxon.pteridium-aquilinum}",
+       "quality": "{quality.width-ratio}"
       }
      }
     },
@@ -8497,6 +8503,29 @@
    },
    "key": "{quality.lateral-arrangement}"
   },
+  "outcome-share": {
+   "$value": null,
+   "$description": "Share of positions along an axis at which a stochastic draw grows one named outcome (full, short or missing organ); the shares of one draw sum to 1.",
+   "$extensions": {
+    "org.lsys": {
+     "type": null,
+     "kind": "quality",
+     "sources": [],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "probability",
+      "scale": "continuous",
+      "note": "No ontology term: a modelling quantity of the stochastic grammar (docs/GRAMMAR-STOCHASTIC.md), not a trait anyone measured. Decision NEXT: a stochastic share is a prop (a quality-typed number of the part whose positions it draws), so the part API is the whole of what draws a plant."
+     }
+    }
+   },
+   "key": "{quality.outcome-share}"
+  },
   "segment-length-ratio": {
    "$value": "PATO:0001470",
    "$description": "Length of a segment relative to the segment before it along the same axis (how quickly an axis tapers).",
@@ -8534,6 +8563,37 @@
     }
    },
    "key": "{quality.segment-length-ratio}"
+  },
+  "width-ratio": {
+   "$value": "PATO:0001470",
+   "$description": "Width of an axis segment relative to the segment before it along the same axis (how quickly an axis thins).",
+   "$extensions": {
+    "org.lsys": {
+     "type": "ontology-term",
+     "kind": "quality",
+     "sources": [
+      {
+       "system": "PATO",
+       "id": "PATO:0001470",
+       "iri": "http://purl.obolibrary.org/obo/PATO_0001470",
+       "label": "ratio",
+       "match": "skos:broadMatch"
+      }
+     ],
+     "provenance": {
+      "iss": "hand-mapping",
+      "iat": "2026-12-11",
+      "retrieved": null
+     },
+     "status": "unverified",
+     "context": {
+      "unit": "ratio",
+      "scale": "continuous",
+      "note": "No ontology term found for a width ratio between successive segments (the sibling of segment-length-ratio). Drawing width only; no measurement exists. Added by #190 so the part API holds every number that draws a plant."
+     }
+    }
+   },
+   "key": "{quality.width-ratio}"
   }
  },
  "state": {

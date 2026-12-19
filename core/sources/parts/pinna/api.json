@@ -5,7 +5,34 @@
    "type": "number",
    "unit": "deg",
    "required": true,
-   "meaning": "Angle between a pinna and the rachis it grows from, at the point of attachment"
+   "meaning": "Angle between a pinna and the rachis it grows from"
+  },
+  "fullShare": {
+   "quality": "quality.outcome-share",
+   "type": "number",
+   "unit": "probability",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 1,
+   "meaning": "Share of pinna positions that grows a full pinna (two segments). Default 1: a plant that draws no stochastic outcome grows every position the same way; the three shares of a stochastic plant sum to 1"
+  },
+  "shortShare": {
+   "quality": "quality.outcome-share",
+   "type": "number",
+   "unit": "probability",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "meaning": "Share of pinna positions that grows a short pinna (one segment). Default 0: a plant that draws no stochastic outcome grows every position the same way; the three shares of a stochastic plant sum to 1"
+  },
+  "missingShare": {
+   "quality": "quality.outcome-share",
+   "type": "number",
+   "unit": "probability",
+   "minimum": 0,
+   "maximum": 1,
+   "default": 0,
+   "meaning": "Share of pinna positions that grows no pinna (a gap in the rachis). Default 0: a plant that draws no stochastic outcome grows every position the same way; the three shares of a stochastic plant sum to 1"
   }
  }
 }

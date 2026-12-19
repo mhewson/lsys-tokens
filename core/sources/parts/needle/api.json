@@ -1,0 +1,11 @@
+{
+ "props": {
+  "insertion": {
+   "quality": "quality.insertion-angle",
+   "type": "number",
+   "unit": "deg",
+   "required": true,
+   "meaning": "True 3D angle between needle axis and twig axis (unchanged by turning the twig; not a projection). Drawn as turn `<`"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # fern crown (`part.crown`)
 
-Generated from `canonical/` (schema 0.22, data 0.2.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
+Generated from `canonical/` (schema 0.22, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
 
 > The clump of fronds growing from one rhizome tip.
 
@@ -67,8 +67,11 @@ Props with no quality (a gap in the contract): `frondCount`.
 
 ## Examples
 
-_none_
+| Example | Kind | Plant | Seed | Chooses | Status | Provenance |
+|---|---|---|---|---|---|---|
+| `example.crown.sword-fern-fan` | slotContent | western sword fern |  | `part.crown.slot.fronds` ← [frond](frond.md) | unverified | hand-mapping, 2026-12-19 |
 
+- `example.crown.sword-fern-fan`: What the crown's fronds slot holds: a frond, repeated frondCount times and fanned out by the spread angle.
 
 ## History
 

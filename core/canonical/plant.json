@@ -7,7 +7,7 @@
    "kind": "plant",
    "value": null,
    "type": null,
-   "definition": "Claims about the sword fern: which parts it uses, which token fills each part prop, its angle definitions and its botanical descriptors. Values stay in sources/hand/lsystem.json; `crown.frondCount` takes its default (5), as the axiom draws five fronds.",
+   "definition": "Claims about the sword fern: which parts it uses, which token fills each part prop, its angle definitions and its botanical descriptors. Values stay in sources/hand/lsystem.json; `crown.frondCount` takes its default (5), as the axiom draws five fronds. Angle definitions come from the part prop that the angle fills (#186).",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",
@@ -54,6 +54,26 @@
       "part": "{part.pinna}",
       "prop": "insertion",
       "token": "{lsystem.polystichum-munitum.angle.pinna-insertion}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "widthRatio",
+      "token": "{lsystem.polystichum-munitum.widthRatio}"
+     },
+     {
+      "part": "{part.pinna}",
+      "prop": "fullShare",
+      "token": "{lsystem.polystichum-munitum.probability.pinna-full}"
+     },
+     {
+      "part": "{part.pinna}",
+      "prop": "shortShare",
+      "token": "{lsystem.polystichum-munitum.probability.pinna-short}"
+     },
+     {
+      "part": "{part.pinna}",
+      "prop": "missingShare",
+      "token": "{lsystem.polystichum-munitum.probability.pinna-missing}"
      }
     ],
     "claims": [
@@ -71,7 +91,7 @@
    "kind": "plant",
    "value": null,
    "type": null,
-   "definition": "Douglas fir has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
+   "definition": "Douglas fir: a leader bearing whorled branches that bear needles (#186). Angle definitions come from the part prop each angle fills. Leader and fills are hand-estimates like every value here.",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",
@@ -81,9 +101,39 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.pseudotsuga-menziesii}",
-    "root": null,
-    "parts": [],
-    "fills": [],
+    "root": "{part.leader}",
+    "parts": [
+     "{part.leader}",
+     "{part.branch}",
+     "{part.needle}"
+    ],
+    "fills": [
+     {
+      "part": "{part.leader}",
+      "prop": "length",
+      "token": "{lsystem.pseudotsuga-menziesii.iterations}"
+     },
+     {
+      "part": "{part.leader}",
+      "prop": "taper",
+      "token": "{lsystem.pseudotsuga-menziesii.shrink}"
+     },
+     {
+      "part": "{part.leader}",
+      "prop": "widthRatio",
+      "token": "{lsystem.pseudotsuga-menziesii.widthRatio}"
+     },
+     {
+      "part": "{part.branch}",
+      "prop": "insertion",
+      "token": "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}"
+     },
+     {
+      "part": "{part.needle}",
+      "prop": "insertion",
+      "token": "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}"
+     }
+    ],
     "claims": [
      "{lsystem.pseudotsuga-menziesii.angle.branch-insertion}",
      "{lsystem.pseudotsuga-menziesii.angle.needle-insertion}",
@@ -99,7 +149,7 @@
    "kind": "plant",
    "value": null,
    "type": null,
-   "definition": "Bracken has no parts yet (#54: after the sword fern round-trips), so it fills no part props; its angle definitions and descriptors live here so lsystem.json holds values only.",
+   "definition": "Bracken: one frond, drawn two levels deep. Its parts are the frond, rachis axis, pinna and pinnule; `part.frond.dissection` is bipinnate, which switches on the pinna's pinnules slot (#186). Angle definitions come from the part prop each angle fills. The pinna draws no stochastic outcome, so the three shares take their defaults.",
    "sources": [],
    "provenance": {
     "iss": "hand-estimate",
@@ -109,9 +159,50 @@
    "status": "unverified",
    "context": {
     "taxon": "{taxon.pteridium-aquilinum}",
-    "root": null,
-    "parts": [],
-    "fills": [],
+    "root": "{part.frond}",
+    "parts": [
+     "{part.frond}",
+     "{part.rachis-axis}",
+     "{part.pinna}",
+     "{part.pinnule}"
+    ],
+    "fills": [
+     {
+      "part": "{part.frond}",
+      "prop": "dissection",
+      "token": "{lsystem.pteridium-aquilinum.descriptor.dissection}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "branchingMode",
+      "token": "{lsystem.pteridium-aquilinum.descriptor.branching-mode}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "length",
+      "token": "{lsystem.pteridium-aquilinum.iterations}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "taper",
+      "token": "{lsystem.pteridium-aquilinum.shrink}"
+     },
+     {
+      "part": "{part.frond}",
+      "prop": "widthRatio",
+      "token": "{lsystem.pteridium-aquilinum.widthRatio}"
+     },
+     {
+      "part": "{part.pinna}",
+      "prop": "insertion",
+      "token": "{lsystem.pteridium-aquilinum.angle.pinna-insertion}"
+     },
+     {
+      "part": "{part.pinnule}",
+      "prop": "insertion",
+      "token": "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}"
+     }
+    ],
     "claims": [
      "{lsystem.pteridium-aquilinum.angle.pinna-insertion}",
      "{lsystem.pteridium-aquilinum.angle.pinnule-insertion}",

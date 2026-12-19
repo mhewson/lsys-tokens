@@ -17,7 +17,7 @@
     "@id": "https://creativecommons.org/licenses/by/4.0/"
    },
    "lsys:schemaVersion": "0.22",
-   "lsys:dataVersion": "0.2.0"
+   "lsys:dataVersion": "0.3.0"
   },
   {
    "@id": "lsys:alias.frond",
@@ -1522,6 +1522,19 @@
    "lsys:issued": "2026-12-11"
   },
   {
+   "@id": "lsys:quality.outcome-share",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "outcome share",
+   "skos:definition": "Share of positions along an axis at which a stochastic draw grows one named outcome (full, short or missing organ); the shares of one draw sum to 1.",
+   "dct:source": [],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
    "@id": "lsys:quality.segment-length-ratio",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -1545,6 +1558,28 @@
     },
     {
      "@id": "http://purl.obolibrary.org/obo/FLOPO_0993401"
+    }
+   ],
+   "lsys:status": "unverified",
+   "prov:wasAttributedTo": "hand-mapping",
+   "lsys:issued": "2026-12-11"
+  },
+  {
+   "@id": "lsys:quality.width-ratio",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "lsys:scheme"
+   },
+   "skos:prefLabel": "width ratio",
+   "skos:definition": "Width of an axis segment relative to the segment before it along the same axis (how quickly an axis thins).",
+   "skos:broadMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001470"
+    }
+   ],
+   "dct:source": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/PATO_0001470"
     }
    ],
    "lsys:status": "unverified",

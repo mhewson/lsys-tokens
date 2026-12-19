@@ -1,0 +1,11 @@
+{
+ "props": {
+  "insertion": {
+   "quality": "quality.insertion-angle",
+   "type": "number",
+   "unit": "deg",
+   "required": true,
+   "meaning": "Angle between a pinnule and the pinna axis it grows from"
+  }
+ }
+}

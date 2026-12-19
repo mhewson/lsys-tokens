@@ -1,0 +1,22 @@
+{
+ "id": "example.pinna.bracken-pinnules",
+ "exampleKind": "slotContent",
+ "part": "part.pinna",
+ "plant": "plant.pteridium-aquilinum",
+ "intent": "What a bracken pinna's pinnules slot holds: pinnules, opposite along the pinna axis. The slot is switched on because the frond is bipinnate.",
+ "slotContent": [
+  {
+   "slot": "part.pinna.slot.pinnules",
+   "content": "part.pinnule"
+  }
+ ],
+ "expect": [
+  {
+   "token": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "state": "state.lateral-arrangement.opposite"
+  }
+ ],
+ "note": "The sword fern's pinna has this slot excluded; its example is the frond's.",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19"
+}

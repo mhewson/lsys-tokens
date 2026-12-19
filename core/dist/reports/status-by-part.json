@@ -56,11 +56,182 @@
   },
   {
    "plant": "plant.polystichum-munitum",
+   "part": "part.frond",
+   "prop": "widthRatio",
+   "source": "lsystem.polystichum-munitum.widthRatio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.width-ratio"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.pinna",
+   "prop": "fullShare",
+   "source": "lsystem.polystichum-munitum.probability.pinna-full",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.outcome-share"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
    "part": "part.pinna",
    "prop": "insertion",
    "source": "lsystem.polystichum-munitum.angle.pinna-insertion",
    "status": "active",
    "basis": "measured",
+   "quality": "quality.insertion-angle"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.pinna",
+   "prop": "missingShare",
+   "source": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.outcome-share"
+  },
+  {
+   "plant": "plant.polystichum-munitum",
+   "part": "part.pinna",
+   "prop": "shortShare",
+   "source": "lsystem.polystichum-munitum.probability.pinna-short",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.outcome-share"
+  },
+  {
+   "plant": "plant.pseudotsuga-menziesii",
+   "part": "part.leader",
+   "prop": "length",
+   "source": "lsystem.pseudotsuga-menziesii.iterations",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.derivation-depth"
+  },
+  {
+   "plant": "plant.pseudotsuga-menziesii",
+   "part": "part.leader",
+   "prop": "taper",
+   "source": "lsystem.pseudotsuga-menziesii.shrink",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.segment-length-ratio"
+  },
+  {
+   "plant": "plant.pseudotsuga-menziesii",
+   "part": "part.leader",
+   "prop": "widthRatio",
+   "source": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.width-ratio"
+  },
+  {
+   "plant": "plant.pseudotsuga-menziesii",
+   "part": "part.branch",
+   "prop": "insertion",
+   "source": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.insertion-angle"
+  },
+  {
+   "plant": "plant.pseudotsuga-menziesii",
+   "part": "part.needle",
+   "prop": "insertion",
+   "source": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.insertion-angle"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.frond",
+   "prop": "branchingMode",
+   "source": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.branching-mode"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.frond",
+   "prop": "dissection",
+   "source": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.dissection"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.frond",
+   "prop": "length",
+   "source": "lsystem.pteridium-aquilinum.iterations",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.derivation-depth"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.frond",
+   "prop": "taper",
+   "source": "lsystem.pteridium-aquilinum.shrink",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.segment-length-ratio"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.frond",
+   "prop": "widthRatio",
+   "source": "lsystem.pteridium-aquilinum.widthRatio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.width-ratio"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.pinna",
+   "prop": "fullShare",
+   "source": "default",
+   "status": "default",
+   "basis": "default",
+   "quality": "quality.outcome-share"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.pinna",
+   "prop": "insertion",
+   "source": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
+   "quality": "quality.insertion-angle"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.pinna",
+   "prop": "missingShare",
+   "source": "default",
+   "status": "default",
+   "basis": "default",
+   "quality": "quality.outcome-share"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.pinna",
+   "prop": "shortShare",
+   "source": "default",
+   "status": "default",
+   "basis": "default",
+   "quality": "quality.outcome-share"
+  },
+  {
+   "plant": "plant.pteridium-aquilinum",
+   "part": "part.pinnule",
+   "prop": "insertion",
+   "source": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "status": "unverified",
+   "basis": "hand-set",
    "quality": "quality.insertion-angle"
   }
  ],
@@ -71,13 +242,43 @@
    "default": 1
   },
   "plant.polystichum-munitum / part.frond": {
-   "unverified": 4,
+   "unverified": 5,
    "active": 0,
    "default": 0
   },
   "plant.polystichum-munitum / part.pinna": {
-   "unverified": 0,
+   "unverified": 3,
    "active": 1,
+   "default": 0
+  },
+  "plant.pseudotsuga-menziesii / part.leader": {
+   "unverified": 3,
+   "active": 0,
+   "default": 0
+  },
+  "plant.pseudotsuga-menziesii / part.branch": {
+   "unverified": 1,
+   "active": 0,
+   "default": 0
+  },
+  "plant.pseudotsuga-menziesii / part.needle": {
+   "unverified": 1,
+   "active": 0,
+   "default": 0
+  },
+  "plant.pteridium-aquilinum / part.frond": {
+   "unverified": 5,
+   "active": 0,
+   "default": 0
+  },
+  "plant.pteridium-aquilinum / part.pinna": {
+   "unverified": 1,
+   "active": 0,
+   "default": 3
+  },
+  "plant.pteridium-aquilinum / part.pinnule": {
+   "unverified": 1,
+   "active": 0,
    "default": 0
   }
  }

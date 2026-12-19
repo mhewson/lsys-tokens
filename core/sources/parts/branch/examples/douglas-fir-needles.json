@@ -1,0 +1,22 @@
+{
+ "id": "example.branch.douglas-fir-needles",
+ "exampleKind": "slotContent",
+ "part": "part.branch",
+ "plant": "plant.pseudotsuga-menziesii",
+ "intent": "What a branch's needles slot holds: needles, spirally inserted on the twig.",
+ "slotContent": [
+  {
+   "slot": "part.branch.slot.needles",
+   "content": "part.needle"
+  }
+ ],
+ "expect": [
+  {
+   "token": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "state": "state.lateral-arrangement.spiral"
+  }
+ ],
+ "note": "Drawn as opposite pairs (descriptor drawnAs); no divergence token yet.",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19"
+}

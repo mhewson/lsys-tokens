@@ -2,7 +2,7 @@
 
 Generated from `canonical/` (schema 0.22) by the `glossary` target. Do not edit; change the sources and rebuild.
 
-30 terms and 5 aliases. Status `unverified` means a hand estimate or judgement call; `active` means taken from a public source or measured. Quoted source definitions keep their ontology's wording and licence.
+32 terms and 5 aliases. Status `unverified` means a hand estimate or judgement call; `active` means taken from a public source or measured. Quoted source definitions keep their ontology's wording and licence.
 
 ## Gap map
 
@@ -29,6 +29,7 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 | [leaflet](#structure-leaflet) ⚠️ | structure | active | `P` | *Polystichum munitum (Kaulf.) C.Presl*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
 | [monopodial](#state-branching-mode-monopodial) ⚠️ | state | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
 | [opposite](#state-lateral-arrangement-opposite) ⚠️ | state | unverified |  | *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
+| [outcome share](#quality-outcome-share) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl* | 3 | used, measured nowhere |
 | [pinnate (once-pinnate)](#state-dissection-pinnate) ⚠️ | state | unverified |  | *Polystichum munitum (Kaulf.) C.Presl* | 1 | used, measured nowhere |
 | [segment length ratio](#quality-segment-length-ratio) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
 | [shoot axis](#structure-shoot-axis) ⚠️ | structure | active | `A` | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 0 | used, measured nowhere |
@@ -40,6 +41,7 @@ Where each term is used. ⚠️ marks a term defined but used nowhere, or used b
 | [sympodial](#state-branching-mode-sympodial) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
 | [tripinnate](#state-dissection-tripinnate) ⚠️ | state | unverified |  |  | 0 | defined, used nowhere |
 | [whorled](#state-lateral-arrangement-whorled) ⚠️ | state | unverified |  | *Pseudotsuga menziesii (Mirb.) Franco* | 1 | used, measured nowhere |
+| [width ratio](#quality-width-ratio) ⚠️ | quality | unverified |  | *Polystichum munitum (Kaulf.) C.Presl*, *Pseudotsuga menziesii (Mirb.) Franco*, *Pteridium aquilinum (L.) Kuhn* | 3 | used, measured nowhere |
 
 ## Terms
 
@@ -354,6 +356,21 @@ Our name for [leaf](#structure-leaf) (`skos:broadMatch`).
 
 **Used by:** parameters `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified), `lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement` (unverified), `lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement` (unverified) · ⚠️ **used, measured nowhere**
 
+### outcome share
+<a id="quality-outcome-share"></a>
+
+`quality.outcome-share` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Share of positions along an axis at which a stochastic draw grows one named outcome (full, short or missing organ); the shares of one draw sum to 1.
+
+**Sources:** none
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.probability.pinna-full` (unverified), `lsystem.polystichum-munitum.probability.pinna-missing` (unverified), `lsystem.polystichum-munitum.probability.pinna-short` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** No ontology term: a modelling quantity of the stochastic grammar (docs/GRAMMAR-STOCHASTIC.md), not a trait anyone measured. Decision NEXT: a stochastic share is a prop (a quality-typed number of the part whose positions it draws), so the part API is the whole of what draws a plant.
+
 ### pinna
 <a id="alias-pinna"></a>
 
@@ -555,3 +572,18 @@ Our name for [leaf rachis](#structure-leaf-rachis) (`skos:closeMatch`).
 **Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
 
 **Used by:** parameters `lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement` (unverified) · ⚠️ **used, measured nowhere**
+
+### width ratio
+<a id="quality-width-ratio"></a>
+
+`quality.width-ratio` · quality · status **`unverified`** (hand estimate or judgement call, not from a source)
+
+**Our definition:** Width of an axis segment relative to the segment before it along the same axis (how quickly an axis thins).
+
+**Sources:** [PATO:0001470](http://purl.obolibrary.org/obo/PATO_0001470) `skos:broadMatch`, PATO version unknown
+
+**Provenance:** issued by hand-mapping, 2026-12-11; retrieved unknown or hand-authored
+
+**Used by:** parameters `lsystem.polystichum-munitum.widthRatio` (unverified), `lsystem.pseudotsuga-menziesii.widthRatio` (unverified), `lsystem.pteridium-aquilinum.widthRatio` (unverified) · ⚠️ **used, measured nowhere**
+
+> **Note:** No ontology term found for a width ratio between successive segments (the sibling of segment-length-ratio). Drawing width only; no measurement exists. Added by #190 so the part API holds every number that draws a plant.

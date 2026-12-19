@@ -1126,6 +1126,52 @@
    "notes": []
   },
   {
+   "id": "quality.outcome-share",
+   "label": "outcome share",
+   "kind": "quality",
+   "definition": "Share of positions along an axis at which a stochastic draw grows one named outcome (full, short or missing organ); the shares of one draw sum to 1.",
+   "sourceDefinition": null,
+   "sources": [],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.probability.pinna-full",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.polystichum-munitum.probability.pinna-missing",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.polystichum-munitum.probability.pinna-short",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "No ontology term: a modelling quantity of the stochastic grammar (docs/GRAMMAR-STOCHASTIC.md), not a trait anyone measured. Decision NEXT: a stochastic share is a prop (a quality-typed number of the part whose positions it draws), so the part API is the whole of what draws a plant."
+   ]
+  },
+  {
    "id": "alias.pinna",
    "label": "pinna",
    "kind": "alias",
@@ -1764,6 +1810,62 @@
     "measured": false
    },
    "notes": []
+  },
+  {
+   "id": "quality.width-ratio",
+   "label": "width ratio",
+   "kind": "quality",
+   "definition": "Width of an axis segment relative to the segment before it along the same axis (how quickly an axis thins).",
+   "sourceDefinition": null,
+   "sources": [
+    {
+     "system": "PATO",
+     "id": "PATO:0001470",
+     "iri": "http://purl.obolibrary.org/obo/PATO_0001470",
+     "match": "skos:broadMatch",
+     "version": null
+    }
+   ],
+   "aliases": [],
+   "status": "unverified",
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-11",
+    "retrieved": null
+   },
+   "usedBy": {
+    "symbol": null,
+    "drawnBy": [],
+    "parameters": [
+     {
+      "id": "lsystem.polystichum-munitum.widthRatio",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Polystichum munitum (Kaulf.) C.Presl"
+     },
+     {
+      "id": "lsystem.pseudotsuga-menziesii.widthRatio",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pseudotsuga menziesii (Mirb.) Franco"
+     },
+     {
+      "id": "lsystem.pteridium-aquilinum.widthRatio",
+      "status": "unverified",
+      "measured": false,
+      "taxon": "Pteridium aquilinum (L.) Kuhn"
+     }
+    ],
+    "plants": [
+     "Polystichum munitum (Kaulf.) C.Presl",
+     "Pseudotsuga menziesii (Mirb.) Franco",
+     "Pteridium aquilinum (L.) Kuhn"
+    ],
+    "measured": false
+   },
+   "notes": [
+    "No ontology term found for a width ratio between successive segments (the sibling of segment-length-ratio). Drawing width only; no measurement exists. Added by #190 so the part API holds every number that draws a plant."
+   ]
   }
  ]
 }

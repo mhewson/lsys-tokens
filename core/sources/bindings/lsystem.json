@@ -22,12 +22,22 @@
    "turns": {
     "+": "pinna-insertion",
     "<": "pinnule-insertion"
+   },
+   "symbols": {
+    "part.rachis-axis": "A",
+    "part.pinna": "B",
+    "part.pinnule": "P"
    }
   },
   "pseudotsuga-menziesii": {
    "turns": {
     "+": "branch-insertion",
     "<": "needle-insertion"
+   },
+   "symbols": {
+    "part.leader": "A",
+    "part.branch": "B",
+    "part.needle": "L"
    }
   }
  }

@@ -1,0 +1,13 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19",
+ "id": "part.branch",
+ "label": "branch",
+ "role": "organ",
+ "definition": "A lateral shoot borne on the leader, itself bearing needles.",
+ "ontology": {
+  "structure": "structure.branch",
+  "match": "skos:exactMatch"
+ }
+}

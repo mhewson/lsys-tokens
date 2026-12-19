@@ -2,6 +2,34 @@
  "kind": "slot",
  "records": [
   {
+   "id": "part.branch.slot.needles",
+   "label": "branch: needles",
+   "kind": "slot",
+   "value": null,
+   "type": null,
+   "definition": "Needles are spirally inserted on the twig; the plant draws them as opposite pairs.",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "part": "{part.branch}",
+    "accepts": [
+     "{part.needle}"
+    ],
+    "min": 0,
+    "max": null,
+    "arrangement": {
+     "quality": "{quality.lateral-arrangement}",
+     "state": "{state.lateral-arrangement.spiral}"
+    },
+    "note": "Needles are spirally inserted on the twig; the plant draws them as opposite pairs."
+   }
+  },
+  {
    "id": "part.crown.slot.fronds",
    "label": "fern crown: fronds",
    "kind": "slot",
@@ -57,6 +85,34 @@
    }
   },
   {
+   "id": "part.leader.slot.branches",
+   "label": "leader: branches",
+   "kind": "slot",
+   "value": null,
+   "type": null,
+   "definition": "Branches are whorled; the plant draws them as an opposite pair (a 2D side view, see its descriptor).",
+   "sources": [],
+   "provenance": {
+    "iss": "hand-mapping",
+    "iat": "2026-12-19",
+    "retrieved": null
+   },
+   "status": "unverified",
+   "context": {
+    "part": "{part.leader}",
+    "accepts": [
+     "{part.branch}"
+    ],
+    "min": 0,
+    "max": null,
+    "arrangement": {
+     "quality": "{quality.lateral-arrangement}",
+     "state": "{state.lateral-arrangement.whorled}"
+    },
+    "note": "Branches are whorled; the plant draws them as an opposite pair (a 2D side view, see its descriptor)."
+   }
+  },
+  {
    "id": "part.pinna.slot.pinnules",
    "label": "pinna: pinnules",
    "kind": "slot",
@@ -77,15 +133,7 @@
     ],
     "min": 0,
     "max": null,
-    "includedWhen": "part.frond prop dissection is bipinnate or deeper",
-    "adds": {
-     "pinnuleInsertion": {
-      "quality": "{quality.insertion-angle}",
-      "type": "number",
-      "unit": "deg",
-      "meaning": "Angle between a pinnule and the pinna axis"
-     }
-    }
+    "includedWhen": "part.frond prop dissection is bipinnate or deeper"
    }
   }
  ]

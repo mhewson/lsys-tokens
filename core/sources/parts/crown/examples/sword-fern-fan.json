@@ -1,0 +1,22 @@
+{
+ "id": "example.crown.sword-fern-fan",
+ "exampleKind": "slotContent",
+ "part": "part.crown",
+ "plant": "plant.polystichum-munitum",
+ "intent": "What the crown's fronds slot holds: a frond, repeated frondCount times and fanned out by the spread angle.",
+ "slotContent": [
+  {
+   "slot": "part.crown.slot.fronds",
+   "content": "part.frond"
+  }
+ ],
+ "expect": [
+  {
+   "token": "lsystem.polystichum-munitum.descriptor.dissection",
+   "state": "state.dissection.pinnate"
+  }
+ ],
+ "note": "Choices only: the spread and the count come from the plant (the count is the part's default).",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19"
+}

@@ -6,7 +6,7 @@ descriptors and turns used to sit in lsystem.json."""
 import json, re
 from .common import SOURCES, record, ref
 
-REF = re.compile(r"\{([a-z0-9.\-_]+)\}")
+REF = re.compile(r"\{([A-Za-z0-9.\-_]+)\}")  # camelCase tokens such as widthRatio (#190)
 
 
 def load():

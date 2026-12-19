@@ -1,0 +1,21 @@
+{
+ "partVersion": "0.1.0",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19",
+ "id": "part.leader",
+ "label": "leader",
+ "role": "axis",
+ "definition": "The central stem of a tree, grown by its apex, that bears the branches.",
+ "ontology": {
+  "structure": "structure.shoot-axis",
+  "match": "skos:closeMatch",
+  "note": "closeMatch only: a leader is the main shoot axis of a conifer; PO has no 'leader' term."
+ },
+ "includes": {
+  "required": [],
+  "optional": [
+   "part.branch"
+  ],
+  "excluded": []
+ }
+}

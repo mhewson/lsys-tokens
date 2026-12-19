@@ -62,3 +62,5 @@ Verified in public sources: a Nature paper on fungal-bacterial cooperation under
 2. May #148 add SoilGrids variables beyond pH (the approval of decision 0033 names pH layers)?
 3. Life stage (#152): code it from the photos we already hold, or wait for the purpose-made photos of #156?
 4. Is `driver` plus `interaction` the right split, or should interactions wait for the first citation set?
+
+Answered 2026-12-19 (owner accepted the defaults, to be revised later): (1) minimum n is 10, below it a result is labelled exploratory and reported as a count; (2) no SoilGrids variables beyond pH until the owner names them; (3) life stage waits for the purpose-made photos of #156; (4) the `driver` and `interaction` split stands. First use of (1): DRIVER-TEST.md.

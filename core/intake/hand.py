@@ -1,7 +1,7 @@
 """Hand-authored source: values we set ourselves. Always status=unverified."""
 import json
 from .common import SOURCES, record, ref
-from . import models
+from . import models, parts as partsrc
 
 NAME = "hand"
 OBO = "http://purl.obolibrary.org/obo/"
@@ -46,6 +46,21 @@ def semantic(Q):
     return out
 
 
+def angle_definitions(claims):
+    """An angle a part prop takes is defined once, by that prop's `meaning` (#186); a plant states a definition only for an
+    angle no part prop fills."""
+    api = {n: f.get("api", {}).get("props", {}) for n, f in partsrc.load().items()}
+    out = {}
+    for f in claims.get("fills", []):
+        _, part, prop = f["prop"].split(".")
+        if f["token"].startswith("angle.") and prop in api.get(part, {}):
+            out[f["token"].removeprefix("angle.")] = api[part][prop]["meaning"]
+    for name, a in claims["angles"].items():
+        if "definition" in a and name in out: raise SystemExit(f"hand: angle {name!r} is defined by its part prop and by the plant: state it once")
+        if "definition" not in a and name not in out: raise SystemExit(f"hand: angle {name!r} has no definition: no part prop fills it and the plant states none")
+    return out
+
+
 def normalize(hand, plants, binding):
     """lsystem.json (values) + sources/plants (claims) + sources/bindings (turns) -> parameter records, ids unchanged
     except where a plant renames an angle (0064)."""
@@ -64,12 +79,13 @@ def normalize(hand, plants, binding):
                 vtype="grammar" if grammar else "number",
                 definition=p["note"], context=tx | q(rid) | note, **m))
         claims = plants[sp]
+        said = angle_definitions(claims)
         for name, deg in p["angles"].items():
             if name not in claims["angles"]: raise SystemExit(f"hand: plants/{sp}/plant.json defines no angle {name!r}")
             a = claims["angles"][name]
             rid = f"lsystem.{sp}.angle.{name}"
             out.append(record(rid, f"angle.{name}", "parameter", value=deg,
-                vtype="number", definition=a["definition"],
+                vtype="number", definition=a.get("definition") or said[name],
                 context=tx | q(rid) | {"unit": "deg", "structure": ref(a["structure"])} | ({"aliases": a["aliases"]} if a.get("aliases") else {}), **meta))
         for name, (prob, why) in p.get("probabilities", {}).items():
             rid = f"lsystem.{sp}.probability.{name}"

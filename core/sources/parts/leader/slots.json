@@ -1,0 +1,16 @@
+{
+ "slots": {
+  "branches": {
+   "accepts": [
+    "part.branch"
+   ],
+   "min": 0,
+   "max": null,
+   "arrangement": {
+    "quality": "quality.lateral-arrangement",
+    "state": "state.lateral-arrangement.whorled"
+   },
+   "note": "Branches are whorled; the plant draws them as an opposite pair (a 2D side view, see its descriptor)."
+  }
+ }
+}

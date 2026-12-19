@@ -37,7 +37,7 @@
     "slot",
     "example"
    ],
-   "count": 10
+   "count": 20
   },
   {
    "id": "token",
@@ -59,7 +59,7 @@
     "state",
     "alias"
    ],
-   "count": 35
+   "count": 37
   },
   {
    "id": "evidence",
@@ -397,6 +397,30 @@
    "variable": "soil-ph-0-30cm"
   },
   {
+   "id": "example.branch.douglas-fir-needles",
+   "kind": "example",
+   "layer": "part",
+   "label": "branch.douglas-fir-needles",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "example.crown.sword-fern-fan",
+   "kind": "example",
+   "layer": "part",
+   "label": "crown.sword-fern-fan",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "example.frond.bracken-bipinnate",
+   "kind": "example",
+   "layer": "part",
+   "label": "frond.bracken-bipinnate",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
    "id": "example.frond.pinnae-default-draw",
    "kind": "example",
    "layer": "part",
@@ -409,6 +433,22 @@
    "kind": "example",
    "layer": "part",
    "label": "frond.sword-fern-seed-7",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "example.leader.douglas-fir-whorls",
+   "kind": "example",
+   "layer": "part",
+   "label": "leader.douglas-fir-whorls",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "example.pinna.bracken-pinnules",
+   "kind": "example",
+   "layer": "part",
+   "label": "pinna.bracken-pinnules",
    "status": "unverified",
    "basis": "hand-set"
   },
@@ -1330,6 +1370,32 @@
    "basis": "public-source"
   },
   {
+   "id": "part.branch",
+   "kind": "part",
+   "layer": "part",
+   "label": "branch",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PO:0025073",
+   "role": "organ",
+   "props": [
+    {
+     "name": "insertion",
+     "quality": "quality.insertion-angle",
+     "unit": "deg",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "id": "part.branch.slot.needles",
+   "kind": "slot",
+   "layer": "part",
+   "label": "branch: needles",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
    "id": "part.crown",
    "kind": "part",
    "layer": "part",
@@ -1389,6 +1455,12 @@
      "quality": "quality.segment-length-ratio",
      "unit": "ratio",
      "type": "number"
+    },
+    {
+     "name": "widthRatio",
+     "quality": "quality.width-ratio",
+     "unit": "ratio",
+     "type": "number"
     }
    ]
   },
@@ -1401,6 +1473,62 @@
    "basis": "hand-set"
   },
   {
+   "id": "part.leader",
+   "kind": "part",
+   "layer": "part",
+   "label": "leader",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PO:0025029",
+   "role": "axis",
+   "props": [
+    {
+     "name": "length",
+     "quality": "quality.derivation-depth",
+     "unit": "count",
+     "type": "integer"
+    },
+    {
+     "name": "taper",
+     "quality": "quality.segment-length-ratio",
+     "unit": "ratio",
+     "type": "number"
+    },
+    {
+     "name": "widthRatio",
+     "quality": "quality.width-ratio",
+     "unit": "ratio",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "id": "part.leader.slot.branches",
+   "kind": "slot",
+   "layer": "part",
+   "label": "leader: branches",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
+   "id": "part.needle",
+   "kind": "part",
+   "layer": "part",
+   "label": "needle",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PO:0025034",
+   "role": "organ",
+   "props": [
+    {
+     "name": "insertion",
+     "quality": "quality.insertion-angle",
+     "unit": "deg",
+     "type": "number"
+    }
+   ]
+  },
+  {
    "id": "part.pinna",
    "kind": "part",
    "layer": "part",
@@ -1411,9 +1539,27 @@
    "role": "organ",
    "props": [
     {
+     "name": "fullShare",
+     "quality": "quality.outcome-share",
+     "unit": "probability",
+     "type": "number"
+    },
+    {
      "name": "insertion",
      "quality": "quality.insertion-angle",
      "unit": "deg",
+     "type": "number"
+    },
+    {
+     "name": "missingShare",
+     "quality": "quality.outcome-share",
+     "unit": "probability",
+     "type": "number"
+    },
+    {
+     "name": "shortShare",
+     "quality": "quality.outcome-share",
+     "unit": "probability",
      "type": "number"
     }
    ]
@@ -1434,7 +1580,14 @@
    "status": "unverified",
    "basis": "hand-set",
    "role": "organ",
-   "props": []
+   "props": [
+    {
+     "name": "insertion",
+     "quality": "quality.insertion-angle",
+     "unit": "deg",
+     "type": "number"
+    }
+   ]
   },
   {
    "id": "part.rachis-axis",
@@ -1542,10 +1695,27 @@
    "value": "TO:0006014"
   },
   {
+   "id": "quality.outcome-share",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "outcome share",
+   "status": "unverified",
+   "basis": "hand-set"
+  },
+  {
    "id": "quality.segment-length-ratio",
    "kind": "quality",
    "layer": "primitive",
    "label": "segment length ratio",
+   "status": "unverified",
+   "basis": "hand-set",
+   "value": "PATO:0001470"
+  },
+  {
+   "id": "quality.width-ratio",
+   "kind": "quality",
+   "layer": "primitive",
+   "label": "width ratio",
    "status": "unverified",
    "basis": "hand-set",
    "value": "PATO:0001470"
@@ -2078,6 +2248,111 @@
    "relation": "taken at"
   },
   {
+   "from": "example.branch.douglas-fir-needles",
+   "to": "lsystem.pseudotsuga-menziesii.descriptor.needle-arrangement",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.branch.douglas-fir-needles",
+   "to": "part.branch",
+   "relation": "of"
+  },
+  {
+   "from": "example.branch.douglas-fir-needles",
+   "to": "part.branch.slot.needles",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.branch.douglas-fir-needles",
+   "to": "part.needle",
+   "relation": "uses part"
+  },
+  {
+   "from": "example.branch.douglas-fir-needles",
+   "to": "plant.pseudotsuga-menziesii",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.branch.douglas-fir-needles",
+   "to": "state.lateral-arrangement.spiral",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.crown.sword-fern-fan",
+   "to": "lsystem.polystichum-munitum.descriptor.dissection",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.crown.sword-fern-fan",
+   "to": "part.crown",
+   "relation": "of"
+  },
+  {
+   "from": "example.crown.sword-fern-fan",
+   "to": "part.crown.slot.fronds",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.crown.sword-fern-fan",
+   "to": "part.frond",
+   "relation": "uses part"
+  },
+  {
+   "from": "example.crown.sword-fern-fan",
+   "to": "plant.polystichum-munitum",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.crown.sword-fern-fan",
+   "to": "state.dissection.pinnate",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "lsystem.pteridium-aquilinum.descriptor.pinna-arrangement",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "part.frond",
+   "relation": "of"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "part.frond.slot.pinnae",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "plant.pteridium-aquilinum",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "state.branching-mode.monopodial",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "state.dissection.bipinnate",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "state.dissection.bipinnate",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.frond.bracken-bipinnate",
+   "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
    "from": "example.frond.pinnae-default-draw",
    "to": "lsystem.polystichum-munitum.descriptor.pinna-arrangement",
    "relation": "uses token"
@@ -2145,6 +2420,66 @@
   {
    "from": "example.frond.sword-fern-seed-7",
    "to": "state.lateral-arrangement.alternate",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.leader.douglas-fir-whorls",
+   "to": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.leader.douglas-fir-whorls",
+   "to": "part.branch",
+   "relation": "uses part"
+  },
+  {
+   "from": "example.leader.douglas-fir-whorls",
+   "to": "part.leader",
+   "relation": "of"
+  },
+  {
+   "from": "example.leader.douglas-fir-whorls",
+   "to": "part.leader.slot.branches",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.leader.douglas-fir-whorls",
+   "to": "plant.pseudotsuga-menziesii",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.leader.douglas-fir-whorls",
+   "to": "state.lateral-arrangement.whorled",
+   "relation": "takes state"
+  },
+  {
+   "from": "example.pinna.bracken-pinnules",
+   "to": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
+   "relation": "uses token"
+  },
+  {
+   "from": "example.pinna.bracken-pinnules",
+   "to": "part.pinna",
+   "relation": "of"
+  },
+  {
+   "from": "example.pinna.bracken-pinnules",
+   "to": "part.pinna.slot.pinnules",
+   "relation": "uses slot"
+  },
+  {
+   "from": "example.pinna.bracken-pinnules",
+   "to": "part.pinnule",
+   "relation": "uses part"
+  },
+  {
+   "from": "example.pinna.bracken-pinnules",
+   "to": "plant.pteridium-aquilinum",
+   "relation": "for plant"
+  },
+  {
+   "from": "example.pinna.bracken-pinnules",
+   "to": "state.lateral-arrangement.opposite",
    "relation": "takes state"
   },
   {
@@ -2424,13 +2759,49 @@
   },
   {
    "from": "lsystem.polystichum-munitum.probability.pinna-full",
+   "to": "part.pinna",
+   "relation": "fills",
+   "prop": "fullShare",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-full",
+   "to": "quality.outcome-share",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-full",
    "to": "taxon.polystichum-munitum",
    "relation": "of taxon"
   },
   {
    "from": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "to": "part.pinna",
+   "relation": "fills",
+   "prop": "missingShare",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "to": "quality.outcome-share",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-missing",
    "to": "taxon.polystichum-munitum",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-short",
+   "to": "part.pinna",
+   "relation": "fills",
+   "prop": "shortShare",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.probability.pinna-short",
+   "to": "quality.outcome-share",
+   "relation": "is about"
   },
   {
    "from": "lsystem.polystichum-munitum.probability.pinna-short",
@@ -2501,8 +2872,27 @@
   },
   {
    "from": "lsystem.polystichum-munitum.widthRatio",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "widthRatio",
+   "plant": "plant.polystichum-munitum"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.widthRatio",
+   "to": "quality.width-ratio",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.polystichum-munitum.widthRatio",
    "to": "taxon.polystichum-munitum",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "to": "part.branch",
+   "relation": "fills",
+   "prop": "insertion",
+   "plant": "plant.pseudotsuga-menziesii"
   },
   {
    "from": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
@@ -2518,6 +2908,13 @@
    "from": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
    "to": "taxon.pseudotsuga-menziesii",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "to": "part.needle",
+   "relation": "fills",
+   "prop": "insertion",
+   "plant": "plant.pseudotsuga-menziesii"
   },
   {
    "from": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
@@ -2606,6 +3003,13 @@
   },
   {
    "from": "lsystem.pseudotsuga-menziesii.iterations",
+   "to": "part.leader",
+   "relation": "fills",
+   "prop": "length",
+   "plant": "plant.pseudotsuga-menziesii"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.iterations",
    "to": "quality.derivation-depth",
    "relation": "is about"
   },
@@ -2618,6 +3022,13 @@
    "from": "lsystem.pseudotsuga-menziesii.rules",
    "to": "taxon.pseudotsuga-menziesii",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.shrink",
+   "to": "part.leader",
+   "relation": "fills",
+   "prop": "taper",
+   "plant": "plant.pseudotsuga-menziesii"
   },
   {
    "from": "lsystem.pseudotsuga-menziesii.shrink",
@@ -2656,8 +3067,27 @@
   },
   {
    "from": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "to": "part.leader",
+   "relation": "fills",
+   "prop": "widthRatio",
+   "plant": "plant.pseudotsuga-menziesii"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "to": "quality.width-ratio",
+   "relation": "is about"
+  },
+  {
+   "from": "lsystem.pseudotsuga-menziesii.widthRatio",
    "to": "taxon.pseudotsuga-menziesii",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "to": "part.pinna",
+   "relation": "fills",
+   "prop": "insertion",
+   "plant": "plant.pteridium-aquilinum"
   },
   {
    "from": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
@@ -2673,6 +3103,13 @@
    "from": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
    "to": "taxon.pteridium-aquilinum",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "to": "part.pinnule",
+   "relation": "fills",
+   "prop": "insertion",
+   "plant": "plant.pteridium-aquilinum"
   },
   {
    "from": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
@@ -2696,6 +3133,13 @@
   },
   {
    "from": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "branchingMode",
+   "plant": "plant.pteridium-aquilinum"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
    "to": "quality.branching-mode",
    "relation": "is about"
   },
@@ -2708,6 +3152,13 @@
    "from": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
    "to": "taxon.pteridium-aquilinum",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "dissection",
+   "plant": "plant.pteridium-aquilinum"
   },
   {
    "from": "lsystem.pteridium-aquilinum.descriptor.dissection",
@@ -2766,6 +3217,13 @@
   },
   {
    "from": "lsystem.pteridium-aquilinum.iterations",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "length",
+   "plant": "plant.pteridium-aquilinum"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.iterations",
    "to": "quality.derivation-depth",
    "relation": "is about"
   },
@@ -2778,6 +3236,13 @@
    "from": "lsystem.pteridium-aquilinum.rules",
    "to": "taxon.pteridium-aquilinum",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.shrink",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "taper",
+   "plant": "plant.pteridium-aquilinum"
   },
   {
    "from": "lsystem.pteridium-aquilinum.shrink",
@@ -2813,6 +3278,18 @@
    "from": "lsystem.pteridium-aquilinum.turns",
    "to": "taxon.pteridium-aquilinum",
    "relation": "of taxon"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.widthRatio",
+   "to": "part.frond",
+   "relation": "fills",
+   "prop": "widthRatio",
+   "plant": "plant.pteridium-aquilinum"
+  },
+  {
+   "from": "lsystem.pteridium-aquilinum.widthRatio",
+   "to": "quality.width-ratio",
+   "relation": "is about"
   },
   {
    "from": "lsystem.pteridium-aquilinum.widthRatio",
@@ -3310,6 +3787,37 @@
    "relation": "of taxon"
   },
   {
+   "from": "part.branch",
+   "to": "quality.insertion-angle",
+   "relation": "is about",
+   "prop": "insertion"
+  },
+  {
+   "from": "part.branch",
+   "to": "structure.branch",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "part.branch.slot.needles",
+   "to": "part.branch",
+   "relation": "of"
+  },
+  {
+   "from": "part.branch.slot.needles",
+   "to": "part.needle",
+   "relation": "accepts"
+  },
+  {
+   "from": "part.branch.slot.needles",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "part.branch.slot.needles",
+   "to": "state.lateral-arrangement.spiral",
+   "relation": "takes state"
+  },
+  {
    "from": "part.crown",
    "to": "quality.crown-azimuth",
    "relation": "is about",
@@ -3358,6 +3866,12 @@
    "to": "quality.segment-length-ratio",
    "relation": "is about",
    "prop": "taper"
+  },
+  {
+   "from": "part.frond",
+   "to": "quality.width-ratio",
+   "relation": "is about",
+   "prop": "widthRatio"
   },
   {
    "from": "part.frond",
@@ -3430,10 +3944,87 @@
    "relation": "takes state"
   },
   {
+   "from": "part.leader",
+   "to": "part.branch",
+   "relation": "includes (optional)"
+  },
+  {
+   "from": "part.leader",
+   "to": "quality.derivation-depth",
+   "relation": "is about",
+   "prop": "length"
+  },
+  {
+   "from": "part.leader",
+   "to": "quality.segment-length-ratio",
+   "relation": "is about",
+   "prop": "taper"
+  },
+  {
+   "from": "part.leader",
+   "to": "quality.width-ratio",
+   "relation": "is about",
+   "prop": "widthRatio"
+  },
+  {
+   "from": "part.leader",
+   "to": "structure.shoot-axis",
+   "relation": "is a kind of"
+  },
+  {
+   "from": "part.leader.slot.branches",
+   "to": "part.branch",
+   "relation": "accepts"
+  },
+  {
+   "from": "part.leader.slot.branches",
+   "to": "part.leader",
+   "relation": "of"
+  },
+  {
+   "from": "part.leader.slot.branches",
+   "to": "quality.lateral-arrangement",
+   "relation": "is about"
+  },
+  {
+   "from": "part.leader.slot.branches",
+   "to": "state.lateral-arrangement.whorled",
+   "relation": "takes state"
+  },
+  {
+   "from": "part.needle",
+   "to": "quality.insertion-angle",
+   "relation": "is about",
+   "prop": "insertion"
+  },
+  {
+   "from": "part.needle",
+   "to": "structure.leaf",
+   "relation": "is a kind of"
+  },
+  {
    "from": "part.pinna",
    "to": "quality.insertion-angle",
    "relation": "is about",
    "prop": "insertion"
+  },
+  {
+   "from": "part.pinna",
+   "to": "quality.outcome-share",
+   "relation": "is about",
+   "prop": "fullShare"
+  },
+  {
+   "from": "part.pinna",
+   "to": "quality.outcome-share",
+   "relation": "is about",
+   "prop": "missingShare"
+  },
+  {
+   "from": "part.pinna",
+   "to": "quality.outcome-share",
+   "relation": "is about",
+   "prop": "shortShare"
   },
   {
    "from": "part.pinna",
@@ -3451,9 +4042,10 @@
    "relation": "accepts"
   },
   {
-   "from": "part.pinna.slot.pinnules",
+   "from": "part.pinnule",
    "to": "quality.insertion-angle",
-   "relation": "is about"
+   "relation": "is about",
+   "prop": "insertion"
   },
   {
    "from": "part.rachis-axis",
@@ -3522,9 +4114,37 @@
   },
   {
    "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.probability.pinna-full",
+   "relation": "supplies token",
+   "prop": "fullShare",
+   "part": "part.pinna"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.probability.pinna-missing",
+   "relation": "supplies token",
+   "prop": "missingShare",
+   "part": "part.pinna"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.probability.pinna-short",
+   "relation": "supplies token",
+   "prop": "shortShare",
+   "part": "part.pinna"
+  },
+  {
+   "from": "plant.polystichum-munitum",
    "to": "lsystem.polystichum-munitum.shrink",
    "relation": "supplies token",
    "prop": "taper",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.polystichum-munitum",
+   "to": "lsystem.polystichum-munitum.widthRatio",
+   "relation": "supplies token",
+   "prop": "widthRatio",
    "part": "part.frond"
   },
   {
@@ -3576,8 +4196,22 @@
   },
   {
    "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.angle.branch-insertion",
+   "relation": "supplies token",
+   "prop": "insertion",
+   "part": "part.branch"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
    "to": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
    "relation": "claims"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.angle.needle-insertion",
+   "relation": "supplies token",
+   "prop": "insertion",
+   "part": "part.needle"
   },
   {
    "from": "plant.pseudotsuga-menziesii",
@@ -3596,6 +4230,65 @@
   },
   {
    "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.iterations",
+   "relation": "supplies token",
+   "prop": "length",
+   "part": "part.leader"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.shrink",
+   "relation": "supplies token",
+   "prop": "taper",
+   "part": "part.leader"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "lsystem.pseudotsuga-menziesii.widthRatio",
+   "relation": "supplies token",
+   "prop": "widthRatio",
+   "part": "part.leader"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.branch",
+   "relation": "draws part as",
+   "symbol": "B"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.branch",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.leader",
+   "relation": "draws part as",
+   "symbol": "A"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.leader",
+   "relation": "root part"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.leader",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.needle",
+   "relation": "draws part as",
+   "symbol": "L"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
+   "to": "part.needle",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.pseudotsuga-menziesii",
    "to": "taxon.pseudotsuga-menziesii",
    "relation": "of taxon"
   },
@@ -3606,8 +4299,22 @@
   },
   {
    "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.angle.pinna-insertion",
+   "relation": "supplies token",
+   "prop": "insertion",
+   "part": "part.pinna"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
    "to": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
    "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.angle.pinnule-insertion",
+   "relation": "supplies token",
+   "prop": "insertion",
+   "part": "part.pinnule"
   },
   {
    "from": "plant.pteridium-aquilinum",
@@ -3616,8 +4323,22 @@
   },
   {
    "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.descriptor.branching-mode",
+   "relation": "supplies token",
+   "prop": "branchingMode",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
    "to": "lsystem.pteridium-aquilinum.descriptor.dissection",
    "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.descriptor.dissection",
+   "relation": "supplies token",
+   "prop": "dissection",
+   "part": "part.frond"
   },
   {
    "from": "plant.pteridium-aquilinum",
@@ -3628,6 +4349,70 @@
    "from": "plant.pteridium-aquilinum",
    "to": "lsystem.pteridium-aquilinum.descriptor.pinnule-arrangement",
    "relation": "claims"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.iterations",
+   "relation": "supplies token",
+   "prop": "length",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.shrink",
+   "relation": "supplies token",
+   "prop": "taper",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "lsystem.pteridium-aquilinum.widthRatio",
+   "relation": "supplies token",
+   "prop": "widthRatio",
+   "part": "part.frond"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.frond",
+   "relation": "root part"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.frond",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.pinna",
+   "relation": "draws part as",
+   "symbol": "B"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.pinna",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.pinnule",
+   "relation": "draws part as",
+   "symbol": "P"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.pinnule",
+   "relation": "uses part"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.rachis-axis",
+   "relation": "draws part as",
+   "symbol": "A"
+  },
+  {
+   "from": "plant.pteridium-aquilinum",
+   "to": "part.rachis-axis",
+   "relation": "uses part"
   },
   {
    "from": "plant.pteridium-aquilinum",
@@ -3715,18 +4500,21 @@
     {
      "label": "depth 0",
      "members": [
-      "part.crown"
+      "part.crown",
+      "part.leader"
      ]
     },
     {
      "label": "depth 1",
      "members": [
+      "part.branch",
       "part.frond"
      ]
     },
     {
      "label": "depth 2",
      "members": [
+      "part.needle",
       "part.pinna",
       "part.rachis-axis"
      ]
@@ -3754,13 +4542,16 @@
     {
      "label": "axis",
      "members": [
+      "part.leader",
       "part.rachis-axis"
      ]
     },
     {
      "label": "organ",
      "members": [
+      "part.branch",
       "part.frond",
+      "part.needle",
       "part.pinna",
       "part.pinnule"
      ]
@@ -3774,9 +4565,21 @@
    "caveat": "Only the term each part is mapped to is held. The ontology's own is-a tree (organ, leaf, ...) is not in canonical, so parts cannot yet be grouped by a broader botanical class.",
    "groups": [
     {
+     "label": "branch",
+     "members": [
+      "part.branch"
+     ]
+    },
+    {
      "label": "compound leaf",
      "members": [
       "part.frond"
+     ]
+    },
+    {
+     "label": "leaf",
+     "members": [
+      "part.needle"
      ]
     },
     {
@@ -3796,6 +4599,12 @@
      "members": [
       "part.crown",
       "part.pinnule"
+     ]
+    },
+    {
+     "label": "shoot axis",
+     "members": [
+      "part.leader"
      ]
     }
    ]
@@ -3821,13 +4630,17 @@
     {
      "label": "derivation depth",
      "members": [
-      "part.frond"
+      "part.frond",
+      "part.leader"
      ]
     },
     {
      "label": "insertion angle",
      "members": [
-      "part.pinna"
+      "part.branch",
+      "part.needle",
+      "part.pinna",
+      "part.pinnule"
      ]
     },
     {
@@ -3839,14 +4652,27 @@
     {
      "label": "no quality-typed prop",
      "members": [
-      "part.pinnule",
       "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "outcome share",
+     "members": [
+      "part.pinna"
      ]
     },
     {
      "label": "segment length ratio",
      "members": [
-      "part.frond"
+      "part.frond",
+      "part.leader"
+     ]
+    },
+    {
+     "label": "width ratio",
+     "members": [
+      "part.frond",
+      "part.leader"
      ]
     }
    ]
@@ -3858,13 +4684,48 @@
    "caveat": "Only the sword fern uses parts so far; bracken and Douglas fir use none (#186).",
    "groups": [
     {
+     "label": "bracken",
+     "members": [
+      "part.frond",
+      "part.pinna",
+      "part.pinnule",
+      "part.rachis-axis"
+     ]
+    },
+    {
+     "label": "branch.douglas-fir-needles",
+     "members": [
+      "part.needle"
+     ]
+    },
+    {
+     "label": "crown.sword-fern-fan",
+     "members": [
+      "part.frond"
+     ]
+    },
+    {
+     "label": "Douglas fir",
+     "members": [
+      "part.branch",
+      "part.leader",
+      "part.needle"
+     ]
+    },
+    {
      "label": "frond.pinnae-default-draw",
      "members": [
       "part.pinna"
      ]
     },
     {
-     "label": "used by no plant",
+     "label": "leader.douglas-fir-whorls",
+     "members": [
+      "part.branch"
+     ]
+    },
+    {
+     "label": "pinna.bracken-pinnules",
      "members": [
       "part.pinnule"
      ]
@@ -3896,14 +4757,17 @@
     {
      "label": "no prop filled by any token",
      "members": [
-      "part.pinnule",
       "part.rachis-axis"
      ]
     },
     {
      "label": "only hand-set props filled",
      "members": [
-      "part.frond"
+      "part.branch",
+      "part.frond",
+      "part.leader",
+      "part.needle",
+      "part.pinnule"
      ]
     }
    ]

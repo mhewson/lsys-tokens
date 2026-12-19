@@ -1,0 +1,22 @@
+{
+ "id": "example.leader.douglas-fir-whorls",
+ "exampleKind": "slotContent",
+ "part": "part.leader",
+ "plant": "plant.pseudotsuga-menziesii",
+ "intent": "What the leader's branches slot holds: whorled branches, drawn in a side view as an opposite pair.",
+ "slotContent": [
+  {
+   "slot": "part.leader.slot.branches",
+   "content": "part.branch"
+  }
+ ],
+ "expect": [
+  {
+   "token": "lsystem.pseudotsuga-menziesii.descriptor.branch-arrangement",
+   "state": "state.lateral-arrangement.whorled"
+  }
+ ],
+ "note": "The plant says it draws the whorl as a pair (its descriptor's drawnAs); the part says whorled.",
+ "iss": "hand-mapping",
+ "iat": "2026-12-19"
+}

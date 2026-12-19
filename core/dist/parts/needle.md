@@ -1,6 +1,6 @@
 # needle (`part.needle`)
 
-Generated from `canonical/` (schema 0.22, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
+Generated from `canonical/` (schema 0.23, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
 
 > A needle-shaped leaf borne on a branch.
 

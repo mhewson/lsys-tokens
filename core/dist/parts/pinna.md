@@ -1,6 +1,6 @@
 # pinna (`part.pinna`)
 
-Generated from `canonical/` (schema 0.22, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
+Generated from `canonical/` (schema 0.23, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
 
 > A primary division of a fern frond, borne on the rachis.
 

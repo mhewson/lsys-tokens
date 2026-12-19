@@ -1,6 +1,6 @@
 # leader (`part.leader`)
 
-Generated from `canonical/` (schema 0.22, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
+Generated from `canonical/` (schema 0.23, data 0.3.0) by the `parts` target. Do not edit; change `sources/parts/` and rebuild.
 
 > The central stem of a tree, grown by its apex, that bears the branches.
 

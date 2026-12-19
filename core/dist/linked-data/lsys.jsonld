@@ -16,7 +16,7 @@
    "dct:license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/"
    },
-   "lsys:schemaVersion": "0.22",
+   "lsys:schemaVersion": "0.23",
    "lsys:dataVersion": "0.3.0"
   },
   {

@@ -3,6 +3,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { navHtml } from '../nav.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GRAPH = resolve(HERE, '../../core/dist/graph/graph.json');
@@ -20,5 +21,6 @@ export function explorerMiddleware(req, res, next) {
   else return next();
   if (!existsSync(file)) { res.statusCode = 404; res.end('Not built yet: run `npm run all` (it writes core/dist/graph/graph.json).'); return; }
   res.setHeader('Content-Type', type);
-  res.end(readFileSync(file));
+  // The page gets the shared dev-server nav; other files are sent as they are.
+  res.end(type.startsWith('text/html') ? readFileSync(file, 'utf8').replace('<!--NAV-->', navHtml('explore')) : readFileSync(file));
 }
